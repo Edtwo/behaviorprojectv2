@@ -17,6 +17,8 @@ says *what* is wrong and *why*; the team writes the words.
 
 **DONE 2026-11-25 (saved in Canva, images only):** fig9 -> fig13 in Section 6, fig5 -> fig12 in Section 7. The team must now rewrite the Section 7 heading ("As accurate as a 3,000-feature model") and the Section 6 note, which still describe the old figures.
 
+**DONE 2026-11-27 (saved in Canva, text):** Section 7 heading now "Transfers both ways across ages: one shared signal" (8 words, one line). Section 6 note cut to 2 lines: real 1-hr home recordings of 5 typical toddlers (~33 mo), labeled Prototype; age error raw +12 mo (parents' speech counted), voice filter +4, child-only +3. Section 9 Next bullet now lists 3 steps: voice filter in the web demo, better sentence splitting on short recordings, a toddler cutoff (local norms dropped as longer-term). This also closes the two Section 6 / Section 9 rows in the Must-fix table above.
+
 | Section | Now | Suggested | Why |
 |---|---|---|---|
 | 6 Screen from a recording | fig9 (simulated transcription errors) | **fig13 real recordings** (new, `src/poster_figures_audio.py`) | Real toddler audio beats a simulation. It shows the problem (raw: +12 months) and your fix (+4 months) in one picture, which is a strong problem → solution → impact story. Keep "0.85 with 40% wrong words" as a single number if you want it. |
