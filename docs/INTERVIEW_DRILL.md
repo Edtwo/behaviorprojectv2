@@ -61,8 +61,9 @@ Format: question -> what a strong answer must include -> where to check it.
 23. **If you had a year and a clinic partner, what would you do next?**
     Must include something concrete: speaker separation, a toddler cutoff from local typical kids, a prospective test.
 
-27. **What's original about your project?** Know both ideas and their numbers. -> ISS-34 (fig12), ISS-35
-28. **Does your both-directions result mean late talkers will develop DLD?** Must include: shared measure vs same children, what data would answer it. -> ISS-34
+27. **What's original about your project?** Know the five stories and their numbers: artifact control, ASR-robust words-only model, child-voice filter, the bias-check surprise, one marker across ages. -> PITCH.md "What's actually new", fig1, fig13, ISS-17, fig12
+28. **Does your both-directions result mean late talkers will develop DLD?** Must include: shared measure vs same children, that "late talker" is vocabulary-defined (so part of 0.92 is expected), what data would answer it. -> ISS-34
+29. **Isn't setting a cutoff from typical kids just norm-referencing?** Must include: yes, on purpose; that's how standardized tests work; what you showed is that ~30 local kids are enough. -> ISS-35
 
 ## Level 4: ownership (expect at least one of these)
 

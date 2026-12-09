@@ -77,8 +77,9 @@ def main():
                         index=[PRETTY[c] for c in LANG])
     print(coef.round(2).to_string())
     coef.to_csv(os.path.join(RESULTS, "continuity_coefs.csv"))
-    print("\nRead: if both directions transfer and the same marker dominates, toddler late talking and")
-    print("school-age DLD sit on one shared language dimension (sentence length in word-parts).")
+    print("\nRead: if both directions transfer and the same marker dominates, one marker (sentence length")
+    print("in word-parts) separates late talkers and school-age DLD. This is NOT evidence that the same")
+    print("children go on to DLD, and lower sentence length in both groups is already known (ISS-34).")
 
 
 if __name__ == "__main__":

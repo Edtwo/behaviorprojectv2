@@ -1,7 +1,7 @@
 # FirstWords - PROJECT HANDOFF & COMPLETE PLAN
 ### An interpretable tool that estimates a child's language-development level (and flags likely delay) from a speech sample
 _Self-contained record. Any agent (including a collaborator's agent) MUST read Sections 1-2 before touching the project._
-_Updated 2026-11-23 (reframed around a research question after an external review; strict cutoff; data now committed; READ SECTION 0e THEN 0d FIRST). Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
+_Updated 2026-12-08 (review of the November additions: wording fixes, re-scored; READ SECTION 0f, THEN 0e, THEN 0d FIRST). Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
 
 ================================================================================
 ## 0. TL;DR
@@ -16,6 +16,21 @@ _Updated 2026-11-23 (reframed around a research question after an external revie
 - **Data:** CHILDES (TalkBank). Downloaded: **Brown** (typically-developing) + **ENNI** (typically-developing AND language-impaired, same narrative task). Free TalkBank login required to download; de-identified.
 - **Stack (verified, Python 3.14 venv):** pylangacq 0.23 (CHAT parser; built-in MLU/IPSyn/TTR/ages), pandas, numpy, scikit-learn, shap, matplotlib. See requirements.txt.
 - **Honest ceiling:** genuine BEHA placement/finalist potential at Dallas Regional -> ISEF with strong execution + a live demo + the "helps kids" story. Not a guaranteed top prize; but it WILL complete and be a real, correctly-categorized, working tool.
+
+================================================================================
+## 0f. DECEMBER 2026 REVIEW OF THE NOVEMBER ADDITIONS (read first)
+================================================================================
+**What was checked (2026-12-08, Mihir's session):** every November commit (42, merged via PRs #1 and #2, plus the board-review note on claude/sharp-darwin-nmrdwu, now merged). Code read line by line: child-independent splits, cross-fitted cutoffs, family-independent voice filter, demo `--child-only` path are all correct. Board references Demuth & McCullough (2009) and Moyle et al. (2007) are on TalkBank's approved citation lists. `ext_operating_points.py` re-run locally: matches to within ~1 false alarm per 100 (data-download drift).
+
+**Keep (clearly strengthening):** real child-recording test + child-voice filter (ISS-29/36, fig13 on board); toddler ranking + toddler cutoff check (ISS-28/31, interview); reproducibility audit (ISS-33).
+
+**Wording fixed (overclaims):** "one shared language dimension" -> "the same marker separates both groups" (ISS-34); "typical-only calibration matches full labels / new method" -> "practical norm-referenced recipe; ~30 typical kids are enough" (ISS-35); pitch recording answer now uses ONE baseline (full recording +12 -> filter +4 -> child-only +3) instead of mixing the 15-min "+25 / about 2 years" figure; pitch fairness line says "no significant gap" for sentence length; scorecard re-scored to ~82-85 (creativity 15, not 17).
+
+**Open items for the team:**
+- The five Providence session files used for ISS-29/36 are not recorded anywhere. Johnathan: add the exact `<Child>_<session>.wav` names to Section 4, or the audio results cannot be reproduced.
+- The board names only Mihir and Johnathan (Mina removed). Confirm this matches the fair registration.
+- Board Section 7 heading "one shared signal": acceptable, but the team should know the caveats above when a judge asks.
+- Research stays closed. Remaining points: own board wording, interview practice, ownership exercise.
 
 ================================================================================
 ## 0e. NOVEMBER 2026 UPDATE (read first; where it conflicts with 0d, follow 0e)
@@ -62,9 +77,9 @@ _Updated 2026-11-23 (reframed around a research question after an external revie
 **November 2026 additions (AI-assisted session; all reproducible; full write-ups in 0c; grade + ranked weaknesses in `docs/ISEF_SCORECARD.md`).**
 - Data added: EllisWeismer (toddler late talkers) and Providence (toddler home audio); see Section 4.
 - `ext_young_delay.py` (ISS-28, ISS-31): ENNI-trained flag RANKS late talkers vs typical at 30 mo with AUC 0.92 (no refit; fig14 via `poster_figures_young.py`), falling to chance by 66 mo (catch-up). The ENNI cutoff flags 100% of toddlers, so keep the demo's 4-10 yr limit; a cutoff from ~34 local typical toddlers gives sens 0.87 / spec 0.77.
-- `ext_asr_childspeech.py` (ISS-29): first real child-speech test of the recording path. Words mostly wrong (WER ~0.95) but on child-only audio language age within ~3.8 mo; raw home audio off by ~25 mo (parents counted). Whisper large-v3: WER 0.84, child-only |3.0| mo, raw still +10 mo. Child-voice filter from the Whisper encoder (ISS-36): full-session raw error +11.7 -> +4.2 mo. Pitch filter fix failed its gate (ISS-32).
+- `ext_asr_childspeech.py` (ISS-29): first real child-speech test of the recording path. Words mostly wrong (WER ~0.95) but on child-only audio language age within ~3.8 mo; raw home audio (first 15 min) off by ~25 mo (parents counted; ~15 without one outlier child; quote the FULL-recording figure, +11.7 mo, instead). Whisper large-v3: WER 0.84, child-only |3.0| mo, raw still +10 mo. Child-voice filter from the Whisper encoder (ISS-36): full-session raw error +11.7 -> +4.2 mo. Pitch filter fix failed its gate (ISS-32).
 - `ext_operating_points.py`: per-100-children tradeoff table for the false-alarm question.
-- Creativity (ISS-34, ISS-35): `ext_continuity.py` shows toddler late talking and school-age DLD share one language dimension (transfer works both ways, fig12); `ext_typical_only_calibration.py` shows a new setting can set its cutoff from typical children only, matching full-label performance.
+- Cross-age and calibration (ISS-34, ISS-35; wording corrected 2026-12-08, see 0f): `ext_continuity.py` shows the same marker (sentence length in word parts) separates late talkers at 2½ and DLD at school age, and a model trained on either age ranks the other (fig12); `ext_typical_only_calibration.py` shows ~30 typical local children are enough to set a percentile cutoff (standard norm-referencing, used as a practical recipe).
 - Fixes: all offline-demo flags now use the board's 91%-sensitivity cutoff (ISS-30); `requirements.txt` pins `av==15.1.0` (newer av crashes faster-whisper).
 - Pitch (`docs/PITCH.md`) updated with toddler, false-alarm and real-recording answers. Board text untouched (team writes it).
 
@@ -247,7 +262,8 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - Evidence: results/voice_filter.csv, results/voice_filter_log.txt, results/voice_filter_cache.json (gitignored).
   - Follow-up (2026-11-27): now in the OFFLINE demo only, as an opt-in experimental option: `src/export_voice_filter.py` writes `models/voice_filter.json` (512 weights trained on all 5 families; no audio or transcripts); `audio_screen.py --child-only` and a checkbox in `demo_server.py`. If fewer than 10 child sentences survive, it refuses to screen and asks for a longer recording (a 90 s clip kept 2 of 13). Check: Naima's full session through the CLI -> kept 505 of 1017 utterances, language age 56 mo vs 56.6 from the human transcript (in-sample for the exported model; the honest number is the leave-one-family-out test above). The WEB demo is unchanged.
 
-- **ISS-34 | 2026-11-25 | FINDING (creativity: a developmental-science result) | Toddler late talking and school-age DLD share one language dimension.**
+- **ISS-34 | 2026-11-25 | FINDING (wording corrected 2026-12-08) | The same marker separates toddler late talkers and school-age DLD; models transfer both ways.**
+  - REVIEW 2026-12-08: do not call this "one shared language dimension" or a developmental-science finding. Lower sentence length in both groups is already known; LT is vocabulary-defined at ~2 yr and the study used clear-cut groups (both inflate the 30-mo AUC); words-per-sentence flips sign between the two models. Safe claim: one marker, one tool, both ages.
   - Question: are late talking (~2 yr) and DLD/SLI (school age) on the same measurable continuum? Debated in the developmental literature (team: find and cite the key papers yourselves; none quoted here from memory).
   - Test (`src/ext_continuity.py`, fig12 via `poster_figures_young.py`): bidirectional transfer, language only (no age), no refit, one row per child. ENNI-trained -> EllisWeismer 30 mo: AUC 0.92 [0.86-0.96]. EllisWeismer-30-mo-trained -> ENNI: 0.77 [0.71-0.83]; -> Gillam: 0.78 [0.73-0.82]. Reference: ENNI's own language-only model 0.78 [0.72-0.84]. So a model that has only ever seen 2-year-olds ranks school-age DLD as well as a model trained on school-age DLD.
   - Coefficients (standardized; negative = lower -> more likely delayed): word-parts per sentence dominates BOTH (-1.48 toddler, -1.38 school-age); vocabulary diversity -0.53 / -0.37. Words per sentence -0.93 toddler but +0.32 school-age: with word-parts held fixed, the school-age model rewards more word-parts PER WORD (grammatical endings), consistent with grammatical morphology being a DLD hallmark. Read: shared length dimension, plus a school-age grammar component.
@@ -257,7 +273,8 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - Problem: ranking transfers but cutoffs don't (ISS-18, ISS-31); the standard fix needs diagnosed children from the new setting, which are rare and costly.
   - Method (`src/ext_typical_only_calibration.py`): set the cutoff at a chosen percentile of TYPICAL children's risk (e.g. 85th -> ~15% false alarms), no diagnosed children; cross-fitted, 500 splits.
   - Gillam (cutoff from ~246 typical kids): borrowed ENNI cutoff sens 0.58 / spec 0.82. Typical-only hits the target exactly: spec 0.80 / 0.85 / 0.90 with sens 0.64 / 0.54 / 0.44, matching the label oracle (0.64 / 0.55 / 0.43). EllisWeismer 30 mo (~34 typical kids): spec 0.78-0.87, sens 0.86 / 0.80 / 0.73 vs oracle 0.84 / 0.76 / 0.71.
-  - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone and lose nothing vs having full labels. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
+  - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
+  - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
 - **ISS-33 | 2026-11-25 | RESOLVED (reproducibility audit + one mislabel) | Board numbers reproduce from a fresh download; a per-corpus line was from the wrong model.**
   - Did: fresh TalkBank download (same 746 files), Python 3.13, re-ran poster_figures.py, ext_reliability.py, ext_asr_stress.py, export_web_model.py, stage2/3. Also re-ran Stage 2 with the EXACT pinned library versions (pandas 2.3.3, numpy 2.4.6, sklearn 1.9.0): identical to the newer libraries (pandas 3.1, numpy 2.5, sklearn 1.9.1), so results do not depend on library version.
