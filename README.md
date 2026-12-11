@@ -82,6 +82,7 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 │   ├── ext_operating_points.py     # Nov 2026: false alarms vs misses per 100 children at each cutoff
 │   ├── ext_continuity.py           # Nov 2026: toddler late talking <-> school-age DLD, transfer both ways (fig12)
 │   ├── ext_typical_only_calibration.py # Nov 2026: set the cutoff in a new population from typical kids only
+│   ├── ext_annotation_check.py     # Dec 2026: Gillam result unchanged with transcriber annotation codes removed (ISS-37)
 │   └── verify_pipeline.py          # no-download smoke test of the CHAT->features pipeline
 ├── web/                    # Browser web demo (index.html, app.js, model.json); web/models/ gitignored
 ├── scripts/                # fetch_web_model.sh (speech model files for the web demo)
