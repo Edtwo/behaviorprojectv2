@@ -163,12 +163,13 @@ def join_and_transcribe(name, audio, pieces):
 
 
 def train_windows(frames, cha, T):
-    """1 s frame averages every 0.5 s, labelled from human time stamps (ext_voice_filter.timed_utts).
+    """1 s frame averages every 0.5 s, labelled from human time stamps (all_spans: EVERY timed
+    utterance, so a short adult "mhm" under 0.3 s still blocks a window from counting as child-only).
     child: >=50% child speech and no adult; adult: >=50% adult and no child; anything else dropped
     (silence, and every window where child and adult overlap)."""
-    U = vf.timed_utts(cha)
-    cm = mask([(s / 1000, e / 1000) for isc, s, e in U if isc], T)
-    am = mask([(s / 1000, e / 1000) for isc, s, e in U if not isc], T)
+    ch_sp, ad_sp = all_spans(cha)
+    cm = mask(ch_sp, T)
+    am = mask(ad_sp, T)
     n = int(WIN / GRID); X, y = [], []
     for t in np.arange(0, T - WIN + 1e-9, TRAIN_HOP):
         a = int(t / GRID); cf, af = cm[a:a + n].mean(), am[a:a + n].mean()
@@ -273,8 +274,10 @@ def main():
     df = pd.DataFrame(rows)
     err = lambda d, w, cond: (d[(d.window == w) & (d.condition == cond)].set_index("child").lang_age
                               - d[(d.window == w) & (d.condition == "gold")].set_index("child").lang_age)
-    gate = err(df, "first15", "d_ceiling").abs().mean()
-    print(f"\nStep 1 gate: ceiling, first 15 min, mean |language-age error| = {gate:.1f} mo (limit {GATE_MAE})")
+    ge = err(df, "first15", "d_ceiling")
+    gate = ge.abs().mean() if ge.notna().all() else np.inf   # a child with no language age counts as a fail
+    print(f"\nStep 1 gate: ceiling, first 15 min, mean |language-age error| = {gate:.1f} mo (limit {GATE_MAE})"
+          + ("" if ge.notna().all() else f"  [no language age for: {', '.join(ge[ge.isna()].index)}]"))
     if not gate <= GATE_MAE and not a.no_gate:
         df.to_csv(OUT_CSV, index=False)
         print("GATE FAILED: even perfect child segmentation is off by more than 6 months on 15 minutes,"
@@ -347,7 +350,11 @@ def main():
     for w in WINDOWS:
         for cond in ["a_raw", "b_current", "c_cutfirst", "d_ceiling"]:
             d = df[(df.window == w) & (df.condition == cond)]
-            mae[(w, cond)] = d.err_abs.mean()
+            # pandas skips NaN in mean(); a child with no language age (too few sentences found) must
+            # count as a FAIL, not silently drop out of the average
+            mae[(w, cond)] = d.err_abs.mean() if d.err_abs.notna().all() else np.inf
+            if d.err_abs.isna().any():
+                print(f"  {w:8s} {cond:11s} no language age for: {', '.join(d[d.err_abs.isna()].child)}")
             print(f"  {w:8s} {cond:11s} {d.err_signed.mean():+6.1f} (|{d.err_abs.mean():4.1f}|)  "
                   f"P {d.precision_s.mean():.2f}  R {d.recall_s.mean():.2f}  adult share {d.adult_share_s.mean():.2f}  "
                   f"sentences {d.n_utts.sum():.0f}  loops {d.loop_utts.sum():.0f}")
