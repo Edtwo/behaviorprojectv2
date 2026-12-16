@@ -35,6 +35,9 @@
 #    through mlx-whisper on the Mac's graphics chip instead of faster-whisper, because the processor needed 6-16 hours.
 #    Same Whisper models and the same voice detector. One difference: it picks the single best next word (greedy) where
 #    the demo compares five options (beam 5). 351 recordings are usable: 61 for tuning, 290 for the final test.
+#  - 2026-12-16 08:10, settings locked on the 61 tuning children, before any test recording was transcribed: small.en,
+#    pause 0.5 s, punctuation and segments both end a sentence. On tuning children: speaker right 99%, word error rate
+#    0.28, words per sentence off by 0.85 on average (r 0.77 with the human transcript).
 #
 # PRIVACY: children's voices and names are in these files. Audio, words and caches stay on this computer (git-ignored);
 # the script prints totals only, never anything a child said. Do not upload the audio or the cache anywhere.
