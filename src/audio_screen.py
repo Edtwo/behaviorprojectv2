@@ -168,8 +168,8 @@ def build_report(title, utts, feat, age, screener=None):
     if r["reliable"]:
         shim = type("S", (), {"curves": sc.curves})()
         img = dr.growth_plot_b64(shim, {"mluw": feat["mluw"], "age_months": age})
-        low = sorted(((f, v) for f, v in r["z"].items() if v < -0.5), key=lambda kv: kv[1])
-        drivers = "".join(f"<li><b>{PRETTY[f]}</b>: {v:+.1f} SD below age norm</li>" for f, v in low) \
+        low = sorted(((f, v) for f, v in r["z"].items() if v <= -1), key=lambda kv: kv[1])
+        drivers = "".join(f"<li><b>{PRETTY[f]}</b>: {abs(v):.1f} SD below age norm</li>" for f, v in low) \
             or "<li>Sentence length and vocabulary are within age norms.</li>"
         gap_col = "#7a1414" if r["gap"] < -6 else "#14532d"
         results = f"""
@@ -178,7 +178,7 @@ def build_report(title, utts, feat, age, screener=None):
    <div class="sub" style="margin-top:9px;font-size:19px;font-weight:900;color:{gap_col}">gap {r['gap']:+.0f} months</div></div></div>
  <div class="box"><div class="label">Delay Screen</div><div class="pad">
    <span class="flag {'elev' if elevated else 'ok'}">{'ELEVATED' if elevated else 'NOT ELEVATED'}</span>
-   <div class="sub" style="margin-top:11px">risk score {r['p_delay']:.2f} &nbsp;&middot;&nbsp; sentence length at P{r['pctl']:.0f} for age</div></div></div>
+   <div class="sub" style="margin-top:11px">risk score {r['p_delay']:.2f} &nbsp;&middot;&nbsp; sentence length {pct.pct_text(r['pctl'])} for age</div></div></div>
  <div class="box full"><div class="label">Markers Below Age Norm</div><div class="pad"><ul class="drivers">{drivers}</ul></div></div>
  <div class="box full"><div class="label">Language Growth Chart</div><div class="pad" style="padding:12px 12px 8px"><img src="data:image/png;base64,{img}"></div></div>"""
     else:
@@ -195,7 +195,7 @@ def build_report(title, utts, feat, age, screener=None):
    <div class="pad" style="font-size:14px;color:#3d3770">{transcript}</div></div>{results}
 </div>
 <div class="foot">Prototype. The transcript was produced by automatic speech recognition, which makes errors,
- so this reduced screen (sentence length + vocabulary + age) is not yet validated on recorded child speech.</div></div>"""
+ so this reduced screen (sentence length + vocabulary + age) has only been tested on recordings of five typical toddlers.</div></div>"""
     doc = (f'<!doctype html><html><head><meta charset="utf-8"><title>FirstWords audio screen</title>'
            f"<style>{dr.CSS}</style></head><body>{body}</body></html>")
     return doc, r
@@ -234,7 +234,7 @@ def main():
     else:
         print(f"  estimated language age {r['lang_age']:.0f} mo (child is {a.age_months:.0f}); "
               f"gap {r['gap']:+.0f} mo; delay risk {r['p_delay']:.2f} -> "
-              f"{'ELEVATED' if r['elevated'] else 'not elevated'}; sentence length P{r['pctl']:.0f}")
+              f"{'ELEVATED' if r['elevated'] else 'not elevated'}; sentence length {pct.pct_text(r['pctl'])}")
     if a.html:
         out = os.path.join(RESULTS, "audio_screen_report.html")
         report_html(os.path.basename(a.audio), utts, feat, a.age_months, out)

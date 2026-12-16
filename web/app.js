@@ -198,7 +198,7 @@ function report(title, utts, feat, age, isAudio) {
   if (!r.inRange) flagHTML = `<span class="flag na">NOT SCORED</span><div class="sub">The delay flag is validated for ages 4 to 10 only.</div>`;
   else flagHTML = `<span class="flag ${r.elevated ? "elev" : "ok"}">${r.elevated ? "ELEVATED" : "NOT ELEVATED"}</span>
     <div class="sub">risk score ${r.p.toFixed(2)} (flag at ${MODEL.cutoff.toFixed(2)}, tuned to catch about 90% of children with language impairment)</div>`;
-  const low = Object.entries(r.z).filter(([, v]) => v < -0.5).sort((a, b) => a[1] - b[1]);
+  const low = Object.entries(r.z).filter(([, v]) => v <= -1).sort((a, b) => a[1] - b[1]);
   const drivers = low.length ? low.map(([f, v]) => `<li><b>${PRETTY[f]}</b>: ${Math.abs(v).toFixed(1)} SD below the age norm</li>`).join("")
                              : "<li>Sentence length and vocabulary are within age norms.</li>";
   const transcript = isAudio ? `<div class="card"><div class="label">Automatic transcript (${feat.n_utts} utterances, ${feat.n_words} words)</div>
@@ -210,8 +210,9 @@ function report(title, utts, feat, age, isAudio) {
   // Lead with the age-normed growth-chart position. "Language age" is shown as a rough guide
   // only: at ages 4-10 its typical error is about 13 months (src/ext_level_by_range.py).
   const pc = Math.round(r.pctl), ord = n => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
-  const pcTxt = pc >= 90 ? "90th or above" : pc <= 1 ? "below the 1st" : ord(pc);
-  const pcCol = pc < 10 ? "#c4410f" : "#241f52";
+  // The lowest fitted curve is the 10th percentile: below it we only know "below the 10th".
+  const pcTxt = pc >= 90 ? "90th or above" : r.pctl < 10 ? "Below the 10th" : ord(pc);
+  const pcCol = r.pctl < 10 ? "#c4410f" : "#241f52";
   return `${transcript}
    <div class="grid">
     <div class="card"><div class="label">Growth-chart position</div><div class="pad">

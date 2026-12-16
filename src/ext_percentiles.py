@@ -48,6 +48,10 @@ def percentile_for(value, age, curves):
             return 100 * (qs[i] + frac * (qs[i + 1] - qs[i]))
     return 50.0
 
+def pct_text(p):
+    """Percentile as words. No curve is fitted outside 10-90, so never print a number there."""
+    return "below the 10th percentile" if p < 10 else "at or above the 90th percentile" if p >= 90 else f"at about percentile {p:.0f}"
+
 def main():
     df = pd.read_csv(os.path.join(RESULTS, "features.csv"))
     td = df[(df["group"] == "TD") & df["age_months"].notna()]
@@ -69,7 +73,7 @@ def main():
         pct = percentile_for(ex[GROWTH_FEATURE], ex["age_months"], curves)
         ax.scatter([ex["age_months"]], [ex[GROWTH_FEATURE]], s=140, color="tab:red",
                    marker="*", zorder=4,
-                   label=f"example flagged child (P{pct:.0f} for age)")
+                   label=f"example flagged child ({pct_text(pct)} for age)")
     ax.set(xlabel="chronological age (months)",
            ylabel=PRETTY[GROWTH_FEATURE],
            title="Language growth chart: sentence length percentiles by age (TD norms)")
