@@ -30,6 +30,12 @@
 #     alone. Word errors and break errors are reported separately for typical and impaired children.
 #  7. Reported whatever it shows.
 #
+# CHANGES TO THE PLAN, logged when made
+#  - 2026-12-15 evening, recordings downloaded and matched to transcripts, none transcribed yet: the recognizer runs
+#    through mlx-whisper on the Mac's graphics chip instead of faster-whisper, because the processor needed 6-16 hours.
+#    Same Whisper models and the same voice detector. One difference: it picks the single best next word (greedy) where
+#    the demo compares five options (beam 5). 351 recordings are usable: 61 for tuning, 290 for the final test.
+#
 # PRIVACY: children's voices and names are in these files. Audio, words and caches stay on this computer (git-ignored);
 # the script prints totals only, never anything a child said. Do not upload the audio or the cache anywhere.
 # DATA: data/enni_audio/ holding <id>.mp3 or .wav (any subfolders; ids are the .cha file names).
@@ -94,24 +100,32 @@ def load_audio(p):
     return decode_audio(p, sampling_rate=SR)
 
 def transcribe(d, size):
-    import ctranslate2
-    from faster_whisper import WhisperModel
+    import mlx.core as mx, mlx_whisper
+    from mlx_whisper.transcribe import ModelHolder
+    from mlx_whisper.audio import log_mel_spectrogram
+    from faster_whisper.vad import get_speech_timestamps, VadOptions, SpeechTimestampsMap
     os.makedirs(os.path.join(CACHE, size), exist_ok=True); todo = [r for r in d.itertuples() if not os.path.exists(os.path.join(CACHE, size, r.id + ".npz"))]
     print(f"{size}: {len(d) - len(todo)} done, {len(todo)} to go", flush=True)
     if not todo: return
-    m = WhisperModel(size, device="cpu", compute_type="int8", cpu_threads=8); t0, sec = time.time(), 0
+    repo = f"mlx-community/whisper-{size}-mlx"; t0, sec = time.time(), 0
     for n, r in enumerate(todo, 1):
-        a = load_audio(r.audio); sec += len(a) / SR; ctranslate2.set_random_seed(SEED)      # repeatable despite Whisper's random retries
+        a = load_audio(r.audio); sec += len(a) / SR
+        ch = get_speech_timestamps(a, VadOptions()); speech = np.concatenate([a[c["start"]:c["end"]] for c in ch]) if ch else a; back = SpeechTimestampsMap(ch, SR) if ch else None   # skip long silences, then put times back
+        mx.random.seed(SEED)                                                                    # repeatable despite Whisper's random retries
         # condition_on_previous_text=False: one bad stretch cannot spoil the ones after it (the failure seen in the cut-first test)
-        segs, _ = m.transcribe(a, language="en", word_timestamps=True, vad_filter=True, condition_on_previous_text=False)
-        W = [(w.start, w.end, w.word.strip(), j) for j, s in enumerate(segs) for w in (s.words or []) if norm(w.word)]
-        fr = []
+        out = mlx_whisper.transcribe(speech, path_or_hf_repo=repo, language="en", word_timestamps=True, condition_on_previous_text=False, verbose=None); W = []
+        for j, g in enumerate(out["segments"]):
+            for w in g.get("words", []):
+                if not norm(w["word"]): continue
+                x, y = float(w["start"]), float(w["end"])
+                if back: i = back.get_chunk_index((x + y) / 2); x, y = back.get_original_time(x, i), back.get_original_time(y, i)
+                W.append((x, max(x, y), w["word"].strip(), j))
+        m = ModelHolder.get_model(repo, mx.float16); fr = []
         for i in range(0, len(a), 30 * SR):
-            x = a[i:i + 30 * SR]; mel = m.feature_extractor(x); mel = np.pad(mel, ((0, 0), (0, max(0, 3000 - mel.shape[1]))))[:, :3000]
-            e = np.array(m.model.encode(ctranslate2.StorageView.from_array(np.ascontiguousarray(mel[None].astype(np.float32))), to_cpu=True))[0]
-            k = max(1, min(1500, int(np.ceil(len(x) / SR / FRAME)))); e = e[:k // 5 * 5 or k]; fr.append(e[:len(e) // 5 * 5].reshape(-1, 5, e.shape[1]).mean(1).astype(np.float16) if len(e) >= 5 else e[:1].astype(np.float16))
+            x = a[i:i + 30 * SR]; mel = log_mel_spectrogram(np.pad(x, (0, 30 * SR - len(x))))[:3000]; e = np.array(m.encoder(mel[None].astype(mx.float16))[0].astype(mx.float32))
+            k = max(5, min(1500, int(np.ceil(len(x) / SR / FRAME)))) // 5 * 5; fr.append(e[:k].reshape(-1, 5, e.shape[1]).mean(1).astype(np.float16))
         p = os.path.join(CACHE, size, r.id + ".npz"); np.savez_compressed(p + ".tmp.npz", frames=np.concatenate(fr), start=[w[0] for w in W], end=[w[1] for w in W], word=np.array([w[2] for w in W], dtype=str), seg=[w[3] for w in W], dur=len(a) / SR); os.replace(p + ".tmp.npz", p)
-        if n % 5 == 0 or n == len(todo): el = time.time() - t0; print(f"  {n}/{len(todo)}  {sec/el:.0f}x real time, about {el/n*(len(todo)-n)/60:.0f} min left", flush=True)
+        if n % 10 == 0 or n == len(todo): el = time.time() - t0; print(f"  {n}/{len(todo)}  {sec/el:.0f}x real time, about {el/n*(len(todo)-n)/60:.0f} min left", flush=True)
 
 class Rec:
     def __init__(s, r, size):
