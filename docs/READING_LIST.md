@@ -84,6 +84,15 @@ institutional access to the journals (JSLHR = *Journal of Speech, Language, and 
 
 ## D. Automatic language assessment & the transcript-length artifact (your direct prior work)
 
+- ★ **MUST READ before the board is written (added 2026-12-16; only the abstract was checked, on PubMed):** Ortiz, J. A.,
+  Huang, Y. T., & Benway, N. R. (2026). Automated Language Sample Analysis for Children With Developmental Language
+  Disorder. *JSLHR* 69(11), 5619-5634. https://doi.org/10.1044/2026_JSLHR-25-00543 - the closest published work to our
+  recording test: 66 DLD / 285 typical narratives with audio (the same numbers as ENNI), automatic transcripts, best
+  model included pauses. Find out: which corpus, did they test on a second lab, did they look at the cutoff? What we
+  can call our own depends on those answers.
+- **Guo, L.-Y., Tomblin, J. B., & Samelson, V. (2008). Speech disruptions in the narratives of English-speaking children
+  with specific language impairment.** *JSLHR* 51(3), 722-738. https://doi.org/10.1044/1092-4388(2008/051) (free on PMC:
+  PMC2558670) - why pauses matter: more 0.5-1 second silent pauses in 4th graders with SLI than in same-age peers.
 - ★ **Gabani, K., Solorio, T., Liu, Y., Bedore, L. M., & Peña, E. D. (2009). Exploring a corpus-based
   approach for detecting language impairment in children. *(NAACL / BioNLP)*.** → A canonical paper on
   **machine detection of SLI from transcripts**. Your project is the accessible, artifact-controlled,

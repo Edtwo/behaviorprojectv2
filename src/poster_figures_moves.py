@@ -3,7 +3,9 @@
 # (code written by Claude, 2026-12-16; the team writes every heading on the board itself)
 #   fig15_cutoff_moves.png   share of impaired children caught: original cutoff vs one reset with local typical children
 #   fig16_how_many_local.png how many local typical children it takes to reset the cutoff (outside lab, Gillam)
-# All numbers are recomputed here with the board's model (words, word parts, vocabulary, age), trained on ENNI only.
+#   fig17_recordings.png     the same children, typed by a person vs heard by the machine: ranking, then our usual cutoff
+#                            (290 final-test recordings, ISS-41; reads results/enni_audio.csv and enni_audio_cutoff.csv)
+# All other numbers are recomputed here with the board's model (words, word parts, vocabulary, age), trained on ENNI only.
 # USAGE: .venv/bin/python src/poster_figures_moves.py   (needs results/operating_point.csv from ext_operating_point.py)
 import os, sys, warnings
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); warnings.filterwarnings("ignore")
@@ -49,6 +51,26 @@ def main():
     ax.set_xlabel("Local typical children used to reset the cutoff"); ax.text(200, .03, "shaded: range in 9 of 10 random groups", ha="right", fontsize=20, color=DARK)
     fig.savefig(os.path.join(OUT, "fig16_how_many_local.png")); plt.close(fig)
     print("wrote fig15_cutoff_moves.png, fig16_how_many_local.png")
+    recordings()
+
+def recordings():
+    """fig17. Left: how well each screen sorts the children. Right: what our usual cutoff (catch 90%) does."""
+    a, c = pd.read_csv(os.path.join(fm.RES, "enni_audio.csv")), pd.read_csv(os.path.join(fm.RES, "enni_audio_cutoff.csv")); KIND = (("typed", "A", GRAY, "D", .16), ("recording", "D", PURPLE, "o", -.16))
+    fig, (l, r) = plt.subplots(1, 2, figsize=(21, 6.6), gridspec_kw=dict(wspace=.62, width_ratios=[1, 1.05]))
+    for i, (m, n) in enumerate((("AS IS", "Built in the\nsame lab"), ("OTHER LAB", "Built in\nanother lab"))):
+        for _, v, col, mk, dy in KIND:
+            z = a[a.version.str.startswith(v) & (a.screen == m)].iloc[0]; y = 1 - i + dy
+            l.plot([z.lo, z.hi], [y, y], color=col, lw=7, solid_capstyle="round", zorder=1); l.scatter([z.auc], [y], s=620, color=col, marker=mk, ec=DARK, lw=2, zorder=3); l.text(z.hi + .012, y, f"{z.auc:.2f}", va="center", fontsize=30, fontweight="bold", color=DARK)
+    l.set_yticks([1, 0]); l.set_yticklabels(["Built in the\nsame lab", "Built in\nanother lab"], fontsize=25); l.set_xlim(.5, 1.04); l.set_xticks([.5, .75, 1]); l.set_xticklabels(["0.5\n(guessing)", "0.75", "1.0\n(perfect)"]); l.set_xlabel("How well it sorts children (AUC)"); l.set_ylim(-.5, 1.5)
+    z = c[(c.screen == "ENNI") & (c.cutoff == "board rule")].set_index("input")
+    for i, (m, e) in enumerate((("caught", "caught"), ("false_alarms", "fa"))):
+        for k, _v, col, mk, dy in KIND:
+            q = z.loc[k]; y = 1 - i + dy; r.plot([q[e + "_lo"], q[e + "_hi"]], [y, y], color=col, lw=7, solid_capstyle="round", zorder=1); r.scatter([q[m]], [y], s=620, color=col, marker=mk, ec=DARK, lw=2, zorder=3); r.text(q[e + "_hi"] + .025, y, f"{q[m]:.0%}", va="center", fontsize=30, fontweight="bold", color=DARK)
+    r.set_yticks([1, 0]); r.set_yticklabels(["Impaired children\ncaught", "Typical children\nflagged by mistake"], fontsize=25); r.set_xlim(0, 1.17); r.set_xticks([0, .25, .5, .75, 1]); r.set_xticklabels(["0%", "25%", "50%", "75%", "100%"]); r.set_xlabel("At our cutoff (built in the same lab)"); r.set_ylim(-.5, 1.5)
+    for x in (l, r): x.tick_params(axis="y", length=0); x.spines["left"].set_visible(False)
+    h = [plt.Line2D([], [], color=GRAY, marker="D", ms=20, mec=DARK, mew=2, lw=0, label="typed by a person"), plt.Line2D([], [], color=PURPLE, marker="o", ms=21, mec=DARK, mew=2, lw=0, label="recording, nobody helping")]
+    fig.legend(handles=h, loc="upper center", bbox_to_anchor=(.5, 1.03), ncol=2, frameon=False, fontsize=26, handletextpad=.3, columnspacing=1.6)
+    fig.savefig(os.path.join(OUT, "fig17_recordings.png")); plt.close(fig); print("wrote fig17_recordings.png")
 
 if __name__ == "__main__":
     main()

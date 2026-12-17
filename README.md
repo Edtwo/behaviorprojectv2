@@ -1,11 +1,11 @@
 # FirstWords
 _ISEF project, Behavioral & Cognitive Sciences (Developmental Psychology)._
 
-**Research question:** how little speech, and how little expertise, does it take to detect
-Developmental Language Disorder (DLD) in school-age children? DLD affects about 7% of children
-(about two per classroom) and is mostly missed; a full evaluation needs a specialist many families
-cannot reach. We test whether a few simple, explainable measures of a short speech sample can screen
-for it, using 1,100+ children from the public CHILDES database (included in `data/childes/`).
+**Research question (changed Dec 2026):** what happens to a screen for Developmental Language Disorder
+(DLD) when it leaves the lab it was built in? What holds, what breaks, and what fixes it? DLD affects
+about 7% of children (about two per classroom) and is mostly missed; a full evaluation needs a
+specialist many families cannot reach. We build a screen from a few simple, explainable measures of a
+short speech sample, then move it to other labs, other ages and real recordings, using 1,100+ children from the public CHILDES database (included in `data/childes/`).
 
 ## Main results (all child-independent: no child is ever in both training and testing)
 | Hypothesis | Result |
@@ -14,19 +14,21 @@ for it, using 1,100+ children from the public CHILDES database (included in `dat
 | It works as a screen | Cutoff chosen inside the training folds only: catches **91%** (68/75) of children with DLD, clears 64% of typical children; at 7% prevalence it clears 6 in 10 children, 98% of them correctly |
 | About 10 sentences are enough | AUC 0.82 from 10 utterances; 0.85 even with 40% of words transcribed wrong |
 | No grammar coding is needed | Words-only screen AUC 0.857 vs 0.861 with morpheme coding |
-| It transfers to other labs | No retraining: Gillam (USA, 664 children) AUC 0.80; Conti-Ramsden (UK, 118 teens) 0.70. A cutoff recalibrated from 30 local typical children catches ~80% at Gillam |
+| It transfers to other labs | No retraining: Gillam (USA, 664 children) AUC 0.80; Conti-Ramsden (UK, 118 teens) 0.70. The original cutoff does not transfer (58% caught); reset with about 60 local typical children it catches ~80%, with 36% false alarms |
+| It works from a recording | Planned test on 290 ENNI recordings (54 impaired), no person helping: AUC **0.88** [0.83-0.93] vs 0.82 [0.76-0.88] from typed transcripts of the same children; 0.88 with a screen built at Gillam |
 | It gives the same answer twice | Split-half reliability 0.90 |
 
 Also: as accurate as a 3,000-feature text model (0.82, overlapping intervals) while explaining every
 decision; an age-normed growth chart (9.7% of typical children fall below the 10th percentile, target 10%);
-an equity audit (vocabulary measures over-flag typically developing Black children, 31% vs 14%;
-sentence length shows no significant gap); language measures also track age in German and Cantonese.
-Limits we state: a screening aid, not a diagnosis; validated for ages 4-10; the recording path is a
-prototype not yet tested on real child audio; an individual "language age" at 4-10 is only good to
+an equity audit (typically developing Black children are over-flagged, 31% vs 14% of white children at
+the original cutoff and 51% vs 33% after the reset; dropping vocabulary did not clearly fix it); language measures also track age in German and Cantonese.
+Limits we state: a screening aid, not a diagnosis; validated for ages 4-10; recordings were tested
+from one lab in quiet rooms, and the laptop demo itself is a prototype with a smaller speech recognizer; an individual "language age" at 4-10 is only good to
 about +-13 months, so the readout leads with the growth-chart percentile.
 
 **Demo:** a browser-based prototype (`web/`) screens a transcript, typed sentences, or a recording
-transcribed on the device. Full current state: PROJECT_HANDOFF.md **Section 0d**. Pitch and judging
+transcribed on the device. Full current state: PROJECT_HANDOFF.md **Section 0g**. Facts for
+the new question: [`docs/NEW_DIRECTION.md`](docs/NEW_DIRECTION.md). Pitch and judging
 plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](exercises/reimplement_classifier/README.md).
 
 ## Learn the project
@@ -83,6 +85,11 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 │   ├── ext_continuity.py           # Nov 2026: toddler late talking <-> school-age DLD, transfer both ways (fig12)
 │   ├── ext_typical_only_calibration.py # Nov 2026: set the cutoff in a new population from typical kids only
 │   ├── ext_annotation_check.py     # Dec 2026: Gillam result unchanged with transcriber annotation codes removed (ISS-37)
+│   ├── ext_fair_measures.py        # Dec 2026: does dropping vocabulary shrink the bias gap? (ISS-38, no)
+│   ├── ext_auto_sentences.py       # Dec 2026: can sentence breaks be rebuilt from words alone? (ISS-39, no)
+│   ├── ext_enni_audio.py           # Dec 2026: planned test on real ENNI recordings (ISS-41, works)
+│   ├── ext_enni_audio_checks.py    # Dec 2026: checks added afterwards: sound quality, pauses, cutoff (ISS-41)
+│   ├── poster_figures_moves.py     # Dec 2026: fig15-fig17 for the new question
 │   └── verify_pipeline.py          # no-download smoke test of the CHAT->features pipeline
 ├── web/                    # Browser web demo (index.html, app.js, model.json); web/models/ gitignored
 ├── scripts/                # fetch_web_model.sh (speech model files for the web demo)

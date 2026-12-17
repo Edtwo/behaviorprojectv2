@@ -195,7 +195,7 @@ def build_report(title, utts, feat, age, screener=None):
    <div class="pad" style="font-size:14px;color:#3d3770">{transcript}</div></div>{results}
 </div>
 <div class="foot">Prototype. The transcript was produced by automatic speech recognition, which makes errors,
- so this reduced screen (sentence length + vocabulary + age) has only been tested on recordings of five typical toddlers.</div></div>"""
+ so treat the result as a rough guide. Reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab with a larger speech recognizer; this laptop version itself has only been tested on five typical toddlers.</div></div>"""
     doc = (f'<!doctype html><html><head><meta charset="utf-8"><title>FirstWords audio screen</title>'
            f"<style>{dr.CSS}</style></head><body>{body}</body></html>")
     return doc, r

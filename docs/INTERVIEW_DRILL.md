@@ -52,6 +52,7 @@ Format: question -> what a strong answer must include -> where to check it.
 17. **Does it work on toddlers?** Careful: ranking yes, flag no. -> ISS-28, ISS-31, fig14
 18. **Does the recording version work on real children?**
     Must include: child-only vs raw home audio, why parents' speech breaks it, and what the voice filter fixed and didn't. -> ISS-29, ISS-36
+    Also: the 290 ENNI recordings, why you planned the test before hearing them, why you don't claim the machine beats a person, and what Ortiz et al. (2026) already showed. -> ISS-41, fig17
 19. **Is it fair across ethnic groups?**
     Must include: the Gillam gap, what you found the cause was (not grammar), what you'd do. -> ISS-17
 20. **Name a result you were excited about that turned out to be wrong.** -> ISS-16 (typology), ISS-15 (German 0.99)
