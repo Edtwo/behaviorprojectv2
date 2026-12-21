@@ -133,6 +133,7 @@ def story_fig():
     l.set_xlabel(f"Home lab (Canada): the {int((I2.y == 0).sum())} typical children who told all six\npicture stories with at least 5 sentences each")
     l.legend(loc="upper center", bbox_to_anchor=(.5, 1.22), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
     lv = np.mean([FE[o].mean() for o in "AB"]); l.text(5.45, -15.2, f"average {lv:.0%} flagged: only 5 sentences per story", ha="right", va="bottom", fontsize=19, color=DARK)
+    l.text(-.45, -15.2, "vertical bars: 95% intervals,\nchildren resampled", ha="left", va="bottom", fontsize=19, color=DARK)
     x = np.arange(3); v = G.vs_own_average * 100
     r.vlines(x, G.paired_lo * 100, G.paired_hi * 100, color=PURPLE, lw=3, alpha=.6, zorder=1); r.scatter(x, v, s=520, color=PURPLE, ec="white", lw=2.5, zorder=3)
     for i, q in enumerate(v): r.text(i + .14, q, f"{q:+.0f}", va="center", fontsize=26, fontweight="bold", color=DARK)

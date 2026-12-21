@@ -27,9 +27,10 @@ predictions.
 | A new lab AND real recordings (built at Gillam, used on ENNI) | AUC 0.88 [0.83-0.93] | Gillam's cutoff flags 82% of typical children | Cutoff from 60 local typical children: 84% caught, 23% false alarms | `ext_enni_audio_checks.py` (ISS-41) |
 
 **The short version:** sorting children travels well. The cutoff does not travel between labs, but it did survive the
-move from typed transcripts to recordings. Inside one lab, changing the story a child tells moves the cutoff about as
-much as moving to a new lab does. Why it moves BETWEEN labs is still unexplained (our guess about which story would
-match the home lab failed). A new language (Dutch) did not pass.
+move from typed transcripts to recordings. The cutoff itself is a fixed number; what changes is how many typical
+children it flags. Inside one lab, the story a child tells changes that share by up to 16 points (5-sentence
+samples). Why the share changes BETWEEN labs is still unexplained (our guess about which story would match the home
+lab failed). A new language (Dutch) did not pass.
 
 **Rules for the recording result**
 - Say it works **as well as** a typed transcript. Don't say the machine beats a person: the gap closes once sound and
@@ -44,18 +45,22 @@ match the home lab failed). A new language (Dutch) did not pass.
 - It was one lab, quiet rooms and story telling, with a bigger speech recognizer than the demo has. It is not a test of
   the demo, and toddlers at home with parents talking still don't work (12 months off).
 
-**How many local children does the reset need?** With 30, nine out of ten random groups catch between 68% and 92%.
-With 60: 72% to 85%. With 100: 73% to 84%. Past about 60 it barely improves. (`fig16_how_many_local.png`)
+**How many local children does the reset need?** With 30, nine out of ten random groups catch between 68% and 92% of
+impaired children and flag between 22% and 51% of typical ones. With 60: 72% to 85% caught, 25% to 47% flagged. With
+100: 73% to 84% caught, 27% to 44% flagged. Past about 60 it barely improves. Always show both ranges.
+(`fig16_how_many_local.png`)
 
 **Small extra finding:** vocabulary diversity helped in the home lab (+0.038 AUC) but not in the US lab (+0.003).
 The difference is 0.035 [0.002, 0.070], so it only just holds. Say it modestly.
 
-## Why does the cutoff move? (ISS-42 and ISS-43, both planned and committed before running)
+## What changes how many typical children a fixed cutoff flags? (ISS-42 and ISS-43, planned before running)
 All of these use a simple screen (words per sentence + age, trained on ENNI, our usual "catch 90%" cutoff) on the
 **first 5 sentences of each story**, so every child gives one sample per story.
-- **The story matters (passed, twice).** At Gillam, the same 436 typical children were flagged 69% of the time
-  telling McDonald's, 75% telling Late for School and 59% telling Aliens. Gap 16 points, p < 0.0001.
-- **The story still matters when the order is held fixed (passed).** ENNI children told six stories, and about half
+- **Gillam: the three stories flag different shares (passed), but story and order are mixed.** The same 436 typical
+  children were flagged 69% of the time telling McDonald's, 75% telling Late for School and 59% telling Aliens (gap
+  16 points, p < 0.0001). Everyone told them in the same order, so this alone cannot say whether it is the story or
+  its place in the session.
+- **ENNI: the clean test, and a narrow one (passed).** ENNI children told six stories, and about half
   told them in the opposite order (178 children A set first, 165 B set first). With the order held fixed, the story
   still moved the flags by 11 points [7, 19] (p = 0.028 after correcting for two tests). The pass mark was 10 points,
   and the interval reaches down to 7, so it only just cleared it. An effect of the order was not detected (5 points,
@@ -69,8 +74,9 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
   We predicted longer stories would flag fewer children; they did not. False alarms here are about 70% because each
   sample is only 5 sentences; the point is the differences between stories in the same children, not the level.
 - **What it means, as an idea for your own words:** a screen's cutoff belongs to the task as well as the lab. If the
-  story changes, the share of typical children flagged changes, by about as much as moving labs. This does NOT explain
-  the move between labs: we predicted the Gillam story most like ENNI's (Late for School) would land closest to the
+  story changes, the share of typical children a fixed cutoff flags changes. Do not compare its size with the lab
+  shift on the board: the lab numbers come from whole transcripts, these from 5 sentences. This does NOT explain the
+  change between labs: we predicted the Gillam story most like ENNI's (Late for School) would land closest to the
   home lab, and it did not. Use the same story everywhere, or reset the cutoff
   for each story. Check what is already published on how the task changes children's sentence length before you
   call this new; our part is what it does to a screen's cutoff.
@@ -124,7 +130,7 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 What the list teaches: sorting children survives most moves, the cutoff does not, and the story is one thing that
 moves it. Lead with that, not with the count (3 passed of 13, plus 2 retractions). Be ready to say that the board's
 first four hypotheses (summer and fall) did not have pass marks set in advance; this list covers tests that did.
-Showing it proves you did not only keep what worked.
+Showing it shows you did not only keep what worked.
 
 ## Things a judge will catch if you don't say them first
 1. Resetting the cutoff catches more children **partly because it flags more children**: false alarms go from 17% to
