@@ -22,10 +22,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Circle
 import ext_fair_measures as fm, ext_crosscorpus as cc, stage3_delay_classifier as s3
 OUT = style.OUT
-# board palette: white, one muted purple, black text. Groups differ by shape and by hollow vs solid, never by colour alone.
-PURPLE, DARK, GRAY, MID, PALE = "#7a6cb8", "#111111", "#d6d1e6", "#b3a4d8", "#ece8f7"
-plt.rcParams.update({k: DARK for k in ("text.color", "axes.labelcolor", "xtick.color", "ytick.color")} | {"axes.edgecolor": DARK, "axes.linewidth": 1.5, "xtick.major.width": 1.5, "ytick.major.width": 1.5})
-OLD = dict(color="white", marker="D", ec=PURPLE, lw=5, zorder=3)   # original cutoff: hollow diamond
+# board palette: the original board purples, no orange. Groups also differ by marker shape, never by colour alone.
+PURPLE, DARK, GRAY, MID, PALE = "#5a4fbf", "#2d2a61", "#cfcbe3", "#9d94e0", "#ebe6ff"
+OLD = dict(color=MID, marker="D", ec="white", lw=3, zorder=3)   # original cutoff: lilac diamond
 plt.rcParams.update({"savefig.bbox": None, "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"],
                      "font.size": 26, "axes.labelsize": 28, "xtick.labelsize": 25, "ytick.labelsize": 26})
 N, Q, REPS, PX = 60, 0.65, 4000, 96
@@ -78,7 +77,7 @@ def dumbbell(ax, y, a, b, gap=.03):
     ax.text(lo - gap, y, f"{lo:.0%}", va="center", ha="right", fontsize=36, fontweight="bold", color=DARK); ax.text(hi + gap, y, f"{hi:.0%}", va="center", fontsize=36, fontweight="bold", color=DARK)
 
 def key(fig, **k):
-    h = [plt.Line2D([], [], color="white", marker="D", mec=PURPLE, mew=5, ms=20, lw=0, label="original cutoff"), plt.Line2D([], [], color=PURPLE, marker="o", ms=24, lw=0, label=f"reset with {N} local typical children")]
+    h = [plt.Line2D([], [], color=MID, marker="D", ms=22, lw=0, label="original cutoff"), plt.Line2D([], [], color=PURPLE, marker="o", ms=24, lw=0, label=f"reset with {N} local typical children")]
     fig.legend(handles=h, loc="upper center", frameon=False, handletextpad=.2, columnspacing=1.2, **k)
 
 def fig_reset(t):
@@ -126,10 +125,10 @@ def fig_children():
 
 def fig_pipeline():
     fig, ax = canvas(1040, 420); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(420, 0)
-    def box(x, y, w, h, s, c=PALE, tc=DARK, fs=27): ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="square,pad=0", fc=c, ec=DARK, lw=1.5)); ax.text(x + w / 2, y + h / 2, s, ha="center", va="center", fontsize=fs, color=tc, linespacing=1.1)
-    for i, s in enumerate(("words per sentence", "word parts per sentence", "vocabulary variety", "age")): box(8, 12 + i * 101, 430, 88, s, fs=26, c="white")
-    ar = lambda x0, x1: ax.annotate("", (x1, 210), (x0, 210), arrowprops=dict(arrowstyle="-|>,head_width=.45,head_length=.7", lw=2.5, color=DARK))
-    ar(446, 508); box(512, 130, 200, 160, "one\nscore", "white", DARK, 32); ar(720, 782)
+    def box(x, y, w, h, s, c=PALE, tc=DARK, fs=27): ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=14", fc=c, ec=DARK, lw=3)); ax.text(x + w / 2, y + h / 2, s, ha="center", va="center", fontsize=fs, fontweight="bold", color=tc, linespacing=1.1)
+    for i, s in enumerate(("words per sentence", "word parts per sentence", "vocabulary variety", "age")): box(8, 12 + i * 101, 430, 88, s, fs=25)
+    ar = lambda x0, x1: ax.annotate("", (x1, 210), (x0, 210), arrowprops=dict(arrowstyle="-|>,head_width=.7,head_length=.9", lw=6, color=DARK))
+    ar(446, 508); box(512, 130, 200, 160, "one\nscore", PURPLE, "white", 32); ar(720, 782)
     box(786, 70, 246, 118, "above cutoff:\nflag", MID, DARK); box(786, 232, 246, 118, "below cutoff:\nclear", "white"); save(fig, "fig23_how_it_works.png")
 
 def fig_tests():
@@ -138,14 +137,13 @@ def fig_tests():
          ("Mix of stories is more consistent", "not clear, p = 0.059", "F"), ("Matching story is closest to home lab", "no difference", "F"), ("Tester changes scores", "no clear effect, p = 0.12", "F"), ("Typist changes scores", "no clear effect, p = 0.15", "F"),
          ("Stop reading once the screen is sure", "no better", "F"), ("Pitch separates toddler from parent", "too much overlap", "F"), ("Voice filter, first step", "15.5 months off, limit 6", "F"),
          ("One sentence rule closes the lab gap", "result was built in", "R"), ("Best measure depends on language type", "Mandarin broke it", "R")]
-    fig, ax = canvas(1040, 1390); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1390, 0)
-    G = (("P", "Passed (3)", True), ("F", "Failed (10)", False), ("R", "Taken back (2)", False)); H = (1390 - 3 * 78) / len(T); y = 0
-    for g, title, _ in G:
-        ax.text(0, y + 50, title, fontsize=32, fontweight="bold", va="center"); y += 78; ax.plot([0, 1040], [y] * 2, color=DARK, lw=2)
-        for n, r, k in T:
-            if k != g: continue
-            ax.text(0, y + H / 2 - 17, n, fontsize=27, va="center"); ax.text(24, y + H / 2 + 19, r, fontsize=24.5, va="center", color="#444444"); y += H
-            ax.plot([0, 1040], [y] * 2, color=GRAY, lw=1.2)
+    S = {"P": ("PASSED", PURPLE, PURPLE, "white"), "F": ("FAILED", "white", MID, DARK), "R": ("RETRACTED", GRAY, GRAY, DARK)}   # word, fill, edge, text
+    fig, ax = canvas(1040, 1390); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1390, 0); H = 1390 / len(T)
+    for i, (n, r, k) in enumerate(T):
+        w, fill, edge, tc = S[k]; y = i * H + H / 2
+        if i: ax.plot([0, 1040], [i * H] * 2, color=GRAY, lw=1.5)
+        ax.add_patch(FancyBboxPatch((4, y - 27), 218, 54, boxstyle="round,pad=0,rounding_size=12", fc=fill, ec=edge, lw=4)); ax.text(113, y + 1, w, ha="center", va="center", fontsize=24, fontweight="bold", color=tc)
+        ax.text(244, y - 19, n, fontsize=26.5, fontweight="bold", va="center"); ax.text(244, y + 21, r, fontsize=25, va="center")
     save(fig, "fig24_every_test.png")
 
 def fig_same_child():
@@ -160,13 +158,14 @@ def fig_same_child():
 def fig_seven():
     fig, ax = canvas(1040, 430); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(430, 0)
     for i in range(100):
-        ax.add_patch(Circle((36 + (i % 20) * 51, 45 + (i // 20) * 85), 19, fc=PURPLE if i < 7 else "white", ec=PURPLE, lw=2))
+        x, y = 36 + (i % 20) * 51, 34 + (i // 20) * 84; c = PURPLE if i < 7 else GRAY
+        ax.add_patch(Circle((x, y), 13, color=c, lw=0)); ax.add_patch(FancyBboxPatch((x - 15, y + 17), 30, 30, boxstyle="round,pad=0,rounding_size=12", color=c, lw=0))
     save(fig, "fig26_seven_in_100.png")
 
 def fig_recordings():
     a, c = [pd.read_csv(os.path.join(fm.RES, n)) for n in ("enni_audio.csv", "enni_audio_cutoff.csv")]; K = (("typed", "A", MID, "D", .17), ("recording", "D", PURPLE, "o", -.17))
     fig, (l, r) = canvas(2000, 816, ncols=2, gridspec_kw=dict(wspace=.62, width_ratios=[1, 1.15])); fig.subplots_adjust(left=.105, right=.985, top=.9, bottom=.17)
-    def mark(ax, x, lo, hi, y, col, mk, s): ax.plot([lo, hi], [y, y], color=col, lw=7, solid_capstyle="round", zorder=1); ax.scatter([x], [y], s=480, color="white" if mk == "D" else PURPLE, marker=mk, ec=PURPLE, lw=4, zorder=3); ax.text(hi + .02, y, s, va="center", fontsize=29, fontweight="bold")
+    def mark(ax, x, lo, hi, y, col, mk, s): ax.plot([lo, hi], [y, y], color=col, lw=7, solid_capstyle="round", zorder=1); ax.scatter([x], [y], s=480, color=col, marker=mk, ec=DARK, lw=2, zorder=3); ax.text(hi + .02, y, s, va="center", fontsize=29, fontweight="bold")
     for i, m in enumerate(("AS IS", "OTHER LAB")):
         for _, v, col, mk, dy in K: z = a[a.version.str.startswith(v) & (a.screen == m)].iloc[0]; mark(l, z.auc, z.lo, z.hi, 1 - i + dy, col, mk, f"{z.auc:.2f}")
     l.set_yticks([1, 0]); l.set_yticklabels(["Built in the\nsame lab", "Built in\nanother lab"]); l.set_xlim(.5, 1.03); l.set_ylim(-.6, 1.6); l.set_xticks([.5, .75, 1]); l.set_xticklabels(["0.5\n(guessing)", "0.75", "1.0\n(perfect)"]); l.set_xlabel("How well it sorts children (AUC)", fontweight="bold", fontsize=27)
@@ -176,14 +175,14 @@ def fig_recordings():
         for k, _v, col, mk, dy in K: q = z.loc[k]; mark(r, q[m], q[e + "_lo"], q[e + "_hi"], 3 - i + dy * 1.25, col, mk, f"{q[m]:.0%}")
     r.axhline(1.5, color=GRAY, lw=2, ls=":"); r.set_yticks([3, 2, 1, 0]); r.set_yticklabels([x[0] for x in rows]); r.set_xlim(0, 1.17); r.set_ylim(-.5, 3.5); r.set_xticks(*PCT); r.set_xlabel("Children flagged at each lab's cutoff", fontweight="bold", fontsize=27)
     for x in (l, r): x.tick_params(axis="y", length=0); x.spines["left"].set_visible(False)
-    h = [plt.Line2D([], [], color="white", marker="D", ms=19, mec=PURPLE, mew=4, lw=0, label="typed by a person"), plt.Line2D([], [], color=PURPLE, marker="o", ms=21, mec=PURPLE, mew=2, lw=0, label="recording, nobody helping")]
+    h = [plt.Line2D([], [], color=MID, marker="D", ms=20, mec=DARK, mew=2, lw=0, label="typed by a person"), plt.Line2D([], [], color=PURPLE, marker="o", ms=21, mec=DARK, mew=2, lw=0, label="recording, nobody helping")]
     fig.legend(handles=h, loc="upper left", bbox_to_anchor=(.0, 1.01), ncol=2, frameon=False, fontsize=28, handletextpad=.3, columnspacing=1.4); fig.text(.985, .965, "words-only screen, 290 recordings (54 impaired)", ha="right", va="center", fontsize=26); save(fig, "fig27_recordings.png")
 
 def fig_validation():
     fig, ax = canvas(1040, 396); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(396, 0)
-    box = lambda x, y, w, h, s, c, tc, fs: (ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="square,pad=0", fc=c, ec=DARK, lw=1.5)), ax.text(x + w / 2, y + h / 2, s, ha="center", va="center", fontsize=fs, color=tc, linespacing=1.15))
-    for i in range(5): box(8 + i * 112, 90, 102, 150, "test" if i == 4 else "train", MID if i == 4 else "white", DARK, 26)
-    ax.annotate("", (650, 165), (578, 165), arrowprops=dict(arrowstyle="-|>,head_width=.45,head_length=.7", lw=2.5, color=DARK)); box(660, 90, 372, 150, "782 new children\n2 other labs", MID, DARK, 30)
+    box = lambda x, y, w, h, s, c, tc, fs: (ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=14", fc=c, ec=DARK, lw=3)), ax.text(x + w / 2, y + h / 2, s, ha="center", va="center", fontsize=fs, fontweight="bold", color=tc, linespacing=1.15))
+    for i in range(5): box(8 + i * 112, 90, 102, 150, "test" if i == 4 else "train", PURPLE if i == 4 else PALE, "white" if i == 4 else DARK, 26)
+    ax.annotate("", (650, 165), (578, 165), arrowprops=dict(arrowstyle="-|>,head_width=.7,head_length=.9", lw=6, color=DARK)); box(660, 90, 372, 150, "782 new children\n2 other labs", PURPLE, "white", 30)
     ax.text(287, 285, "345 children, 5 rounds,\neach child tested once left out", ha="center", va="top", fontsize=25, linespacing=1.15); ax.text(846, 285, "never trained on", ha="center", va="top", fontsize=25)
     ax.text(287, 45, "Home lab", ha="center", va="center", fontsize=28, fontweight="bold"); ax.text(846, 45, "New labs", ha="center", va="center", fontsize=28, fontweight="bold"); save(fig, "fig28_validation.png")
 

@@ -61,7 +61,7 @@ def story_fig():
         z = E[E.group == o].set_index("story").reindex(sp.ST); x = np.arange(6) + dx; v = z.vs_own_average * 100
         for seg in (slice(0, 3), slice(3, 6)): l.plot(x[seg], v.to_numpy()[seg], color=col, lw=3.5, zorder=2, alpha=.85)   # broken at the A/B divider
         l.vlines(x, z.paired_lo * 100, z.paired_hi * 100, color=col, lw=3, zorder=1, alpha=.6)
-        l.scatter(x, v, s=380, color="white" if mk == "D" else col, marker=mk, ec=PURPLE, lw=4, zorder=3, label=f"told the {o[0]} stories first ({int(z.n_typical.iloc[0])} children)")
+        l.scatter(x, v, s=420, color=col, marker=mk, ec="white", lw=2.5, zorder=3, label=f"told the {o[0]} stories first ({int(z.n_typical.iloc[0])} children)")
     l.set_xticks(range(6)); l.set_xticklabels(sp.ST); l.set_xlim(-.5, 5.5); l.axvline(2.5, color=GRAY, lw=2, ls=":")
     l.set_xlabel(f"Home lab (Canada): the {int((I2.y == 0).sum())} typical children who told all six\npicture stories with at least 5 sentences each")
     l.legend(loc="upper center", bbox_to_anchor=(.5, 1.22), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
