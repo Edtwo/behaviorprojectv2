@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # FirstWords - fig18 (story by story) for the 48 x 48 in board: same analysis as story_fig() in poster_figures_moves.py,
-# with larger labels and the board palette. (code written by Claude, 2026-12-21; the team writes the finding)
+# with larger labels and the MATLAB-style palette. (code written by Claude, 2026-12-21; the team writes the finding)
 # USAGE: .venv/bin/python src/poster_figures_board48_stories.py   -> results/poster/fig18_story_moves_48.png
 import os
 import numpy as np, pandas as pd
 import poster_figures_board48 as b
-from poster_figures_board48 import OUT, PURPLE, DARK, GRAY, MID, PALE, fm, plt
+from poster_figures_board48 import OUT, BLUE, DARK, GRAY, RED, PALE, fm, plt
 plt.rcParams.update({"savefig.bbox": "tight", "font.size": 26, "xtick.labelsize": 24, "ytick.labelsize": 24})
 
 def wilson(k, n, z=1.96):
@@ -57,24 +57,24 @@ def story_fig():
     G, E = t[t.lab == "Gillam"].reset_index(drop=True), t[t.lab == "ENNI"]
     fig, (l, r) = plt.subplots(1, 2, figsize=(22, 7.8), sharey=True, gridspec_kw=dict(width_ratios=[1.75, 1], wspace=.12))
     l.axvspan(.62, 1.38, color=PALE, lw=0, zorder=0)
-    for o, col, mk, dx in (("A set first", PURPLE, "o", -.12), ("B set first", MID, "D", .12)):
+    for o, col, mk, dx in (("A set first", BLUE, "o", -.12), ("B set first", RED, "D", .12)):
         z = E[E.group == o].set_index("story").reindex(sp.ST); x = np.arange(6) + dx; v = z.vs_own_average * 100
         for seg in (slice(0, 3), slice(3, 6)): l.plot(x[seg], v.to_numpy()[seg], color=col, lw=3.5, zorder=2, alpha=.85)   # broken at the A/B divider
         l.vlines(x, z.paired_lo * 100, z.paired_hi * 100, color=col, lw=3, zorder=1, alpha=.6)
-        l.scatter(x, v, s=420, color=col, marker=mk, ec="white", lw=2.5, zorder=3, label=f"told the {o[0]} stories first ({int(z.n_typical.iloc[0])} children)")
+        l.scatter(x, v, s=420, color=col, marker=mk, ec="black", lw=2, zorder=3, label=f"told the {o[0]} stories first ({int(z.n_typical.iloc[0])} children)")
     l.set_xticks(range(6)); l.set_xticklabels(sp.ST); l.set_xlim(-.5, 5.5); l.axvline(2.5, color=GRAY, lw=2, ls=":")
     l.set_xlabel(f"Home lab (Canada): the {int((I2.y == 0).sum())} typical children who told all six\npicture stories with at least 5 sentences each")
-    l.legend(loc="upper center", bbox_to_anchor=(.5, 1.22), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
-    lv = np.mean([FE[o].mean() for o in "AB"]); l.text(5.45, -17.6, f"average {lv:.0%} flagged: only 5 sentences per story", ha="right", va="bottom", fontsize=21, color=DARK)
-    l.text(-.45, -17.6, "vertical bars: 95% intervals,\nchildren resampled", linespacing=1.4, ha="left", va="bottom", fontsize=21, color=DARK)
+    l.legend(loc="upper center", bbox_to_anchor=(.5, 1.22), ncol=1, frameon=True, fontsize=23, handletextpad=.2)
+    lv = np.mean([FE[o].mean() for o in "AB"]); l.text(5.42, -18.9, f"average {lv:.0%} flagged: only 5 sentences per story", ha="right", va="bottom", fontsize=21, color=DARK, bbox=dict(fc="white", ec="none", pad=2))
+    l.text(-.42, -18.9, "vertical bars: 95% intervals,\nchildren resampled", linespacing=1.4, ha="left", va="bottom", fontsize=21, color=DARK, bbox=dict(fc="white", ec="none", pad=2))
     x = np.arange(3); v = G.vs_own_average * 100
-    r.vlines(x, G.paired_lo * 100, G.paired_hi * 100, color=PURPLE, lw=3, alpha=.6, zorder=1); r.scatter(x, v, s=520, color=PURPLE, ec="white", lw=2.5, zorder=3)
+    r.vlines(x, G.paired_lo * 100, G.paired_hi * 100, color=BLUE, lw=3, alpha=.6, zorder=1); r.scatter(x, v, s=520, color=BLUE, ec="black", lw=2, zorder=3)
     for i, q in enumerate(v): r.text(i + .14, q, f"{q:+.0f}", va="center", fontsize=26, fontweight="bold", color=DARK)
     r.set_xticks(x); r.set_xticklabels(["McDonald's\n(told 1st)", "Late for School\n(told 2nd)", "Aliens\n(told 3rd)"], fontsize=21); r.set_xlim(-.5, 2.6)
     r.set_xlabel(f"New lab (USA): {int(G.n_typical.iloc[0])} typical\nchildren, same order for all")
-    r.text(2.55, -17.6, f"average {FG.mean():.0%} flagged", ha="right", va="bottom", fontsize=21, color=DARK)
+    r.text(2.52, -18.9, f"average {FG.mean():.0%} flagged", ha="right", va="bottom", fontsize=21, color=DARK, bbox=dict(fc="white", ec="none", pad=2))
     for a_ in (l, r): a_.axhline(0, color=DARK, lw=2.5, zorder=1); a_.grid(axis="y", color=GRAY, alpha=.35, lw=1.2); a_.set_axisbelow(True)
-    l.set_ylim(-17.8, 18); l.set_yticks([-15, -10, -5, 0, 5, 10, 15]); l.set_yticklabels(["-15", "-10", "-5", "0", "+5", "+10", "+15"])
+    l.set_ylim(-19.8, 18); l.set_yticks([-15, -10, -5, 0, 5, 10, 15]); l.set_yticklabels(["-15", "-10", "-5", "0", "+5", "+10", "+15"])
     l.set_ylabel("Typical children flagged on this story,\npoints above or below their own average")
     fig.savefig(os.path.join(OUT, "fig18_story_moves_48.png")); plt.close(fig); print("wrote fig18_story_moves_48.png")
 
