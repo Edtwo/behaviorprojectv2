@@ -108,13 +108,13 @@ def fig_bias(t):
     words(fig, .94, ((.27, "Original cutoff", "#6E6E6E"), (.55, "After the reset", BLUE)), 28); fig.text(.27, .05, "thin lines: 95% intervals", fontsize=24, va="center"); save(fig, "fig21_bias_60.png")
 
 def fig_children():
-    R = [("Home lab, Canada", 345, 72, "children, ages 4-9"), ("New lab, USA", 664, 171, "children, ages 5-11"), ("New lab, UK", 118, 19, "teens, ages 13-15"),
-         ("Recordings, same Canada lab", 290, 54, "recordings, ages 4-9"), ("New language, Dutch", 120, 60, "children, ages 6-8")]
-    fig, ax = canvas(1040, 780); fig.subplots_adjust(left=.01, right=.99, top=.91, bottom=.01); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(-4.4, .62)
-    for i, (n, k, m, u) in enumerate(R):
-        ax.text(0, -i + .38, n, fontsize=31, fontweight="bold", va="center"); ax.text(1040, -i + .38, f"{k} {u}", fontsize=28, va="center", ha="right")
-        ax.barh(-i, m * 1.5, height=.34, color=BLUE); ax.barh(-i, (k - m) * 1.5, left=m * 1.5, height=.34, color=GRAY)
-    words(fig, .965, ((.01, "Language disorder", BLUE), (.4, "Typical", "#6E6E6E"))); save(fig, "fig22_children.png")
+    R = [("Home lab, Canada", 345, 72, "4-9"), ("New lab, USA", 664, 171, "5-11"), ("New lab, UK", 118, 19, "13-15"),
+         ("Recordings, Canada", 290, 54, "4-9"), ("New language, Dutch", 120, 60, "6-8")]
+    fig, ax = canvas(1040, 390); fig.subplots_adjust(left=.005, right=.995, top=.86, bottom=0); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(-4.5, .5); k0, u = 405, .56
+    for i, (n, k, m, a) in enumerate(R):
+        ax.text(0, -i, n, fontsize=28, fontweight="bold", va="center"); ax.text(1040, -i, f"{k}, ages {a}", fontsize=28, va="center", ha="right")
+        ax.barh(-i, m * u, left=k0, height=.62, color=BLUE); ax.barh(-i, (k - m) * u, left=k0 + m * u, height=.62, color=GRAY)
+    words(fig, .93, ((k0 / 1040, "Language disorder", BLUE), (.76, "Typical", "#6E6E6E")), 28); save(fig, "fig22_children.png")
 
 def fig_tests():
     T = [("Real recordings, nobody helping", "0.88 vs 0.82 typed", "P"), ("Story changes flags (USA)", "59-75%, p < 0.0001", "P"), ("Story matters, order held fixed (Canada)", "11 points, p = 0.028", "P"),
