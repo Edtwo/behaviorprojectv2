@@ -1,0 +1,7 @@
+test,what,effect,p,extra,p_holm,verdict
+T1,false alarms differ by story (same children),0.15825688073394495,4.117657385834598e-07,McDonald's=0.688;Late for School=0.745;Aliens=0.587,2.058828692917299e-06,YES
+T2,Late for School closest to home,-0.01212779655560925,0.7074999999999999,McDonald's=0.035;Late for School=0.023;Aliens=0.136,0.7074999999999999,NO
+E,examiner moves typical children's scores,0.2549019607843137,0.12258774122587741,share=0.043;bal_age=0.208;bal_eth=0.000;bal_grade=0.000,0.36776322367763226,NO
+R1,typist moves typical children's scores,0.35037878787878785,0.15308469153084692,share=0.041;bal_age=0.006;bal_eth=0.000;bal_grade=0.000,0.36776322367763226,NO
+R3,one sentence rule shrinks the cutoff gap,-0.15156322578339942,0.0005,d_typed=0.162;d_rule=0.010;lo=-0.192;hi=-0.078,0.002,YES
+Conti4,cutoff from picture story applied to conversation,0.08080808080808088,,caught_frog=0.947;caught_talk=1.000,,
