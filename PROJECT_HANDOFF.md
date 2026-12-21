@@ -1,7 +1,7 @@
 # FirstWords - PROJECT HANDOFF & COMPLETE PLAN
 ### An interpretable tool that estimates a child's language-development level (and flags likely delay) from a speech sample
 _Self-contained record. Any agent (including a collaborator's agent) MUST read Sections 1-2 before touching the project._
-_Updated 2026-12-16 (new main question; real recordings tested and passed, ISS-41). READ SECTION 0g FIRST, then 0f, 0e, 0d; where they disagree, the newer one wins. Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
+_Updated 2026-12-21 (why the cutoff moves: ISS-42, ISS-43; Dutch test recorded, ISS-44). READ SECTION 0h FIRST, then 0g, 0f, 0e, 0d; where they disagree, the newer one wins. Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
 
 ================================================================================
 ## 0. TL;DR
@@ -16,6 +16,26 @@ _Updated 2026-12-16 (new main question; real recordings tested and passed, ISS-4
 - **Data:** CHILDES (TalkBank). Downloaded: **Brown** (typically-developing) + **ENNI** (typically-developing AND language-impaired, same narrative task). Free TalkBank login required to download; de-identified.
 - **Stack (verified, Python 3.14 venv):** pylangacq 0.23 (CHAT parser; built-in MLU/IPSyn/TTR/ages), pandas, numpy, scikit-learn, shap, matplotlib. See requirements.txt.
 - **Honest ceiling:** genuine BEHA placement/finalist potential at Dallas Regional -> ISEF with strong execution + a live demo + the "helps kids" story. Not a guaranteed top prize; but it WILL complete and be a real, correctly-categorized, working tool.
+
+================================================================================
+## 0h. WHY THE CUTOFF MOVES, HONEST SCORES, WHAT IS LEFT (Dec 20-21, read first)
+================================================================================
+**New since 0g (all on main, every planned test run once, plans committed before the runs):**
+- **ISS-42, why does the cutoff move between labs?** The picture story the child tells changes how many typical children get flagged: the same 436 typical Gillam children, 59% to 75% depending on the story (PASSED). The tester and the typist showed no clear effect (FAILED). A single machine sentence rule seemed to close the gap between labs, but a check showed the rule had borrowed ENNI's sentence lengths, so the result was built in: RETRACTED.
+- **ISS-43, is it the story or when it was told?** ENNI children told six stories in two balanced orders. The story still moves the flags once the order is accounted for (11 points, PASSED); the place in the session does not (p=0.76). A mix of stories was not clearly more consistent than one story (FAILED, p=0.059). Consistency of a child's score across two samples: 0.41 at 5 sentences, 0.56 at 10, 0.80 for a whole set.
+- **ISS-44, the Dutch test (run Dec 12, first left out, now recorded):** English screen on 120 Dutch children, AUC 0.72 vs a planned pass mark of 0.75. FAILED (near miss). Leaving a planned failure out would be selective reporting.
+- **Also run Dec 12 and left out at the time (failed; code not kept):** a "stop when the screen is sure" version that reads sentences until it is confident. ENNI: Youden J 0.426 vs 0.475 for a fixed screen of the same average length (and 0.524 for a fixed 30 sentences); Gillam 0.437 vs 0.417, difference [-0.052, +0.093]. Not better than a fixed length.
+- **New figure:** `results/poster/fig18_story_moves.png` (`poster_figures_moves.py --stories`). Fact sheet `docs/NEW_DIRECTION.md` now has a "why the cutoff moves" section, a corrected "how much speech" section, a "why it matters" section on later emotional and behavior problems, and a list of every test with its outcome.
+- **Board claim to correct:** "about 10 sentences are enough". Ten sentences sort children nearly as well as more (AUC 0.82), but one 10-sentence score only half-agrees with a second sample from the same child (0.56). Say both.
+
+**Mental health (decided with Mihir, this week):** no ADHD/autism section and no new data (that would make the project look scattered). Use the literature only in "why it matters" and "next step". Sources are listed in the fact sheet; only abstracts were read, so the team must read them.
+
+**Honest scores (blind AI mock judge, project only, out of 75, interview excluded):** 62 before ISS-42, about 66 after it, about 67.5 after ISS-43 (range 67-68.5). The high-80s numbers in `docs/ISEF_SCORECARD.md` were Claude grading its own work and were too generous; use the blind judge's numbers. What holds the score down: the core idea is known, the new results are reanalysis of public data, and the story effect is mostly one story (A2). Realistic ceiling with the options left: about 68-69 of 75.
+
+**Still open:**
+1. **Third lab:** check talkbank.org (down Dec 20-21) for another English set with typical and DLD children, ideally with more than one task per child, to confirm the story effect. Same rules: plan first, bug test that also shuffles sentences between children, run once.
+2. **Students typing recordings (judge's top item, about +1 to 1.5):** Mihir and Johnathan each type 24-30 ENNI recordings without knowing the diagnoses, then compare with TalkBank's transcripts. Only they can do it (AI-made data passed off as theirs is not allowed). About 15 hours each. If done, the abstract must mention it by Jan 15. Team decision, pending.
+3. Team jobs from 0g still stand.
 
 ================================================================================
 ## 0g. NEW MAIN QUESTION, REAL RECORDINGS, FAIR DATES AND AI RULES (Dec 16, read first)
@@ -305,6 +325,35 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-44 | 2026-12-12 run, 2026-12-21 recorded | GATE FAILED (near miss) | The English screen on Dutch children.**
+  - `src/ext_dutch_transfer.py` (the same code as the Dec 12 run, only the data path changed; rerun Dec 21, identical numbers). Zwitserlood corpus (TalkBank Clinical-Other, Netherlands, doi 10.21415/0Y7F-Q730): 60 children with DLD and 60 typical children of the same ages, first session, picture stories. Words-only screen (words per sentence, vocabulary, age) trained on ENNI only, no retraining.
+  - Planned pass mark AUC 0.75. **Result 0.724 [0.63, 0.81]: FAILED.** Retrained on Dutch children (child-independent): 0.691, so the limit looks like what these simple measures can do in this group, not the switch of language. Secondary: about-6-year-old cohort 0.760, about-8 0.686 (choosing the passing cohort afterwards would be cherry-picking).
+  - Do not use the Zwitserlood audio: the corpus page says the DLD children's recordings were digitized from old cassettes and the typical children's were made on a laptop, so audio would separate the groups by tape quality.
+  - First left out of the repo (Dec 12). Recorded now because a planned failure has to stay in the record. Data in `data/zwitserlood/`, local only (ignored by git). Summary: `results/dutch_transfer.csv`.
+
+- **ISS-43 | 2026-12-20 | DONE: S1 PASSED, S2 FAILED, S3 descriptive | Is it the story, or when the story was told? Is a mix of stories better than one?**
+  - Plan and code pushed publicly before the run (51beb48, `docs/PLAN_STORY_OR_POSITION.md`). `src/ext_story_or_position.py`, run once. ENNI: every child told six stories (A1-A3, B1-B3); 178 told the A set first and 165 the B set first, which separates the story from its place in the session. Same sentence-length screen as ISS-42, first 5 sentences of each story.
+  - **S1 PASSED:** 334 children (264 typical). Typical children flagged, A-first / B-first group: A1 71/68%, A2 83/81%, A3 74/68%, B1 68/66%, B2 75/69%, B3 78/71%. Story spread with position held fixed 11 points [7, 19], shuffle p=0.014 (Holm 0.028). Position spread with story held fixed 5 points [3, 12], p=0.76. Secondary direction (longer stories A3/B3 flag fewer than the simplest A1/B1): +3 points [-1, +6], NOT supported.
+  - **Limit:** the spread comes mostly from one story (A2, +9 points vs A1); the others are within 3 points. This shows that some stories shift the flags, not a rule for which ones will.
+  - **S2 FAILED:** 6 sentences from a mix of stories vs 6 from one story; agreement between a child's two parallel samples 0.52 vs 0.44, +0.08 [-0.00, +0.16], p=0.059 (pass needed +0.10 and p<0.05). Sorting: AUC 0.752 vs 0.715 (ENNI), 0.724 vs 0.698 (Gillam, 452 children, +0.027 [-0.017, +0.071]).
+  - **S3 (descriptive):** agreement between a child's A-set and B-set samples (age taken out): first 5 sentences 0.41 [0.32, 0.49], first 10 sentences 0.56 [0.48, 0.63], whole set 0.80 [0.75, 0.83]; AUC A/B 0.71/0.67, 0.76/0.73, 0.79/0.76. This matches the standard Spearman-Brown prediction, so it is known theory, not a discovery. Use it to correct "10 sentences are enough" (see 0h).
+  - **Disclosures:** after the bug test, agreement was switched from screen scores to age-free sentence length (age, the same in both samples, pushed scrambled-label agreement to 0.87-0.91). The bug test scrambled labels but kept each child's own sentences, so S2/S3 values were partly visible before the real run (S3 about 0.38/0.52/0.78; S2 about equal); S2 was not changed. Future bug tests also shuffle sentences between children.
+  - Blind mock judge: about 67.5/75 after this (67-68.5).
+  - Figure: `results/poster/fig18_story_moves.png` (left panel), numbers in `results/story_flags.csv`.
+
+- **ISS-42 | 2026-12-20 | DONE: T1 PASSED; T2, E, R1 FAILED; R3 passed by plan but RETRACTED | Why does the cutoff move between labs? The story, the tester or the typing?**
+  - Plan and code committed before the run (4cbeda5, `docs/PLAN_WHY_CUTOFF_MOVES.md`; two changes logged there, both made after the scrambled bug test and before the real run). `src/ext_why_cutoff.py`, run once; checks added after the result in `src/ext_why_cutoff_checks.py` (label them that way). Screen: words per sentence + age, trained on all ENNI, board cutoff rule (catch 90%).
+  - Home (ENNI, first 5 sentences, nested): caught 89%, typical flagged 72%. Gillam: 558 children with at least 5 sentences in every story (436 typical, 122 impaired).
+  - **T1 PASSED (story):** same children, typical flagged McDonald's 69%, Late for School 75%, Aliens 59%; gap 16 points, Cochran's Q 29.4, p<0.0001 (Holm). Caught 88/93/81%; AUC 0.674/0.761/0.698. Pairwise: Late minus Aliens +16 [+11, +21], McDonald's minus Aliens +10 [+5, +16], McDonald's minus Late -6 [-11, 0].
+  - **T2 FAILED:** Late for School was predicted closest to home; distances from home 0.03 / 0.02 / 0.14, Late minus McDonald's -0.01 [-0.06, +0.04].
+  - **E FAILED (tester):** 7 examiners with 15+ typical children (232 children): 4.3% of score variation, p=0.12 (Holm 0.37); typical flagged 24-49% by examiner. Examiner groups differed in ethnicity and grade (balance p<0.001), so this cannot rule a tester effect in or out.
+  - **R1 FAILED (typist):** 12 typists (390 typical): 4.1%, p=0.15; within the same examiner 2.6%, p=0.38; range 21-56%.
+  - **R3 RETRACTED (one machine sentence rule for both labs):** by plan it passed (gap between labs 0.16 to 0.01, change -0.15 [-0.19, -0.08], Holm p=0.002). The check afterwards showed the rule (ISS-39 attempt 2) uses ENNI's sentence lengths as a guide, which pulled Gillam's typical words per sentence from 7.82 to 7.14 (ENNI 6.90): the result was built into the rule. Without that guide (attempt 1) the gap did not close (0.19 vs 0.16 typed). It also cost sorting (Gillam AUC 0.804 typed vs 0.720). Report as not supported.
+  - Conti4 (second sample, 118 teens, 19 impaired), cutoff from the picture story used on conversation: caught 95% to 100%, typical flagged 72% to 80% (+8 [-2, +18]); not clear.
+  - Exploratory (whole transcripts, after the result): home flags 54% of typical children; Gillam all three stories 36%, without Aliens 33%, without McDonald's 45%, without Late for School 32%. No single story explains the whole-transcript gap.
+  - Also seen: agreement of a child's score across stories 0.32-0.43; sentences get shorter later in a story (second half minus first half -0.32 words [-0.44, -0.19]).
+  - Blind mock judge: about 66/75 after this (from 62). Figure: `fig18_story_moves.png` (right panel).
+
 - **ISS-41 | 2026-12-16 | DONE, PASSED (the planned verdict was WORKS) | The screen works on real recordings of 4- to 9-year-olds, with no person helping.**
   - Plan and code were pushed before any recording was downloaded (af80ede), the engine change before any was transcribed (a70a960), the settings before any TEST recording was transcribed (d4cd36e). Final test run once. `src/ext_enni_audio.py`; 290 recordings, 54 impaired, children never used for training or tuning.
   - **Result (AUC, 290 test recordings):** typed transcript 0.821 [0.76, 0.88]; fully automatic **0.881 [0.83, 0.93]**. Screen built at Gillam (another lab) and given the same recordings: **0.884 [0.83, 0.93]** (typed 0.827). The planned limit was "at most 0.07 worse"; it was 0.06 better [+0.01, +0.11].
@@ -427,6 +476,7 @@ MULTILINGUAL (Section 10): Szagun(German) + Ornat/Marrero/FernAguado(Spanish).
 - **Brown/** (Adam, Eve, Sarah) - TD longitudinal, 214 files, 18-62 mo, 3 distinct children. Core TD.
 - **ENNI/{TD,SLI}/** - Edmonton Narrative Norms Instrument. TD 286 + SLI 75, ~4-10 yr, matched, SAME narrative task, many distinct children. Delay-layer GOLD + core TD.
 - **ENNI audio** (not in the repo; `data/enni_audio/`, 352 mp3, 2.8 GB, from media.talkbank.org/childes/Clinical-Eng/ENNI after a free login) - same children and sessions, 351 usable (285 TD, 66 SLI, 336 children). Only on Mihir's Mac. The files contain children's names: never commit, upload or quote them. Used in ISS-41.
+- **Zwitserlood** (not in the repo; `data/zwitserlood/{DLD,TD}/<cohort>/`, 462 .cha transcripts, from CHILDES > Clinical-Other > Zwitserlood after a free login) - Dutch children with DLD and typical controls, picture stories, three sessions. Only the transcripts are used (ISS-44); the audio (`~/Downloads/Zwitserlood.tar`) must not be used (cassette vs laptop recordings).
 - **Bates/** - English TD, ~28 children at 20 & 28 mo (folders=conditions; child_id via bates_child_id()). %mor. Core TD (Move A).
 - **Gleason/** - English TD, ~24 children, 25-62 mo (folders=contexts; child_id=stem). %mor. Core TD (Move A).
 - **Gillam/** - English clinical, 493 TD + 171 SLI, ages 5-12 yr, narrative, ~1 file/child (folders TD/SLI). External delay validation, AGE-MATCHED to ENNI (the CLEAN in-range test, AUC 0.80-0.82). Not in core train.

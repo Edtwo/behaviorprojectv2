@@ -12,11 +12,13 @@ short speech sample, then move it to other labs, other ages and real recordings,
 |---|---|
 | The signal is language, not age or how much the child talks | ROC-AUC **0.86** [0.81-0.91] on 345 held-out ENNI children; age alone 0.42, transcript length alone 0.49 |
 | It works as a screen | Cutoff chosen inside the training folds only: catches **91%** (68/75) of children with DLD, clears 64% of typical children; at 7% prevalence it clears 6 in 10 children, 98% of them correctly |
-| About 10 sentences are enough | AUC 0.82 from 10 utterances; 0.85 even with 40% of words transcribed wrong |
+| About 10 sentences are enough | To sort children, yes: AUC 0.82 from 10 utterances; 0.85 even with 40% of words transcribed wrong. To be sure about one child, not quite: a 10-sentence score agrees only 0.56 with a second sample from the same child (0.80 with about 35 sentences) |
 | No grammar coding is needed | Words-only screen AUC 0.857 vs 0.861 with morpheme coding |
 | It transfers to other labs | No retraining: Gillam (USA, 664 children) AUC 0.80; Conti-Ramsden (UK, 118 teens) 0.70. The original cutoff does not transfer (58% caught); reset with about 60 local typical children it catches ~80%, with 36% false alarms |
 | It works from a recording | Planned test on 290 ENNI recordings (54 impaired), no person helping: AUC **0.88** [0.83-0.93] vs 0.82 [0.76-0.88] from typed transcripts of the same children; 0.88 with a screen built at Gillam |
 | It gives the same answer twice | Split-half reliability 0.90 |
+| Why the cutoff moves | The picture story matters: the same 436 typical Gillam children are flagged 59-75% of the time depending on the story; in ENNI the story, not its place in the session, moves the flags (planned tests, ISS-42/43). Tester and typist: no clear effect |
+| It works in another language | No: Dutch, AUC 0.72 vs a 0.75 pass mark set first (ISS-44) |
 
 Also: as accurate as a 3,000-feature text model (0.82, overlapping intervals) while explaining every
 decision; an age-normed growth chart (9.7% of typical children fall below the 10th percentile, target 10%);
@@ -27,7 +29,7 @@ from one lab in quiet rooms, and the laptop demo itself is a prototype with a sm
 about +-13 months, so the readout leads with the growth-chart percentile.
 
 **Demo:** a browser-based prototype (`web/`) screens a transcript, typed sentences, or a recording
-transcribed on the device. Full current state: PROJECT_HANDOFF.md **Section 0g**. Facts for
+transcribed on the device. Full current state: PROJECT_HANDOFF.md **Section 0h**. Facts for
 the new question: [`docs/NEW_DIRECTION.md`](docs/NEW_DIRECTION.md). Pitch and judging
 plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](exercises/reimplement_classifier/README.md).
 
@@ -89,7 +91,11 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 │   ├── ext_auto_sentences.py       # Dec 2026: can sentence breaks be rebuilt from words alone? (ISS-39, no)
 │   ├── ext_enni_audio.py           # Dec 2026: planned test on real ENNI recordings (ISS-41, works)
 │   ├── ext_enni_audio_checks.py    # Dec 2026: checks added afterwards: sound quality, pauses, cutoff (ISS-41)
-│   ├── poster_figures_moves.py     # Dec 2026: fig15-fig17 for the new question
+│   ├── ext_why_cutoff.py           # Dec 2026: why the cutoff moves: story, tester, typist, one sentence rule (ISS-42)
+│   ├── ext_why_cutoff_checks.py    # Dec 2026: checks added after ISS-42 (the sentence-rule retraction)
+│   ├── ext_story_or_position.py    # Dec 2026: story or its place in the session; one story or a mix (ISS-43)
+│   ├── ext_dutch_transfer.py       # Dec 2026: English screen on Dutch children (ISS-44, failed its pass mark)
+│   ├── poster_figures_moves.py     # Dec 2026: fig15-fig18 for the new question (--stories: fig18 only)
 │   └── verify_pipeline.py          # no-download smoke test of the CHAT->features pipeline
 ├── web/                    # Browser web demo (index.html, app.js, model.json); web/models/ gitignored
 ├── scripts/                # fetch_web_model.sh (speech model files for the web demo)

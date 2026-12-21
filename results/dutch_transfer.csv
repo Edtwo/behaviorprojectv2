@@ -1,0 +1,11 @@
+what,n_children,n_dld,auc,lo,hi
+"primary: English screen, Dutch first session",120,60,0.724,0.629,0.812
+secondary: cohort 678,60,30,0.76,0.621,0.872
+secondary: cohort 8910,60,30,0.686,0.548,0.814
+secondary: all 3 sessions (3 samples per child),120,60,0.735,0.667,0.797
+secondary: age_months alone,120,60,0.499,0.392,0.602
+secondary: n_utts alone,120,60,0.678,0.582,0.77
+secondary: n_words alone,120,60,0.434,0.329,0.542
+secondary: mluw alone,120,60,0.686,0.586,0.782
+secondary: mattr50 alone,120,60,0.541,0.438,0.641
+ceiling: retrained on Dutch first session,120,60,0.691,,

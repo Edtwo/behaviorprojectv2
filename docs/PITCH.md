@@ -6,6 +6,10 @@ results/poster/numbers.txt and web/model.json).
 
 Shape: **problem → question → what we found → why it matters**, then the demo.
 
+> **Update 2026-12-21:** the question changed (see `docs/NEW_DIRECTION.md`), so rewrite the openers below around
+> "what happens when a screen leaves its lab". Also, "ten sentences are enough" is only half true: enough to sort
+> children (0.82), but one 10-sentence score agrees only 0.56 with a second sample from the same child.
+
 ---
 
 ## The 30-second version (hallway, or a judge with no time)
@@ -28,7 +32,7 @@ Shape: **problem → question → what we found → why it matters**, then the d
 **3. What we found (45 s)** (point at the board as you go)
 - *The signal is real language.* 0.86 on children the model never saw, where 0.5 is a coin flip. Age alone and transcript length alone score like coin flips (0.42, 0.49), so it isn't cheating.
 - *It works as a screen.* We set the cutoff without ever looking at the test children, and it still catches 91%. In a class of 100, it clears 60 kids, and 98% of those really are typical, so specialists only need to see the rest.
-- *Ten sentences are enough, and no grammar coding is needed.* 0.82 from ten sentences; words alone do as well as hand-coded grammar (0.857 vs 0.861); it holds at 0.85 even when 40% of the words are transcribed wrong.
+- *Ten sentences are enough to sort children, and no grammar coding is needed.* 0.82 from ten sentences (but a borderline child should give a longer sample: one 10-sentence score agrees only 0.56 with a second one); words alone do as well as hand-coded grammar (0.857 vs 0.861); it holds at 0.85 even when 40% of the words are transcribed wrong.
 - *It transfers.* 782 children from labs in the USA and the UK, no retraining: 0.80 and 0.70. And it adapts to a new place with just 30 typical local kids: that recalibration catches about 80%.
 - *It reaches younger than we trained.* Trained only on 4- to 10-year-olds, it still ranks 2½-year-old late talkers below typical talkers at 0.92 (fig14). To actually flag toddlers it needs its own cutoff, set from typical toddlers; with one it catches about 87%.
 

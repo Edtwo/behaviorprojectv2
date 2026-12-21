@@ -1,5 +1,9 @@
 # FirstWords: ISEF Scorecard (November 2026)
 
+> **Out of date (2026-12-21).** These are Claude's own scores of its own work and were too generous. Use the blind
+> mock judge's scores in PROJECT_HANDOFF Section 0h instead (project only, out of 75: 62, then about 66 after
+> ISS-42 and about 67.5 after ISS-43).
+
 An outside-style grade of the project against the ISEF Behavioral & Cognitive Sciences judging
 rubric, written by an AI assistant (Claude) from the repo, the handoff and fresh re-runs.
 **Re-scored 2026-12-08** after a second review: the November scores below were too generous on

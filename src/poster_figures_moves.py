@@ -5,8 +5,11 @@
 #   fig16_how_many_local.png how many local typical children it takes to reset the cutoff (outside lab, Gillam)
 #   fig17_recordings.png     the same children, typed by a person vs heard by the machine: ranking, then our usual cutoff
 #                            (290 final-test recordings, ISS-41; reads results/enni_audio.csv and enni_audio_cutoff.csv)
-# All other numbers are recomputed here with the board's model (words, word parts, vocabulary, age), trained on ENNI only.
+#   fig18_story_moves.png    typical children flagged, story by story, same children each time (ISS-42 T1, ISS-43 S1;
+#                            sentence-length screen on the first 5 sentences; added 2026-12-21; --stories draws only this)
+# fig15-16 numbers are recomputed here with the board's model (words, word parts, vocabulary, age), trained on ENNI only.
 # USAGE: .venv/bin/python src/poster_figures_moves.py   (needs results/operating_point.csv from ext_operating_point.py)
+#        .venv/bin/python src/poster_figures_moves.py --stories   (fig18 only; writes results/story_flags.csv)
 import os, sys, warnings
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
@@ -72,5 +75,66 @@ def recordings():
     fig.legend(handles=h, loc="upper center", bbox_to_anchor=(.5, 1.03), ncol=2, frameon=False, fontsize=26, handletextpad=.3, columnspacing=1.6)
     fig.savefig(os.path.join(OUT, "fig17_recordings.png")); plt.close(fig); print("wrote fig17_recordings.png")
 
+def wilson(k, n, z=1.96):
+    p = k / n; c = (p + z * z / (2 * n)) / (1 + z * z / n); h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n); return c - h, c + h
+
+def story_fig():
+    """fig18 (added 2026-12-21). Typical children flagged by mistake, story by story, same children each time.
+    Recomputes the per-story numbers of ISS-42 (T1, Gillam) and ISS-43 (S1, ENNI) with the same code and seeds, writes
+    results/story_flags.csv (totals only), and checks them against the logged results before drawing."""
+    import glob, ext_why_cutoff as w, ext_story_or_position as sp, ext_crosscorpus as cc, ext_fairness_ethnicity as ef, stage3_delay_classifier as s3
+    K, rows = 5, []
+    # --- Gillam, the three stories (ISS-42 T1): screen trained on ENNI's first 5 sentences, board-rule cutoff
+    e = s3.load_enni().reset_index(drop=True); Ue = [w.utts(open(os.path.join(w.ROOT, "data", "childes", f), encoding="utf-8", errors="ignore").read()) for f in e.file]
+    keep = [i for i, u in enumerate(Ue) if sum(map(len, u)) > 50 and len(u) >= K]; e = e.iloc[keep].reset_index(drop=True); Ue = [Ue[i] for i in keep]
+    ye, ge, ae = e.y.to_numpy(), e.child_id.to_numpy(), e.age_months.to_numpy()
+    Xe5 = np.c_[[w.mlu(u[:K]) for u in Ue], ae]; m5, c5 = w.screen(Xe5, ye, ge); _, hf5 = w.home_rates(Xe5, ye, ge)
+    files = {os.path.basename(f): f for f in glob.glob(os.path.join(ef.GILLAM, "**", "*.cha"), recursive=True)}
+    g = cc.extract_corpus(ef.GILLAM); g = g[g.group.isin(["TD", "SLI"])].dropna(subset=["age_months"]).reset_index(drop=True)
+    Sg = [w.stories(open(files[b], encoding="utf-8", errors="ignore").read()) for b in g.file]; yg, ag = (g.group == "SLI").to_numpy().astype(int), g.age_months.to_numpy()
+    I = np.where([all(len(s.get(k, [])) >= K for k in w.STORIES) for s in Sg])[0]; ys = yg[I]
+    for k in w.STORIES:
+        f = m5.predict_proba(np.c_[[w.mlu(Sg[i][k][:K]) for i in I], ag[I]])[:, 1] >= c5; t = f[ys == 0]
+        rows.append(dict(lab="Gillam", story=w.SHORT[k], group="all", n_typical=len(t), flagged=t.mean(), lo=wilson(t.sum(), len(t))[0], hi=wilson(t.sum(), len(t))[1]))
+    rows.append(dict(lab="ENNI home (first 5 sentences, nested)", story="all", group="all", n_typical=int((ye == 0).sum()), flagged=hf5, lo=np.nan, hi=np.nan))
+    # --- ENNI, the six stories in two counterbalanced orders (ISS-43 S1)
+    e = s3.load_enni().sort_values("file").reset_index(drop=True); d = []
+    for r in e.itertuples():
+        seq, S = sp.enni_stories(open(os.path.join(w.ROOT, "data", "childes", r.file), encoding="utf-8", errors="ignore").read())
+        o = "A" if seq == sp.ORDERS["A"] else "B" if seq == sp.ORDERS["B"] else None
+        if o: d.append(dict(child=r.child_id, y=int(r.y), age=r.age_months, order=o, S=S))
+    d = pd.DataFrame(d).drop_duplicates("child").reset_index(drop=True); cy = dict(zip(d.child, d.y))
+    I2 = d[[all(len(s.get(k, [])) >= K for k in sp.ST) for s in d.S]].reset_index(drop=True)
+    R = pd.DataFrame([dict(child=c, y=y, age=a, order=o, story=k, mlu=w.mlu(S[k][:K])) for c, y, a, o, S in zip(I2.child, I2.y, I2.age, I2.order, I2.S) for k in sp.ST])
+    _, fl = sp.crossfit(R[["mlu", "age"]].to_numpy(), R.y.to_numpy(), R.child.to_numpy(), cy, I2.child.to_numpy(), cutoff=True); R["flag"] = fl
+    for k in sp.ST:
+        for o in "AB":
+            t = R[(R.y == 0) & (R.story == k) & (R.order == o)].flag.to_numpy()
+            rows.append(dict(lab="ENNI", story=k, group=f"{o} set first", n_typical=len(t), flagged=t.mean(), lo=wilson(t.sum(), len(t))[0], hi=wilson(t.sum(), len(t))[1]))
+    t = pd.DataFrame(rows); t.round(4).to_csv(os.path.join(fm.RES, "story_flags.csv"), index=False); print(t.round(3).to_string(index=False))
+    logged = {("Gillam", "McDonald's"): .688, ("Gillam", "Late for School"): .745, ("Gillam", "Aliens"): .587}       # results/why_cutoff.csv
+    for (lab, s), v in logged.items(): assert abs(float(t[(t.lab == lab) & (t.story == s)].flagged.iloc[0]) - v) < .001, (lab, s)
+
+    G, E = t[t.lab == "Gillam"].reset_index(drop=True), t[t.lab == "ENNI"]
+    fig, (l, r) = plt.subplots(1, 2, figsize=(22, 7.4), sharey=True, gridspec_kw=dict(width_ratios=[1.75, 1], wspace=.12))
+    for o, col, mk, dx in (("A set first", PURPLE, "o", -.12), ("B set first", VERM, "D", .12)):
+        z = E[E.group == o].set_index("story").reindex(sp.ST); x = np.arange(6) + dx
+        l.plot(x, z.flagged, color=col, lw=3.5, zorder=2, alpha=.85)
+        l.vlines(x, z.lo, z.hi, color=col, lw=3, zorder=1, alpha=.6)
+        l.scatter(x, z.flagged, s=420, color=col, marker=mk, ec="white", lw=2.5, zorder=3, label=f"told the {o[0]} stories first ({len(I2[(I2.order == o[0]) & (I2.y == 0)])} children)")
+    l.set_xticks(range(6)); l.set_xticklabels(sp.ST); l.set_xlim(-.5, 5.5); l.axvline(2.5, color=GRAY, lw=2, ls=":")
+    l.set_xlabel(f"Home lab (Canada): {int((I2.y == 0).sum())} typical children,\neach told all six picture stories")
+    l.legend(loc="upper center", bbox_to_anchor=(.5, 1.2), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
+    x = np.arange(3)
+    r.vlines(x, G.lo, G.hi, color=PURPLE, lw=3, alpha=.6, zorder=1); r.scatter(x, G.flagged, s=520, color=PURPLE, ec="white", lw=2.5, zorder=3)
+    for i, v in enumerate(G.flagged): r.text(i + .14, v, f"{v:.0%}", va="center", fontsize=26, fontweight="bold", color=DARK)
+    r.axhline(hf5, color=DARK, lw=2.5, ls="--", zorder=0); r.text(2.55, hf5 - .012, f"home lab {hf5:.0%}", ha="right", va="top", fontsize=21, color=DARK)
+    r.set_xticks(x); r.set_xticklabels(["McDonald's", "Late for\nSchool", "Aliens"]); r.set_xlim(-.45, 2.6)
+    r.set_xlabel(f"New lab (USA): {int(G.n_typical.iloc[0])} typical\nchildren, each told all three")
+    l.set_ylim(.3, 1.0); l.set_yticks([.3, .5, .7, .9]); l.set_yticklabels(["30%", "50%", "70%", "90%"])
+    l.set_ylabel("Typical children flagged by mistake\n(first 5 sentences of each story)")
+    for a in (l, r): a.grid(axis="y", color=GRAY, alpha=.35, lw=1.2); a.set_axisbelow(True)
+    fig.savefig(os.path.join(OUT, "fig18_story_moves.png")); plt.close(fig); print("wrote fig18_story_moves.png")
+
 if __name__ == "__main__":
-    main()
+    story_fig() if "--stories" in sys.argv else main()
