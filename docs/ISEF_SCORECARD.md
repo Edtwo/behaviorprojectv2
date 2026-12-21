@@ -1,30 +1,10 @@
-# FirstWords: ISEF Scorecard (November 2026)
+# FirstWords: Strengths and Weaknesses for Judging (November 2026)
 
-> **Out of date (2026-12-21).** These are Claude's own scores of its own work and were too generous. Use the blind
-> mock judge's scores in PROJECT_HANDOFF Section 0h instead (project only, out of 75: 62, then about 66 after
-> ISS-42 and about 67.5 after ISS-43).
-
-An outside-style grade of the project against the ISEF Behavioral & Cognitive Sciences judging
-rubric, written by an AI assistant (Claude) from the repo, the handoff and fresh re-runs.
-**Re-scored 2026-12-08** after a second review: the November scores below were too generous on
-creativity (an AI grading its own additions). The corrected column is the one to use. It is a
-**coaching document for the team, not board text**. Scores are estimates; real judges vary a lot.
-
-## Rubric scores
-
-| Criterion (ISEF weight) | Before Nov 2026 | Nov 2026 self-score | **Re-scored Dec 8** | Why |
-|---|---|---|---|---|
-| Research question (10) | 8 | 9 | **9** | Clear, important, testable. Gap was "early screen" framing with no data under age 4. The toddler test shows the signal reaches 2.5 yr (ranking), and names what a toddler mode still needs (its own cutoff). |
-| Design & methodology (15) | 13 | 15 | **14** | Child-independent splits, artifact controls, two locked-box outside labs, benchmark vs black box, a cross-age test. Mihir's Nov 23 fix closed the last design hole: the screening cutoff is now chosen inside training folds only (ISS-23, still 91% caught), and the stress test covers unequal errors (ISS-25). |
-| Execution: data, analysis, interpretation (20) | 16 | 19 | **18** | Unusually rigorous issue log (now 36 entries, two self-retractions, one failed gate). The recording path is tested on real toddler audio, and its main failure (parents' speech) now has a measured partial fix (ISS-36). |
-| Creativity (20) | 12 | 17 | **15** | Core method is known (Gabani et al., 2009/2011 did ML detection of language impairment). Real new credit: the child-voice filter made from the app's own speech model (ISS-36), and the cross-age transfer (fig12). Discounted on review: the cross-age result mainly shows that shorter sentences mark both groups, which is already known, and setting a cutoff from typical children is standard norm-referencing (it is useful, not new). Plus artifact control, words-only ASR-robust model, private in-browser demo, fairness audit. |
-| Presentation: poster (10) | 7 | 7 | **8** | Clean flow, but dense, and the text is still an AI draft the team must rewrite. Board review (Nov 25) found 3 lines now contradicted by results (Section 6 "not yet tested", Section 9 "next: real recordings", the "30 typical kids" tile hides a 35% false-alarm cost). Fixes + fig13/fig12 swaps listed in BOARD_REVIEW.md: about 9 once the team applies them. |
-| Presentation: interview (25) | 17 | 20 | **18-21** | Depends almost entirely on the team. Prepared answers cover toddlers, false alarms, real recordings and the strict cutoff; a timed drill page and an ownership exercise (`exercises/reimplement_classifier`: rebuild the classifier yourself, checker included) now exist. Main risk is unchanged: judges will test whether you own AI-written code. |
-| **Total (100)** | **73** | **87** | **~82-85** | |
-
-Rough read: before, a strong regional/state project with an ISEF-level shot. After, the two most
-likely judge "gotchas" ("does it work on toddlers?", "does the recording work on real kids?") have
-measured, honest answers, including where each one stops working. That matters most in the interview.
+> **Scores removed (2026-12-21).** This file used to hold Claude's own scores of its own work, which
+> were too generous. The only score estimate to use is the blind mock judge's in PROJECT_HANDOFF
+> Section 0h. The strengths, weaknesses and November additions below are still useful for coaching.
+> It is a **coaching document for the team, not board text**, and parts of it predate the Dec 16
+> change of main question.
 
 ## Strengths judges will reward
 - **Problem -> Solution -> Impact is tight.** ~7% prevalence, mostly missed, no "growth chart for language", a tool that needs ~10 sentences.
