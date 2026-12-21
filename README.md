@@ -17,7 +17,7 @@ short speech sample, then move it to other labs, other ages and real recordings,
 | It transfers to other labs | No retraining: Gillam (USA, 664 children) AUC 0.80; Conti-Ramsden (UK, 118 teens) 0.70. The original cutoff does not transfer (58% caught); reset with about 60 local typical children it catches ~80%, with 36% false alarms |
 | It works from a recording | Planned test on 290 ENNI recordings (54 impaired), no person helping: AUC **0.88** [0.83-0.93] vs 0.82 [0.76-0.88] from typed transcripts of the same children; 0.88 with a screen built at Gillam |
 | It gives the same answer twice | Split-half reliability 0.90 |
-| Why the cutoff moves | The picture story matters: the same 436 typical Gillam children are flagged 59-75% of the time depending on the story; in ENNI the story, not its place in the session, moves the flags (planned tests, ISS-42/43). Tester and typist: no clear effect |
+| What else moves the cutoff | The story: inside one lab, the same 436 typical Gillam children are flagged 59-75% of the time depending on the story, about as much as moving labs; in ENNI the story still matters with the telling order held fixed (planned tests, ISS-42/43). Tester and typist: no clear effect. Why the cutoff moves between labs is still unexplained |
 | It works in another language | No: Dutch, AUC 0.72 vs a 0.75 pass mark set first (ISS-44) |
 
 Also: as accurate as a 3,000-feature text model (0.82, overlapping intervals) while explaining every

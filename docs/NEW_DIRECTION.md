@@ -20,15 +20,16 @@ predictions.
 | A new lab in the USA (Gillam, 664 children) | AUC 0.80 [0.77-0.84] | Original cutoff catches 58% (17% false alarms) | Resetting the cutoff with local typical children: about 80% caught, but 36% false alarms | `ext_operating_point.py`, `poster_figures_moves.py` |
 | UK teenagers (118, outside the trained ages) | AUC 0.70 [0.57-0.82] | Original cutoff catches 16% | Reset: 63% | `ext_operating_point.py` |
 | A new language (Dutch, 120 children aged about 6-8, words-only screen) | Some sorting: AUC 0.72 [0.63-0.81] | Below the 0.75 pass mark we set before the run | Retraining on Dutch children did not help (0.69) | `ext_dutch_transfer.py` (ISS-44) |
-| A different picture story, same children (Gillam, 436 typical) | | Typical children flagged: 59%, 69% or 75% depending on the story | Nothing tested yet | `ext_why_cutoff.py` (ISS-42) |
+| A different story, same children, same lab (Gillam, 436 typical) | | Typical children flagged: 59%, 69% or 75% depending on the story | Nothing tested yet | `ext_why_cutoff.py` (ISS-42) |
 | Different groups of children (Gillam) | | After the reset, 51% of typical Black children are wrongly flagged vs 33% of white children. At the original cutoff: 31% vs 14% | Dropping vocabulary: gap -8 points [-19, +4]. **Not clear, so say it did not fix it** | `ext_fair_measures.py` (ISS-38) |
 | Text with no sentence breaks | Better than nothing (0.80 vs 0.66) | AUC 0.86 to 0.80 at home, 0.81 to 0.75 at Gillam | Nothing yet | `ext_auto_sentences.py` (ISS-39) |
 | Real recordings, nobody helping (ENNI, 290 recordings, 54 impaired) | AUC 0.88 [0.83-0.93] vs 0.82 [0.76-0.88] typed. Same cutoff: 96% vs 91% caught, 50% vs 47% false alarms (no clear change) | Word errors are worse for impaired children (39% vs 22%) | Nothing needed | `ext_enni_audio.py`, `ext_enni_audio_checks.py` (ISS-41) |
 | A new lab AND real recordings (built at Gillam, used on ENNI) | AUC 0.88 [0.83-0.93] | Gillam's cutoff flags 82% of typical children | Cutoff from 60 local typical children: 84% caught, 23% false alarms | `ext_enni_audio_checks.py` (ISS-41) |
 
 **The short version:** sorting children travels well. The cutoff does not travel between labs, but it did survive the
-move from typed transcripts to recordings. One reason it moves is the story the child is asked to tell: the same
-typical children get flagged more or less often depending on the picture story. A new language (Dutch) did not pass.
+move from typed transcripts to recordings. Inside one lab, changing the story a child tells moves the cutoff about as
+much as moving to a new lab does. Why it moves BETWEEN labs is still unexplained (our guess about which story would
+match the home lab failed). A new language (Dutch) did not pass.
 
 **Rules for the recording result**
 - Say it works **as well as** a typed transcript. Don't say the machine beats a person: the gap closes once sound and
@@ -54,10 +55,12 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 **first 5 sentences of each story**, so every child gives one sample per story.
 - **The story matters (passed, twice).** At Gillam, the same 436 typical children were flagged 69% of the time
   telling McDonald's, 75% telling Late for School and 59% telling Aliens. Gap 16 points, p < 0.0001.
-- **It is the story, not when it was told (passed).** ENNI children told six stories, and half heard them in the
-  opposite order (178 children A set first, 165 B set first). With the order held fixed, the story still moved the
-  flags by 11 points [7, 19] (p = 0.028 after correcting for two tests). With the story held fixed, the order
-  barely mattered (5 points, p = 0.76). In `fig18_story_moves.png` the two order groups rise and fall together.
+- **The story still matters when the order is held fixed (passed).** ENNI children told six stories, and about half
+  told them in the opposite order (178 children A set first, 165 B set first). With the order held fixed, the story
+  still moved the flags by 11 points [7, 19] (p = 0.028 after correcting for two tests). The pass mark was 10 points,
+  and the interval reaches down to 7, so it only just cleared it. An effect of the order was not detected (5 points,
+  p = 0.76), but one up to 12 points cannot be ruled out. The clearest evidence is in `fig18_story_moves.png`: A2
+  stands out for both order groups, although it was told 2nd by one group and 5th by the other.
 - **Not clearly the tester or the typist (failed).** 7 testers: p = 0.12; 12 typists: p = 0.15. With so few groups a
   small effect could be missed, and the testers' children also differed in ethnicity and grade.
 - **Retracted:** one machine sentence rule for both labs looked like it closed the gap between labs. It had borrowed
@@ -66,7 +69,9 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
   We predicted longer stories would flag fewer children; they did not. False alarms here are about 70% because each
   sample is only 5 sentences; the point is the differences between stories in the same children, not the level.
 - **What it means, as an idea for your own words:** a screen's cutoff belongs to the task as well as the lab. If the
-  story changes, the share of typical children flagged changes. Use the same story everywhere, or reset the cutoff
+  story changes, the share of typical children flagged changes, by about as much as moving labs. This does NOT explain
+  the move between labs: we predicted the Gillam story most like ENNI's (Late for School) would land closest to the
+  home lab, and it did not. Use the same story everywhere, or reset the cutoff
   for each story. Check what is already published on how the task changes children's sentence length before you
   call this new; our part is what it does to a screen's cutoff.
 - Fits our July retraction (ISS-16): which measure worked best turned out to depend on the task, not the language.
@@ -75,7 +80,8 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 - **Sorting a group:** 10 sentences give AUC 0.82, close to whole transcripts. That part stands.
 - **Being sure about one child:** we compared each ENNI child's score from the A stories with their score from the
   B stories. Agreement: 0.41 with 5 sentences, 0.56 with 10, 0.80 with a whole set of three stories (ISS-43). So
-  10 sentences are enough to sort children, but one 10-sentence score only half-agrees with a second sample.
+  10 sentences are enough to sort children, but one child's 10-sentence score agrees only 0.56 with a second sample
+  (1.0 would be perfect).
 - These numbers follow a standard formula (Spearman-Brown), so they confirm known theory. Say "we checked it", not
   "we discovered it".
 - Six sentences from a mix of stories were not clearly more consistent than six from one story (0.52 vs 0.44,
@@ -115,8 +121,10 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 | Mix of stories more consistent than one | +0.08, p = 0.059 | Failed | ISS-43 S2 |
 | "Marker depends on language type" (July) | Mandarin contradicted it | Retracted | ISS-16 |
 
-Three passed out of thirteen tests, plus two retractions. Showing this list is a strength: it proves you did not
-only keep what worked.
+What the list teaches: sorting children survives most moves, the cutoff does not, and the story is one thing that
+moves it. Lead with that, not with the count (3 passed of 13, plus 2 retractions). Be ready to say that the board's
+first four hypotheses (summer and fall) did not have pass marks set in advance; this list covers tests that did.
+Showing it proves you did not only keep what worked.
 
 ## Things a judge will catch if you don't say them first
 1. Resetting the cutoff catches more children **partly because it flags more children**: false alarms go from 17% to
@@ -126,16 +134,19 @@ only keep what worked.
 3. The 290 recordings were a harder group than the full set, and that test used words only (no word parts), so typed transcripts score 0.82 there, not 0.86, and our
    cutoff flags 47% of typical children there, not 36%. Compare typed and recorded only with each other.
 
-4. In `fig18_story_moves.png` about 70% of typical children are flagged because each sample is only 5 sentences.
-   Point to the differences between stories, and say that most of the home-lab spread is one story (A2).
-5. "10 sentences are enough" is only half true: enough to sort a group (0.82), not enough to be sure about one child
-   (agreement 0.56 with a second sample). Say both.
+4. `fig18_story_moves.png` shows each story compared with the same children's own average (intervals follow the same
+   children). On average about 70% of typical children are flagged there because each sample is only 5 sentences;
+   the point is the differences. Most of the home-lab spread is one story (A2). At Gillam everyone told the stories in
+   the same order, so there the story and its place cannot be separated. McDonald's is told without pictures.
+5. "10 sentences are enough" is only partly true: enough to sort a group (0.82), not enough to be sure about one
+   child (agreement 0.56 with a second sample). Say both.
 
 ## What changes on the board
 - **New:** title, question, hypotheses, conclusion. "30 kids" becomes about 60.
 - **New figures ready:** `results/poster/fig15_cutoff_moves.png`, `results/poster/fig16_how_many_local.png`,
   `results/poster/fig17_recordings.png` (typed vs recording; replaces fig13, the five toddlers),
-  `results/poster/fig18_story_moves.png` (story by story, same children; left ENNI with both orders, right Gillam).
+  `results/poster/fig18_story_moves.png` (each story vs the same children's own average; left ENNI in both orders,
+  right Gillam).
 - **Fix:** the "10 sentences" claim (see above). Add a Dutch line to the list of what did not work.
 - **Smaller:** growth chart (keep it in the demo).
 - **Cut:** toddler comparison (fig12), the German and Cantonese samples, "one shared signal", "language has none".

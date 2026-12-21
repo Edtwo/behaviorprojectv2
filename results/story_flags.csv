@@ -1,17 +1,17 @@
-lab,story,group,n_typical,flagged,lo,hi
-Gillam,McDonald's,all,436,0.6881,0.6431,0.7298
-Gillam,Late for School,all,436,0.7454,0.7025,0.784
-Gillam,Aliens,all,436,0.5872,0.5404,0.6324
-"ENNI home (first 5 sentences, nested)",all,all,285,0.7228,,
-ENNI,A1,A set first,138,0.7101,0.6296,0.7793
-ENNI,A1,B set first,126,0.6825,0.5969,0.7574
-ENNI,A2,A set first,138,0.8333,0.7623,0.8863
-ENNI,A2,B set first,126,0.8095,0.7322,0.8685
-ENNI,A3,A set first,138,0.7391,0.6601,0.8052
-ENNI,A3,B set first,126,0.6825,0.5969,0.7574
-ENNI,B1,A set first,138,0.6812,0.5994,0.7531
-ENNI,B1,B set first,126,0.6587,0.5723,0.7357
-ENNI,B2,A set first,138,0.7464,0.6678,0.8116
-ENNI,B2,B set first,126,0.6905,0.6051,0.7646
-ENNI,B3,A set first,138,0.7754,0.6988,0.837
-ENNI,B3,B set first,126,0.7063,0.6217,0.7788
+lab,story,group,n_typical,flagged,lo,hi,vs_own_average,paired_lo,paired_hi
+Gillam,McDonald's,all (fixed order),436,0.6881,0.6431,0.7298,0.0145,-0.0199,0.0482
+Gillam,Late for School,all (fixed order),436,0.7454,0.7025,0.784,0.0719,0.039,0.1047
+Gillam,Aliens,all (fixed order),436,0.5872,0.5404,0.6324,-0.0864,-0.1193,-0.0543
+ENNI,A1,A set first,138,0.7101,0.6296,0.7793,-0.0374,-0.1014,0.0242
+ENNI,A2,A set first,138,0.8333,0.7623,0.8863,0.0857,0.0278,0.1425
+ENNI,A3,A set first,138,0.7391,0.6601,0.8052,-0.0085,-0.0604,0.0423
+ENNI,B1,A set first,138,0.6812,0.5994,0.7531,-0.0664,-0.1341,-0.0024
+ENNI,B2,A set first,138,0.7464,0.6678,0.8116,-0.0012,-0.0604,0.0592
+ENNI,B3,A set first,138,0.7754,0.6988,0.837,0.0278,-0.029,0.0845
+ENNI,A1,B set first,126,0.6825,0.5969,0.7574,-0.0225,-0.086,0.0423
+ENNI,A2,B set first,126,0.8095,0.7322,0.8685,0.1045,0.0423,0.1667
+ENNI,A3,B set first,126,0.6825,0.5969,0.7574,-0.0225,-0.0913,0.041
+ENNI,B1,B set first,126,0.6587,0.5723,0.7357,-0.0463,-0.1177,0.0251
+ENNI,B2,B set first,126,0.6905,0.6051,0.7646,-0.0146,-0.078,0.0516
+ENNI,B3,B set first,126,0.7063,0.6217,0.7788,0.0013,-0.0635,0.0661
+"ENNI home (first 5 sentences, nested)",all,all,285,0.7228,,,,,

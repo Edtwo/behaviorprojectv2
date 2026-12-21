@@ -16,7 +16,7 @@ import numpy as np, pandas as pd
 import poster_figures_audio as style      # same fonts, sizes and colours as the other board figures
 import matplotlib.pyplot as plt
 import ext_fair_measures as fm
-OUT, PURPLE, DARK, GRAY, VERM = style.OUT, style.PURPLE, style.DARK, style.GRAY, style.VERM
+OUT, PURPLE, DARK, GRAY, VERM, LILAC = style.OUT, style.PURPLE, style.DARK, style.GRAY, style.VERM, style.LILAC
 Q, REPS = 0.65, 4000
 
 def main():
@@ -93,10 +93,7 @@ def story_fig():
     g = cc.extract_corpus(ef.GILLAM); g = g[g.group.isin(["TD", "SLI"])].dropna(subset=["age_months"]).reset_index(drop=True)
     Sg = [w.stories(open(files[b], encoding="utf-8", errors="ignore").read()) for b in g.file]; yg, ag = (g.group == "SLI").to_numpy().astype(int), g.age_months.to_numpy()
     I = np.where([all(len(s.get(k, [])) >= K for k in w.STORIES) for s in Sg])[0]; ys = yg[I]
-    for k in w.STORIES:
-        f = m5.predict_proba(np.c_[[w.mlu(Sg[i][k][:K]) for i in I], ag[I]])[:, 1] >= c5; t = f[ys == 0]
-        rows.append(dict(lab="Gillam", story=w.SHORT[k], group="all", n_typical=len(t), flagged=t.mean(), lo=wilson(t.sum(), len(t))[0], hi=wilson(t.sum(), len(t))[1]))
-    rows.append(dict(lab="ENNI home (first 5 sentences, nested)", story="all", group="all", n_typical=int((ye == 0).sum()), flagged=hf5, lo=np.nan, hi=np.nan))
+    FG = np.c_[[m5.predict_proba(np.c_[[w.mlu(Sg[i][k][:K]) for i in I], ag[I]])[:, 1] >= c5 for k in w.STORIES]].T[ys == 0].astype(float)  # typical children x stories
     # --- ENNI, the six stories in two counterbalanced orders (ISS-43 S1)
     e = s3.load_enni().sort_values("file").reset_index(drop=True); d = []
     for r in e.itertuples():
@@ -107,33 +104,44 @@ def story_fig():
     I2 = d[[all(len(s.get(k, [])) >= K for k in sp.ST) for s in d.S]].reset_index(drop=True)
     R = pd.DataFrame([dict(child=c, y=y, age=a, order=o, story=k, mlu=w.mlu(S[k][:K])) for c, y, a, o, S in zip(I2.child, I2.y, I2.age, I2.order, I2.S) for k in sp.ST])
     _, fl = sp.crossfit(R[["mlu", "age"]].to_numpy(), R.y.to_numpy(), R.child.to_numpy(), cy, I2.child.to_numpy(), cutoff=True); R["flag"] = fl
-    for k in sp.ST:
-        for o in "AB":
-            t = R[(R.y == 0) & (R.story == k) & (R.order == o)].flag.to_numpy()
-            rows.append(dict(lab="ENNI", story=k, group=f"{o} set first", n_typical=len(t), flagged=t.mean(), lo=wilson(t.sum(), len(t))[0], hi=wilson(t.sum(), len(t))[1]))
+    FE = {o: R[(R.y == 0) & (R.order == o)].pivot(index="child", columns="story", values="flag")[list(sp.ST)].to_numpy().astype(float) for o in "AB"}
+
+    # Paired view (judge's comment 2026-12-21): each story vs the SAME children's own average, children resampled
+    rng = np.random.default_rng(18)
+    def paired(F, B=4000):
+        dev = F - F.mean(1, keepdims=True); bs = np.array([dev[rng.integers(0, len(F), len(F))].mean(0) for _ in range(B)])
+        return dev.mean(0), np.percentile(bs, 2.5, 0), np.percentile(bs, 97.5, 0)
+    for lab, grp, F, names in [("Gillam", "all (fixed order)", FG, [w.SHORT[k] for k in w.STORIES])] + [("ENNI", f"{o} set first", FE[o], list(sp.ST)) for o in "AB"]:
+        m, lo, hi = paired(F)
+        for j, k in enumerate(names):
+            rows.append(dict(lab=lab, story=k, group=grp, n_typical=len(F), flagged=F[:, j].mean(), lo=wilson(F[:, j].sum(), len(F))[0], hi=wilson(F[:, j].sum(), len(F))[1],
+                             vs_own_average=m[j], paired_lo=lo[j], paired_hi=hi[j]))
+    rows.append(dict(lab="ENNI home (first 5 sentences, nested)", story="all", group="all", n_typical=int((ye == 0).sum()), flagged=hf5))
     t = pd.DataFrame(rows); t.round(4).to_csv(os.path.join(fm.RES, "story_flags.csv"), index=False); print(t.round(3).to_string(index=False))
-    logged = {("Gillam", "McDonald's"): .688, ("Gillam", "Late for School"): .745, ("Gillam", "Aliens"): .587}       # results/why_cutoff.csv
-    for (lab, s), v in logged.items(): assert abs(float(t[(t.lab == lab) & (t.story == s)].flagged.iloc[0]) - v) < .001, (lab, s)
+    logged = {("Gillam", "McDonald's"): .688, ("Gillam", "Late for School"): .745, ("Gillam", "Aliens"): .587, ("ENNI", "A2"): .833}  # results/why_cutoff.csv, story_position.log
+    for (lab, s_), v in logged.items(): assert abs(float(t[(t.lab == lab) & (t.story == s_)].flagged.iloc[0]) - v) < .001, (lab, s_)
 
     G, E = t[t.lab == "Gillam"].reset_index(drop=True), t[t.lab == "ENNI"]
-    fig, (l, r) = plt.subplots(1, 2, figsize=(22, 7.4), sharey=True, gridspec_kw=dict(width_ratios=[1.75, 1], wspace=.12))
+    fig, (l, r) = plt.subplots(1, 2, figsize=(22, 7.8), sharey=True, gridspec_kw=dict(width_ratios=[1.75, 1], wspace=.12))
+    l.axvspan(.62, 1.38, color="#eeebfa", lw=0, zorder=0)
     for o, col, mk, dx in (("A set first", PURPLE, "o", -.12), ("B set first", VERM, "D", .12)):
-        z = E[E.group == o].set_index("story").reindex(sp.ST); x = np.arange(6) + dx
-        l.plot(x, z.flagged, color=col, lw=3.5, zorder=2, alpha=.85)
-        l.vlines(x, z.lo, z.hi, color=col, lw=3, zorder=1, alpha=.6)
-        l.scatter(x, z.flagged, s=420, color=col, marker=mk, ec="white", lw=2.5, zorder=3, label=f"told the {o[0]} stories first ({len(I2[(I2.order == o[0]) & (I2.y == 0)])} children)")
+        z = E[E.group == o].set_index("story").reindex(sp.ST); x = np.arange(6) + dx; v = z.vs_own_average * 100
+        for seg in (slice(0, 3), slice(3, 6)): l.plot(x[seg], v.to_numpy()[seg], color=col, lw=3.5, zorder=2, alpha=.85)   # broken at the A/B divider
+        l.vlines(x, z.paired_lo * 100, z.paired_hi * 100, color=col, lw=3, zorder=1, alpha=.6)
+        l.scatter(x, v, s=420, color=col, marker=mk, ec="white", lw=2.5, zorder=3, label=f"told the {o[0]} stories first ({int(z.n_typical.iloc[0])} children)")
     l.set_xticks(range(6)); l.set_xticklabels(sp.ST); l.set_xlim(-.5, 5.5); l.axvline(2.5, color=GRAY, lw=2, ls=":")
-    l.set_xlabel(f"Home lab (Canada): {int((I2.y == 0).sum())} typical children,\neach told all six picture stories")
-    l.legend(loc="upper center", bbox_to_anchor=(.5, 1.2), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
-    x = np.arange(3)
-    r.vlines(x, G.lo, G.hi, color=PURPLE, lw=3, alpha=.6, zorder=1); r.scatter(x, G.flagged, s=520, color=PURPLE, ec="white", lw=2.5, zorder=3)
-    for i, v in enumerate(G.flagged): r.text(i + .14, v, f"{v:.0%}", va="center", fontsize=26, fontweight="bold", color=DARK)
-    r.axhline(hf5, color=DARK, lw=2.5, ls="--", zorder=0); r.text(2.55, hf5 - .012, f"home lab {hf5:.0%}", ha="right", va="top", fontsize=21, color=DARK)
-    r.set_xticks(x); r.set_xticklabels(["McDonald's", "Late for\nSchool", "Aliens"]); r.set_xlim(-.45, 2.6)
-    r.set_xlabel(f"New lab (USA): {int(G.n_typical.iloc[0])} typical\nchildren, each told all three")
-    l.set_ylim(.3, 1.0); l.set_yticks([.3, .5, .7, .9]); l.set_yticklabels(["30%", "50%", "70%", "90%"])
-    l.set_ylabel("Typical children flagged by mistake\n(first 5 sentences of each story)")
-    for a in (l, r): a.grid(axis="y", color=GRAY, alpha=.35, lw=1.2); a.set_axisbelow(True)
+    l.set_xlabel(f"Home lab (Canada): the {int((I2.y == 0).sum())} typical children who told all six\npicture stories with at least 5 sentences each")
+    l.legend(loc="upper center", bbox_to_anchor=(.5, 1.22), ncol=1, frameon=False, fontsize=23, handletextpad=.2)
+    lv = np.mean([FE[o].mean() for o in "AB"]); l.text(5.45, -15.2, f"average {lv:.0%} flagged: only 5 sentences per story", ha="right", va="bottom", fontsize=19, color=DARK)
+    x = np.arange(3); v = G.vs_own_average * 100
+    r.vlines(x, G.paired_lo * 100, G.paired_hi * 100, color=PURPLE, lw=3, alpha=.6, zorder=1); r.scatter(x, v, s=520, color=PURPLE, ec="white", lw=2.5, zorder=3)
+    for i, q in enumerate(v): r.text(i + .14, q, f"{q:+.0f}", va="center", fontsize=26, fontweight="bold", color=DARK)
+    r.set_xticks(x); r.set_xticklabels(["McDonald's\n(told 1st)", "Late for School\n(told 2nd)", "Aliens\n(told 3rd)"], fontsize=21); r.set_xlim(-.5, 2.6)
+    r.set_xlabel(f"New lab (USA): {int(G.n_typical.iloc[0])} typical\nchildren, same order for all")
+    r.text(2.55, -15.2, f"average {FG.mean():.0%} flagged", ha="right", va="bottom", fontsize=19, color=DARK)
+    for a_ in (l, r): a_.axhline(0, color=DARK, lw=2.5, zorder=1); a_.grid(axis="y", color=GRAY, alpha=.35, lw=1.2); a_.set_axisbelow(True)
+    l.set_ylim(-16, 18); l.set_yticks([-15, -10, -5, 0, 5, 10, 15]); l.set_yticklabels(["-15", "-10", "-5", "0", "+5", "+10", "+15"])
+    l.set_ylabel("Typical children flagged on this story,\npoints above or below their own average")
     fig.savefig(os.path.join(OUT, "fig18_story_moves.png")); plt.close(fig); print("wrote fig18_story_moves.png")
 
 if __name__ == "__main__":
