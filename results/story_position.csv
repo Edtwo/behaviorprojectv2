@@ -1,0 +1,6 @@
+test,what,effect,p,extra,p_holm,verdict
+S1,story moves typical children's flags after position,0.11421277997364983,0.013998600139986002,position_spread=0.047;p_position=0.7598;hard_minus_simple=0.028,0.027997200279972004,YES
+S2,mix of stories more consistent than one story,0.07993409467311346,0.0585,rel_mix=0.516;rel_one=0.436;lo=-0.002;hi=0.162;auc_mix=0.752;auc_one=0.715,0.0585,NO
+S3 first 5 sentences,A-set vs B-set consistency,0.4095513180125427,,auc_A=0.711;auc_B=0.668,,
+S3 first 10 sentences,A-set vs B-set consistency,0.5600793036221308,,auc_A=0.755;auc_B=0.729,,
+S3 whole set,A-set vs B-set consistency,0.7968030541469953,,auc_A=0.794;auc_B=0.764,,
