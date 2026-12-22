@@ -29,12 +29,14 @@ O. **Why does every school need its own setup?** Must include: what went wrong w
 
 Format: question -> what a strong answer must include -> where to check it.
 
+> Questions 1 to 29 are mostly about the **first screen** (trained on diagnosed children, four measures). The current tool uses two measures: start with the lettered questions above.
+
 ## Level 1: the basics (every judge asks some of these)
 
 1. **What problem are you solving, in one sentence?**
-   Must include: who is affected, how common, why it's missed. -> PITCH.md section 1
+   Must include: who is affected, how common, why it's missed. -> PITCH.md, 20 seconds and 2 minutes; SOURCE_SHEET.md rows 1-3
 2. **What does your tool take in, and what does it give back?**
-   Must include: input (transcript / typed / recording), the 3 outputs. -> PITCH.md section 2
+   Must include: input (transcript / typed / recording), the 3 outputs. -> PITCH.md, "About 2 minutes"
 3. **What are the four measures, and why those?**
    Must include: what each one counts, why it changes with age. -> EXPLAINER.md, Stage 2 section
 4. **What does an AUC of 0.86 mean?** Explain it to a 10-year-old.
@@ -43,7 +45,7 @@ Format: question -> what a strong answer must include -> where to check it.
    Must include: splitting by child, not by file, and why that matters. -> fig10, ISS-07
 6. **What's your data, and where did it come from?**
    Must include: CHILDES / TalkBank, de-identified, ~1,184 children, which corpora do what. -> fig8, Handoff section 4
-7. **Is this a diagnosis?** -> PITCH.md "Lines for when a judge pushes"
+7. **Is this a diagnosis?** -> PITCH.md "Lines for the new tool"
 
 ## Level 2: methods (BEHA judges with a stats background)
 
@@ -74,7 +76,7 @@ Format: question -> what a strong answer must include -> where to check it.
 19. **Is it fair across ethnic groups?**
     Must include: the Gillam gap, what you found the cause was (not grammar), what you'd do. -> ISS-17
 20. **Name a result you were excited about that turned out to be wrong.** -> ISS-16 (typology), ISS-15 (German 0.99)
-21. **Someone did ML on ENNI in 2009. What's new here?**
+21. **Someone used machine learning to detect this in 2009. What's new here?**
     Know Gabani et al.'s reported numbers (2011 journal abstract now in READING_LIST.md; read the paper for their evaluation method). -> READING_LIST.md section D
 22. **Why does the AUC fall from 30 to 66 months in the toddler test?** -> ISS-28
 23. **If you had a year and a clinic partner, what would you do next?**
@@ -82,7 +84,7 @@ Format: question -> what a strong answer must include -> where to check it.
 
 27. **What's original about your project?** Know the five stories and their numbers: artifact control, ASR-robust words-only model, child-voice filter, the bias-check surprise, one marker across ages. -> PITCH.md "What's actually new", fig1, fig13, ISS-17, fig12
 28. **Does your both-directions result mean late talkers will develop DLD?** Must include: shared measure vs same children, that "late talker" is vocabulary-defined (so part of 0.92 is expected), what data would answer it. -> ISS-34
-29. **Isn't setting a cutoff from typical kids just norm-referencing?** Must include: yes, on purpose; that's how standardized tests work; what you showed is that ~30 local kids are enough. -> ISS-35
+29. **Isn't setting a cutoff from typical kids just norm-referencing?** Must include: yes, on purpose; that's how standardized tests work; for the first screen we reset the cutoff with about 30 local children; the self-setup tool asks for 60. -> ISS-35
 
 ## Level 4: ownership (expect at least one of these)
 

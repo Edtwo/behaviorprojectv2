@@ -28,7 +28,7 @@ sections below are about the **first screen** (trained on diagnosed children) an
   - Sentence length alone: 0.82 Canada, 0.81 USA. Word variety did not clearly add to it.
   - Set up with 30 Black instead of 30 white children: typical Black children flagged 24% instead of 39% (n = 40), those with
     DLD found 51% instead of 67% (n = 26).
-- **Read before the fair:** the June 2026 CUNY thesis on Russian and Hebrew bilingual children and the BiSLI corpus page.
+- **Read before the fair:** the June 2026 CUNY thesis (K. Aharodnik) that used machine learning on stories by Russian and Russian-Dutch children and the BiSLI corpus page.
   Do not say "first in Russian".
 
 ## The question, as an idea to put in your own words

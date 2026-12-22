@@ -51,6 +51,7 @@ button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);
 <div class="wrap">
   <header>
     <h1>FirstWords Interview Drill</h1>
+    <p><b>These cards cover the first screen only</b> (trained on diagnosed children). The current self-setup tool is in PITCH.md and the lettered questions of INTERVIEW_DRILL.md. Learn those first.</p>
     <p class="sub">Answer out loud in 45 seconds, no notes. Then check what a strong answer must include. Your answers come from you; this page only gives the checklist and the numbers.</p>
   </header>
 
@@ -92,7 +93,7 @@ const Q=[
 [1,"What are the four measures, and why those?","What each one counts, and why it changes with age.","EXPLAINER.md, Stage 2"],
 [1,"What does an AUC of 0.86 mean? Explain it to a 10-year-old.","What 0.5 and 1.0 mean, and what \"ranking\" means.","fig2, EXPLAINER.md"],
 [1,"How do you know you didn't test on children you trained on?","Splitting by child, not by file, and why that matters.","fig10, ISS-07"],
-[1,"What's your data, and where did it come from?","CHILDES / TalkBank, de-identified, ~1,184 children, which corpora do what.","fig8, Handoff section 4"],
+[1,"What's your data, and where did it come from?","CHILDES / TalkBank, older files still have birthdate lines, over 1,100 children, which corpora do what.","fig8, Handoff section 4"],
 [1,"Is this a diagnosis?","Screen vs diagnosis, and what happens after a flag.","PITCH.md, judge lines"],
 [2,"Why logistic regression instead of deep learning?","The black-box comparison numbers, and interpretability.","fig5, src/ext_benchmark.py"],
 [2,"How do you know the model isn't just detecting age or transcript length?","The three AUCs on fig1 and what \"at chance\" means.","fig1, ISS-04"],
@@ -121,7 +122,7 @@ const N=[
 ["AUC on children the model never saw","0.86 [0.81–0.91]","Stage 3"],
 ["Age-alone AUC / transcript-length-alone AUC","0.42 / 0.49 (chance)","fig1"],
 ["Language-only AUC (no age)","0.78","fig1"],
-["Sensitivity and specificity at the screening cutoff","0.91 / 0.65 (cutoff 0.36)","Stage 3"],
+["Sensitivity and specificity at the screening cutoff","0.91 / 0.64","Stage 3"],
 ["Outside labs, no retraining: Gillam / Conti4","0.80 / 0.70 (782 children)","ext_crosscorpus"],
 ["Black-box text model (3,000 features) AUC","0.82","fig5"],
 ["AUC with only 10 sentences","0.82","fig6"],
@@ -132,7 +133,7 @@ const N=[
 ["Toddler model → school-age DLD (ENNI / Gillam)","0.77 / 0.78","fig12, ISS-34"],
 ["Per 100 kids at 7% prevalence: caught / false alarms","about 6 of 7 / about 33 (strict cutoff: sens 0.91, spec 0.64)","ext_operating_points"],
 ["Language age error (ridge), all ages","about 10 months (MAE 9.85), R² 0.81","Stage 2"],
-["Children in the whole project","1,184","fig8"],
+["Children in the whole project","over 1,100","fig8"],
 ["Real recordings, child-only audio: language-age error","3.8 mo (base) / 3.0 mo (large-v3)","ISS-29"],
 ["Real recordings, full raw home session: language-age error (raw / voice filter / child only)","+12 / +4 / +3 mo","ISS-36, fig13"],
 ["Child-voice filter: child vs adult AUC on unseen families","0.94 (pitch alone: 0.73–0.84)","ISS-36"],

@@ -35,7 +35,14 @@ Citations for the corpora added in 2026-12 (from their TalkBank pages):
   morphosyntactic accuracy and grammatical complexity in Dutch school-age children with SLI. *Journal of
   Speech, Language, and Hearing Research*, 58, 891-905. https://doi.org/10.1044/2015_JSLHR-L-14-0015
   Corpus: doi:10.21415/0Y7F-Q730
-- **BiSLI:** Tribushinina, E., Dubinkina, E., & Sanders, T. (2015). Can connective use differentiate between
+- **ENNI (main data, Canada):** Schneider, P., Hayward, D., & Dubé, R. V. (2006). Storytelling from pictures using the Edmonton Narrative Norms
+  Instrument. *Journal of Speech-Language Pathology and Audiology*, 30(4), 224-238. Corpus: doi:10.21415/T51G7V *(from web search, confirm on the corpus page)*
+- **Gillam (main data, USA):** Gillam, R. B., & Pearson, N. A. (2004). *Test of Narrative Language*. Pro-Ed. Corpus: doi:10.21415/T5QS3N *(from web search, confirm)*
+- **Conti-Ramsden 4 (UK):** Wetherell, D., Botting, N., & Conti-Ramsden, G. (2007). *International Journal of Language & Communication Disorders*, 42(5),
+  583-605. https://doi.org/10.1080/13682820601056228 *(confirm on the corpus page; corpus doi not found)*
+- **BiSLI, main reference on its page:** Tribushinina, E., Mak, M., Andreiushina, E., Dubinkina, E., & Sanders, T. (2017). Connective use by bilinguals and
+  monolinguals with SLI. *Bilingualism: Language and Cognition*, 20(1), 98-113 *(from web search, confirm)*
+- **BiSLI, also:** Tribushinina, E., Dubinkina, E., & Sanders, T. (2015). Can connective use differentiate between
   children with and without specific language impairment? *First Language*, 35(1), 3-26. Corpus: doi:10.21415/T5NG62
 - **EisenbergGuo:** Eisenberg, S. L., & Guo, L. Y. (2013). Differentiating children with and without language
   impairment based on grammaticality. *Language, Speech, and Hearing Services in Schools*, 44, 20-31.
@@ -61,7 +68,7 @@ Citations for the corpora added in 2026-12 (from their TalkBank pages):
 | `Brown/` | Eng-NA | English | Typical-development norms (3 children, 214 sessions, 1.5-5 yr) |
 | `Bates/` | Eng-NA | English | Typical-development norms (toddlers, 20 and 28 mo) |
 | `Gleason/` | Eng-NA | English | Typical-development norms (2-5 yr) |
-| `ENNI/` | Clinical-Eng | English | Delay model training and testing (345 children, 4-9 yr, TD + SLI) |
+| `ENNI/` | Clinical-Eng | English | Delay model training and testing (360 children, 4-9 yr, TD + SLI) |
 | `Gillam/` | Clinical-Eng | English | Outside test set, never trained on (664 children, 5-11 yr, TD + SLI) |
 | `Conti4/` | Clinical-Eng | English (UK) | Outside test set, never trained on (118 teens, 13-16 yr, TD + SLI) |
 | `Szagun/` | German | German | Second-language language-age check (TD) and delay check (CI) |

@@ -1,44 +1,52 @@
 # FirstWords
-_ISEF project, Behavioral & Cognitive Sciences (Developmental Psychology)._
+_ISEF project, Behavioral & Social Sciences. Two student authors; most code was written with an AI (Claude), see "Who did what"._
 
-**Research question (changed Dec 2026):** what happens to a screen for Developmental Language Disorder
-(DLD) when it leaves the lab it was built in? What holds, what breaks, and what fixes it? DLD affects
-about 7% of children (about two per classroom) and is mostly missed; a full evaluation needs a
-specialist many families cannot reach. We build a screen from a few simple, explainable measures of a
-short speech sample, then move it to other labs, other ages and real recordings, using 1,100+ children from the public CHILDES database (included in `data/childes/`).
+**What it is:** a free tool that helps spot children who may have Developmental Language Disorder (DLD), so they can be
+sent to a specialist sooner. A child tells three picture stories. The tool compares sentence length and word variety with
+typical children of the same age and says "worth a closer look" or "no flag". **It screens; it does not diagnose.** No school has used it yet.
 
-## Main results (all child-independent: no child is ever in both training and testing)
-| Hypothesis | Result |
-|---|---|
-| The signal is language, not age or how much the child talks | ROC-AUC **0.86** [0.81-0.91] on 345 held-out ENNI children; age alone 0.42, transcript length alone 0.49 |
-| It works as a screen | Cutoff chosen inside the training folds only: catches **91%** (68/75) of children with DLD, clears 64% of typical children; at 7% prevalence it clears 6 in 10 children, 98% of them correctly |
-| About 10 sentences are enough | To sort children, yes: AUC 0.82 from 10 utterances; 0.85 even with 40% of words transcribed wrong. To be sure about one child, not quite: a 10-sentence score agrees only 0.56 with a second sample from the same child (0.80 with about 35 sentences) |
-| No grammar coding is needed | Words-only screen AUC 0.857 vs 0.861 with morpheme coding |
-| It transfers to other labs | No retraining: Gillam (USA, 664 children) AUC 0.80; Conti-Ramsden (UK, 118 teens) 0.70. The original cutoff does not transfer (58% caught); reset with about 60 local typical children it catches ~80%, with 36% false alarms |
-| It works from a recording | Planned test on 290 ENNI recordings (54 impaired), no person helping: AUC **0.88** [0.83-0.93] vs 0.82 [0.76-0.88] from typed transcripts of the same children; 0.88 with a screen built at Gillam |
-| It gives the same answer twice | Split-half reliability 0.90 |
-| What else changes the share flagged | The story: inside one lab, a fixed cutoff flags the same 436 typical Gillam children 59-75% of the time depending on the story (5-sentence samples, fixed order); in ENNI the story still matters with the telling order held fixed (planned tests, ISS-42/43). Tester and typist: no clear effect. Why the cutoff moves between labs is still unexplained |
-| It works in another language | No: Dutch, AUC 0.72 vs a 0.75 pass mark set first (ISS-44) |
+**Question:** can a school set the tool up with only about 60 of its own typical children, and where does that stop working?
 
-Also: as accurate as a 3,000-feature text model (0.82, overlapping intervals) while explaining every
-decision; an age-normed growth chart (9.7% of typical children fall below the 10th percentile, target 10%);
-an equity audit (typically developing Black children are over-flagged, 31% vs 14% of white children at
-the original cutoff and 51% vs 33% after the reset; dropping vocabulary did not clearly fix it); language measures also track age in German and Cantonese.
-Limits we state: a screening aid, not a diagnosis; validated for ages 4-10; recordings were tested
-from one lab in quiet rooms, and the laptop demo itself is a prototype with a smaller speech recognizer; an individual "language age" at 4-10 is only good to
-about +-13 months, so the readout leads with the growth-chart percentile.
+## Main results: the self-setup screen (`web/setup.html`)
+Children used for setup are never judged. AUC = how often a child with DLD scores below a typical child (0.5 is a coin flip).
 
-**Demo:** a browser-based prototype (`web/`) screens a transcript, typed sentences, or a recording
-transcribed on the device. Full current state: PROJECT_HANDOFF.md **Section 0h**. Facts for
-the new question: [`docs/NEW_DIRECTION.md`](docs/NEW_DIRECTION.md). Pitch and judging
-plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](exercises/reimplement_classifier/README.md).
+| Where | Result | What kind of result |
+|---|---|---|
+| Canada (ENNI, 3 stories) | AUC **0.84**; finds 75% of children with DLD, wrongly flags 21% of typical children. As good as our screen trained on diagnosed children (0.83) | Development: these children helped choose the design |
+| USA (Gillam) | AUC **0.79**; finds 65%, wrongly flags 23%. Slightly worse than the trained screen (0.83) | Development |
+| **Russian (BiSLI)** | AUC **0.60** [0.47, 0.73], needed 0.75: **failed** | **The locked test:** plan and code fixed first, run once |
+| Dutch (Zwitserlood) | AUC 0.71 [0.55, 0.86] | Development, few children |
+| Another country's setup | Canada: wrongly flags 57% instead of 22%. USA: finds 39% instead of 66%. Sorting barely changes | Checked afterwards |
+| Typical Black children, USA | Wrongly flagged 34%, white children 19%. Setting up with Black children lowers that but also finds fewer with DLD | Checked afterwards, small groups |
+| Bilingual children (Russian and Dutch) | Wrongly flagged 53%, Russian-only children 21% | Part of the locked plan, 29 children |
+| How much the child talks | Total words alone: 0.59 Canada, 0.74 USA | Checked afterwards |
 
-## Learn the project
-- [`docs/EXPLAINER.md`](docs/EXPLAINER.md) — teaches the whole project from scratch: the science
+Per 100 American children: about 7 have DLD; the tool finds 5, misses 2, and also flags 21 typical children.
+
+## Earlier results: the first screen (`web/index.html`, learned from diagnosed children)
+- Home lab (Canada, 360 children): AUC 0.86; finds 91%, wrongly flags 36%. New lab (USA, 664 children): still sorts (0.80) but finds only 58% at the old cutoff. That is why we built the self-setup version.
+- 290 real recordings, planned test, nobody helping: AUC 0.88, against 0.82 from typed transcripts of the same children. The self-setup screen has **not** been tested on recordings yet.
+- Dutch, planned test: AUC 0.72, needed 0.75, failed. UK teenagers: 0.70.
+
+**Limits:** English, ages 4 to 9 only; typed stories; each study diagnosed children its own way; one study per country; real schools have
+fewer children with DLD than these samples. Outside English the page shows a chart and gives no flag.
+
+## Who did what
+Claude (Anthropic) wrote most of the code, the web pages, the graphs and the documents in `docs/`. The students write the research plan, abstract, board and conclusions
+themselves; the fair does not allow AI to write those. `scripts/export_ai_log.py` builds the AI log for Form 2A.
+
+## Start here
+- [`docs/PITCH.md`](docs/PITCH.md): practice pitch and answers. [`docs/SOURCE_SHEET.md`](docs/SOURCE_SHEET.md): outside sources to name when a judge asks.
+- [`docs/INTERVIEW_DRILL.md`](docs/INTERVIEW_DRILL.md): practice questions. [`docs/HAND_CHECK.md`](docs/HAND_CHECK.md): score a child by hand.
+- [`docs/PLAN_STORY_SCREEN.md`](docs/PLAN_STORY_SCREEN.md): the plan locked before the Russian test (written by Claude; not the research plan).
+- [`PROJECT_HANDOFF.md`](PROJECT_HANDOFF.md): full history, newest first in Section 0h.
+
+## Learn the older parts
+- [`docs/EXPLAINER.md`](docs/EXPLAINER.md): teaches the whole project from scratch: the science
   (language development, DLD, the measures, cross-linguistic typology) then the computer science of
   every step (models, validation, metrics, confound control, each extension), plus a judge-question crosswalk.
-- [`docs/READING_LIST.md`](docs/READING_LIST.md) — curated background papers by topic, with why-read notes.
-- [`docs/METHODS_WALKTHROUGH.md`](docs/METHODS_WALKTHROUGH.md) — granular, code-level walkthrough of each analysis + how to explain it (for the team).
+- [`docs/READING_LIST.md`](docs/READING_LIST.md): curated background papers by topic, with why-read notes.
+- [`docs/METHODS_WALKTHROUGH.md`](docs/METHODS_WALKTHROUGH.md): granular, code-level walkthrough of each analysis + how to explain it (for the team).
 
 ## Repository layout
 ```
@@ -47,6 +55,12 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 ├── PROJECT_HANDOFF.md      # FULL plan, all lessons, data facts, agent rules - READ THIS FIRST
 ├── requirements.txt        # pinned deps (verified on Python 3.14)
 ├── src/
+│   ├── story_screen.py             # THE TOOL: self-setup story screen (sentence length + word variety)
+│   ├── ext_story_screen.py         # its tests: English and Dutch development, the locked Russian run
+│   ├── ext_story_screen_followup.py, _followup2.py, _borrowed.py, _checks.py   # checks run afterwards
+│   ├── ext_story_screen_audio.py   # planned recordings test of the tool (needs the ENNI audio, not run yet)
+│   ├── hand_check.py               # numbers for docs/HAND_CHECK.md
+│   ├── poster_figures_setup.py     # current board figures (fig26-fig37)
 │   ├── stage1_check.py             # Stage 1: parse real data + verify core & delay signals
 │   ├── stage2_level_estimator.py   # Stage 2: child-independent developmental-level estimator
 │   ├── stage3_delay_classifier.py  # Stage 3: TD-vs-SLI delay classifier (ENNI, artifact-controlled)
@@ -109,14 +123,16 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-# the CHILDES data is already in data/childes/ - no download needed
+# most of the CHILDES data is in data/childes/; the toddler (EllisWeismer) and home-audio (Providence) corpora are not
 .venv/bin/python src/stage2_level_estimator.py   # builds results/features.csv (needed by most scripts)
-.venv/bin/python src/stage3_delay_classifier.py  # headline delay result (AUC 0.861)
-.venv/bin/python src/ext_operating_point.py      # strict cutoff + outside-lab recalibration
+.venv/bin/python src/stage3_delay_classifier.py  # first screen (AUC 0.861)
+.venv/bin/python src/ext_operating_point.py      # first screen: cutoff + outside lab
+.venv/bin/python src/ext_story_screen.py --stage-a       # the self-setup screen on English and Dutch children
+.venv/bin/python src/ext_story_screen_followup.py  # Canada with three stories, per-100 numbers
 ```
 
 ## Data
-CHILDES via TalkBank (https://talkbank.org/childes/), de-identified child-language transcripts, used
-under the CC BY-NC-SA license. The corpora the project uses are included in `data/childes/`; read
+CHILDES via TalkBank (https://talkbank.org/childes/), child-language transcripts (some older files still carry a birthdate line), used
+under the CC BY-NC-SA license. Most corpora the project uses are in `data/childes/` (not EllisWeismer or Providence); read
 [`data/README.md`](data/README.md) for the license, required citations, and the rule against any
 attempt to identify a child.

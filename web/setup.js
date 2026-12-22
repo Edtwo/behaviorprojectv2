@@ -26,7 +26,7 @@ function refresh(msg) {
   if (kids.length >= FEWEST) {
     place = { ...setup(kids, { share: +$("share").value }), name: $("place").value, stories: ids(count()).map(title), lang: $("lang").value };
   } else place = null;
-  say((msg ? msg + " " : "") + `${kids.length} of ${NEED} children added.` + (kids.length < FEWEST ? ` The setup appears at ${FEWEST}.` : kids.length < NEED ? " It works now, and gets steadier up to 60 and beyond." : ""));
+  say((msg ? msg + " " : "") + `${kids.length} of ${NEED} children added.` + (kids.length < FEWEST ? ` The setup appears at ${FEWEST}.` : kids.length < NEED ? " It works now, and gets steadier with more children." : ""));
   show();
 }
 const measures = () => Object.keys(Object.values(place.norm)[0] || {});
@@ -87,8 +87,8 @@ $("check").onclick = () => {
   if (a < place.ages[0] - 3 || a > place.ages[1] + 3) return tell(`<span class="flag na">Age not covered</span><div class="sub">This place was set up with children aged ${(place.ages[0] / 12).toFixed(1)} to ${(place.ages[1] / 12).toFixed(1)}.</div>`);
   const r = score(kid, place), low = flagged(kid, place), few = Object.keys(st).length < place.stories.length;
   if (!r || low === null) return tell(`<span class="flag na">Not scored</span><div class="sub">This setup has no flag line for that set of stories. Ask the child to tell all of them.</div>`);
-  const head = place.lang !== "en" ? `<span class="flag na">Growth chart only</span><div class="sub">This screen failed its tests in Russian and Dutch, so outside English it shows where the child falls but gives no flag.</div>`
-    : low ? `<span class="flag elev">Worth a closer look</span><div class="sub">This does not mean the child has a disorder. About ${Math.round(place.share * 100)} in 100 typical children here get this result too, and in our tests only about 1 in 5 flags would be a child with a disorder. Ask a speech-language pathologist or the school about a full language evaluation.</div>`
+  const head = place.lang !== "en" ? `<span class="flag na">Growth chart only</span><div class="sub">This screen failed its test in Russian, and our Dutch results fell short too, so outside English it shows where the child falls but gives no flag.</div>`
+    : low ? `<span class="flag elev">Worth a closer look</span><div class="sub">This does not mean the child has a disorder. About ${Math.round(place.share * 100)} in 100 typical children here get this result too${place.share === 0.2 ? ", and in our tests only about 1 in 5 flags would be a child with a disorder" : ""}. Ask a speech-language pathologist or the school about a full language evaluation.</div>`
     : `<span class="flag ok">No flag from these stories</span><div class="sub">This does not rule out a language disorder, because the screen misses some children. If you are worried, ask anyway.</div>`;
   const note = few ? `<div class="sub"><b>Only ${Object.keys(st).length} of ${place.stories.length} stories.</b> Fewer stories miss more children, so finish the rest before you trust "no flag".</div>` : "";
   tell(head + note + `<div class="grid" style="margin-top:12px">${Object.keys(r.parts).map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u, { age: a, z: r.parts[u] })}</div>`).join("")}</div>`);

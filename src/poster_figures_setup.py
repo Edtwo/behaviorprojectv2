@@ -82,7 +82,7 @@ def draw():
     e, g2 = get("ENNI", "AUC, ages 7-8 only", fo), get("Gillam", "AUC, ages 7-8 only", fo); c0, c1 = (get("ENNI", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired")); u0, u1 = (get("Gillam", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired"))
     T = [("Pass mark set before the run", [("Self-setup screen in Russian", "AUC 0.60, needed 0.75", "NO"), ("First screen in Dutch", "AUC 0.72, needed 0.75", "NO"), ("First screen on real recordings", "AUC 0.88, needed 0.75", "YES"),
              ("Sentence breaks rebuilt from words", "lost 0.06 of AUC, limit 0.04", "NO"), ("Leaving out vocabulary narrows racial gap", "\u22128 points [\u221219, +4]", "NO")]),
-         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"it finds {100*(c0-c1):.0f} fewer in 100 (Canada), {100*(u0-u1):.0f} fewer (USA)", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, over 0.80 in English", ""), ("Do we need both measures?", "not clearly: sentence length alone scored 0.82 and 0.81", "")])]
+         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"it finds {100*(c0-c1):.0f} fewer in 100 (Canada), {100*(u0-u1):.0f} (USA): not certain", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, over 0.80 in English", ""), ("Do we need both measures?", "not clearly: sentence length alone scored 0.82 and 0.81", "")])]
     fig, ax = canvas(1040, 1400); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1400, 0); y, H = 0, 110
     for h, L in T:
         ax.text(0, y + 36, h, fontsize=37, fontweight="bold", va="center"); ax.plot([0, 1040], [y + 72, y + 72], color=K, lw=2.5); y += 92
@@ -91,7 +91,7 @@ def draw():
     ax.plot([0, 1040], [1262, 1262], color=K, lw=2.5); ax.text(0, 1330, "11 other tests from our earlier work: 2 held up, 7 did not,\nand we took back 2 results after checking them.", fontsize=29, va="center")
     save(fig, "fig32_every_test.png")
     # 33 children
-    R = [("Canada", 72, 273, "273", "4-9"), ("USA", 149, 390, "390", "5-9"), ("Dutch", 60, 60, "94", "6-8"), ("Russian", 39, 40, "96 others", "7-8"), ("Bilingual", None, 29, "30 Russian", "7-8"), ("Canada, recordings*", 54, 236, "", "4-9"), ("UK*", 19, 99, "", "13-15")]
+    R = [("Canada", 75, 285, "285", "4-9"), ("USA", 149, 390, "390", "5-9"), ("Dutch", 60, 60, "94", "6-8"), ("Russian", 39, 40, "96 others", "7-8"), ("Bilingual", None, 29, "30 Russian", "7-8"), ("Canada, recordings*", 54, 236, "", "4-9"), ("UK*", 19, 99, "", "13-15")]
     fig, ax = canvas(1040, 390); fig.subplots_adjust(left=.005, right=.995, top=.99, bottom=0); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(390, 0); X = (415, 565, 850, 1035)
     for x_, t, c in zip(X, ("DLD", "Typical", "60 drawn from", "Ages"), (B, "#6E6E6E", K, K)): ax.text(x_, 20, t, fontsize=27, fontweight="bold", color=c, va="center", ha="right")
     ax.plot([0, 1040], [42, 42], color=K, lw=2.5)
@@ -126,7 +126,7 @@ def draw():
     for j, (w, c, n) in enumerate((("ENNI", B, "Canada"), ("Gillam", RED, "USA"))):
         for m in (1, 2, 3): v = f(w, f"{m} stories: impaired caught"); x_ = m + (j - .5) * .4; ax.bar(x_, v.value, width=.36, color=c); ax.plot([x_, x_], [v.lo, v.hi], color=K, lw=2.5); ax.text(x_, v.hi + .03, f"{v.value:.0%}", ha="center", fontsize=34, fontweight="bold")
     ax.axhline(0, color=K, lw=2.5); ax.set_ylim(0, 1); ax.set_xlim(.55, 3.45); ax.set_yticks([]); ax.set_xticks([1, 2, 3], ["1 story", "2 stories", "3 stories"], fontsize=30)
-    words(fig, .94, ((.02, "Children with DLD found:", K), (.55, "Canada", B), (.75, "USA", RED)), 30); fig.text(.5, .035, "Only children who told all three. About 20% of typical flagged each time.", ha="center", fontsize=24); save(fig, "fig36_how_many_stories.png")
+    words(fig, .94, ((.02, "Children with DLD found:", K), (.55, "Canada", B), (.75, "USA", RED)), 30); fig.text(.5, .035, "Every child who told that many. About 20% of typical flagged each time.", ha="center", fontsize=24); save(fig, "fig36_how_many_stories.png")
     # 37 local setup or the other country's (ext_story_screen_borrowed.py)
     bw = pd.read_csv(os.path.join(RES, "story_screen_borrowed.csv")); fig, ax = canvas(1040, 550); fig.subplots_adjust(left=.02, right=.98, top=.8, bottom=.2)
     for j, (lab, c) in enumerate((("set up locally", B), ("set up in the other country", G))):

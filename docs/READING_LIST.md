@@ -6,12 +6,23 @@
 items are the ones you should actually be able to talk about if a judge asks. Everything else is
 depth you can gesture at.
 
-**Honesty note:** these citations are written from memory. Author lists / years may be slightly off —
-**verify each on Google Scholar** before citing it on a poster or in a paper. Most are findable free via
-Google Scholar, the authors' university pages, or ResearchGate; your school/public library likely has
-institutional access to the journals (JSLHR = *Journal of Speech, Language, and Hearing Research*).
+**Checked 2026-12-22:** the main entries were checked against PubMed or web search. The ones marked *(not checked)* were not. Open every
+source yourself before you cite it, and write the references yourselves. For the sources to name out loud, with what each one found, use
+[`SOURCE_SHEET.md`](SOURCE_SHEET.md). (JSLHR = *Journal of Speech, Language, and Hearing Research*.)
 
 ---
+
+## Newest and closest to the self-setup tool (read these first)
+
+- ★ **Ratner, Han & Yang (2024)**, *AJSLP* 33(4), 1986-2001, https://doi.org/10.1044/2024_AJSLP-23-00457. 1,048 children on the same two story
+  tests as our English data. Sentence length separated the groups; simple word variety did badly. Find out what they saw for the moving average.
+- ★ **Tucci, Plante, Heilmann & Miller (2022)**, *JSLHR* 65(1), 320-333, https://doi.org/10.1044/2021_JSLHR-21-00227. How many children a
+  comparison group needs: 20 to 30 for stories. The closest earlier work to our "60 children".
+- ★ **Wilder & Redmond (2024)**, *LSHSS* 55(4), 1151-1166, https://doi.org/10.1044/2024_LSHSS-24-00035. Newer than Pavelko 2016 on who uses language samples.
+- **Norbury et al. (2016)**, *JCPP* 57(11), 1247-1257, https://doi.org/10.1111/jcpp.12573. How common language disorder is in England (free).
+- **Bao, Komesidou & Hogan (2024)**, *AJSLP* 33(3), 1548-1571, https://doi.org/10.1044/2023_AJSLP-23-00286. How accurate the screeners on sale are.
+- **Tomas & Dorofeeva (2019)**, *JSLHR* 62(12), 4483-4496, https://doi.org/10.1044/2019_JSLHR-L-18-0339. Sentence length in Russian.
+- **Lijmer et al. (1999)**, *JAMA* 282(11), 1061-1066, https://doi.org/10.1001/jama.282.11.1061. Why studies built like ours look too good.
 
 ## A. The foundation: how children's language develops & how we measure it
 
@@ -51,8 +62,9 @@ institutional access to the journals (JSLHR = *Journal of Speech, Language, and 
   exactly what your item-level grammar analysis tests — and why finiteness being *equal* by school age
   (with the deficit shifted to syntax) is a sophisticated, correct result.
 - **Law, J., Garrett, Z., & Nye, C. (2004). The efficacy of treatment for children with developmental
-  speech/language delay. *JSLHR*.** → Evidence that **early intervention works** — your "why it matters."
-- **US Preventive Services Task Force / Nelson, H. D., et al. (2006). Screening for speech and language
+  speech/language delay. *JSLHR*.** → Mixed: the 33 trials reviewed
+  suggest therapy may help speech sounds and vocabulary; mixed for grammar, very little for understanding. Do not say "early intervention works" from this paper.
+- **US Preventive Services Task Force (2024), *JAMA*, 331, 329-334, https://doi.org/10.1001/jama.2023.26952, is the newest version:** evidence still not enough to judge screening at age 5 and under. Older version: **Nelson, H. D., et al. (2006). Screening for speech and language
   delay in preschool children. *Pediatrics*, 117, e298–e319.** → IMPORTANT counter-reading: the USPSTF
   found *insufficient evidence* to recommend universal screening. Know this so you can honestly frame your
   tool as an *accessible aid*, not a settled solution — and so a skeptical judge can't blindside you.
@@ -64,8 +76,8 @@ institutional access to the journals (JSLHR = *Journal of Speech, Language, and 
 
 - ★ **MacWhinney, B. (2000). *The CHILDES Project: Tools for Analyzing Talk.*** → The database, the CHAT
   transcription format, and the CLAN tools. You must be able to describe what CHILDES/TalkBank is.
-- **Sagae, K., Davis, E., Lavie, A., MacWhinney, B., & Wintner, S. (2010). Automatic measurement of
-  syntactic development in child language. *(ACL / Computer Speech & Language)*.** → How the `%mor`
+- **Sagae, K., Davis, E., Lavie, A., MacWhinney, B., & Wintner, S. (2010). Morphosyntactic annotation of
+  CHILDES transcripts. *Journal of Child Language*, 37(3), 705-729.** → How the `%mor`
   (morphology) and `%gra` (grammatical-relation) tiers you rely on are produced automatically. This is
   the machinery under your `pylangacq` features.
 - **Ratner, N. B., & MacWhinney, B. (2016). Your laptop to the rescue: Using CHILDES … in clinical
@@ -93,8 +105,8 @@ institutional access to the journals (JSLHR = *Journal of Speech, Language, and 
 - **Guo, L.-Y., Tomblin, J. B., & Samelson, V. (2008). Speech disruptions in the narratives of English-speaking children
   with specific language impairment.** *JSLHR* 51(3), 722-738. https://doi.org/10.1044/1092-4388(2008/051) (free on PMC:
   PMC2558670) - why pauses matter: more 0.5-1 second silent pauses in 4th graders with SLI than in same-age peers.
-- ★ **Gabani, K., Solorio, T., Liu, Y., Bedore, L. M., & Peña, E. D. (2009). Exploring a corpus-based
-  approach for detecting language impairment in children. *(NAACL / BioNLP)*.** → A canonical paper on
+- ★ **Gabani, K., Sherman, M., Solorio, T., Liu, Y., Bedore, L. M., & Peña, E. D. (2009). A corpus-based approach for
+  the prediction of language impairment in monolingual English and Spanish-English bilingual children. *NAACL HLT*, 46-55.** → A canonical paper on
   **machine detection of SLI from transcripts**. Your project is the accessible, artifact-controlled,
   interpretable version of this line of work. Read it to place yourself in the literature honestly.
   - **Journal version, verified via PubMed (2026-11-26):** Gabani, K., Solorio, T., Liu, Y., Hassanali, K.-N.,
@@ -161,9 +173,8 @@ institutional access to the journals (JSLHR = *Journal of Speech, Language, and 
 
 - ★ **Klee, T., Stokes, S. F., Wong, A. M.-Y., Fletcher, P., & Gavin, W. J. (2004). Utterance length and
   lexical diversity in Cantonese-speaking children with and without SLI. *JSLHR*, 47, 1396–1410.**
-  → GOLD for you: shows that in **Cantonese**, lexical diversity and utterance length behave differently
-  than in English SLI — directly supporting your finding that **vocabulary diversity, not MLU, is the key
-  age marker in Cantonese** (an isolating language).
+  → In Cantonese, children with SLI had **both** shorter sentences and lower word variety. In typical children, word variety followed
+  age more closely (.73) than sentence length did (.44). So it does not show "variety, not length" for finding SLI.
 - **Slobin, D. I. (Ed.) (1985–1997). *The Crosslinguistic Study of Language Acquisition* (vols. 1–5).**
   → The reference work on how acquisition differs across languages/typologies — the frame for "the best
   marker depends on language type."
