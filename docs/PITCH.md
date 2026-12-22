@@ -1,51 +1,38 @@
 # FirstWords: the pitch
 
-Draft talking points. Say them in your own words; don't memorize this word for word. Judges
-want a conversation, not a recital. Every number here is checked against the code (see
-results/poster/numbers.txt and web/model.json).
+> **Updated 2026-12-22 for the self-setup tool.** Practice material written by Claude (AI). Say it in your own words and
+> log it with your other AI use. Every number is in `results/story_screen_setup.csv` or `results/story_screen_russian.csv`.
 
-Shape: **problem → question → what we found → why it matters**, then the demo.
+Shape: **problem, what broke, our question, the tool (demo), what held, what failed, who it is unfair to, next.**
 
-> **Update 2026-12-21:** the question changed (see `docs/NEW_DIRECTION.md`), so rewrite the openers below around
-> "what happens when a screen leaves its lab". Also, "ten sentences are enough" is only half true: enough to sort
-> children (0.82), but one 10-sentence score agrees only 0.56 with a second sample from the same child.
+## 20 seconds (hallway)
+- About 7 in 100 children have a language disorder, and many are never identified.
+- We built a free story screen a school could set up with about 60 typical children, no diagnosed children needed.
+- In English it came close to a screen trained on diagnosed children. In Russian it failed, so it gives no flag there.
 
----
+## About 2 minutes, with the laptop
+- **Student A:** Hi, thanks for coming over! I'm A, this is B. About 7 in 100 kids have something called Developmental Language Disorder. That's around two in every classroom. It isn't obvious from the outside, and in one big US study only 29% of the parents had ever been told something was wrong. We built a free screen that could point those kids out early. Our first version learned from kids who were already diagnosed. In Canada, where it was built, it caught 9 in 10. In the US the same screen caught 58%. So every new place would need its own group of diagnosed kids, and that's exactly what a school doesn't have. So our question was: can a school set it up with only typical kids, and where does that stop working?
+- **Student B:** It works like a growth chart. About 60 typical kids tell the same picture story. The computer finds the usual sentence length and word variety for each age. Then a new child tells that story, and if they score lower than about 4 in 5 typical kids, they get flagged to see a specialist. It's not a diagnosis. You can try it here. These are 60 example kids. I type in a story, and here's where the child lands on the chart. Nothing leaves this laptop.
+- **Student A:** To test it, we set it up over and over with different groups of 60, and only scored kids who weren't in the group. If you pick one kid with the disorder and one without, it puts them in the right order 86% of the time in Canada. That's the same as the version trained on diagnosed kids. In the US it's 79%, a little worse than 83%. Then we tried to break it. We locked the plan and the code in public, and ran it one time on Russian. We needed 0.75 and got 0.60, so it failed. Dutch missed too. So the page won't give a flag in other languages.
+- **Student B:** It's also not fair to everyone yet. It flagged 34% of typical Black kids and 19% of white kids, and about half of typical kids who speak Russian and Dutch. The page says not to use it on bilingual kids. Two things came from our earlier version. Changing the story changes who gets flagged, so every kid has to tell the same one. And recordings worked as well as typed stories, but we haven't tried the new version on recordings yet.
+- **Student A:** So the takeaway is: in English, a school might only need 60 typical kids to set up a first screen, but you can't assume it works in the next language. We used public data, and an AI, Claude, wrote the code. No school has used it yet. That's next. What would you like to dig into?
 
-## The 30-second version (hallway, or a judge with no time)
-
-- Seven in every hundred children have a language disorder. That's about two in every classroom, and most are never caught.
-- A real evaluation needs a specialist, and many families can't reach one. So we asked: how little speech, and how little expertise, does it actually take to detect it?
-- The answer: about ten sentences, scored on simple measures anyone can compute. On children it had never seen, it catches 9 in 10 kids with the disorder, and it works on children from other labs without retraining.
-
-## The full pitch (about 2 minutes, then demo)
-
-**1. The problem (20 s)**
-- Developmental Language Disorder affects about 7% of children (Tomblin et al., 1997), more than autism.
-- Most affected kids are missed. In that same study, only about 3 in 10 parents had been told their child had a problem. [verify the 29% figure in the paper before saying it]
-- Untreated, it follows kids into reading and school, and early help works (Law et al., 2004).
-- Height has a growth chart any pediatrician reads in seconds. Language has nothing like it, and a full evaluation needs a specialist.
-
-**2. Our question (15 s)**
-- How little speech, and how little expertise, does it take to detect it? We tested four hypotheses, each of which could have failed.
-
-**3. What we found (45 s)** (point at the board as you go)
-- *The signal is real language.* 0.86 on children the model never saw, where 0.5 is a coin flip. Age alone and transcript length alone score like coin flips (0.42, 0.49), so it isn't cheating.
-- *It works as a screen.* We set the cutoff without ever looking at the test children, and it still catches 91%. In a class of 100, it clears 60 kids, and 98% of those really are typical, so specialists only need to see the rest.
-- *Ten sentences are enough to sort children, and no grammar coding is needed.* 0.82 from ten sentences (but a borderline child should give a longer sample: one 10-sentence score agrees only 0.56 with a second one); words alone do as well as hand-coded grammar (0.857 vs 0.861); it holds at 0.85 even when 40% of the words are transcribed wrong.
-- *It transfers.* 782 children from labs in the USA and the UK, no retraining: 0.80 and 0.70. And it adapts to a new place with just 30 typical local kids: that recalibration catches about 80%.
-- *It reaches younger than we trained.* Trained only on 4- to 10-year-olds, it still ranks 2½-year-old late talkers below typical talkers at 0.92 (fig14). To actually flag toddlers it needs its own cutoff, set from typical toddlers; with one it catches about 87%.
-
-**4. Why it matters, and what's next (15 s)**
-- A short, explainable screen means a teacher or pediatrician could get an early warning without a specialist, then send the right kids for a full evaluation.
-- We also checked it for fairness: vocabulary measures over-flag typically developing Black children, while sentence length shows no significant gap, so our next version leans on sentence length.
-- Next: put our child-voice filter into the web demo (it's already an experimental option in the offline one; on real home recordings it cut the parent-speech error from about 12 months to about 4), a toddler cutoff, and local norms for more communities and languages (language measures already track age in German and Cantonese).
-
-**5. Hand off to the demo:** "Want to try it?"
+## Lines for the new tool
+- **"Is it as good as the trained one?"** Same in Canada (0.86 and 0.86). A little worse in the USA (0.79 vs 0.83, and that gap is clear). Never say "as good everywhere".
+- **"What does a flag cost?"** At its own line it caught 80% of impaired children in Canada and 65% in the USA, and flagged about 23% of typical children in both. In 100 children with 7 impaired, that is about 5 or 6 caught and about 21 typical children sent for a look.
+- **"Is that what your 60 children guarantee?"** No. The line moves with who is in the 60: 9 in 10 groups flagged between 14% and 35% of typical children. More than 60 barely helps.
+- **"Why did Russian fail?"** We do not know. The screen trained on English diagnosed children failed just as badly (0.61), so it is probably what is measured, not how it was set up. That is a guess until someone tests it.
+- **"Will you fix Russian and run it again?"** No. We said one run. A new version would need new children.
+- **"What is new?"** Local norms are how standard tests work, and detecting this disorder by computer is not new. What we add is setting it up from a small typical group, checking that against a trained screen, and testing it once in another language under a locked plan.
+- **"Is it fair?"** Not yet. It wrongly flagged 34% of typical Black children and 19% of white children in the USA, and 53% of typical bilingual children against 21% of Russian-only children. The page says so.
+- **"Has it helped anyone?"** Not yet. Nobody has used it. That needs approval first.
+- **"Does it work on recordings?"** Our first screen did (0.88 vs 0.82 typed). The new one has not been tested on recordings unless you have run `src/ext_story_screen_audio.py`.
 
 ---
 
-## Lines for when a judge pushes
+## Older lines, about the first screen (trained on diagnosed children)
+
+> Say "our first screen" whenever you use one of these.
 
 - **"Did you pick the cutoff on your test data?"** No. We choose it inside the training folds only, then apply it to children the model never saw: still 91% caught, 64% of typical children cleared.
 - **"Your outside lab only caught about 60%."** At the original cutoff, yes; the ranking transfers (0.80) but every population needs its own reference point, like growth charts built for different countries. With 30 typical local kids it catches about 80%.

@@ -9,6 +9,16 @@ How to use it:
 3. If you stall, open the pointer, learn it, and retry the next day.
 4. You're ready when you can answer every **Level 1** and **Level 2** question cold.
 
+## New tool first (added 2026-12-22, expect these)
+
+A. **How does the screen set itself up, step by step?** Must include: two measures, the age line, distance from the line, the flag line from children left out. -> `src/story_screen.py`, fig34
+B. **Why typical children only?** Must include: what a school has and does not have. -> ISS-45
+C. **What did 60 children lose compared with the trained screen?** Must include: both countries, and that the USA gap is clear. -> fig29
+D. **What does "locked" mean and how could I check it?** Must include: the public commit before the run, one run, the 0.75 mark. -> `docs/PLAN_STORY_SCREEN.md`
+E. **Why did it fail in Russian?** Must include: what you know, what you are only guessing. -> ISS-45
+F. **Who gets flagged unfairly, and what would you do about it?** -> fig31
+G. **Set it up by hand:** given ages and sentence lengths for 10 children on paper, draw the line and place a new child. Practice until you can.
+
 Format: question -> what a strong answer must include -> where to check it.
 
 ## Level 1: the basics (every judge asks some of these)

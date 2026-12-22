@@ -5,6 +5,25 @@ ISEF's 2027 rules say AI may not write the research plan, abstract, poster or co
 draft. Both of you write those from a blank page, then use this to check your numbers. (Organised by Claude:
 log it on Form 2A with the rest.)
 
+## Update 2026-12-22: the project is now the tool
+The question is now whether a story screen can be set up from about 60 typical children, and where that stops working. The
+sections below are about the **first screen** (trained on diagnosed children) and still hold for it.
+
+| Place | Set up from 60 typical | Trained on diagnosed | At its own flag line |
+|---|---|---|---|
+| Canada (English) | AUC 0.86 [0.81, 0.91] | 0.86 | catches 80% [69, 90], flags 23% of typical |
+| USA (English) | 0.79 [0.75, 0.84] | 0.83; the gap is clear, -0.03 [-0.07, -0.00] | catches 65% [55, 77], flags 23% |
+| Netherlands (Dutch) | 0.71 [0.55, 0.86] | 0.72 | catches 55%, flags 26% (too few children to trust) |
+| Russian, locked test | 0.60 [0.47, 0.73], needed 0.75: **failed** | 0.61 | no flag given |
+
+- Wrongly flagged at the tool's own line (USA): typical Black children 34% [21, 48], n = 40; white 19% [15, 23], n = 273.
+- Wrongly flagged in the Russian data: bilingual 53% [35, 71], n = 29; Russian only 21% [10, 32], n = 40.
+- Setup size: with 60 children, 9 in 10 groups flag between 14% and 35% of typical children. More children barely narrows it.
+- The Canada, USA and Dutch children had been analysed before, and these intervals were worked out after the Russian run.
+  They describe; only the Russian test was a locked test. Sources: `results/story_screen_setup.csv`, ISS-45.
+- **Read before the fair:** the June 2026 CUNY thesis on Russian and Hebrew bilingual children and the BiSLI corpus page.
+  Do not say "first in Russian".
+
 ## The question, as an idea to put in your own words
 What happens to a language screen when it leaves the lab it was built in? What keeps working, what breaks, and what
 does it take to fix it?
@@ -124,11 +143,12 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 | Typist changes scores | p = 0.15 | Failed | ISS-42 R1 |
 | One sentence rule closes the gap between labs | Passed by plan, built into the rule | Retracted | ISS-42 R3 |
 | Story, not position, moves the flags (ENNI) | 11 points, p = 0.028 | Passed | ISS-43 S1 |
+| Self-setup screen in Russian (pass 0.75) | 0.60 [0.47, 0.73] | Failed | ISS-45 |
 | Mix of stories more consistent than one | +0.08, p = 0.059 | Failed | ISS-43 S2 |
 | "Marker depends on language type" (July) | Mandarin contradicted it | Retracted | ISS-16 |
 
 What the list teaches: sorting children survives most moves, the cutoff does not, and the story is one thing that
-moves it. Lead with that, not with the count (3 passed of 13, plus 2 retractions). Be ready to say that the board's
+moves it. Lead with that, not with the count (3 passed of 14, plus 2 retractions). Be ready to say that the board's
 first four hypotheses (summer and fall) did not have pass marks set in advance; this list covers tests that did.
 Showing it shows you did not only keep what worked.
 
