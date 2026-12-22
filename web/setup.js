@@ -1,5 +1,6 @@
 // The setup page. All the maths is in place.js; nothing is sent anywhere.
 import { sentences, setup, score, words, MIN_WORDS } from "./place.js";
+import { loadASR, onSpeech, recordButton, transcribe } from "./speech.js";
 const $ = id => document.getElementById(id), NEED = 60, FEWEST = 40, S = "story";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const NAMES = { sentence: "words per sentence", variety: "different words used", checklist: "story words used" };
@@ -21,6 +22,7 @@ function chart(u, dot) {
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${NAMES[u]} by age"><polygon points="${x(a0)},${y(at(a0) + sd)} ${x(a1)},${y(at(a1) + sd)} ${x(a1)},${y(at(a1) - sd)} ${x(a0)},${y(at(a0) - sd)}" fill="#ddd"/><line x1="${x(a0)}" y1="${y(at(a0))}" x2="${x(a1)}" y2="${y(at(a1))}" stroke="#222" stroke-width="2"/>`;
   if (dot) s += `<circle cx="${x(Math.min(Math.max(dot.age, a0), a1))}" cy="${y(at(dot.age) + dot.z * sd)}" r="7" fill="#D55E00" stroke="#fff" stroke-width="2"/>`;
   for (const a of [a0, a1]) s += `<text x="${x(a)}" y="${H - 14}" font-size="12" text-anchor="middle">${(a / 12).toFixed(1)}</text>`;
+  for (const v of [lo + .15 * (hi - lo), (lo + hi) / 2, hi - .15 * (hi - lo)]) s += `<text x="36" y="${y(v) + 4}" font-size="12" text-anchor="end">${u === "variety" ? Math.round(v * 100) + "%" : v.toFixed(1)}</text>`;
   return s + `<text x="${W / 2}" y="${H - 14}" font-size="12" text-anchor="middle">age (years)</text><text x="4" y="12" font-size="12" font-weight="700">${NAMES[u]}</text></svg>`;
 }
 function show() {
@@ -30,6 +32,20 @@ function show() {
   $("learned").innerHTML = `<div class="card"><div class="label">3. What the screen learned${place.name ? " about " + esc(place.name) : ""}</div><div class="pad">
     <div class="grid">${Object.keys(place.norm[S]).map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u)}</div>`).join("")}</div>
     <div class="sub">Black line: typical for each age. Gray band: where most typical children fall.${place.share === 0.2 ? ` Aims to flag about ${pct} in 100 typical children. In tests on Canadian and American children, a group of 60 landed anywhere from about 14 to 32 in 100.` : ` Aims to flag about ${pct} in 100 typical children, but a group this small can miss that mark by a lot.`}</div></div></div>`;
+}
+// Record instead of typing: the words land in the box so a person can fix them before they count.
+for (const [btn, box] of [["krec", "ktext"], ["crec", "ctext"]]) {
+  const b = $(btn), tell = m => { $(btn + "Msg").textContent = m; };
+  recordButton(b, "Record the story", async f => {
+    if ($("lang").value !== "en") return tell("Recording works in English only. Type the story instead.");
+    b.disabled = true; onSpeech(tell, tell);
+    try {
+      const u = await transcribe(f); if (!u.length) throw Error("No speech was heard. Move closer to the microphone and try again.");
+      $(box).value = u.join("\n"); tell("Listen and fix any wrong words, and put each sentence on its own line, before you go on.");
+    } catch (e) { tell(e.message || String(e)); }
+    b.disabled = false;
+  });
+  const start = b.onclick; b.onclick = () => { onSpeech(tell, tell); if ($("lang").value === "en") loadASR().catch(() => {}); return start(); };
 }
 $("add").onclick = () => {
   const st = sentences($("ktext").value), n = words(st).length;

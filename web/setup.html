@@ -29,6 +29,7 @@
 
   <div class="card"><div class="label">2. Add typical local children</div><div class="pad">
    <div class="row">Age: <input id="ky" type="number" min="3" max="12" value="6" aria-label="Age, years"> years <input id="km" type="number" min="0" max="11" value="0" aria-label="Age, extra months"> months</div>
+   <div class="row"><button class="btn alt" id="krec">Record the story</button><span class="hint" id="krecMsg" role="status">Or type it. A recording stays on this device.</span></div>
    <label for="ktext">What the child said, one sentence per line</label><textarea id="ktext"></textarea>
    <div class="row"><button class="btn" id="add">Add child</button><button class="btn alt" id="undo">Remove last</button><button class="btn alt" id="demo">Try it with 60 example children</button></div>
    <div class="bar" aria-hidden="true"><i id="fill" style="width:0"></i></div><div id="count" role="status" class="hint">0 of 60 children added.</div>
@@ -38,6 +39,7 @@
 
   <div class="card hidden" id="screenCard"><div class="label">4. Check a child</div><div class="pad">
    <div class="row">Age: <input id="cy" type="number" min="3" max="12" value="6" aria-label="Child's age, years"> years <input id="cm" type="number" min="0" max="11" value="0" aria-label="Child's age, extra months"> months</div>
+   <div class="row"><button class="btn alt" id="crec">Record the story</button><span class="hint" id="crecMsg" role="status">Or type it. A recording stays on this device.</span></div>
    <label for="ctext">What the child said about the same story, one sentence per line</label><textarea id="ctext"></textarea>
    <button class="btn big" id="check" style="margin-top:10px">Check this child</button><div id="out" role="status" style="margin-top:12px"></div>
   </div></div>
