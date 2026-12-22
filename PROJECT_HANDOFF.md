@@ -330,6 +330,11 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-47 | 2026-12-22 | HOW FEW CHILDREN? | Four more mock judges averaged 71.9; all four said the board never answered its own question.**
+  - Did: `src/ext_story_screen_size.py` (three stories, development data, after the main tests, no rule set beforehand, no Russian child used). Output `results/story_screen_size.csv`, figure 30.
+  - Saw: sorting is flat from about 20 children (Canada 0.833 at 24, 0.839 at 90; USA 0.791 at 20, 0.795 at 75; USA drops to 0.753 at 10). The spread of the flag line keeps shrinking (Canada, 9 in 10 groups: 9 to 38% at 24, 11 to 31% at 60, 12 to 28% at 90).
+  - So: 60 is a choice for a steadier line, not a minimum. Do not say 60 are needed.
+  - Also saw: on three stories, sentence length alone scores 0.783 in Canada and 0.809 in the USA (the 0.82 quoted before was from six stories). Gain from word variety: +0.054 [-0.002, 0.106] and -0.014 [-0.049, 0.021]: not certain in either.
 - **ISS-46 | 2026-12-22 | FULL AUDIT | Every number, claim and source checked; what was wrong and what was fixed.**
   - Method: five AI checkers (fair rules, board and pitch numbers, citations, an independent rebuild from the raw transcripts, background documents). AI-run, so the team still needs its own hand check (`docs/HAND_CHECK.md`).
   - **Held:** the rebuild matched every headline English AUC within 0.002. No bug changes a conclusion. Plan and code unchanged since the lock.

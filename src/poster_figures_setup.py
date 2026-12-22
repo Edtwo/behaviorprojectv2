@@ -66,12 +66,13 @@ def draw():
     ax.axvline(.75, color=K, lw=2.5, ls=(0, (4, 3))); ax.axvline(.5, color=K, lw=2.5); ax.set_xlim(.44, 1.0); ax.set_ylim(-.5, 3.5); ax.set_yticks([3, 2, 1, 0]); ax.set_yticklabels([r[0] for r in rows], fontsize=30)
     ax.set_xticks([.5, .75]); ax.set_xticklabels(["0.50\ncoin flip", "0.75\npass mark"], fontsize=27)
     words(fig, .945, ((.1, "Set up with 60 typical children", B), (.55, "Trained on diagnosed children", "#6E6E6E")), 28); fig.text(.985, .06, "AUC, 95% intervals", ha="right", fontsize=24); save(fig, "fig29_setup_places.png")
-    # 30 setup size
-    fig, ax = canvas(1080, 385); fig.subplots_adjust(left=.125, right=.97, top=.97, bottom=.27); z = f2[f2.what == "by setup size, single groups (9 in 10): typical flagged"]      # three stories
-    for w, c, n, dx in (("ENNI", B, "Canada", -1), ("Gillam", RED, "USA", 1)):
-        q = z[z.data == w].sort_values("n"); ax.vlines(q.n + dx, q.lo, q.hi, color=c, lw=5); ax.plot(q.n + dx, q.value, "o", ms=15, color=c)
-    ax.axhline(.2, color=K, lw=2.5, ls=(0, (4, 3))); ax.text(100, .11, "aim: 20%", ha="right", va="top", fontsize=26); words(fig, .92, ((.6, "Canada", B), (.78, "USA", RED)), 28)
-    ax.set_ylim(0, .6); ax.set_yticks([0, .25, .5], ["0%", "25%", "50%"]); ax.set_xlim(12, 101); t = sorted(set(z.n)); ax.set_xticks([20, 40, 60, 80, 100]); ax.spines["bottom"].set_visible(True); ax.set_xlabel("Typical children in setup (lines: 9 in 10 groups)"); save(fig, "fig30_setup_size.png")
+    # 30 how few: sorting stays flat, the flag line gets steadier (ext_story_screen_size.py)
+    sz = pd.read_csv(os.path.join(RES, "story_screen_size.csv")); fig = plt.figure(figsize=(1080 / s.PX, 385 / s.PX))
+    for j, (w_, t, lim, ticks, ref) in enumerate((("AUC", "Sorting (AUC)", (.5, .95), ([.5, .75], ["0.50", "0.75"]), .75), ("typical flagged", "Typical flagged", (0, .5), ([0, .2, .4], ["0%", "20%", "40%"]), .2))):
+        ax = fig.add_axes([.085 + j * .5, .27, .405, .56]); z = sz[(sz.what == "by setup size (range: 9 in 10 groups): " + w_) & sz.value.notna()]
+        for w, c, dx in (("ENNI", B, -.9), ("Gillam", RED, .9)): q = z[z.data == w].sort_values("n"); ax.vlines(q.n + dx, q.lo, q.hi, color=c, lw=4.5); ax.plot(q.n + dx, q.value, "o", ms=12, color=c)
+        ax.axhline(ref, color=K, lw=2.5, ls=(0, (4, 3))); ax.set_ylim(*lim); ax.set_yticks(*ticks, fontsize=24); ax.set_xlim(4, 96); ax.set_xticks([20, 40, 60, 80], ["20", "40", "60", "80"], fontsize=24); ax.spines["bottom"].set_visible(True); fig.text(.085 + j * .5, .92, t, fontsize=28, fontweight="bold", va="center")
+    words(fig, .92, ((.33, "Canada", B), (.87, "USA", RED)), 26); fig.text(.5, .05, "Typical children in setup. Lines: 9 in 10 groups", ha="center", fontsize=25, va="center"); save(fig, "fig30_setup_size.png")
     # 31 who is flagged by mistake
     a = [get("Gillam", "typical Black flagged at own line"), get("Gillam", "typical white flagged at own line")]; bi = ru[ru.index.str.contains("bilingual")].iloc[0]; mo = ru.loc["D5 typical children flagged (about 20% by design)"]
     fig, ax = canvas(1080, 385); fig.subplots_adjust(left=.36, right=.98, top=.99, bottom=.1)
@@ -80,9 +81,9 @@ def draw():
     ax.set_yticks([]); ax.set_xticks([]); ax.axvline(0, color=K, lw=2.5); ax.set_xlim(0, .85); ax.set_ylim(-.35, 3.8); fig.text(.02, .045, "Bilingual: Russian and Dutch. Thin lines: 95% intervals", fontsize=24, va="center"); save(fig, "fig31_who_is_flagged.png")
     # 32 every test
     e, g2 = get("ENNI", "AUC, ages 7-8 only", fo), get("Gillam", "AUC, ages 7-8 only", fo); c0, c1 = (get("ENNI", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired")); u0, u1 = (get("Gillam", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired"))
-    T = [("Pass mark set before the run", [("Self-setup screen in Russian", "AUC 0.60, needed 0.75", "NO"), ("First screen in Dutch", "AUC 0.72, needed 0.75", "NO"), ("First screen on real recordings", "AUC 0.88, needed 0.75", "YES"),
+    T = [("Pass mark set before the run", [("Self-setup screen in Russian", "AUC 0.60, needed 0.75", "NO"), ("First screen in Dutch", "AUC 0.72 [0.63, 0.81], needed 0.75", "NO"), ("First screen on real recordings", "AUC 0.88, needed 0.75", "YES"),
              ("Sentence breaks rebuilt from words", "lost 0.06 of AUC, limit 0.04", "NO"), ("Leaving out vocabulary narrows racial gap", "\u22128 points [\u221219, +4]", "NO")]),
-         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"it finds {100*(c0-c1):.0f} fewer in 100 (Canada), {100*(u0-u1):.0f} (USA): not certain", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, over 0.80 in English", ""), ("Do we need both measures?", "not clearly: sentence length alone scored 0.82 and 0.81", "")])]
+         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"it finds {100*(c0-c1):.0f} fewer in 100 (Canada), {100*(u0-u1):.0f} (USA): not certain", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, about 0.80 in English", ""), ("Do we need both measures?", "sentences alone: 0.78 (Canada), 0.81 (USA): not certain", "")])]
     fig, ax = canvas(1040, 1400); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1400, 0); y, H = 0, 110
     for h, L in T:
         ax.text(0, y + 36, h, fontsize=37, fontweight="bold", va="center"); ax.plot([0, 1040], [y + 72, y + 72], color=K, lw=2.5); y += 92
