@@ -330,6 +330,12 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-48 | 2026-12-22 | IS THE FLAG LINE GOOD ENOUGH? | No line reaches the usual 80/80 goal. Four more mock judges averaged 71.5 (72, 71, 73, 70).**
+  - Did: `src/ext_story_screen_line.py` (60 in setup, three stories, English development data, after the main tests, no rule set beforehand). Output `results/story_screen_line.csv`, figure 38. The tool's own line was NOT moved.
+  - Saw: catching 80% of children with DLD means flagging about 30% of typical children in Canada and 37% in the USA. At the tool's line it is 74% caught, 21% flagged (Canada) and 66%, 23% (USA) with three stories.
+  - So: say plainly that it misses the 80/80 goal. Do not move the line to look better on the same children.
+  - Board: panel 8 now leads with this graph; the first screen's recordings result is a side box, with the untested part marked "?". UK row removed.
+  - Score history over five rounds: 73.6, 73, 73.25, 71.9, 71.5. Wording and layout no longer move it. What judges say would: a fresh English test, the recordings test, a hand check and explaining it without notes, an approved pilot.
 - **ISS-47 | 2026-12-22 | HOW FEW CHILDREN? | Four more mock judges averaged 71.9; all four said the board never answered its own question.**
   - Did: `src/ext_story_screen_size.py` (three stories, development data, after the main tests, no rule set beforehand, no Russian child used). Output `results/story_screen_size.csv`, figure 30.
   - Saw: sorting is flat from about 20 children (Canada 0.833 at 24, 0.839 at 90; USA 0.791 at 20, 0.795 at 75; USA drops to 0.753 at 10). The spread of the flag line keeps shrinking (Canada, 9 in 10 groups: 9 to 38% at 24, 11 to 31% at 60, 12 to 28% at 90).

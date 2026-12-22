@@ -190,7 +190,7 @@ ABSTRACT = the abstract was read on PubMed. PARTS = some passages of the full te
 **A. Plante & Vance (1994).** Selection of preschool language tests: a data-based approach. Lang Speech Hear Serv Sch 25:15-24. SEARCH ONLY; DOI not confirmed.
 - Found, as later papers describe it: 90% or more is good, 80-89% is fair; only 1 of the 21 tests reviewed reached acceptable accuracy.
 - Weakness: a rule of thumb for diagnostic tests in preschoolers, not for screens.
-- IMPORTANT: the self-setup screen (75% caught and 79% cleared in Canada; 65% and 77% in the USA) is BELOW this 80% rule.
+- IMPORTANT: the self-setup screen (75% caught and 79% cleared in Canada; 65% and 77% in the USA) is BELOW this 80% rule. No flag line fixes that: catching 80% flags about 30% of typical children in Canada and 37% in the USA (`results/story_screen_line.csv`).
 
 **B. Bao, Komesidou, Hogan (2024).** A review of screeners to identify risk of DLD. Am J Speech Lang Pathol 33(3):1548-1571. https://doi.org/10.1044/2023_AJSLP-23-00286 (PMID 38324341). ABSTRACT.
 - Did: 15 commercial English DLD screeners in North America.
