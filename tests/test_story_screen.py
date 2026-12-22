@@ -15,10 +15,11 @@ def kid(r, i, weak=0.0):
 r = np.random.default_rng(1)
 
 t = "@G:\tcat\n*CHI:\tкошка <я я> [/] видит xxx хх птичку .\n%ort:\tkoshka\n*CHI:\tэ она &уп прыгнула [*] .\n*EX:\tnu .\n"
-assert ss.sentences("*CHI:\twarm up .\n" + t) == {"cat": [["кошка", "видит", "птичку"], ["она", "прыгнула"]]}, ss.sentences(t)
+assert ss.sentences("*CHI:\twarm up .\n" + t) == {"cat": [["кошка", "видит", "птичку"], ["э", "она", "прыгнула"]]}, ss.sentences(t)
 
 place = ss.setup([kid(r, i) for i in range(60)])
-assert all(x[0] == "k" for x in place["checklists"]["cat"]) and all(x[0] == "f" for x in place["checklists"]["fox"])
+lists = place["checklists"]; assert all(len(v) == ss.ITEMS for v in lists.values()) and lists["cat"] != lists["fox"]
+assert ss.keys([["the", "and", "jumped", "jumping"]]) == {"jump"}
 false, caught = [], []
 for s in range(12):
     p = ss.setup([kid(r, i) for i in range(60)])

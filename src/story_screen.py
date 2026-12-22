@@ -8,13 +8,14 @@
 #
 # A child is a dict: {"id", "age" (months), "stories": {story name: [[word, ...], ...]}} (one word list per sentence).
 import re
+from itertools import combinations
 import numpy as np
 
 MIN_WORDS = 30      # a story shorter than this is not scored
 KEY = 4             # word-start length, so that most endings fold together ("jump", "jumped", "jumping")
+ITEMS = 20          # words on a story's checklist. Only words of KEY letters or more count, which leaves out "the", "and"
 MEASURES = ("sentence", "variety", "checklist")
-FILL = {"uh", "um", "uhm", "ehm", "eh", "hm", "mm", "mhm", "uhu", "э", "ээ", "эм", "мм", "угу"}
-RULE = dict(min_share=0.20, ratio=2.0, max_items=30)   # provisional until the plan is locked
+FILL = {"uh", "um", "uhm", "ehm", "eh", "hm", "mm", "mhm", "uhu"}
 
 def sentences(text, skip_before_g=True):
     """Child sentences from a CHAT transcript in any alphabet, split by @G story marker: {marker: [[word, ...], ...]}."""
@@ -22,7 +23,7 @@ def sentences(text, skip_before_g=True):
     out, cur = {}, None
     for ln in text.split("\n"):
         if ln.startswith("@G:"): cur = ln[3:].strip(); continue
-        if not ln.startswith("*CHI:") or "[+ bch]" in ln: continue
+        if not ln.startswith("*CHI:"): continue
         if cur is None and has_g and skip_before_g: continue       # warm-up talk or practice story
         s = re.sub(r"\x15[^\x15]*\x15", " ", ln[5:])
         s = re.sub(r"<[^<>]*>\s*\[/+\??\]", " ", s); s = re.sub(r"\S+\s*\[/+\??\]", " ", s)
@@ -37,33 +38,28 @@ def sentences(text, skip_before_g=True):
     return out
 
 def flat(story): return [w for s in story for w in s]
-def keys(story): return {w[:KEY] for w in flat(story)}
+def keys(story): return {w[:KEY] for w in flat(story) if len(w) >= KEY}
 
 def variety(words, win=MIN_WORDS):
     """Average share of different words over every run of `win` words in a row."""
     return float(np.mean([len(set(words[i:i + win])) / win for i in range(len(words) - win + 1)]))
 
-def build_checklists(kids, rule=None):
-    """Word-starts many local children use in this story and far fewer use in any other story they told."""
-    r = {**RULE, **(rule or {})}; share = {}
-    for name in sorted({n for k in kids for n in k["stories"]}):
-        told = [keys(k["stories"][name]) for k in kids if k["stories"].get(name)]
-        c = {}
-        for ks in told:
-            for x in ks: c[x] = c.get(x, 0) + 1
-        share[name] = {x: n / len(told) for x, n in c.items()}
+def build_checklists(kids):
+    """For each story, the ITEMS word-starts that the most setup children said (ties broken by alphabet)."""
     out = {}
-    for name, sh in share.items():
-        others = [v for k, v in share.items() if k != name]
-        keep = [(x, p) for x, p in sh.items() if p >= r["min_share"] and all(p >= r["ratio"] * o.get(x, 0) for o in others)]
-        out[name] = [x for x, _ in sorted(keep, key=lambda t: (-t[1], t[0]))[:r["max_items"]]]
+    for name in sorted({n for k in kids for n in k["stories"]}):
+        c = {}
+        for k in kids:
+            if len(flat(k["stories"].get(name, []))) >= MIN_WORDS:
+                for x in keys(k["stories"][name]): c[x] = c.get(x, 0) + 1
+        out[name] = sorted(c, key=lambda x: (-c[x], x))[:ITEMS]
     return out
 
 def measure(story, checklist):
     w = flat(story)
     if len(w) < MIN_WORDS: return None
     ks = keys(story)
-    return dict(sentence=len(w) / len(story), variety=variety(w), checklist=float(sum(x in ks for x in checklist)))
+    return dict(sentence=len(w) / len(story), variety=variety(w), checklist=float(sum(x in ks for x in checklist)), total=float(len(w)))
 
 def _lines(kids, lists, use):
     norm = {}
@@ -88,16 +84,25 @@ def _score(kid, lists, norm):
     parts = {u: float(np.mean(v)) for u, v in z.items()}
     return float(np.mean(list(parts.values()))), parts
 
-def setup(kids, flag_share=0.20, use=MEASURES, rule=None, folds=10):
+def setup(kids, flag_share=0.20, use=MEASURES, folds=10, seed=0):
     """Learn a place from its typical children. The flag line comes from children scored by a setup that did not
-    include them: a checklist always fits the children it was built from, which would set the line too high."""
-    lists = build_checklists(kids, rule); held = []
+    include them: a checklist always fits the children it was built from, which would set the line too high.
+    A line is kept for every set of stories, so a child who told one story is held to one-story scores."""
+    kids = [kids[i] for i in np.random.default_rng(seed).permutation(len(kids))]
+    names = sorted({n for k in kids for n in k["stories"]}); held = {}
+    sets = [c for r in range(1, len(names) + 1) for c in combinations(names, r)]
     for f in range(folds):
-        rest = [k for i, k in enumerate(kids) if i % folds != f]; l = build_checklists(rest, rule); n = _lines(rest, l, use)
-        held += [s for s in (_score(k, l, n)[0] for i, k in enumerate(kids) if i % folds == f) if s is not None]
-    return dict(checklists=lists, norm=_lines(kids, lists, use), line=float(np.quantile(held, flag_share)), n=len(held))
+        rest = [k for i, k in enumerate(kids) if i % folds != f]; l = build_checklists(rest); n = _lines(rest, l, use)
+        for k in kids[f::folds]:
+            for c in sets:
+                if all(len(flat(k["stories"].get(x, []))) >= MIN_WORDS for x in c):
+                    held.setdefault(c, []).append(_score({**k, "stories": {x: k["stories"][x] for x in c}}, l, n)[0])
+    lists = build_checklists(kids)
+    return dict(checklists=lists, norm=_lines(kids, lists, use), n=len(kids),
+                line={c: float(np.quantile(v, flag_share)) for c, v in held.items() if len(v) >= 10})
 
 def score(kid, place):
     """(score, parts, flagged). Lower = further below local children of the same age. None = not enough speech."""
     s, parts = _score(kid, place["checklists"], place["norm"])
-    return s, parts, (None if s is None else s < place["line"])
+    told = tuple(sorted(n for n, st in kid["stories"].items() if n in place["checklists"] and len(flat(st)) >= MIN_WORDS))
+    return s, parts, (None if s is None or told not in place["line"] else s < place["line"][told])
