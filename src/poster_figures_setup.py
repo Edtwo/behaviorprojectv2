@@ -8,6 +8,8 @@
 #   fig32_every_test.png    every test with a pass mark set first, Russian added
 #   fig33_children.png      who was tested, Russian added
 #   fig34_how_it_works.png  how the setup and the tests were done
+#   fig35_what_a_flag_means.png  100 American children; false flags by who set the screen up
+#   fig36_how_many_stories.png   children found with one, two and three stories
 # USAGE: .venv/bin/python src/poster_figures_setup.py --numbers   (about a minute; results/story_screen_setup.csv)
 #        .venv/bin/python src/poster_figures_setup.py             (draws from the saved numbers)
 import os, sys
@@ -32,7 +34,7 @@ def numbers(which):
         R.append(dict(data=which, what=n, n=60, value=v.mean(), lo=lohi(w)[0], hi=lohi(w)[1]))
     if which == "Dutch": return R
 
-    for m in (4, 6, 10, 15):      # children per age year; the smallest age year limits how far this can go
+    for m in (4, 6, 10, 15) if which == "ENNI" else (4, 8, 12, 15):      # children per age year; the smallest age year limits how far this can go
         f = []
         for _ in range(150):
             try: su = x.draw(b, rng, quota=m)
@@ -51,10 +53,11 @@ def draw():
     import poster_figures_board48 as s
     plt, B, G, K, RED, canvas, save, words = s.plt, s.BLUE, s.GRAY, s.DARK, s.RED, s.canvas, s.save, s.words
     d = pd.read_csv(CSV); ru = pd.read_csv(os.path.join(RES, "story_screen_russian.csv")).set_index("what")
-    get = lambda w, l: d[(d.data == w) & (d.what == l)].iloc[0]
+    fo = pd.read_csv(os.path.join(RES, "story_screen_followup.csv")); get = lambda w, l, d=d: d[(d.data == w) & (d.what == l)].iloc[0]
     # 29 four places
     fig, ax = canvas(1480, 735); fig.subplots_adjust(left=.235, right=.97, top=.86, bottom=.17); rows = []
-    for w, n in (("ENNI", "Canada\n(English)"), ("Gillam", "USA\n(English)"), ("Dutch", "Netherlands\n(Dutch)")): rows.append((n, get(w, "tool AUC"), get(w, "present AUC")))
+    rows.append(("Canada\n(English)", get("ENNI", "3 stories, tool AUC", fo), get("ENNI", "3 stories, trained screen AUC", fo)))      # three stories, as the page asks for
+    for w, n in (("Gillam", "USA\n(English)"), ("Dutch", "Netherlands\n(Dutch)")): rows.append((n, get(w, "tool AUC"), get(w, "present AUC")))
     rows.append(("Russia\n(locked test)", ru.loc["PRIMARY AUC, T2"], ru.loc["S1 present English screen AUC"]))
     for i, (n, t, p) in enumerate(rows):
         for v, dy, c in ((t, .17, B), (p, -.17, "#7A7A7A")):
@@ -71,24 +74,28 @@ def draw():
     # 31 who is flagged by mistake
     a = [get("Gillam", "typical Black flagged at own line"), get("Gillam", "typical white flagged at own line")]; bi = ru[ru.index.str.contains("bilingual")].iloc[0]; mo = ru.loc["D5 typical children flagged (about 20% by design)"]
     fig, ax = canvas(1080, 385); fig.subplots_adjust(left=.36, right=.98, top=.99, bottom=.1)
-    for y, v, n in ((3.35, a[0], f"Black, USA ({int(a[0].n)})"), (2.5, a[1], f"White, USA ({int(a[1].n)})"), (.95, bi, "Two languages (29)"), (.1, mo, "Russian only (40)")):
+    for y, v, n in ((3.35, a[0], f"Black, USA ({int(a[0].n)})"), (2.5, a[1], f"White, USA ({int(a[1].n)})"), (.95, bi, "Russian + Dutch (29)"), (.1, mo, "Russian only (40)")):
         c = B if y in (3.35, .95) else G; ax.barh(y, v.value, height=.68, color=c); ax.plot([v.lo, v.hi], [y, y], color=K, lw=2.5); ax.text(v.hi + .015, y, f"{v.value:.0%}", va="center", fontsize=34, fontweight="bold"); ax.text(-.012, y, n, ha="right", va="center", fontsize=28)
     ax.set_yticks([]); ax.set_xticks([]); ax.axvline(0, color=K, lw=2.5); ax.set_xlim(0, .85); ax.set_ylim(-.35, 3.8); fig.text(.36, .045, "thin lines: 95% intervals", fontsize=24, va="center"); save(fig, "fig31_who_is_flagged.png")
     # 32 every test
-    T = [("Real recordings, nobody helping", "0.88 vs 0.82 typed", "P"), ("Story changes flags (USA)", "59-75%, p < 0.0001", "P"), ("Story matters, order held fixed (Canada)", "11 points, p = 0.028", "P"),
-         ("Self-setup screen in Russian", "0.60, needed 0.75", "F"), ("English screen on Dutch children", "0.72, needed 0.75", "F"), ("Dropping vocabulary shrinks racial gap", "\u22128 points [\u221219, +4]", "F"), ("Rebuild sentence breaks from words", "lost 0.06, limit 0.04", "F"),
-         ("Mix of stories is more consistent", "not clear, p = 0.059", "F"), ("Matching story is closest to home lab", "no difference", "F"), ("Tester changes scores", "no clear effect, p = 0.12", "F"), ("Typist changes scores", "no clear effect, p = 0.15", "F"),
-         ("Stop reading once the screen is sure", "no better", "F"), ("Pitch separates toddler from parent", "too much overlap", "F"), ("Voice filter, first step", "15.5 months off, limit 6", "F"),
-         ("One sentence rule closes the lab gap", "result was built in", "R"), ("Best measure depends on language type", "Mandarin broke it", "R")]
-    S = {"P": ("PASSED", B), "F": ("FAILED", RED), "R": ("RETRACTED", "#6E6E6E")}; fig, ax = canvas(1040, 1400); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1400, 0); H = 1400 / len(T)
-    for i, (n, r, k) in enumerate(T): y = i * H + H / 2; ax.text(0, y - 19, S[k][0], fontsize=26, fontweight="bold", color=S[k][1], va="center"); ax.text(232, y - 19, n, fontsize=27, fontweight="bold", va="center"); ax.text(232, y + 20, r, fontsize=26, va="center")
+    T = [("Did it reach the mark set in advance?", [("Self-setup screen in Russian", "0.60, needed 0.75", "NO"), ("First screen on Dutch children", "0.72, needed 0.75", "NO"), ("First screen on real recordings", "0.88 (typed: 0.82)", "YES"),
+             ("Sentence breaks rebuilt from words", "lost 0.06, limit 0.04", "NO"), ("Leaving out vocabulary narrows racial gap", "\u22128 points [\u221219, +4]", "NO"), ("Stopping early once the screen is sure", "no better", "NO"), ("Pitch tells toddler from parent", "too much overlap", "NO"), ("Voice filter for home recordings", "15.5 months off, limit 6", "NO")]),
+         ("Did the prediction hold?", [("The story changes flags, USA", "59% to 75% of the same children flagged", "YES"), ("The story changes flags, Canada", "11 points, order held fixed", "YES"), ("A mix of stories is more consistent", "p = 0.059", "NO"), ("Matching story acts like the home lab", "no difference", "NO"), ("The tester changes scores", "no clear effect", "NO"), ("The typist changes scores", "no clear effect", "NO")]),
+         ("Taken back after checking", [("One sentence rule closes the lab gap", "the result was built in", ""), ("Best measure depends on language type", "Mandarin broke it", "")])]
+    fig, ax = canvas(1040, 1400); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1400, 0); y, H = 0, 72.5
+    for h, L in T:
+        ax.text(0, y + 34, h, fontsize=31, fontweight="bold", va="center"); ax.plot([0, 1040], [y + 62, y + 62], color=K, lw=2.5); y += 70
+        for n, r, k in L: x0 = 118 if k else 0; ax.text(0, y + 20, k, fontsize=29, fontweight="bold", color=B if k == "YES" else RED if "mark" in h else K, va="center"); ax.text(x0, y + 20, n, fontsize=27, fontweight="bold", va="center"); ax.text(x0, y + 53, r, fontsize=25, va="center"); y += H
+        y += 10
     save(fig, "fig32_every_test.png")
     # 33 children
-    R = [("Home lab, Canada", 345, 72, "4-9"), ("New lab, USA", 664, 171, "5-11"), ("New lab, UK", 118, 19, "13-15"), ("Recordings, Canada", 290, 54, "4-9"), ("New language, Dutch", 120, 60, "6-8"), ("New language, Russian", 79, 39, "7-8")]
-    fig, ax = canvas(1040, 390); fig.subplots_adjust(left=.005, right=.995, top=.87, bottom=0); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(-5.5, .5); k0, u = 425, .53
+    R = [("Canada", 345, 72, "4-9"), ("USA", 539, 149, "5-9"), ("Dutch", 120, 60, "6-8"), ("Russian", 79, 39, "7-8"), ("Canada, recordings*", 290, 54, "4-9"), ("UK*", 118, 19, "13-15")]
+    fig, ax = canvas(1040, 390); fig.subplots_adjust(left=.005, right=.995, top=.99, bottom=0); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(-7.3, .9); k0, u = 345, .5
+    for x_, t, c in ((k0, "With DLD", B), (k0 + 175, "Typical", "#6E6E6E"), (1040, "Ages", K)): ax.text(x_, .35, t, fontsize=27, fontweight="bold", color=c, va="center", ha="right" if x_ == 1040 else "left")
     for i, (n, k, m, g) in enumerate(R):
-        ax.text(0, -i, n, fontsize=27, fontweight="bold", va="center"); ax.text(1040, -i, f"{k}, ages {g}", fontsize=27, va="center", ha="right"); ax.barh(-i, m * u, left=k0, height=.62, color=B); ax.barh(-i, (k - m) * u, left=k0 + m * u, height=.62, color=G)
-    words(fig, .94, ((k0 / 1040, "Language disorder", B), (.77, "Typical", "#6E6E6E")), 27); save(fig, "fig33_children.png")
+        y = -i - .75; ax.text(0, y, n, fontsize=27, fontweight="bold", va="center"); ax.text(1040, y, g, fontsize=27, va="center", ha="right"); ax.text(k0 + 95, y, m, fontsize=27, va="center", ha="right", color=B, fontweight="bold"); ax.text(k0 + 260, y, k - m, fontsize=27, va="center", ha="right", color="#6E6E6E", fontweight="bold")
+        ax.barh(y, m * u, left=k0 + 285, height=.6, color=B); ax.barh(y, (k - m) * u, left=k0 + 285 + m * u, height=.6, color=G)
+    ax.text(0, -6.8, "* used by our first screen only", fontsize=24, va="center"); save(fig, "fig33_children.png")
     # 34 how it works: one real line, typical ENNI children, story A3
     import json; kids = json.load(open(os.path.join(os.path.dirname(RES), "web", "demo_children.json"))); kids = kids.get("kids", kids) if isinstance(kids, dict) else kids
     pts = np.array([(k["age"], np.mean([len(l.split()) for l in k["texts"][2].splitlines() if l.split()])) for k in kids]); m, c = np.polyfit(pts[:, 0], pts[:, 1], 1)
@@ -96,6 +103,27 @@ def draw():
     ax.plot(6.5, 3.6, "D", ms=20, color=RED); ax.annotate("", (6.5, m * 78 + c - .1), (6.5, 3.95), arrowprops=dict(arrowstyle="<->,head_width=.6,head_length=.8", lw=4, color=RED)); ax.text(6.65, 3.55, "a new child (made up):\nfar below the line = flag", fontsize=28, color=RED, fontweight="bold", va="center")
     fig.text(.1, .95, f"{len(pts)} typical children, same story", fontsize=30, fontweight="bold", va="center"); ax.text(8.75, 5.15, "line = usual for age", ha="center", fontsize=28, color=B, fontweight="bold")
     ax.spines["bottom"].set_visible(True); ax.spines["left"].set_visible(True); ax.set_ylim(2.5, max(11.5, pts[:, 1].max() + .5)); ax.set_xticks(range(4, 11)); ax.set_xlabel("Age in years"); ax.set_ylabel("Words per sentence"); save(fig, "fig34_how_it_works.png")
+
+    # 35 what a flag means: 100 American children, and who the setup children were
+    f = lambda w, l: get(w, l, fo); hit, false = round(f("Gillam", "per 100: impaired found").value), round(f("Gillam", "per 100: typical flagged").value); print("of 100 (USA): found", hit, "typical flagged", false)
+    fig = plt.figure(figsize=(2188 / s.PX, 860 / s.PX)); ax = fig.add_axes([0, 0, .49, 1]); ax.axis("off"); ax.set_xlim(0, 1072); ax.set_ylim(860, 0)
+    ax.text(0, 32, "If 100 American children were screened", fontsize=34, fontweight="bold", va="center"); kinds = [("hit", hit), ("miss", 7 - hit), ("false", false), ("ok", 93 - false)]; seq = [k for k, n in kinds for _ in range(n)]
+    C = dict(hit=(B, B), miss=("white", B), false=(RED, RED), ok=("#D9D9D9", "#D9D9D9"))
+    for i, k in enumerate(seq): cx, cy = 34 + (i % 10) * 60, 105 + (i // 10) * 76; ax.add_patch(plt.Circle((cx, cy - 13), 11, fc=C[k][0], ec=C[k][1], lw=4)); ax.add_patch(s.FancyBboxPatch((cx - 14, cy + 6), 28, 28, boxstyle="round,pad=0,rounding_size=10", fc=C[k][0], ec=C[k][1], lw=4))
+    for y, n, t, c in ((130, hit, "have DLD, flagged", B), (290, 7 - hit, "have DLD, missed", B), (450, false, "typical, flagged", RED), (610, 93 - false, "typical, not flagged", "#6E6E6E")): ax.text(655, y, n, fontsize=58, fontweight="bold", color=c, va="center"); ax.text(655, y + 58, t, fontsize=30, va="center")
+    ax.text(655, 765, "About 1 in 5 flags\nis a child with DLD", fontsize=32, fontweight="bold", va="center")
+    ax = fig.add_axes([.52, 0, .48, 1]); ax.axis("off"); ax.set_xlim(0, 1050); ax.set_ylim(860, 0); ax.text(0, 32, "Black children, USA: who sets it up matters", fontsize=34, fontweight="bold", va="center")
+    for y0, t, l in ((105, "Typical children flagged by mistake (40 children)", "Black typical flagged"), (490, "Children with DLD found (26 children)", "Black impaired caught")):
+        ax.text(0, y0, t, fontsize=30, va="center")
+        for j, (g, c) in enumerate((("white", G), ("Black", B))):
+            v = f("Gillam", f"setup of 30 {g} children: {l}"); y = y0 + 85 + j * 120; ax.barh(y, v.value * 600, left=330, height=88, color=c); ax.plot([330 + v.lo * 600, 330 + v.hi * 600], [y, y], color=K, lw=2.5); ax.text(330 + v.hi * 600 + 18, y, f"{v.value:.0%}", fontsize=40, fontweight="bold", va="center"); ax.text(315, y, f"Set up with\n30 {g} children", fontsize=28, ha="right", va="center")
+    ax.plot([330, 330], [130, 370], color=K, lw=2.5); ax.plot([330, 330], [515, 755], color=K, lw=2.5); ax.text(1050, 845, "thin lines: 95% intervals", fontsize=24, ha="right", va="center"); save(fig, "fig35_what_a_flag_means.png")
+    # 36 how many stories
+    fig, ax = canvas(1040, 550); fig.subplots_adjust(left=.02, right=.98, top=.83, bottom=.2)
+    for j, (w, c, n) in enumerate((("ENNI", B, "Canada"), ("Gillam", RED, "USA"))):
+        for m in (1, 2, 3): v = f(w, f"{m} stories: impaired caught"); x_ = m + (j - .5) * .4; ax.bar(x_, v.value, width=.36, color=c); ax.plot([x_, x_], [v.lo, v.hi], color=K, lw=2.5); ax.text(x_, v.hi + .03, f"{v.value:.0%}", ha="center", fontsize=34, fontweight="bold")
+    ax.axhline(0, color=K, lw=2.5); ax.set_ylim(0, 1); ax.set_xlim(.55, 3.45); ax.set_yticks([]); ax.set_xticks([1, 2, 3], ["1 story", "2 stories", "3 stories"], fontsize=30)
+    words(fig, .94, ((.02, "Children with DLD found:", K), (.55, "Canada", B), (.75, "USA", RED)), 30); fig.text(.5, .035, "about 20% of typical children flagged each time; lines: 95% intervals", ha="center", fontsize=24); save(fig, "fig36_how_many_stories.png")
 
 if __name__ == "__main__":
     if "--numbers" in sys.argv:
