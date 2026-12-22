@@ -69,7 +69,7 @@ Citations for the corpora added in 2026-12 (from their TalkBank pages):
 | `Ornat/`, `Marrero/`, `FernAguado/` | Spanish | Spanish | Spanish premise check (data-limited) |
 | `Aksu/` | Other (Turkish) | Turkish | Typology test (hypothesis retracted, ISS-16) |
 | `ZhouNarratives/` | Chinese (Mandarin) | Mandarin | Typology test (hypothesis retracted, ISS-16) |
-| `Zwitserlood/` | Clinical-Other | Dutch | Added 2026-12, not analysed yet. Storytelling (TAK), 60 DLD + 94 TD children, 4-10 yr, 3 yearly visits each (462 files) |
+| `Zwitserlood/` | Clinical-Other | Dutch | Added 2026-12. **Partly used already (ISS-44):** visit 1 of the 60 DLD children and the 60 TD children in `TD/678` and `TD/8910` was tested on 2026-12-12 (AUC 0.72, missed its 0.75 pass mark), so it is not an unseen test set. Storytelling (TAK), 60 DLD + 94 TD children, 4-10 yr, 3 yearly visits each (462 files) |
 | `BiSLI/` | Biling | Russian, Dutch | Added 2026-12, not analysed yet. Picture stories: 103 Russian SLI + 163 Russian TD children, 3-9 yr; plus Dutch TD and Russian-Dutch bilingual children (1057 files) |
 | `EisenbergGuo/` | Clinical-Eng | English | Added 2026-12, not analysed yet. Picture description, 17 language-impaired + 17 TD children, age 3 |
 | `Rescorla/` | Clinical-Eng | English | Added 2026-12, not analysed yet. About 39 late talkers + 35 TD children by file ID, followed from age 3 (237 files) |
