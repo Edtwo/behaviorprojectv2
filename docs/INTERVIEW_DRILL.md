@@ -25,6 +25,7 @@ K. **What happens when Black children set the screen up?** Must include: both nu
 L. **What if some of the 60 have an undiagnosed disorder?** Must include: what you hid in the 60 and what it cost. -> `results/story_screen_followup2.csv`
 M. **You tested 40 typical Russian children. Where did the 60 come from?** Must include: a separate group, typed by other people. -> fig33
 N. **Did local setup make the screen better for Black children, or only stricter or looser?** Must include: the sorting numbers. -> fig35
+O. **Why does every school need its own setup?** Must include: what went wrong with the other country's setup in both directions, and what did not change. -> fig37
 
 Format: question -> what a strong answer must include -> where to check it.
 

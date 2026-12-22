@@ -10,6 +10,7 @@
 #   fig34_how_it_works.png  how the setup and the tests were done
 #   fig35_what_a_flag_means.png  100 American children; false flags by who set the screen up
 #   fig36_how_many_stories.png   children found with one, two and three stories
+#   fig37_local_or_borrowed.png  typical children flagged: set up locally vs with the other country's children
 # USAGE: .venv/bin/python src/poster_figures_setup.py --numbers   (about a minute; results/story_screen_setup.csv)
 #        .venv/bin/python src/poster_figures_setup.py             (draws from the saved numbers)
 import os, sys
@@ -126,6 +127,12 @@ def draw():
         for m in (1, 2, 3): v = f(w, f"{m} stories: impaired caught"); x_ = m + (j - .5) * .4; ax.bar(x_, v.value, width=.36, color=c); ax.plot([x_, x_], [v.lo, v.hi], color=K, lw=2.5); ax.text(x_, v.hi + .03, f"{v.value:.0%}", ha="center", fontsize=34, fontweight="bold")
     ax.axhline(0, color=K, lw=2.5); ax.set_ylim(0, 1); ax.set_xlim(.55, 3.45); ax.set_yticks([]); ax.set_xticks([1, 2, 3], ["1 story", "2 stories", "3 stories"], fontsize=30)
     words(fig, .94, ((.02, "Children with DLD found:", K), (.55, "Canada", B), (.75, "USA", RED)), 30); fig.text(.5, .035, "Only children who told all three. About 20% of typical flagged each time.", ha="center", fontsize=24); save(fig, "fig36_how_many_stories.png")
+    # 37 local setup or the other country's (ext_story_screen_borrowed.py)
+    bw = pd.read_csv(os.path.join(RES, "story_screen_borrowed.csv")); fig, ax = canvas(1040, 550); fig.subplots_adjust(left=.02, right=.98, top=.8, bottom=.2)
+    for j, (lab, c) in enumerate((("set up locally", B), ("set up in the other country", G))):
+        for m, w in enumerate(("ENNI", "Gillam")): v = get(w, f"typical flagged, {lab}", bw); x_ = m + (j - .5) * .4; ax.bar(x_, v.value, width=.36, color=c); ax.plot([x_, x_], [v.lo, v.hi], color=K, lw=2.5); ax.text(x_, v.hi + (.02 if v.value > .15 else .11), f"{v.value:.0%}", ha="center", fontsize=38, fontweight="bold")
+    ax.axhline(.2, color=K, lw=2.5, ls=(0, (6, 5))); ax.axhline(0, color=K, lw=2.5); ax.set_ylim(0, .76); ax.set_xlim(-.55, 1.55); ax.set_yticks([]); ax.set_xticks([0, 1], ["Children in Canada", "Children in the USA"], fontsize=30)
+    fig.text(.02, .945, "Typical children flagged by mistake", fontsize=32, fontweight="bold", va="center"); words(fig, .86, ((.02, "Local setup", B), (.3, "Other country's setup", "#6E6E6E"), (.75, "- - aim: 20%", K)), 30); fig.text(.5, .035, "Ages 5-9, stories differ by country. Thin lines: 95% intervals.", ha="center", fontsize=24); save(fig, "fig37_local_or_borrowed.png")
 
 if __name__ == "__main__":
     if "--numbers" in sys.argv:
