@@ -6,53 +6,7 @@
 <title>FirstWords Screen</title>
 <meta name="description" content="Screen a child's language from a transcript, typed sentences, or a recording. Runs entirely in your browser.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237b6fce'/%3E%3Cpath d='M7 23 L12 17 L17 19 L25 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>
- :root{--bg:#e9e6f7;--card:#f2f0fb;--box:#dcd7f4;--head:#7b6fce;--label:#8478d0;--ink:#241f52;--line:#2d2a61;--soft:#3d3770;--warn:#c4410f;--ok:#14532d}
- *{box-sizing:border-box}
- body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
- .wrap{max-width:860px;margin:20px auto;background:var(--card);border:3px solid var(--line);border-radius:8px;overflow:hidden}
- .head{background:var(--head);color:#fff;padding:16px 22px;border-bottom:3px solid var(--line)}
- .head h1{margin:0;font-size:24px;font-weight:900}
- .head p{margin:6px 0 0;font-size:13px;color:#ece7ff}
- .body{padding:18px 22px}
- .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
- .tab{background:#fff;border:2px solid var(--line);border-radius:6px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
- .tab.on{background:var(--head);color:#fff}
- .card{border:2px solid var(--line);border-radius:8px;background:var(--box);overflow:hidden;margin-bottom:14px}
- .card .label{background:var(--label);color:#fff;font-weight:900;font-size:12px;letter-spacing:.6px;text-transform:uppercase;padding:7px 14px;border-bottom:2px solid var(--line)}
- .card .pad{padding:14px}
- #drop{border:2px dashed var(--head);border-radius:8px;padding:26px 12px;background:#efedfb;cursor:pointer;text-align:center;font-size:15px;color:var(--soft)}
- #drop.over{background:#ded9f7;border-color:var(--line)}
- textarea{width:100%;min-height:150px;font:15px/1.4 Arial,sans-serif;border:2px solid var(--line);border-radius:6px;padding:10px;color:var(--ink)}
- .btn{background:var(--head);color:#fff;border:2px solid var(--line);border-radius:6px;font-size:16px;font-weight:900;padding:11px 20px;cursor:pointer}
- .btn.rec{background:#d13b3b}
- .btn.big{width:100%;font-size:19px;padding:14px}
- .btn:disabled{opacity:.5;cursor:default}
- .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;font-size:14px;margin:4px 0 12px}
- input[type=number]{font-size:16px;padding:6px;border:2px solid var(--line);border-radius:5px;width:64px}
- .hint{font-size:13px;color:var(--soft);margin-top:8px}
- #status{margin:10px 0 0;font-size:14px;color:var(--soft);min-height:20px}
- .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
- .big{font-size:36px;font-weight:900;line-height:1.05}
- .sub{font-size:13px;color:var(--soft);margin-top:6px}
- .flag{display:inline-block;font-weight:900;font-size:20px;padding:6px 14px;border:2px solid var(--line);border-radius:6px}
- .flag.elev{background:#fbe1d6;color:var(--warn)}
- .flag.ok{background:#dcefe2;color:var(--ok)}
- .flag.na{background:#eee;color:#555}
- ul{margin:0;padding-left:20px} li{margin:4px 0}
- .foot{font-size:12px;color:var(--soft);padding:12px 22px;border-top:2px solid var(--line);background:#ebe8f8}
- svg text{font-family:Arial,sans-serif}
- .hidden{display:none}
- :focus-visible{outline:4px solid #D55E00;outline-offset:2px}
- .tab,.btn,input[type=number]{min-height:44px}
- details.demo{margin-top:14px;text-align:left;background:#efedfb;border:2px solid var(--line);border-radius:6px;padding:10px 14px}
- details.demo summary{cursor:pointer;font-weight:700}
- details.demo p{font-size:14px;margin:10px 0}
- .scripts{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:15px}
- .scripts ol{margin:6px 0 0;padding-left:22px}
- @media (max-width:640px){.scripts{grid-template-columns:1fr}}
- @media (max-width:640px){.grid{grid-template-columns:1fr}.wrap{margin:0;border-radius:0;border-left:0;border-right:0}.body{padding:14px 16px}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
@@ -61,6 +15,7 @@
   <p>Screen a child's language from a transcript, typed sentences, or a recording. Everything runs on this device; nothing is uploaded. A screening aid, not a diagnosis.</p>
  </div>
  <div class="body">
+  <p class="hint" style="margin-top:0">This screen was built on Canadian children. <a href="setup.html" style="color:var(--line);font-weight:700">Set it up for the children where you live</a></p>
   <div class="tabs">
    <button class="tab on" data-tab="file" aria-pressed="true">Transcript or audio file</button>
    <button class="tab" data-tab="type" aria-pressed="false">Type what the child said</button>
