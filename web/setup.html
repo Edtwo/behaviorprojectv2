@@ -24,13 +24,13 @@
    <div><label for="place">Name of the place or school</label><input id="place" type="text" autocomplete="off"></div>
    <div><label for="lang">Language</label><select id="lang"><option value="en">English</option><option value="other">Another language</option></select></div>
    <div><label for="share">Typical children sent for a closer look</label><select id="share"><option value="0.1">About 10 in 100 (misses more children)</option><option value="0.2" selected>About 20 in 100</option><option value="0.35">About 35 in 100 (misses fewer children)</option></select></div>
-   <div><label for="count">Stories each child tells</label><select id="count"><option value="3">3 stories (what we tested, finds the most)</option><option value="2">2 stories</option><option value="1">1 story (quicker, misses more children)</option></select></div>
+   <div><label for="count">Stories each child tells</label><select id="count"><option value="3">3 stories (what we tested)</option><option value="2">2 stories</option><option value="1">1 story (quicker, misses more children)</option></select></div>
    <div class="wide" id="names"></div>
   </div></div>
 
   <div class="card"><div class="label">2. Add typical local children</div><div class="pad">
    <div class="row">Age: <input id="ky" type="number" min="3" max="12" value="6" aria-label="Age, years"> years <input id="km" type="number" min="0" max="11" value="0" aria-label="Age, extra months"> months</div>
-   <div class="hint" style="margin:0 0 10px">Every child tells the same stories. Type or record what they said, one sentence per line. A recording stays on this device.</div><div id="kbox"></div>
+   <div class="hint" style="margin:0 0 10px">Every child tells the same stories. Type or record what they said, one sentence per line. A recording stays on this device. <b>Recording is not tested with this screen yet:</b> read the words it writes and fix them, sentence breaks too.</div><div id="kbox"></div>
    <div class="row"><button class="btn" id="add">Add child</button><button class="btn alt" id="undo">Remove last</button><button class="btn alt" id="demo">Try it with 60 example children</button></div>
    <div class="bar" aria-hidden="true"><i id="fill" style="width:0"></i></div><div id="tally" role="status" class="hint">0 of 60 children added.</div>
   </div></div>
