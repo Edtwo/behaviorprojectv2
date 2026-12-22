@@ -1,0 +1,22 @@
+what,value,lo,hi,note
+"PRIMARY AUC, T2",0.6021,0.4682,0.7298,FAIL (mark .75)
+S1 present English screen AUC,0.6061,0.4696,0.7392,
+"S1 AUC difference, tool minus present",-0.004,-0.0432,0.0304,no clear gain over the English screen with its cutoff reset
+"S1 caught at 20% false alarms, tool",0.4019,,,
+"S1 caught at 20% false alarms, present",0.4324,,,
+D1 all ages 4-8 (typist and diagnosis are mixed here),0.6201,,,
+D2 sentence alone,0.5534,,,
+D2 variety alone,0.6636,,,
+D2 checklist alone,0.6518,,,
+D2 total words alone,0.6557,,,
+D2 age alone,0.4818,,,
+D2 sex alone (boys as concern),0.5753,,,
+D3 T3 minus T2,0.0164,,,
+D4 pairs of the same age-year only,0.6041,,,
+"D5 AUC, setup typed by the same people",0.612,0.4791,0.7405,
+D5 impaired children caught at the tool's own line,0.3293,0.1913,0.4833,5-95% of setups 30% to 38%
+D5 typical children flagged (about 20% by design),0.2066,0.1,0.3173,5-95% of setups 0% to 50%
+D5 typical bilingual children flagged (n=29),0.5302,0.3543,0.7058,5-95% of setups 48% to 59%
+D6 too little speech counted as most concerning,0.6223,,,
+D6 lines before picture 1 kept,0.6116,,,
+D6 marked repeats kept,0.5973,,,

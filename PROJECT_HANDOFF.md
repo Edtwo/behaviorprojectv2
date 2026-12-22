@@ -1,7 +1,7 @@
 # FirstWords - PROJECT HANDOFF & COMPLETE PLAN
 ### An interpretable tool that estimates a child's language-development level (and flags likely delay) from a speech sample
 _Self-contained record. Any agent (including a collaborator's agent) MUST read Sections 1-2 before touching the project._
-_Updated 2026-12-21 (why the cutoff moves: ISS-42, ISS-43; Dutch test recorded, ISS-44). READ SECTION 0h FIRST, then 0g, 0f, 0e, 0d; where they disagree, the newer one wins. Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
+_Updated 2026-12-22 (the self-setup story screen failed its locked Russian test, ISS-45). Before that, 2026-12-21 (why the cutoff moves: ISS-42, ISS-43; Dutch test recorded, ISS-44). READ SECTION 0h FIRST, then 0g, 0f, 0e, 0d; where they disagree, the newer one wins. Category: ISEF Behavioral & Cognitive Sciences (Developmental Psychology)._
 
 ================================================================================
 ## 0. TL;DR
@@ -329,6 +329,14 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-45 | 2026-12-22 | LOCKED TEST FAILED (clearly) | A story screen that sets itself up from 60 typical children, tested once on Russian.**
+  - Plan and code pushed first (33eb709, `docs/PLAN_STORY_SCREEN.md`), version choice second (9df2f5c), Russian run third. `src/ext_story_screen.py`, tool in `src/story_screen.py`. Results: `results/story_screen_russian.csv`, `results/story_screen_stage_a.csv`.
+  - **Primary: AUC 0.602 [0.47, 0.73], pass mark 0.75. FAILED;** the interval excludes the mark. 40 typical and 37 impaired children aged 7-8, all typed by the same pair. A separate script written afterwards gave 0.605. No second try on Russian.
+  - The present English screen did no better on the same children (0.606, difference -0.004 [-0.04, 0.03]).
+  - Stage A (children already analysed, development only), self-setup vs present screen: ENNI 0.859 vs 0.856, Gillam 0.796 vs 0.829, Dutch 0.708 vs 0.724. So in English, 60 typical children come close to a screen trained on diagnosed children. The common-word list was dropped by the locked rule (Gillam +0.042, Dutch -0.053). Four undiagnosed impaired children hidden in the 60 cost about 3 points of catch (80% to 77%).
+  - Descriptions, no claims: typical Russian-Dutch bilingual children were flagged 53% [35, 71] of the time vs 21% [10, 32] of typical monolingual children (29 bilingual children, same typists). Gillam at 20% false alarms overall: typical Black children 33% vs white 16%, gap 17 points [3, 31]. Self-setup did not fix that gap.
+  - Limits: school type is tied to diagnosis; the planning sessions had not read the June 2026 CUNY thesis that probably used these children. S3 (recordings) has not been run.
+
 - **ISS-44 | 2026-12-12 run, 2026-12-21 recorded | GATE FAILED (near miss) | The English screen on Dutch children.**
   - `src/ext_dutch_transfer.py` (the same code as the Dec 12 run, only the data path changed; rerun Dec 21, identical numbers). Zwitserlood corpus (TalkBank Clinical-Other, Netherlands, doi 10.21415/0Y7F-Q730): 60 children with DLD and 60 typical children of the same ages, first session, storytelling tasks of a Dutch language test. Words-only screen (words per sentence, vocabulary, age) trained on ENNI only, no retraining.
   - Planned pass mark AUC 0.75. **Result 0.724 [0.63, 0.81]: FAILED.** Retrained on Dutch children (child-independent): 0.691, so the limit looks like what these simple measures can do in this group, not the switch of language. Secondary: about-6-year-old cohort 0.760, about-8 0.686 (choosing the passing cohort afterwards would be cherry-picking).
@@ -479,7 +487,7 @@ MULTILINGUAL (Section 10): Szagun(German) + Ornat/Marrero/FernAguado(Spanish).
 - **Brown/** (Adam, Eve, Sarah) - TD longitudinal, 214 files, 18-62 mo, 3 distinct children. Core TD.
 - **ENNI/{TD,SLI}/** - Edmonton Narrative Norms Instrument. TD 286 + SLI 75, ~4-10 yr, matched, SAME narrative task, many distinct children. Delay-layer GOLD + core TD.
 - **ENNI audio** (not in the repo; `data/enni_audio/`, 352 mp3, 2.8 GB, from media.talkbank.org/childes/Clinical-Eng/ENNI after a free login) - same children and sessions, 351 usable (285 TD, 66 SLI, 336 children). Only on Mihir's Mac. The files contain children's names: never commit, upload or quote them. Used in ISS-41.
-- **Zwitserlood** (not in the repo; `data/zwitserlood/{DLD,TD}/<cohort>/`, 462 .cha transcripts, from CHILDES > Clinical-Other > Zwitserlood after a free login) - Dutch children with DLD and typical controls, storytelling tasks, three sessions. Only the transcripts are used (ISS-44); the audio (`~/Downloads/Zwitserlood.tar`) must not be used (cassette vs laptop recordings).
+- **Zwitserlood** (in the repo since 2026-12-22 as `data/childes/Zwitserlood/`; `src/ext_dutch_transfer.py` still looks in `data/zwitserlood/{DLD,TD}/<cohort>/`, 462 .cha transcripts, from CHILDES > Clinical-Other > Zwitserlood after a free login) - Dutch children with DLD and typical controls, storytelling tasks, three sessions. Only the transcripts are used (ISS-44); the audio (`~/Downloads/Zwitserlood.tar`) must not be used (cassette vs laptop recordings).
 - **Bates/** - English TD, ~28 children at 20 & 28 mo (folders=conditions; child_id via bates_child_id()). %mor. Core TD (Move A).
 - **Gleason/** - English TD, ~24 children, 25-62 mo (folders=contexts; child_id=stem). %mor. Core TD (Move A).
 - **Gillam/** - English clinical, 493 TD + 171 SLI, ages 5-12 yr, narrative, ~1 file/child (folders TD/SLI). External delay validation, AGE-MATCHED to ENNI (the CLEAN in-range test, AUC 0.80-0.82). Not in core train.

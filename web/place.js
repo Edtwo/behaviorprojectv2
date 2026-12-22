@@ -1,3 +1,5 @@
+// The version chosen by the locked rule (docs/PLAN_STORY_SCREEN.md) uses sentence length and word variety. The common-word
+// list is still in the code but off: it helped on American children and hurt on Dutch ones.
 // The self-setup story screen, same sums as src/story_screen.py (tests/test_web_place.js checks they agree).
 // A child is {age: months, stories: {name: [[word, ...], ...]}}. A "place" is what setup() learns; it holds
 // word lists, straight lines and the group's youngest and oldest age, never a child's story or name.
@@ -52,7 +54,7 @@ export function score(kid, p) {
   return all.length ? { score: mean(all), parts } : null;
 }
 // One story per place keeps the page simple. share = the part of typical local children sent for a closer look.
-export function setup(kids, { share = 0.2, use = ["sentence", "variety", "checklist"] } = {}) {
+export function setup(kids, { share = 0.2, use = ["sentence", "variety"] } = {}) {
   const held = [];
   for (let f = 0; f < FOLDS; f++) {
     const p = learn(kids.filter((_, i) => i % FOLDS !== f), use);

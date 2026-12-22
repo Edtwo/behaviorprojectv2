@@ -5,7 +5,7 @@ const { execFileSync } = require("child_process"), fs = require("fs"), os = requ
   execFileSync(path.join(root, ".venv/bin/python"), [path.join(__dirname, "web_parity.py"), f]);
   const d = JSON.parse(fs.readFileSync(f)); fs.rmSync(dir, { recursive: true });
   fs.writeFileSync(path.join(os.tmpdir(), "fw_place.mjs"), fs.readFileSync(path.join(root, "web/place.js")));
-  const P = await import(path.join(os.tmpdir(), "fw_place.mjs")), p = P.setup(d.kids.slice(0, 60));
+  const P = await import(path.join(os.tmpdir(), "fw_place.mjs")), p = P.setup(d.kids.slice(0, 60), { use: ["sentence", "variety", "checklist"] });
   assert.deepStrictEqual(p.lists, d.lists);
   const gap = Math.max(...d.kids.map((k, i) => Math.abs(P.score(k, p).score - d.scores[i])));
   assert(gap < 1e-9, "scores differ by " + gap);

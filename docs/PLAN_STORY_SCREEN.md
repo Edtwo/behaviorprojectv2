@@ -1,5 +1,7 @@
 # Technical analysis plan: the self-setup story screen, one locked test in Russian
 
+> **Result (added after the run, Dec 22): FAILED.** AUC 0.602 [0.47, 0.73] against 0.75. See ISS-45 in PROJECT_HANDOFF.md. Nothing below this line was changed after the lock.
+
 **Written by AI (Claude) and committed before any result below was computed.** This is the technical specification for `src/ext_story_screen.py`. It is not the students' research plan, which they wrote separately. The first commit of this file comes before Stage A; the version choice is committed before the Russian run.
 
 **What to expect:** the plan is unlikely to show that the tool sorts children better than the present English screen. It can show a screen that needs no diagnosed children to build, tested once in a language it was not designed on. The main test ignores the cutoff.

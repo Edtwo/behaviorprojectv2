@@ -23,15 +23,13 @@ function chart(u, dot) {
   for (const a of [a0, a1]) s += `<text x="${x(a)}" y="${H - 14}" font-size="12" text-anchor="middle">${(a / 12).toFixed(1)}</text>`;
   return s + `<text x="${W / 2}" y="${H - 14}" font-size="12" text-anchor="middle">age (years)</text><text x="4" y="12" font-size="12" font-weight="700">${NAMES[u]}</text></svg>`;
 }
-const spread = n => n >= 60 ? "11 to 33" : "10 to 35";
 function show() {
   $("screenCard").classList.toggle("hidden", !place); $("save").disabled = !place;
   if (!place) { $("learned").innerHTML = ""; return; }
   const pct = Math.round(place.share * 100);
   $("learned").innerHTML = `<div class="card"><div class="label">3. What the screen learned${place.name ? " about " + esc(place.name) : ""}</div><div class="pad">
-    <b>Words typical children here use for this story</b><div class="chips">${(place.shown?.[S] || place.lists[S]).map(w => `<span>${esc(w)}</span>`).join("")}</div>
-    <div class="grid" style="margin-top:12px">${Object.keys(place.norm[S]).map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u)}</div>`).join("")}</div>
-    <div class="sub">Black line: typical for each age. Gray band: where most typical children fall.${place.share === 0.2 ? ` Aims to flag about ${pct} in 100 typical children. With a group this small it can really land anywhere from about ${spread(place.n)} in 100.` : ` Aims to flag about ${pct} in 100 typical children, but a group this small can miss that mark by a lot.`}</div></div></div>`;
+    <div class="grid">${Object.keys(place.norm[S]).map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u)}</div>`).join("")}</div>
+    <div class="sub">Black line: typical for each age. Gray band: where most typical children fall.${place.share === 0.2 ? ` Aims to flag about ${pct} in 100 typical children. In tests on Canadian and American children, a group of 60 landed anywhere from about 14 to 32 in 100.` : ` Aims to flag about ${pct} in 100 typical children, but a group this small can miss that mark by a lot.`}</div></div></div>`;
 }
 $("add").onclick = () => {
   const st = sentences($("ktext").value), n = words(st).length;
@@ -50,7 +48,7 @@ $("check").onclick = () => {
   if (n < MIN_WORDS) return tell(`<span class="flag na">Not enough speech</span><div class="sub">${n} words so far. The screen needs at least ${MIN_WORDS}. Ask the child to tell more of the story.</div>`);
   if (a < place.ages[0] - 3 || a > place.ages[1] + 3) return tell(`<span class="flag na">Age not covered</span><div class="sub">This place was set up with children aged ${(place.ages[0] / 12).toFixed(1)} to ${(place.ages[1] / 12).toFixed(1)}.</div>`);
   const r = score({ age: a, stories: { [S]: st } }, place), low = r.score < place.line;
-  const head = place.lang !== "en" ? `<span class="flag na">Growth chart only</span><div class="sub">This screen has not passed a test with diagnosed children in this language, so it shows where the child falls but gives no flag.</div>`
+  const head = place.lang !== "en" ? `<span class="flag na">Growth chart only</span><div class="sub">This screen failed its tests in Russian and Dutch, so outside English it shows where the child falls but gives no flag.</div>`
     : low ? `<span class="flag elev">Worth a closer look</span><div class="sub">This does not mean the child has a disorder. About ${Math.round(place.share * 100)} in 100 typical children here get this result too. Ask a speech-language pathologist or the school about a full language evaluation.</div>`
     : `<span class="flag ok">No flag from this story</span><div class="sub">This does not rule out a language disorder, because the screen misses some children. If you are worried, ask anyway.</div>`;
   tell(head + `<div class="grid" style="margin-top:12px">${Object.keys(r.parts).map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u, { age: a, z: r.parts[u] })}</div>`).join("")}</div>`);
