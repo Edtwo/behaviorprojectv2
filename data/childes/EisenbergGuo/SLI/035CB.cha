@@ -1,0 +1,843 @@
+@UTF8
+@PID:	11312/a-00011430-1
+@Begin
+@Languages:	eng
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	eng|EisenbergGuo|INV|||||Investigator|||
+@ID:	eng|EisenbergGuo|CHI|3;09.|female|||Target_Child|||
+@Comment:	batchalign3 8e6fa18 | morphosyntax: stanza:1.12.2:noretok:native-mwt9 | 2026-09-09T05:22:34Z
+@Comment:	Language = English
+@Comment:	Participantid = 035CB
+@Comment:	ethnicity = white
+@Comment:	mother education = college
+@Comment:	father education = college
+@Comment:	SPELT-P2 = 86
+@Comment:	Context = picture
+@Comment:	Segment = c-unit
+@Time Start:	0:35
+@G:	Cookie
+@Types:	cross, pictures, SLI
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<he> [/] the boy 0is [^ ev] falling down [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|fall-Ger-S adp|down .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	he get [^ ev] a cookie jar [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|get-Fin-Ind-Pres-S det|a-Ind-Art noun|cookie noun|jar-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|COMPOUND 5|2|OBJ 6|2|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<the the the> [/] the water 0is [^ ev] spilling down 0on [^ emorph] the floor <on the mommy's> [>] shoes [^ eu] .
+%mor:	det|the-Def-Art noun|water verb|spill-Ger-S adp|down det|the-Def-Art noun|floor adp|on det|the-Def-Art noun|mommy~part|s noun|shoe-Plur .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|11|CASE 8|9|DET 9|11|NMOD-POSS 10|9|CASE 11|3|OBL 12|3|PUNCT
+*INV:	<good job> [<] .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*INV:	the water is spilling all over the floor .
+%mor:	det|the-Def-Art noun|water aux|be-Fin-Ind-Pres-S3 verb|spill-Part-Pres-S adv|all adp|over det|the-Def-Art noun|floor .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|8|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<it's only> [/] it's only <&~d> [/] spilling all over the place .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|only verb|spill-Part-Pres-S adv|all adp|over det|the-Def-Art noun|place .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|8|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*INV:	say that again .
+%mor:	verb|say-Fin-Imp-S pron|that-Dem adv|again .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|ADVMOD 4|1|PUNCT
+*INV:	it xxx +...
+%mor:	pron|it-Prs-Acc-S3 +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	spilling all ov(er) the place [^ ns] .
+%mor:	verb|spill-Part-Pres-S adv|all adp|over det|the-Def-Art noun|place .
+%gra:	1|0|ROOT 2|5|ADVMOD 3|5|CASE 4|5|DET 5|1|OBL 6|1|PUNCT
+*INV:	tell me one more thing about this story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|this-Def-Dem-Sing noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	her [^ ew:she] [^ epronoun] is trying to think [^ eu] .
+%mor:	pron|her-Prs-Acc-S3 aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|think-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|3|PUNCT
+@G:	Breakfast
+*INV:	what's happ(ening) xxx +/.
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S +/.
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	the daddy xxx +/.
+%mor:	det|the-Def-Art noun|daddy +/.
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	wait .
+%mor:	verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the daddy 0is [^ ev] trying 0to [^ emorph] put some toast in there because [^ ew] [^ econj] he can't do it [^ eu] .
+%mor:	det|the-Def-Art noun|daddy verb|try-Ger-S verb|put-Inf-S det|some-Def-Ind noun|toast-Acc adp|in adv|there sconj|because pron|he-Prs-Nom-S3 aux|can-Fin-S~part|not verb|do-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|6|DET 6|4|OBJ 7|8|CASE 8|4|OBL 9|13|MARK 10|13|NSUBJ 11|13|AUX 12|13|ADVMOD 13|4|ADVCL 14|13|OBJ 15|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<her the> [/] the sisters [^ ew:sister] [^ emorph] is really <tire tiring> [/] tiring [^ ew:tired] [^ emorph] [^ eu] .
+%mor:	det|the-Def-Art noun|sister-Plur aux|be-Fin-Ind-Pres-S3 adv|really adj|tiring-S1 .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*INV:	look , the little girl is still in her pajamas .
+%mor:	verb|look-Fin-Imp-S cm|cm det|the-Def-Art adj|little-S1 noun|girl aux|be-Fin-Ind-Pres-S3 adv|still adp|in pron|her-Prs-Gen-S3 noun|pajama .
+%gra:	1|0|ROOT 2|1|PUNCT 3|5|DET 4|5|AMOD 5|10|NSUBJ 6|10|COP 7|10|ADVMOD 8|10|CASE 9|10|NMOD-POSS 10|1|PARATAXIS 11|1|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	her [^ ew:she] [^ epronoun] 0is [^ ev] tired &=yawns [^ eu] .
+%mor:	pron|her-Prs-Gen-S3 adj|tired-S1 .
+%gra:	1|2|NMOD-POSS 2|0|ROOT 3|2|PUNCT
+*INV:	say that again .
+%mor:	verb|say-Fin-Imp-S pron|that-Dem adv|again .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|ADVMOD 4|1|PUNCT
+*CHI:	her's [^ ew:she's] tired [^ ns] .
+%mor:	pron|her-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|tired-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	her's tired .
+%mor:	pron|her-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|tired-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	tell me one more thing about this story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|this-Def-Dem-Sing noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the mommy put some milk in here <and the> [/] because she's trying <to> [/] to do something because it's not getting out .
+%mor:	det|the-Def-Art noun|mommy verb|put-Fin-Ind-Past-S3-Irr det|some-Def-Ind noun|milk-Acc adp|in adv|here sconj|because pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|do-Inf-S pron|something-Ind-S1 sconj|because pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not verb|get-Part-Pres-S adp|out .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|3|OBL 8|11|MARK 9|11|NSUBJ 10|11|AUX 11|3|ADVCL 12|13|MARK 13|11|XCOMP 14|13|OBJ 15|19|MARK 16|19|NSUBJ 17|19|AUX 18|19|ADVMOD 19|13|ADVCL 20|19|ADVMOD 21|3|PUNCT
+@G:	Snow
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the boy <throwing &~s &~s> [/] 0is [^ ev] throwing <&~s> [/] 0a [^ emorph] snowball [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|throw-Ger-S noun|snowball-Acc .
+%gra:	1|2|DET 2|0|ROOT 3|2|ACL 4|3|OBJ 5|2|PUNCT
+*CHI:	and then them [^ ew:they] [^ epronoun] is [^ ew:are] [^ ev] making a snowman [^ eu] .
+%mor:	cconj|and adv|then pron|they-Prs-Acc-P3 aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art noun|snowman-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	he is really shoveling .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adv|really verb|shovel-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	the boys are throwing snowballs .
+%mor:	det|the-Def-Art noun|boy-Plur aux|be-Fin-Ind-Pres-P3 verb|throw-Part-Pres-S noun|snowball-Plur-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<and these> [/] and the girl is making a snowman .
+%mor:	cconj|and det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art noun|snowman-Acc .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*CHI:	and the boy is making a &~um snowman .
+%mor:	cconj|and det|the-Def-Art noun|boy aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art noun|snowman-Acc .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*INV:	tell me one more thing about this story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|this-Def-Dem-Sing noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<&~um that> [/] he is shoveling [^ earg] [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 verb|shovel-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	and he can't do it .
+%mor:	cconj|and pron|he-Prs-Nom-S3 aux|can-Fin-S~part|not verb|do-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*CHI:	so he 0is [^ ev] shoveling the snow because <there &~th> [/] then the winter is bringing a lot of snow in it [^ eu] .
+%mor:	adv|so pron|he-Prs-Nom-S3 verb|shovel-Part-Pres-S det|the-Def-Art noun|snow-Acc sconj|because adv|then det|the-Def-Art noun|winter aux|be-Fin-Ind-Pres-S3 verb|bring-Part-Pres-S det|a-Ind-Art noun|lot-Acc adp|of noun|snow adp|in pron|it-Prs-Acc-S3 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|11|MARK 7|11|ADVMOD 8|9|DET 9|11|NSUBJ 10|11|AUX 11|3|ADVCL 12|13|DET 13|11|OBJ 14|15|CASE 15|13|NMOD 16|17|CASE 17|11|OBL 18|3|PUNCT
+*CHI:	<an> [/] and then <the the> [/] the boys make the snowball .
+%mor:	cconj|and adv|then det|the-Def-Art noun|boy-Plur verb|make-Fin-Ind-Pres-P3 det|the-Def-Art noun|snowball-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*CHI:	and the girl <and the and the> [/] and the boy , they're making a snowman .
+%mor:	cconj|and det|the-Def-Art noun|girl cconj|and det|the-Def-Art noun|boy cm|cm pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|make-Part-Pres-S det|a-Ind-Art noun|snowman-Acc .
+%gra:	1|3|CC 2|3|DET 3|10|DISLOCATED 4|6|CC 5|6|DET 6|3|CONJ 7|3|PUNCT 8|10|NSUBJ 9|10|AUX 10|0|ROOT 11|12|DET 12|10|OBJ 13|10|PUNCT
+@G:	Sandbox
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	they're snatching [^ earg] [^ eu] .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|snatch-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the mommy say [^ ev] no [^ eu] .
+%mor:	det|the-Def-Art noun|mommy verb|say-Fin-Ind-Pres-P3 intj|no .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*CHI:	and they're really shouting .
+%mor:	cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|really verb|shouting-Part-Pres-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	and <they're> [/] they're fighting .
+%mor:	cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|fight-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	because the mommy's really say [* m:0ing] [^ emorph] “no” because they're fighting [^ eu] .
+%mor:	sconj|because det|the-Def-Art noun|mommy~part|s adv|really verb|say-Fin-Ind-Pres-S intj|no sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|fight-Part-Pres-S .
+%gra:	1|6|MARK 2|3|DET 3|6|NSUBJ 4|3|CASE 5|6|ADVMOD 6|0|ROOT 7|6|DISCOURSE 8|11|MARK 9|11|NSUBJ 10|11|AUX 11|6|ADVCL 12|6|PUNCT
+*CHI:	and then they're not sharing the bucket .
+%mor:	cconj|and adv|then pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not verb|share-Part-Pres-S det|the-Def-Art noun|bucket-Acc .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|8|DET 8|6|OBJ 9|6|PUNCT
+*CHI:	but these are on the bucket .
+%mor:	cconj|but pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adp|on det|the-Def-Art noun|bucket .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|CASE 5|6|DET 6|0|ROOT 7|6|PUNCT
+*INV:	look the boys are fighting .
+%mor:	verb|look-Fin-Imp-S det|the-Def-Art noun|boy-Plur aux|be-Fin-Ind-Pres-P3 verb|fight-Part-Pres-S .
+%gra:	1|0|ROOT 2|3|DET 3|5|NSUBJ 4|5|AUX 5|1|CCOMP 6|1|PUNCT
+*INV:	and here comes the mom .
+%mor:	cconj|and adv|here verb|come-Fin-Ind-Pres-S3 det|the-Def-Art noun|mom .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	they're really trying to 0be [^ other] mad [^ eu] .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|really verb|try-Part-Pres-S part|to verb|mad-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*CHI:	and the mommy say [^ ev] “no” because [^ ew] [^ emorph] they're mad because they're not sharing the bucket [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|mommy verb|say-Fin-Ind-Pres-P3 intj|no sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|mad-S1 sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not verb|share-Part-Pres-S det|the-Def-Art noun|bucket-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|DISCOURSE 6|9|MARK 7|9|NSUBJ 8|9|COP 9|4|ADVCL 10|14|MARK 11|14|NSUBJ 12|14|AUX 13|14|ADVMOD 14|9|ADVCL 15|16|DET 16|14|OBJ 17|4|PUNCT
+*CHI:	and xxx bucket .
+%mor:	cconj|and noun|bucket .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*CHI:	<and they're> [/] and these 0are [^ ev] their shovels [^ eu] .
+%mor:	cconj|and det|this-Def-Dem-Plur pron|their-Prs-Gen-P3 noun|shovel-Plur .
+%gra:	1|4|CC 2|4|DET 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*INV:	tell me one more thing about the story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he want [* m:03s] [^ ev] it first [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S pron|it-Prs-Acc-S3 adv|first .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|ADVMOD 5|2|PUNCT
+*CHI:	and he want [* m:03s] [^ ev] it second [^ eu] .
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S pron|it-Prs-Acc-S3 adj|second-S1 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|XCOMP 6|3|PUNCT
+*CHI:	but there's another one .
+%mor:	cconj|but pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|one .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*INV:	good job .
+%com:	INV is writing and CHI starts talking again
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	because <there> [/] there xxx on their sand because he want it because it's really really really snatch [^ ?] .
+%mor:	sconj|because adv|there adp|on pron|their-Prs-Gen-P3 noun|sand sconj|because pron|he-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S pron|it-Prs-Acc-S3 sconj|because pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|really adv|really adv|really adj|snatch-S1 .
+%gra:	1|2|MARK 2|0|ROOT 3|5|CASE 4|5|NMOD-POSS 5|2|OBL 6|8|MARK 7|8|NSUBJ 8|2|ADVCL 9|8|OBJ 10|16|MARK 11|16|NSUBJ 12|16|COP 13|16|ADVMOD 14|16|ADVMOD 15|16|ADVMOD 16|8|ADVCL 17|2|PUNCT
+@G:	Bus
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<they're is really trying to> [/] they're [^ ew:they] is [^ ew:are] [^ ev] trying to get the dog [^ eu] .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|get-Inf-S det|the-Def-Art noun|dog-Acc .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|4|PUNCT
+*CHI:	but he is really driving [^ earg] [^ eu] .
+%mor:	cconj|but pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adv|really verb|drive-Part-Pres-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	because they're really mad .
+%mor:	sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|really adj|mad-S1 .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	they're trying 0to [^ emorph] get their dog [^ eu] .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|try-Part-Pres-S verb|get-Inf-S pron|their-Prs-Gen-P3 noun|dog-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|6|NMOD-POSS 6|4|OBJ 7|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the dog say [* m:03s] [^ ev] “watch out behind you” [^ eu] .
+%mor:	det|the-Def-Art noun|dog verb|say-Fin-Ind-Pres-S verb|watch-Inf-S adp|out adp|behind pron|you-Prs-Acc-S2 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|CCOMP 5|4|COMPOUND-PRT 6|7|CASE 7|4|OBL 8|3|PUNCT
+*CHI:	“there's a bus” .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|bus .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|PUNCT
+*INV:	the dog is in front of the bus .
+%mor:	det|the-Def-Art noun|dog aux|be-Fin-Ind-Pres-S3 adp|in noun|front adp|of det|the-Def-Art noun|bus .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|COP 4|5|CASE 5|0|ROOT 6|8|CASE 7|8|DET 8|5|NMOD 9|5|PUNCT
+*INV:	the bus can't move .
+%mor:	det|the-Def-Art noun|bus aux|can-Fin-S~part|not verb|move-Inf-S .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<&~th &~th &~th the xxx> [/] the bus try [^ ev] 0to [^ emorph] hurt him because they're so mad [^ eu] .
+%mor:	det|the-Def-Art noun|bus verb|try-Fin-Ind-Pres-S verb|hurt-Fin-S pron|he-Prs-Acc-S3 sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|so adj|mad-S1 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|4|OBJ 6|10|MARK 7|10|NSUBJ 8|10|COP 9|10|ADVMOD 10|3|ADVCL 11|3|PUNCT
+*CHI:	so they xxx the dog because <they're they're they're they're they're> [/] they're trying .
+%mor:	adv|so pron|they-Prs-Nom-P3 det|the-Def-Art noun|dog sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|try-Part-Pres-S .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|DET 4|0|ROOT 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|4|ADVCL 9|4|PUNCT
+*CHI:	and then he can't stop the guy because he <xxx> [>] .
+%mor:	cconj|and adv|then pron|he-Prs-Nom-S3 aux|can-Fin-S~part|not verb|stop-Inf-S det|the-Def-Art noun|guy-Acc sconj|because pron|he-Prs-Nom-S3 .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|8|DET 8|6|OBJ 9|10|MARK 10|6|ADVCL 11|6|PUNCT
+*INV:	<okay> [<] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and then the bus again [^ frag] [^ eu] .
+%mor:	cconj|and adv|then det|the-Def-Art noun|bus adv|again .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<the> [/] the boy tries 0to [^ emorph] shoot the dog because the boy is trying 0to [^ emorph] do something because he's getting [^ ev] a ticket [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|try-Fin-Ind-Pres-S3 verb|shoot-Inf-S det|the-Def-Art noun|dog-Acc sconj|because det|the-Def-Art noun|boy aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S verb|do-Inf-S pron|something-Ind-S1 sconj|because pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Pres-S det|a-Ind-Art noun|ticket-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|6|DET 6|4|OBJ 7|11|MARK 8|9|DET 9|11|NSUBJ 10|11|AUX 11|3|ADVCL 12|11|XCOMP 13|12|OBJ 14|17|MARK 15|17|NSUBJ 16|17|AUX 17|12|ADVCL 18|19|DET 19|17|OBJ 20|3|PUNCT
+*CHI:	<and> [/] and xxx +/.
+%mor:	cconj|and +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay , good .
+%mor:	intj|okay cm|cm adj|good-S1 .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+@G:	Leaves
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<he trying the the> [/] her's [: she's] [* s:r:gc] trying [^ earg] because <he's he's> [/] he's trying 0to [^ emorph] rake [^ earg] [^ eu] .
+%mor:	pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S sconj|because pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S noun|rake-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|7|MARK 5|7|NSUBJ 6|7|AUX 7|3|ADVCL 8|7|OBJ 9|3|PUNCT
+*CHI:	and he's trying to rake [^ earg] [^ eu] .
+%mor:	cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|rake-Inf-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*INV:	<okay> [>] just tell me one thing okay .
+%mor:	intj|okay adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one noun|thing-Acc-Ger adj|okay-S1 .
+%gra:	1|3|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|3|IOBJ 5|6|NUMMOD 6|3|OBJ 7|3|ADVMOD 8|3|PUNCT
+*CHI:	<and> [<] he's trying to rake [^ ns] .
+%mor:	cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|rake-Inf-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*CHI:	and her [: she] [* s:r:gc] 0is [^ ev] trying to slide on the leafs [^ eu] .
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|try-Part-Pres-S part|to verb|slide-Inf-S adp|on det|the-Def-Art noun|leaf-Plur .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|CASE 7|8|DET 8|5|OBL 9|3|PUNCT
+*INV:	okay , just tell me one thing , okay ?
+%mor:	intj|okay cm|cm adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one noun|thing-Acc-Ger cm|cm intj|okay ?
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|7|NUMMOD 7|4|OBJ 8|9|PUNCT 9|4|DISCOURSE 10|4|PUNCT
+*CHI:	okay [^ ns] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	alrighty .
+%mor:	intj|alrighty .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	because xxx +/.
+%mor:	adv|because +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	oh wait wait , I cannot write it all down .
+%mor:	intj|oh verb|wait-Fin-Imp-S verb|wait-Fin-Imp-S cm|cm pron|I-Prs-Nom-S1 aux|can-Fin-S~part|not verb|write-Inf-S pron|it-Prs-Acc-S3 det|all-Def-Tot adp|down .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|XCOMP 4|8|PUNCT 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|2|PARATAXIS 9|8|OBJ 10|11|ADVMOD 11|8|ADVMOD 12|2|PUNCT
+*INV:	just tell me one thing , okay ?
+%mor:	adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one noun|thing-Acc-Ger cm|cm intj|okay ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|5|NUMMOD 5|2|OBJ 6|7|PUNCT 7|2|DISCOURSE 8|2|PUNCT
+*CHI:	okay [^ ns] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the leafs try and fall down .
+%com:	INV writing
+%mor:	det|the-Def-Art noun|leaf-Plur verb|try-Fin-Ind-Pres-P3 cconj|and verb|fall-Fin-Ind-Pres-P3 adp|down .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|CC 5|3|CONJ 6|5|ADVMOD 7|3|PUNCT
+*CHI:	and the boy say [^ ev] “no” [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|boy verb|say-Fin-Ind-Pres-S intj|no .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*INV:	they rake the leaves into a big pile .
+%mor:	pron|they-Prs-Nom-P3 verb|rake-Fin-Ind-Pres-P3 det|the-Def-Art noun|leave-Plur-Acc adp|into det|a-Ind-Art adj|big-S1 noun|pile .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|8|CASE 6|8|DET 7|8|AMOD 8|2|OBL 9|2|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	the leaf fall [^ ev] down [^ eu] .
+%mor:	det|the-Def-Art noun|leaf verb|fall-Fin-Ind-Pres-S adv|down .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	and then they're raking their leafs .
+%mor:	cconj|and adv|then pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|rake-Part-Pres-S pron|their-Prs-Gen-P3 noun|leaf-Plur-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|NMOD-POSS 7|5|OBJ 8|5|PUNCT
+*INV:	tell me one more thing about the story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<they &~dro the the> [/] the doggy tries 0to [^ emorph] eat the squirrel because the doggys [^ ew:doggy] [^ emorph] likes squirrels [^ eu] .
+%mor:	det|the-Def-Art adj|doggy-S1 noun|try-Plur verb|eat-Fin-Ind-Pres-P3 det|the-Def-Art noun|squirrel-Acc sconj|because det|the-Def-Art noun|doggy-Plur verb|like-Fin-Ind-Pres-S3 noun|squirrel-Plur-Acc .
+%gra:	1|3|DET 2|3|AMOD 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|10|MARK 8|9|DET 9|10|NSUBJ 10|4|ADVCL 11|10|OBJ 12|4|PUNCT
+*CHI:	because he likes squirrels and say [^ ev] woof_woof [^ eu] .
+%mor:	sconj|because pron|he-Prs-Nom-S3 verb|like-Fin-Ind-Pres-S3 noun|squirrel-Plur-Acc cconj|and verb|say-Fin-Ind-Pres-P3 noun|woofwoof-Acc .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CC 6|3|CONJ 7|6|OBJ 8|3|PUNCT
+@G:	Supermarket
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<the> [/] the box is falling down because [^ emorph] <the the girl's having the he he he's he's &~da the girls are gonna> [/] he's hers [^ ew:her] [^ epronoun] daddy [^ eu] .
+%mor:	det|the-Def-Art noun|box aux|be-Fin-Ind-Pres-S3 verb|fall-Part-Pres-S adp|down sconj|because pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|her-Prs-S3 noun|daddy .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|COMPOUND-PRT 6|10|MARK 7|10|NSUBJ 8|10|COP 9|10|NMOD-POSS 10|4|ADVCL 11|4|PUNCT
+*CHI:	and xxx +/.
+%mor:	cconj|and +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	wait wait .
+%mor:	verb|wait-Fin-Imp-S verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|XCOMP 3|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<her's trying to to> [/] her's [: she's] [* s:r:gc] picking the groceries [^ eu] .
+%mor:	pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|pick-Part-Pres-S det|the-Def-Art noun|grocery-Plur-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	then the boy 0is [^ ev] trying to pull this into the box [^ eu] .
+%mor:	adv|then det|the-Def-Art noun|boy verb|try-Part-Pres-S part|to verb|pull-Inf-S pron|this-Dem-S1 adp|into det|the-Def-Art noun|box .
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|ACL 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|10|CASE 9|10|DET 10|6|OBL 11|3|PUNCT
+*INV:	the boy knocked the boxes off the shelf .
+%mor:	det|the-Def-Art noun|boy verb|knock-Fin-Ind-Past-S3 det|the-Def-Art noun|box-Plur-Acc adp|off det|the-Def-Art noun|shelf .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|DET 8|3|OBL 9|3|PUNCT
+*CHI:	the girl xxx +/.
+%mor:	det|the-Def-Art noun|girl +/.
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	wait .
+%mor:	verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	the boy knocked the boxes off the shelf .
+%mor:	det|the-Def-Art noun|boy verb|knock-Fin-Ind-Past-S3 det|the-Def-Art noun|box-Plur-Acc adp|off det|the-Def-Art noun|shelf .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|DET 8|3|OBL 9|3|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	they're starting to spill .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|start-Part-Pres-S part|to verb|spill-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|3|PUNCT
+*INV:	tell me one more thing about this picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|this-Def-Dem-Sing noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the girl 0is [^ ev] trying to xxx with her best friend Toby because her [^ ew:she] [^ epronoun] getting some vegetables and xxx .
+%mor:	det|the-Def-Art noun|girl verb|try-Ger-S part|to adp|with pron|her-Prs-Gen-S3 adj|good-Sup-S1 noun|friend propn|Toby sconj|because pron|her-Prs-Gen-S3 verb|get-Part-Pres-S det|some-Def-Ind noun|vegetable-Plur-Acc cconj|and .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|8|CASE 6|8|NMOD-POSS 7|8|AMOD 8|3|OBL 9|8|APPOS 10|12|MARK 11|12|NSUBJ 12|3|ADVCL 13|14|DET 14|12|OBJ 15|3|CONJ 16|3|PUNCT
+*INV:	the girl trying to what ?
+%mor:	det|the-Def-Art noun|girl verb|try-Ger-S part|to pron|what-Int-S1 ?
+%gra:	1|2|DET 2|0|ROOT 3|2|ACL 4|5|MARK 5|3|XCOMP 6|2|PUNCT
+*CHI:	the girl 0is [^ ev] trying 0to [^ emorph] get some vegetables because [^ ew] [^ emorph] these girls are trying to help her [^ eu] .
+%mor:	det|the-Def-Art noun|girl verb|try-Ger-S verb|get-Inf-S det|some-Def-Ind noun|vegetable-Plur-Acc sconj|because det|this-Def-Dem-Plur noun|girl-Plur aux|be-Fin-Ind-Pres-P3 verb|try-Part-Pres-S part|to verb|help-Inf-S pron|her-Prs-Acc-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|6|DET 6|4|OBJ 7|11|MARK 8|9|DET 9|11|NSUBJ 10|11|AUX 11|3|ADVCL 12|13|MARK 13|11|XCOMP 14|13|OBJ 15|3|PUNCT
+@G:	Scissors
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<he's g> [/] he got some scissors .
+%mor:	pron|he-Prs-Nom-S3 verb|get-Fin-Ind-Past-S3-Irr det|some-Def-Ind noun|scissors-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	good <job> [>] .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	<he's trying> [<] 0to [^ emorph] cut [^ earg] on the floor [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S verb|cut-Part-Past-S-Irr adp|on det|the-Def-Art noun|floor .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|7|CASE 6|7|DET 7|4|OBL 8|3|PUNCT
+*CHI:	and <mommy> [/] the mommy xxx +/.
+%mor:	cconj|and det|the-Def-Art noun|mommy +/.
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	wait .
+%mor:	verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the mommy 0is [^ ev] trying 0to [^ emorph] cut something to [^ ew:on] [^ emorph] her lap [^ eu] .
+%mor:	det|the-Def-Art noun|mommy verb|try-Ger-S verb|cut-Fin-Past-S-Irr pron|something-Ind-S1 adp|to pron|her-Prs-Gen-S3 noun|lap .
+%gra:	1|2|DET 2|0|ROOT 3|2|ACL 4|3|XCOMP 5|4|OBJ 6|8|CASE 7|8|NMOD-POSS 8|4|OBL 9|2|PUNCT
+*INV:	the mommy trying what ?
+%mor:	det|the-Def-Art noun|mommy verb|try-Ger-S pron|what-Int-S1 ?
+%gra:	1|2|DET 2|0|ROOT 3|2|ACL 4|3|OBJ 5|2|PUNCT
+*CHI:	the mommy 0is trying cut something [^ ns] .
+%mor:	det|the-Def-Art noun|mommy verb|try-Ger-S verb|cut-Part-Past-S-Irr pron|something-Ind-S1 .
+%gra:	1|2|DET 2|0|ROOT 3|2|ACL 4|3|XCOMP 5|4|OBJ 6|2|PUNCT
+*INV:	cut something , okay .
+%mor:	verb|cut-Fin-Imp-S pron|something-Ind-S1 cm|cm intj|okay .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|PUNCT 4|1|DISCOURSE 5|1|PUNCT
+*INV:	the boy is taking his grandma's scissors out of the basket .
+%mor:	det|the-Def-Art noun|boy aux|be-Fin-Ind-Pres-S3 verb|take-Part-Pres-S pron|his-Prs-Gen-S3 noun|grandma~part|s noun|scissors-Plur-Acc adp|out adp|of det|the-Def-Art noun|basket .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|NMOD-POSS 6|8|NMOD-POSS 7|6|CASE 8|4|OBJ 9|12|CASE 10|12|CASE 11|12|DET 12|4|OBL 13|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	the daddy say [^ ev] ssh [^ eu] .
+%mor:	det|the-Def-Art noun|daddy verb|say-Fin-Ind-Pres-P3 noun|ssh-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	tell me one more thing about the story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<the &~d> [/] the dog say [^ ev] woof to <xxx &~th &~th> [/] the dog's friend right next to grandma [* m:0's] [^ emorph] legs because the grandma sit [^ ev] on the chair [^ eu] .
+%mor:	det|the-Def-Art noun|dog verb|say-Fin-Ind-Pres-S noun|woof-Acc adp|to det|the-Def-Art noun|dog~part|s noun|friend adv|right adv|next adp|to noun|grandma noun|leg-Plur sconj|because det|the-Def-Art noun|grandma verb|sit-Fin-Ind-Pres-S adp|on det|the-Def-Art noun|chair .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|9|CASE 6|7|DET 7|9|NMOD-POSS 8|7|CASE 9|3|OBL 10|11|ADVMOD 11|3|ADVMOD 12|14|CASE 13|14|COMPOUND 14|11|OBL 15|18|MARK 16|17|DET 17|18|NSUBJ 18|3|ADVCL 19|21|CASE 20|21|DET 21|18|OBL 22|3|PUNCT
+*CHI:	and then xxx xxx +/.
+%mor:	cconj|and adv|then +/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	the dog says woof because what ?
+%mor:	det|the-Def-Art noun|dog verb|say-Fin-Ind-Pres-S3 noun|woof-Acc adp|because pron|what-Int-S1 ?
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	<he> [/] he's a rock .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|rock .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+@G:	Doll
+*CHI:	the girl xxx +/.
+%mor:	det|the-Def-Art noun|girl +/.
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	wait wait .
+%mor:	verb|wait-Fin-Imp-S verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|XCOMP 3|1|PUNCT
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the girl say [^ ev] “hi” <to xxx &~da> [/] for [^ ew:to] [^ emorph] her daddy [^ eu] .
+%mor:	det|the-Def-Art noun|girl verb|say-Fin-Ind-Pres-S intj|hi adp|for pron|her-Prs-Gen-S3 noun|daddy .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|CCOMP 5|7|CASE 6|7|NMOD-POSS 7|3|OBL 8|3|PUNCT
+*CHI:	and then her daddy say [^ ev] “I got a pre(sent) for you for you dear” [^ eu] .
+%mor:	cconj|and adv|then pron|her-Prs-Gen-S3 noun|daddy verb|say-Fin-Ind-Pres-S pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-Irr det|a-Ind-Art noun|present-Acc adp|for pron|you-Prs-Acc-S2 adp|for pron|you-Prs-Acc-S2 adj|dear-S1 .
+%gra:	1|5|CC 2|5|ADVMOD 3|4|NMOD-POSS 4|5|NSUBJ 5|0|ROOT 6|7|NSUBJ 7|5|CCOMP 8|9|DET 9|7|OBJ 10|11|CASE 11|7|OBL 12|13|CASE 13|7|OBL 14|7|ADVMOD 15|5|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<the the the> [/] the daddy put the doll <in> [/] on his back because [^ ew] [^ econj] [^ other] <her's> [/] he's showing [^ earg] <for> [/] to her [^ ew:his] [^ epronoun] sweety [^ eu] .
+%mor:	det|the-Def-Art noun|daddy verb|put-Fin-Ind-Past-S3-Irr det|the-Def-Art noun|doll-Acc adp|on pron|his-Prs-Gen-S3 noun|back sconj|because pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|show-Part-Pres-S adp|to pron|her-Prs-Acc-S3 noun|sweety .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|NMOD-POSS 8|3|OBL 9|12|MARK 10|12|NSUBJ 11|12|AUX 12|3|ADVCL 13|15|CASE 14|15|NMOD-POSS 15|12|OBL 16|3|PUNCT
+*INV:	the daddy is hiding a doll behind his back .
+%mor:	det|the-Def-Art noun|daddy aux|be-Fin-Ind-Pres-S3 verb|hide-Part-Pres-S det|a-Ind-Art noun|doll-Acc adp|behind pron|his-Prs-Gen-S3 noun|back .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|NMOD-POSS 9|4|OBL 10|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	&~uh the girl say [^ ev] “dada” [^ eu] .
+%mor:	det|the-Def-Art noun|girl verb|say-Fin-Ind-Pres-S noun|dada-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	and then her [^ ew:she] [^ epronoun] run [^ ev] to her daddy [^ eu] .
+%mor:	cconj|and adv|then pron|her-Prs-Gen-S3 noun|run adp|to pron|her-Prs-Gen-S3 noun|daddy .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NMOD-POSS 4|0|ROOT 5|7|CASE 6|7|NMOD-POSS 7|4|NMOD 8|4|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	there's a house to xxx because the xxx .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|house adp|to sconj|because det|the-Def-Art .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|OBL 6|2|OBL 7|2|ADVCL 8|2|PUNCT
+*CHI:	because the daddy go [^ ev] to work [^ eu] .
+%mor:	sconj|because det|the-Def-Art noun|daddy verb|go-Fin-Ind-Pres-S adp|to noun|work .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+@G:	Cat
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the cat is up on a tree .
+%mor:	det|the-Def-Art noun|cat aux|be-Fin-Ind-Pres-S3 adv|up adp|on det|a-Ind-Art noun|tree .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<he has> [/] he find [^ ev] heez [: his] [* p] sister and heez [: his] [* p] brother [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|find-Fin-Ind-Pres-S pron|his-Prs-Gen-S3 noun|sister-Acc cconj|and pron|his-Prs-Gen-S3 noun|brother .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NMOD-POSS 4|2|OBJ 5|7|CC 6|7|NMOD-POSS 7|4|CONJ 8|2|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the girl wants her cat .
+%mor:	det|the-Def-Art noun|girl verb|want-Fin-Ind-Pres-S3 pron|her-Prs-Gen-S3 noun|cat-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|PUNCT
+*CHI:	but there's a cat in the xxx .
+%mor:	cconj|but pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|cat adp|in det|the-Def-Art .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|CASE 7|3|OBL 8|3|PUNCT
+*INV:	what ?
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	the girl what ?
+%mor:	det|the-Def-Art noun|girl pron|what-Int-S1 ?
+%gra:	1|2|DET 2|0|ROOT 3|2|NMOD-UNMARKED 4|2|PUNCT
+*CHI:	the girl want [* m:03s] her cat [^ ns] .
+%mor:	det|the-Def-Art noun|girl verb|want-Fin-Ind-Pres-S pron|her-Prs-Gen-S3 noun|cat-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|PUNCT
+*CHI:	and the cat is so sad .
+%mor:	cconj|and det|the-Def-Art noun|cat aux|be-Fin-Ind-Pres-S3 adv|so adj|sad-S1 .
+%gra:	1|6|CC 2|3|DET 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	the girl wants her cat .
+%mor:	det|the-Def-Art noun|girl verb|want-Fin-Ind-Pres-S3 pron|her-Prs-Gen-S3 noun|cat-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|PUNCT
+*INV:	and the cat is stuck in a tree .
+%mor:	cconj|and det|the-Def-Art noun|cat aux|be-Fin-Ind-Pres-S3 adj|stuck-S1 adp|in det|a-Ind-Art noun|tree .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|8|CASE 7|8|DET 8|5|OBL 9|5|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	the fire engine's coming to save the cat .
+%mor:	det|the-Def-Art noun|fire noun|engine~aux|be-Fin-Ind-Pres-S3 verb|come-Part-Pres-S part|to verb|save-Inf-S det|the-Def-Art noun|cat-Acc .
+%gra:	1|3|DET 2|3|COMPOUND 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|MARK 7|5|ADVCL 8|9|DET 9|7|OBJ 10|5|PUNCT
+*INV:	what ?
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	they are what ?
+%mor:	pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 pron|what-Int-S1 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	the fire engine's coming to save the cat [^ ns] .
+%mor:	det|the-Def-Art noun|fire noun|engine~aux|be-Fin-Ind-Pres-S3 verb|come-Part-Pres-S part|to verb|save-Inf-S det|the-Def-Art noun|cat-Acc .
+%gra:	1|3|DET 2|3|COMPOUND 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|MARK 7|5|ADVCL 8|9|DET 9|7|OBJ 10|5|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the boy shoots the cats [^ ew:cat] [^ emorph] [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|shoot-Fin-Ind-Pres-S3 det|the-Def-Art noun|cat-Plur-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	and then the cat's so sad [^ ns] .
+%mor:	cconj|and adv|then det|the-Def-Art noun|cat~aux|be-Fin-Ind-Pres-S3 adv|so adj|sad-S1 .
+%gra:	1|7|CC 2|7|ADVMOD 3|4|DET 4|7|NSUBJ 5|7|COP 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*CHI:	<and> [/] her [^ ew:she] [^ epronoun] is <up in> [/] up in the tree [^ eu] .
+%mor:	pron|her-Prs-Acc-S3 aux|be-Fin-Ind-Pres-S3 adp|up adp|in det|the-Def-Art noun|tree .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CASE 5|6|DET 6|2|OBL 7|3|PUNCT
+*INV:	good job .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*INV:	good job .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	<and the cat is so sad because the cat &~ca because> [/] the cat is so sad because <the boy missed> [/] the cat &~uh missed the boy <and the girl> [>] .
+%mor:	det|the-Def-Art noun|cat aux|be-Fin-Ind-Pres-S3 adv|so adj|sad-S1 sconj|because det|the-Def-Art noun|cat verb|miss-Fin-Ind-Past-S3 det|the-Def-Art noun|boy-Acc cconj|and det|the-Def-Art noun|girl .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|9|MARK 7|8|DET 8|9|NSUBJ 9|5|ADVCL 10|11|DET 11|9|OBJ 12|14|CC 13|14|DET 14|11|CONJ 15|5|PUNCT
+*INV:	<good job> [<] .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+@G:	Dressing
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the dad 0is [^ ev] trying to go to school and he &~lo and there [^ eu] .
+%mor:	det|the-Def-Art noun|dad verb|try-Ger-S part|to verb|go-Inf-S adp|to noun|school cconj|and pron|he-Prs-Nom-S3 cconj|and adv|there .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|CASE 7|5|OBL 8|9|CC 9|5|CONJ 10|11|CC 11|9|CONJ 12|3|PUNCT
+*CHI:	and then the girl has <stuff> [/] he's [^ ew:his] [^ epronoun] shoes [^ eu] .
+%mor:	cconj|and adv|then det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|shoe-Plur .
+%gra:	1|5|CC 2|5|ADVMOD 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|8|NSUBJ 7|8|COP 8|5|CCOMP 9|5|PUNCT
+*INV:	good job .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	<and the boy> [/] <and> [>] the boy has his tie .
+%mor:	cconj|and det|the-Def-Art noun|boy verb|have-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|tie-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|4|PUNCT
+*INV:	<okay> [<] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the boy has this tie .
+%mor:	det|the-Def-Art noun|boy verb|have-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|tie-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	and the dog hides his hat .
+%mor:	cconj|and det|the-Def-Art noun|dog verb|hide-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|hat-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|4|PUNCT
+*INV:	the dog and the girl has the daddy's shoes .
+%mor:	det|the-Def-Art noun|dog cconj|and det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 det|the-Def-Art noun|daddy~part|s noun|shoe-Plur-Acc .
+%gra:	1|2|DET 2|6|NSUBJ 3|5|CC 4|5|DET 5|2|CONJ 6|0|ROOT 7|8|DET 8|10|NMOD-POSS 9|8|CASE 10|6|OBJ 11|6|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<the &~do> [/] the dog has 0a [^ emorph] shoe [^ eu] .
+%mor:	det|the-Def-Art noun|dog aux|have-Fin-Ind-Pres-S3 noun|shoe-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	<and the> [/] and the girl has he's [^ ew:his] [^ epronoun] hat [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|hat .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|NSUBJ 6|7|COP 7|4|CCOMP 8|4|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the dad try [^ ev] 0to [^ emorph] look in the mirror <because xxx because xxx because her> [/] [^ eu] xxx +/.
+%mor:	det|the-Def-Art noun|dad verb|try-Fin-Imp-S verb|look-Inf-S adp|in det|the-Def-Art noun|mirror +/.
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|7|CASE 6|7|DET 7|4|OBL 8|3|PUNCT
+*INV:	the dad trying to look in the mirror what ?
+%mor:	det|the-Def-Art noun|dad verb|try-Ger-S part|to verb|look-Inf-S adp|in det|the-Def-Art noun|mirror pron|what-Int-S1 ?
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|CASE 7|8|DET 8|5|OBL 9|5|OBJ 10|3|PUNCT
+*CHI:	because he's trying 0to [^ emorph] go to work [^ eu] .
+%mor:	sconj|because pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S verb|go-Inf-S adp|to noun|work .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|XCOMP 6|7|CASE 7|5|OBL 8|4|PUNCT
+@G:	Washing
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the dog's go [* m:0ing] [^ emorph] <in the> [/] in the boy <and the> [/] and the girl's water [^ eu] .
+%mor:	det|the-Def-Art noun|dog~part|s verb|go-Inf-S adp|in det|the-Def-Art noun|boy cconj|and det|the-Def-Art noun|girl~part|s noun|water .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|12|CC 9|10|DET 10|12|NMOD-POSS 11|10|CASE 12|7|CONJ 13|4|PUNCT
+*INV:	<good job> [>] .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	<and then> [<] the girl's all wet .
+%mor:	cconj|and adv|then det|the-Def-Art noun|girl~part|s det|all-Def-Tot adj|wet-S1 .
+%gra:	1|7|CC 2|7|ADVMOD 3|4|DET 4|7|NMOD-POSS 5|4|CASE 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*CHI:	because [^ ew:but] [^ econj] [^ other] the boy's not all wet [^ eu] .
+%mor:	sconj|because det|the-Def-Art noun|boy~aux|be-Fin-Ind-Pres-S3 part|not det|all-Def-Tot adj|wet-S1 .
+%gra:	1|7|MARK 2|3|DET 3|7|NSUBJ 4|7|COP 5|7|ADVMOD 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<the> [/] the girl has the xxx [% yawning] .
+%mor:	det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 det|the-Def-Art .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	wait wait wait .
+%mor:	verb|wait-Fin-Imp-S noun|wait verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|3|COMPOUND 3|1|PARATAXIS 4|1|PUNCT
+*INV:	the girl has what ?
+%mor:	det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 pron|what-Int-S1 ?
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	the girl has some toys <on> [/] on her hands .
+%mor:	det|the-Def-Art noun|girl verb|have-Fin-Ind-Pres-S3 det|some-Def-Ind noun|toy-Plur-Acc adp|on pron|her-Prs-Gen-S3 noun|hand-Plur .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|NMOD-POSS 8|5|NMOD 9|3|PUNCT
+*CHI:	because [^ econj] [^ other] <&~h> [/] her's [: she's] [* s:r:gc] all wet [^ eu] .
+%mor:	sconj|because pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|all adj|wet-S1 .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*INV:	the children are trying to wash the dog .
+%mor:	det|the-Def-Art noun|child-Plur aux|be-Fin-Ind-Pres-P3 verb|try-Part-Pres-S part|to verb|wash-Inf-S det|the-Def-Art noun|dog-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|4|PUNCT
+*INV:	and the dog ran away .
+%mor:	cconj|and det|the-Def-Art noun|dog verb|run-Fin-Ind-Past-S3-Irr adv|away .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	because the boy's brushing the dog because the dog's all wet .
+%mor:	sconj|because det|the-Def-Art noun|boy~aux|be-Fin-Ind-Pres-S3 verb|brush-Part-Pres-S det|the-Def-Art noun|dog-Acc sconj|because det|the-Def-Art noun|dog~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot adj|wet-S1 .
+%gra:	1|5|MARK 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|13|MARK 9|10|DET 10|13|NSUBJ 11|13|COP 12|13|ADVMOD 13|5|ADVCL 14|5|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	&~um the girl's all wet <because [^ ew]> [>] [^ econj] [^ other] there's soap on her [^ eu] .
+%mor:	det|the-Def-Art noun|girl~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot adj|wet-S1 sconj|because pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|soap adp|on pron|her-Prs-Acc-S3 .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|8|MARK 7|8|EXPL 8|5|ADVCL 9|8|NSUBJ 10|11|CASE 11|8|OBL 12|5|PUNCT
+*INV:	<good job> [<] .
+%mor:	adj|good-S1 noun|job .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+@G:	Bubbles
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the boy <duh> [/] hurt her [^ ew;his] [^ epronoun] sister [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|hurt-Fin-Ind-Past-S3-Irr pron|her-Prs-Gen-S3 noun|sister-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|PUNCT
+*CHI:	and <then> [/] then the girl , her [^ ew:she] [^ epronoun] want [^ ev] her best friend to help , I think .
+%mor:	cconj|and adv|then det|the-Def-Art noun|girl cm|cm pron|her-Prs-Acc-S3 verb|want-Fin-Ind-Pres-S pron|her-Prs-Gen-S3 adj|good-Sup-S1 noun|friend-Acc part|to verb|help-Inf-S cm|cm pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 .
+%gra:	1|15|CC 2|15|ADVMOD 3|4|DET 4|7|NSUBJ 5|6|PUNCT 6|4|APPOS 7|15|CCOMP 8|10|NMOD-POSS 9|10|AMOD 10|7|OBJ 11|12|MARK 12|7|ADVCL 13|7|PUNCT 14|15|NSUBJ 15|0|ROOT 16|15|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the boy 0is [^ ev] trying to wash he's [^ ew:his] [^ epronoun] bike [^ ew:wagon] [^ elexical] [^ other] because <her &~sm> [/] he smells of soap [^ eu] .
+%mor:	det|the-Def-Art noun|boy verb|try-Ger-S part|to verb|wash-Inf-S pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|bike sconj|because pron|he-Prs-Nom-S3 verb|smell-Fin-Ind-Pres-S3 adp|of noun|soap .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|8|NSUBJ 7|8|COP 8|5|CCOMP 9|11|MARK 10|11|NSUBJ 11|8|ADVCL 12|13|CASE 13|11|OBL 14|3|PUNCT
+*CHI:	because the boy's old .
+%mor:	sconj|because det|the-Def-Art noun|boy~part|s adj|old-S1 .
+%gra:	1|5|MARK 2|3|DET 3|5|NMOD-POSS 4|3|CASE 5|0|ROOT 6|5|PUNCT
+*INV:	oh no , the bubbles spilled .
+%mor:	intj|oh intj|no cm|cm det|the-Def-Art noun|bubble-Plur verb|spill-Fin-Ind-Past-P3 .
+%gra:	1|6|DISCOURSE 2|6|DISCOURSE 3|2|PUNCT 4|5|DET 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	because <the> [/] the boy 0is [^ ev] trying 0to [^ emorph] wash he's [^ INV:his] [^ epronoun] bike [^ ew:wagon] [^ elexical] [^ other] with bubbles [^ eu] .
+%mor:	sconj|because det|the-Def-Art noun|boy verb|try-Ger-S noun|wash-Acc pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|bike adp|with noun|bubble-Plur .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|8|ADVCL 5|4|OBJ 6|8|NSUBJ 7|8|COP 8|0|ROOT 9|10|CASE 10|8|OBL 11|8|PUNCT
+*INV:	tell me one more thing about this story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|this-Def-Dem-Sing noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<&~uh the the girl's blowing bubbles because them [^ ew:they] really> [/] and then the girl's blowing bubbles because her [^ ew:she] [^ epronoun] am [^ ew:is] [^ ev] [^ other] [^ eu] .
+%mor:	cconj|and adv|then det|the-Def-Art noun|girl~part|s noun|blowing-Ger noun|bubble-Plur sconj|because pron|her-Prs-Gen-S3 aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|7|CC 2|7|ADVMOD 3|4|DET 4|7|NMOD-POSS 5|4|CASE 6|7|AMOD 7|0|ROOT 8|10|MARK 9|10|NSUBJ 10|7|ADVCL 11|7|PUNCT
+@G:	Donut
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the girl is sharing .
+%mor:	det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|share-Part-Pres-S .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	and the boy a donut because xxx +/.
+%mor:	cconj|and det|the-Def-Art noun|boy det|a-Ind-Art noun|donut adv|because +/.
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|DET 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*INV:	the girl what ?
+%mor:	det|the-Def-Art noun|girl pron|what-Int-S1 ?
+%gra:	1|2|DET 2|0|ROOT 3|2|NMOD-UNMARKED 4|2|PUNCT
+*CHI:	the girl's <sharing> [/] sharing the donut because <her> [/] the boy like [* m:03s] [^ ev] donuts [^ eu] .
+%mor:	det|the-Def-Art noun|girl~part|s verb|share-Ger-S det|the-Def-Art noun|donut-Acc sconj|because det|the-Def-Art noun|boy intj|like noun|donut-Plur .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|6|DET 6|4|OBJ 7|11|MARK 8|9|DET 9|11|NSUBJ 10|11|DISCOURSE 11|4|ADVCL 12|4|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the mommy's driving .
+%mor:	det|the-Def-Art noun|mommy~aux|be-Fin-Ind-Pres-S3 verb|driving-Part-Pres-S .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	and <there &~th &~th &~th> [/] there's flowerses [: flowers] [*] <on the bike on on on on the on the on the> [/] on the car .
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|flower-Plur adp|on det|the-Def-Art noun|car .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*INV:	what ?
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	the mom is driving and what ?
+%mor:	det|the-Def-Art noun|mom aux|be-Fin-Ind-Pres-S3 verb|drive-Part-Pres-S cconj|and pron|what-Int-S1 ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|PUNCT
+*CHI:	the mommy's driving the car <because because: um: uh: &~um &~um &~um uh:> [/] because <there's plants> [/] there's flowers on the floor .
+%mor:	det|the-Def-Art noun|mommy~part|s verb|drive-Ger-S det|the-Def-Art noun|car-Acc sconj|because pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|flower-Plur adp|on det|the-Def-Art noun|floor .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|MARK 8|9|EXPL 9|4|ADVCL 10|9|NSUBJ 11|13|CASE 12|13|DET 13|9|OBL 14|4|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	the children are taking the donuts out of the bag .
+%mor:	det|the-Def-Art noun|child-Plur aux|be-Fin-Ind-Pres-P3 verb|take-Part-Pres-S det|the-Def-Art noun|donut-Plur-Acc adp|out adp|of det|the-Def-Art noun|bag .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|10|CASE 8|10|CASE 9|10|DET 10|4|OBL 11|4|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	the girl's sharing it <for> [>] [^ ew:with] [^ emorph] he's [^ ew:her] [^ epronoun] brother [^ eu] .
+%mor:	det|the-Def-Art noun|girl~part|s verb|share-Ger-S pron|it-Prs-Acc-S3 sconj|for pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|brother .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|4|OBJ 6|9|MARK 7|9|NSUBJ 8|9|COP 9|4|ADVCL 10|4|PUNCT
+*INV:	<okay> [<] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	tell me one more thing about the story .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|story .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<uh: the> [/] the girl's sharing the donut to [^ ew:with] [^ emorph] the boy <because> [>] they're sharing it [^ eu] .
+%mor:	det|the-Def-Art noun|girl~part|s verb|share-Ger-S det|the-Def-Art noun|donut-Acc adp|to det|the-Def-Art noun|boy sconj|because pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|share-Part-Pres-S pron|it-Prs-Acc-S3 .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|13|MARK 11|13|NSUBJ 12|13|AUX 13|4|ADVCL 14|13|OBJ 15|4|PUNCT
+*INV:	<okay> [<] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cake
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the mommy's trying to sleep [: sweep] .
+%mor:	det|the-Def-Art noun|mommy~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|sweep-Inf-S .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*CHI:	and the boy's crying .
+%mor:	cconj|and det|the-Def-Art noun|boy~aux|be-Fin-Ind-Pres-S3 verb|cry-Part-Pres-S .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*CHI:	and then xxx +/.
+%mor:	cconj|and adv|then +/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	okay , the mom's trying to sleep and xxx +...
+%mor:	intj|okay cm|cm det|the-Def-Art noun|mom~aux|be-Fin-Ind-Pres-S3 verb|try-Ger-S part|to verb|sleep-Inf-S cconj|and +...
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|4|DET 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|6|CC 10|6|PUNCT
+*CHI:	the boy 0is crying [^ ns] .
+%mor:	det|the-Def-Art noun|boy verb|cry-Ger-S .
+%gra:	1|2|DET 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*CHI:	and then the girl xxx +/.
+%mor:	cconj|and adv|then det|the-Def-Art noun|girl +/.
+%gra:	1|4|CC 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	wait .
+%mor:	verb|wait-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	<the> [/] the cake is broke [^ ew:broken] [^ emorph] [^ eu] .
+%mor:	det|the-Def-Art noun|cake aux|be-Fin-Ind-Pres-S3 adj|broke-S1 .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*INV:	the dog ate some of the cake .
+%mor:	det|the-Def-Art noun|dog verb|eat-Fin-Ind-Past-S3-Irr det|some-Def-Ind adp|of det|the-Def-Art noun|cake .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|3|PUNCT
+*INV:	what is going to happen next ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<the he &~n he needta> [/] that's he's [^ ew:his] [^ epronoun] birthday cake [^ eu] .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|birthday noun|cake .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|NSUBJ 4|6|COP 5|6|COMPOUND 6|0|ROOT 7|6|PUNCT
+*CHI:	then <dog eat> [/] the dog eat [^ ew:ate] [^ ev] it [^ eu] because xxx +/.
+%mor:	adv|then det|the-Def-Art noun|dog verb|eat-Fin-Ind-Pres-S pron|it-Prs-Acc-S3 adv|because +/.
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|ADVMOD 7|4|PUNCT
+*INV:	say that again .
+%mor:	verb|say-Fin-Imp-S pron|that-Dem adv|again .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|ADVMOD 4|1|PUNCT
+*INV:	the what ?
+%mor:	det|the-Def-Art pron|what-Int-S1 ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	the dog eat [^ ev] it because <these these> [/] this girl and this boy get [^ ew:got] [^ ev] he [^ ew:him] [^ epronoun] a present [^ eu] .
+%mor:	det|the-Def-Art noun|dog verb|eat-Fin-Ind-Pres-S pron|it-Prs-Acc-S3 sconj|because det|this-Def-Dem-Sing noun|girl cconj|and det|this-Def-Dem-Sing noun|boy verb|get-Fin-Ind-Pres-P3 pron|he-Prs-Nom-S3 det|a-Ind-Art noun|present-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|11|MARK 6|7|DET 7|11|NSUBJ 8|10|CC 9|10|DET 10|7|CONJ 11|3|ADVCL 12|11|OBJ 13|14|DET 14|11|OBJ 15|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	it's snowing outside .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|snow-Part-Pres-S adv|outside .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+@End

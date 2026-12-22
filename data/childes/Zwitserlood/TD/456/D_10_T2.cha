@@ -1,0 +1,102 @@
+@UTF8
+@PID:	11312/a-00061621-1
+@Begin
+@Languages:	nld
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	nld|Zwitserlood|CHI|5;08.08|male|TD||Target_Child|||
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@Media:	D_10_T2, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_D_10_T2 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*CHI:	ik zie twee kinderen . 890_2192
+%mor:	pron|ik-Prs-Nom-S1 verb|zien-Fin-Pres-S num|twee noun|kind-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NUMMOD 4|2|OBJ 5|2|PUNCT
+*CHI:	(0.357) die hebben een wagen . 2673_4015
+%mor:	pron|die-Dem-S3 verb|hebben-Fin-Pres-P det|een-Ind noun|wagen-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	(0.989) <en> [/] (0.1276) en dan (0.311) <gaat> [///] (0.368) <zie (0.360) ik nog> [//] (0.590) zie ik een papa op een stoel . 5258_11968
+%mor:	cconj|en adv|dan verb|zien-Fin-Pres-S pron|ik-Prs-Nom-S1 det|een-Ind noun|papa-Acc adp|op det|een-Ind noun|stoel .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|9|CASE 8|9|DET 9|3|OBL 10|3|PUNCT
+*CHI:	(3.119) en op het andere plaatje zie ik (1.409) dat (0.279) papa . 15160_19947
+%mor:	cconj|en adp|op det|het-Def adj|ander-S1 noun|plaat-Neut verb|zien-Fin-Pres-S pron|ik-Prs-Nom-S1 sconj|dat noun|papa-Acc .
+%gra:	1|6|MARK 2|5|CASE 3|5|DET 4|5|AMOD 5|6|OBL 6|0|ROOT 7|6|NSUBJ 8|9|MARK 9|6|OBJ 10|6|PUNCT
+*CHI:	(5.034) en die andere twee kinderen weer (0.438) een plaatje zien . 24975_28079
+%mor:	cconj|en det|die-Def adj|ander-S1 num|twee noun|kind-Plur adv|weer det|een-Ind noun|plaat-Neut-Acc verb|zien-Inf-S .
+%gra:	1|9|MARK 2|5|DET 3|5|AMOD 4|5|NUMMOD 5|9|NSUBJ 6|9|ADVMOD 7|8|DET 8|9|OBJ 9|0|ROOT 10|9|PUNCT
+*CHI:	(0.423) maar dan is de kar uit elkaar . 28280_30101
+%mor:	cconj|maar adv|dan aux|zijn-Fin-Pres-S det|de-Def noun|kar adp|uit pron|elkaar-Rcp-Acc-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|CASE 7|3|OBL 8|3|PUNCT
+*INV:	ga maar verder .
+%mor:	verb|gaan-Fin-Pres-S adv|maar adj|ver-Cmp-S1 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|ADVMOD 4|1|PUNCT
+*CHI:	<e> [/] en hier zie ik de kar in elkaar . 32803_36025
+%mor:	cconj|en adv|hier verb|zien-Fin-Pres-S pron|ik-Prs-Nom-S1 det|de-Def noun|kar-Acc adp|in pron|elkaar-Rcp-Acc-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|8|CASE 8|3|OBL 9|3|PUNCT
+*CHI:	(0.511) maar dan heel anders . 36886_38527
+%mor:	cconj|maar adv|dan adj|heel-S1 adj|ander-S1 .
+%gra:	1|2|MARK 2|0|ROOT 3|4|ADVMOD 4|2|PARATAXIS 5|2|PUNCT
+*CHI:	(1.028) <met> [/] met weer hun twee . 39888_41949
+%mor:	adp|met adv|weer pron|hun-Prs-S3 num|twee .
+%gra:	1|4|CASE 2|4|AMOD 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.798) en ze racen van de berg af . 42571_45194
+%mor:	cconj|en pron|ze-Prs-S3 verb|racen-Fin-Pres-P adp|van det|de-Def noun|berg adp|af .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.754) en <dan> [/] (0.714) dan botst <die> [/] (0.528) die kar tegen um een boom aan . 45716_51105
+%mor:	cconj|en adv|dan verb|botsen-Fin-Pres-S det|die-Def noun|kar adp|tegen noun|um det|een-Ind noun|boom-Acc adp|aan .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|CASE 7|3|OBL 8|9|DET 9|3|OBJ 10|3|COMPOUND-PRT 11|3|PUNCT
+*CHI:	(0.515) nu is tie helemaal kapot . 51266_53088
+%mor:	adv|nu aux|zijn-Fin-Pres-S noun|tie adv|helemaal adj|kapot-S1 .
+%gra:	1|5|ADVMOD 2|5|COP 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	(4.213) <en op die> [//] (0.568) en op het andere plaatje (0.385) zie ik dat (0.384) dat meisje (0.269) hout heeft onder haar arm . 57600_65271
+%mor:	cconj|en adp|op det|het-Def adj|ander-S1 noun|plaat-Neut verb|zien-Fin-Pres-S pron|ik-Prs-Nom-S1 sconj|dat det|dat-Def noun|meisje-Neut noun|hout-Neut-Acc verb|hebben-Fin-Pres-S adp|onder pron|haar-Prs-S3 noun|arm .
+%gra:	1|6|MARK 2|5|CASE 3|5|DET 4|5|AMOD 5|6|OBL 6|0|ROOT 7|6|NSUBJ 8|12|MARK 9|10|DET 10|12|NSUBJ 11|12|OBJ 12|6|CCOMP 13|15|CASE 14|15|NMOD-POSS 15|12|OBL 16|6|PUNCT
+*CHI:	(1.736) en die jongen die draagt die wieltjes met allemaal hout erop . 67014_70599
+%mor:	cconj|en det|die-Def noun|jongen pron|die-Rel-S1 verb|dragen-Fin-Pres-S det|die-Def noun|wieltje-Plur-Acc adp|met adv|allemaal noun|hout-Neut adv|erop .
+%gra:	1|3|MARK 2|3|DET 3|0|ROOT 4|5|NSUBJ 5|3|ACL-RELCL 6|7|DET 7|5|OBJ 8|10|CASE 9|10|AMOD 10|7|NMOD 11|10|AMOD 12|3|PUNCT
+*CHI:	(2.455) en (0.662) toen gingen ze naar huis (0.425) met die kar . 73020_77146
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-P pron|ze-Prs-S3 adp|naar noun|huis-Neut adp|met det|die-Def noun|kar .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|CASE 6|3|OBL 7|9|CASE 8|9|DET 9|3|OBL-ARG 10|3|PUNCT
+*CHI:	helemaal kapot (0.413) is die kar . 77267_79490
+%mor:	adv|helemaal adj|kapot-S1 aux|zijn-Fin-Pres-S det|die-Def noun|kar .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|COP 4|5|DET 5|2|NSUBJ 6|2|PUNCT
+*CHI:	(0.950) en toen (0.417) maakte papa een helemaal weer opnieuw . 80312_84298
+%mor:	cconj|en adv|toen verb|maken-Fin-Past-S noun|papa det|een-Ind adv|helemaal adv|weer adv|opnieuw .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|8|DET 6|7|ADVMOD 7|3|ADVMOD 8|3|ADVMOD 9|3|PUNCT
+@Comment:	Story Two
+*INV:	oke .
+%mor:	intj|oke .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(0.914) ik zie een man . 87781_89042
+%mor:	pron|ik-Prs-Nom-S1 verb|zien-Fin-Pres-S det|een-Ind noun|man-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	die geeft geld aan de (0.549) kassa . 88922_91506
+%mor:	pron|die-Dem-S3 verb|geven-Fin-Pres-S noun|geld-Neut-Acc adp|aan det|de-Def noun|kassa .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|6|CASE 5|6|DET 6|2|OBL-ARG 7|2|PUNCT
+*CHI:	(0.271) en dan krijgt hij friet . 91967_93308
+%mor:	cconj|en adv|dan verb|krijgen-Fin-Pres-S pron|hij-Prs-Nom-S3 noun|friet-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|OBJ 6|3|PUNCT
+*CHI:	(0.673) dan loopt ie en loopt ie tot ie het op heeft . 94050_97455
+%mor:	adv|dan verb|lopen-Fin-Pres-S pron|hij-Prs-Nom-S3 cconj|en verb|lopen-Fin-Pres-S pron|hij-Prs-Nom-S3 adp|tot pron|hij-Prs-Nom-S3 pron|het-Prs-S3 adp|op verb|hebben-Fin-Pres-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|5|CC 5|2|CONJ 6|5|NSUBJ 7|11|MARK 8|11|NSUBJ 9|11|OBJ 10|11|COMPOUND-PRT 11|5|ADVCL 12|2|PUNCT
+*CHI:	<daar> [///] (0.275) dan ziet ie een meisje met een ballon . 97375_100059
+%mor:	adv|dan verb|zien-Fin-Pres-S pron|hij-Prs-Nom-S3 det|een-Ind noun|meisje-Neut-Acc adp|met det|een-Ind noun|ballon .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|5|DET 5|2|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|2|PUNCT
+*CHI:	(0.925) <en hij> [//] (0.409) en dan waait ie weg . 100921_103705
+%mor:	cconj|en adv|dan verb|waaien-Fin-Pres-S pron|hij-Prs-Nom-S3 adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	(2.470) en (0.368) toen (1.114) kwam die papa (1.195) eraan . 106230_111499
+%mor:	cconj|en adv|toen verb|komen-Fin-Past-S det|die-Def noun|papa adv|eraan .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|ADVMOD 7|3|PUNCT
+*CHI:	en toen (0.359) gingen ze naar een hele rare clown . 111780_115288
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-P pron|ze-Prs-S3 adp|naar det|een-Ind adj|heel-S1 adj|raar-S1 noun|clown .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|9|CASE 6|9|DET 7|9|AMOD 8|9|AMOD 9|3|OBL 10|3|PUNCT
+*CHI:	(0.703) die had allemaal ballonnen . 116152_117354
+%mor:	pron|die-Dem-S3 verb|hebben-Fin-Past-S adv|allemaal noun|ballon-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|OBJ 5|2|PUNCT
+*CHI:	en toen kreeg het meisje een nieuwe . 117456_119179
+%mor:	cconj|en adv|toen verb|krijgen-Fin-Past-S det|het-Def noun|meisje-Neut det|een-Ind adj|nieuw-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|3|OBJ 8|3|PUNCT
+@End

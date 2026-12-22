@@ -1,0 +1,363 @@
+@UTF8
+@PID:	11312/a-00071953-1
+@Begin
+@Languages:	zho, eng
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|5;11.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-05T17:39:25-04:00]
+@Media:	119, audio
+@Types:	cross, retell, TD
+*EXP:	欸 .
+%mor:	punct|欸 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 会 英文 喔 ?
+%mor:	pron|你-Int-S2 aux|会-Inf-S noun|英文 part|喔 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*EXP:	这 你 的 名字 .
+%mor:	det|这-Def pron|你-Int-S2 part|的 noun|名字 .
+%gra:	1|2|DET 2|4|DET 3|2|CASE 4|0|ROOT 5|4|PUNCT
+*EXP:	是 不 是 ?
+%mor:	verb|是-Inf-S adv|不 verb|是-Inf-S ?
+%gra:	1|0|ROOT 2|3|ADVMOD 3|1|XCOMP 4|1|PUNCT
+*EXP:	Chi ?
+%mor:	x|Chi ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	这 是 我 哥哥 的 .
+%mor:	pron|这-Int-S1 aux|是-Inf-S pron|我-Int-S1 noun|哥哥 part|的 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|NMOD 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*EXP:	怎么 念 ?
+%mor:	adv|怎么 verb|念-Inf-S ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	xxx .
+*EXP:	Chi 喔 ?
+%mor:	x|Chi x|喔 ?
+%gra:	1|0|ROOT 2|1|FLAT-FOREIGN 3|1|PUNCT
+*CHI:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	哦 .
+%mor:	pron|哦-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	那 你 会 英文 啊 .
+%mor:	pron|那-Int-S1 pron|你-Int-S2 aux|会-Inf-S noun|英文 part|啊 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*EXP:	那 我们 来 看 这 本 书 是 英文 的 喔 .
+%mor:	pron|那-Int-S1 pron|我-Int-P1 sconj|来 verb|看-Inf-S det|这-Def noun|本 noun|书 aux|是-Inf-S noun|英文 part|的 x|喔 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|6|DET 6|7|CLF 7|11|NSUBJ 8|11|COP 9|11|NMOD 10|9|CASE 11|4|CCOMP 12|4|PUNCT
+*EXP:	你 要 不 要 看 ?
+%mor:	pron|你-Int-S2 aux|要-Inf-S adv|不 aux|要-Inf-S verb|看-Inf-S ?
+%gra:	1|5|NSUBJ 2|5|AUX 3|5|ADVMOD 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*CHI:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 会 不 会 念 ?
+%mor:	pron|你-Int-S2 aux|会-Inf-S adv|不 aux|会-Inf-S verb|念-Inf-S ?
+%gra:	1|5|NSUBJ 2|5|AUX 3|5|ADVMOD 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*CHI:	不 会 .
+%mor:	adv|不 aux|会-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	F R O G 你 会 念 ?
+%mor:	x|F x|R x|O x|G pron|你-Int-S2 aux|会-Inf-S verb|念-Inf-S ?
+%gra:	1|2|NMOD 2|5|NMOD 3|2|FLAT-FOREIGN 4|3|FLAT-FOREIGN 5|7|NSUBJ 6|7|AUX 7|0|ROOT 8|7|PUNCT
+*EXP:	frog@s 青蛙 .
+%mor:	noun|frog noun|青蛙 .
+%gra:	1|2|NMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	[- eng] where_are_you ?
+%mor:	propn|whereareyou ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	这 本 书 叫作 青蛙 .
+%mor:	det|这-Def noun|本 noun|书 verb|叫作-Inf-S noun|青蛙-Acc .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	你 在 哪里 ?
+%mor:	pron|你-Int-S2 verb|在-Inf-S pron|哪里-Int-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	就是 <一 个> [//] 你 看 .
+%mor:	verb|是-Inf-S pron|你-Int-S2 verb|看-Inf-S .
+%gra:	1|0|ROOT 2|3|NSUBJ 3|1|CCOMP 4|1|PUNCT
+*EXP:	这里 有 个 小 男孩 .
+%mor:	pron|这里-Int-S1 verb|有-Inf-S noun|个 part|小 noun|男孩-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NMOD 4|5|CASE 5|2|OBJ 6|2|PUNCT
+*CHI:	+^ 青蛙 在 这边 .
+%mor:	noun|青蛙 verb|在-Inf-S pron|这边-Int-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	对 .
+%mor:	noun|对 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	青蛙 在 这边 .
+%mor:	noun|青蛙 verb|在-Inf-S pron|这边-Int-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	然后 小 狗 在 这里 .
+%mor:	adv|然后 part|小 noun|狗 verb|在-Inf-S pron|这里-Int-S1 .
+%gra:	1|4|ADVMOD 2|3|CASE 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	就是 一 个 青蛙 小 男孩 跟 小 狗 的 故事 .
+%mor:	aux|是-Inf-S num|一 noun|个 noun|青蛙 part|小 noun|男孩 adp|跟 part|小 noun|狗 part|的 noun|故事 .
+%gra:	1|11|COP 2|6|NUMMOD 3|2|CLF 4|6|NMOD 5|6|CASE 6|11|NMOD 7|11|CASE 8|9|CASE 9|11|NMOD 10|9|CASE 11|0|ROOT 12|11|PUNCT
+*CHI:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 要 不 要 先 看看 ?
+%mor:	pron|你-Int-S2 aux|要-Inf-S adv|不 aux|要-Inf-S sconj|先 verb|看看-Inf-S ?
+%gra:	1|6|NSUBJ 2|6|AUX 3|6|ADVMOD 4|6|AUX 5|6|MARK 6|0|ROOT 7|6|PUNCT
+*EXP:	你 先 看看 .
+%mor:	pron|你-Int-S2 sconj|先 verb|看看-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*EXP:	自己 翻 .
+%mor:	pron|自己-Int-S1 verb|翻-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	这 个 都 是 英文 字 .
+%mor:	det|这-Def noun|个 sconj|都 aux|是-Inf-S noun|英文 part|字 .
+%gra:	1|2|DET 2|6|NSUBJ 3|6|MARK 4|6|COP 5|6|COMPOUND 6|0|ROOT 7|6|PUNCT
+*EXP:	你 先 看 一 遍 .
+%mor:	pron|你-Int-S2 sconj|先 verb|看-Inf-S num|一 noun|遍-Acc .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|5|NUMMOD 5|3|OBJ 6|3|PUNCT
+*EXP:	等 一下 这 一 关 啊 就是 你 看 完 以后 .
+%mor:	verb|等-Inf-S aux|一下-Inf-Perf-S det|这-Def num|一 noun|关-Acc part|啊 verb|是-Inf-S pron|你-Int-S2 verb|看-Inf-S verb|完-Inf-S adp|以后 .
+%gra:	1|7|ADVCL 2|1|AUX 3|5|DET 4|5|NUMMOD 5|1|OBJ 6|7|DISCOURSE 7|0|ROOT 8|9|NSUBJ 9|7|CCOMP 10|9|MARK 11|9|MARK 12|7|PUNCT
+*EXP:	你 就 (.) 讲 .
+%mor:	pron|你-Int-S2 sconj|就 verb|讲-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*EXP:	每 一 个 在 讲 什么 .
+%mor:	det|每-Def num|一 noun|个 adp|在 verb|讲-Inf-S pron|什么-Int-S1 .
+%gra:	1|3|DET 2|3|NUMMOD 3|5|NSUBJ 4|5|CASE 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*EXP:	然后 就 过 关 了 .
+%act:	Chi在看Frog故事书
+%mor:	adv|然后 sconj|就 verb|过-Inf-S verb|关-Inf-S part|了 .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|3|XCOMP 5|3|DISCOURSE 6|3|PUNCT
+*EXP:	好 了 吗 ?
+%mor:	adj|好-S1 part|了 part|吗 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|DISCOURSE 4|1|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	那 你 可以 开始 讲 了 .
+%mor:	pron|那-Int-S1 pron|你-Int-S2 aux|可以-Inf-S verb|开始-Inf-S verb|讲-Inf-S part|了 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|XCOMP 6|4|DISCOURSE 7|4|PUNCT
+*EXP:	嗯 ?
+%mor:	punct|嗯 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	Chi .
+%mor:	x|Chi .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 开始 讲 了 吗 ?
+%mor:	pron|你-Int-S2 verb|开始-Inf-S verb|讲-Inf-S part|了 part|吗 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|2|DISCOURSE 5|2|DISCOURSE 6|2|PUNCT
+*EXP:	你 开始 +/.
+%mor:	pron|你-Int-S2 verb|开始-Inf-S +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	我 在 想 . 0_1015
+%mor:	pron|我-Int-S1 adv|在 verb|想-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*EXP:	喔 . 1015_1484
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	好 . 1484_1893
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 在 想 . 1893_2424
+%mor:	pron|你-Int-S2 adv|在 verb|想-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*EXP:	你 先 想 . 2424_2814
+%mor:	pron|你-Int-S2 sconj|先 aux|想-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*CHI:	狗狗 它 在 看 里面 的 青蛙 . 2814_11866
+%mor:	noun|狗狗 pron|它-Int-S3 adp|在 verb|看-Inf-S noun|里面 part|的 noun|青蛙-Acc .
+%gra:	1|2|NMOD 2|4|NSUBJ 3|4|CASE 4|0|ROOT 5|7|NMOD 6|5|CASE 7|4|OBJ 8|4|PUNCT
+*EXP:	嗯 . 11866_12156
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	他 也 在 看 的 时候 +... 12156_16621
+%mor:	pron|他-Int-S3 sconj|也 adv|在 verb|看-Inf-S sconj|的 noun|时候 +...
+%gra:	1|4|NSUBJ 2|4|MARK 3|4|ADVMOD 4|6|ACL-RELCL 5|4|MARK-REL 6|0|ROOT 7|6|PUNCT
+*EXP:	嗯 . 16621_17367
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然后 他们 睡觉 的时后 . 17367_24503
+%mor:	adv|然后 pron|他-Int-P3 verb|睡觉-Inf-S adp|的时后 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	青蛙 就 跑 出来 . 24503_26073
+%mor:	noun|青蛙 sconj|就 verb|跑-Inf-S verb|出来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	然后 xxx 就 不 见 . 26073_28654
+%mor:	adv|然后 sconj|就 adv|不 verb|见-Inf-S .
+%gra:	1|4|ADVMOD 2|4|MARK 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*EXP:	喔 . 28654_30460
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	睡觉 的时后 . 30460_31048
+%mor:	verb|睡觉-Inf-S adp|的时后 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|PUNCT
+*EXP:	青蛙 跑 出来 . 31048_31612
+%mor:	noun|青蛙 verb|跑-Inf-S verb|出来-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	然后 就 不 见 了 . 31612_32396
+%mor:	adv|然后 sconj|就 adv|不 verb|见-Inf-S part|了 .
+%gra:	1|4|ADVMOD 2|4|MARK 3|4|ADVMOD 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*CHI:	然后 他 就 <在> [/] 在 房间 找 . 32396_37954
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 verb|在-Inf-S noun|房间-Acc verb|找-Inf-S .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|MARK 4|6|ADVCL 5|4|OBJ 6|0|ROOT 7|6|PUNCT
+*CHI:	然后 找 不 到 . 37954_39160
+%mor:	adv|然后 verb|找-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|2|PUNCT
+*CHI:	又 在 外面 找 . 39160_40353
+%mor:	sconj|又 verb|在-Inf-S noun|外面-Acc verb|找-Inf-S .
+%gra:	1|4|MARK 2|4|ADVCL 3|2|OBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	也 找 不 到 . 40353_41223
+%mor:	sconj|也 verb|找-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|2|PUNCT
+*EXP:	嗯 . 41223_41810
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	外面 找 . 41810_42636
+%mor:	noun|外面 verb|找-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*EXP:	也 找 不 到 . 42636_43074
+%mor:	sconj|也 verb|找-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|2|PUNCT
+*CHI:	+^ 然后 呢 xxx 它 的 头 <在> [/] 在 杯子 里面 . 43074_49142
+%mor:	adv|然后 aux|呢-Inf-Neg-S pron|它-Int-S3 part|的 noun|头-Acc adp|在 noun|杯子 noun|里面 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|DET 4|3|CASE 5|2|OBJ 6|7|CASE 7|5|NMOD 8|7|ACL 9|2|PUNCT
+*CHI:	然后 呢 它 跳 下去 . 49142_51571
+%mor:	adv|然后 verb|呢-Inf-Neg-S pron|它-Int-S3 verb|跳-Inf-S verb|下去-Inf-S .
+%gra:	1|4|ADVMOD 2|4|ADVCL 3|4|NSUBJ 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*CHI:	然后 杯子 就 破 掉 了 . 51571_53426
+%mor:	adv|然后 noun|杯子 sconj|就 verb|破-Inf-S verb|掉-Inf-S aux|了-Inf-Perf-S .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|4|AUX 7|4|PUNCT
+*EXP:	杯子 就 破 掉 了 . 53426_54261
+%mor:	noun|杯子 sconj|就 verb|破-Inf-S verb|掉-Inf-S part|了 .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|MARK 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	+^ 然后 他 就 很 生气 . 54261_55691
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 adv|很 adj|生气-S1 .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	<跟> [//] 就 骂 它 . 55691_58628
+%mor:	sconj|就 verb|骂-Inf-S pron|它-Int-S3 .
+%gra:	1|2|MARK 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	就 骂 它 . 58628_58963
+%mor:	sconj|就 verb|骂-Inf-S pron|它-Int-S3 .
+%gra:	1|2|MARK 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	<他> [//] 青蛙 在 哪里 . 58963_62635
+%mor:	noun|青蛙 verb|在-Inf-S pron|哪里-Int-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	然后 啊 +... 62635_63475
+%com:	statement 1
+%mor:	adv|然后 part|啊 +...
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	++ 他 在 找 . 63475_65394
+%com:	statement 1
+%mor:	pron|他-Int-S3 adv|在 verb|找-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	然后 他 又 躲 到 洞 里面 去 找 . 65394_71547
+%mor:	adv|然后 pron|他-Int-S3 sconj|又 verb|躲-Inf-S verb|到-Inf-S noun|洞-Acc noun|里面 sconj|去 verb|找-Inf-S .
+%gra:	1|9|ADVMOD 2|9|NSUBJ 3|4|MARK 4|9|ADVCL 5|4|MARK 6|4|OBJ 7|6|APPOS 8|9|MARK 9|0|ROOT 10|9|PUNCT
+*CHI:	结果 +... 71547_72024
+%mor:	noun|结果 +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	他 躲 到 洞 里面 去 找 . 72024_75567
+%mor:	pron|他-Int-S3 verb|躲-Inf-S verb|到-Inf-S noun|洞-Acc noun|里面-Acc sconj|去 verb|找-Inf-S .
+%gra:	1|7|NSUBJ 2|7|ADVCL 3|2|MARK 4|2|OBJ 5|2|OBJ 6|7|MARK 7|0|ROOT 8|7|PUNCT
+*CHI:	然后 找 .
+%mor:	adv|然后 verb|找-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	找 找 . 75567_78213
+%mor:	verb|找-Inf-S verb|找-Inf-S .
+%gra:	1|0|ROOT 2|1|XCOMP 3|1|PUNCT
+*CHI:	在 洞 里面 找 . 78213_79511
+%mor:	verb|在-Inf-S noun|洞-Acc noun|里面 verb|找-Inf-S .
+%gra:	1|4|ADVCL 2|1|OBJ 3|2|ACL 4|0|ROOT 5|4|PUNCT
+*EXP:	嗯 . 79511_80375
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然后 又 跑 出来 一 个 猫头鹰 . 80375_83659
+%mor:	adv|然后 sconj|又 verb|跑-Inf-S verb|出来-Inf-S num|一 noun|个 noun|猫头鹰-Acc .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|3|MARK 5|7|NUMMOD 6|5|CLF 7|3|OBJ 8|3|PUNCT
+*EXP:	又 跑 出来 一 个 猫头鹰 . 83659_84949
+%mor:	sconj|又 verb|跑-Inf-S verb|出来-Inf-S num|一 noun|个 noun|猫头鹰-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|2|MARK 4|6|NUMMOD 5|4|CLF 6|2|OBJ 7|2|PUNCT
+*CHI:	然后 呢 兔子 就 逃 走 了 . 84949_87559
+%mor:	adv|然后 verb|呢-Inf-Neg-S noun|兔子-Acc sconj|就 verb|逃-Inf-S verb|走-Inf-S part|了 .
+%gra:	1|6|ADVMOD 2|6|ADVCL 3|2|OBJ 4|6|MARK 5|6|ADVCL 6|0|ROOT 7|6|DISCOURSE 8|6|PUNCT
+*EXP:	就 逃 走 了 . 87559_88675
+%mor:	sconj|就 verb|逃-Inf-S verb|走-Inf-S part|了 .
+%gra:	1|3|MARK 2|3|ADVCL 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*CHI:	<然后 呢> [/] 然后 他 就 摔 到 石头 上面 . 88675_92723
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 verb|摔-Inf-S verb|到-Inf-S noun|石头-Acc noun|上面 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|4|OBJ 7|6|ACL 8|4|PUNCT
+*EXP:	他 就 摔 到 石头 上 +... 92723_93908
+%mor:	pron|他-Int-S3 sconj|就 verb|摔-Inf-S verb|到-Inf-S noun|石头-Acc noun|上 +...
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|MARK 5|3|OBJ 6|5|ACL 7|3|PUNCT
+*CHI:	然后 <在> [/] 在 石头 上 找 青蛙 . 93908_97683
+%mor:	adv|然后 verb|在-Inf-S noun|石头-Acc noun|上 verb|找-Inf-S noun|青蛙-Acc .
+%gra:	1|5|ADVMOD 2|5|ADVCL 3|2|OBJ 4|3|ACL 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*EXP:	找 青蛙 . 97683_98465
+%mor:	verb|找-Inf-S noun|青蛙-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	然后 就 被 一 只 鹿 弄 到 . 98465_102409
+%mor:	adv|然后 sconj|就 aux|被-Inf-S num|一 noun|只 noun|鹿 verb|弄-Inf-S verb|到-Inf-S .
+%gra:	1|7|ADVMOD 2|7|MARK 3|7|AUX-PASS 4|6|NUMMOD 5|4|CLF 6|7|NSUBJ 7|0|ROOT 8|7|MARK 9|7|PUNCT
+*EXP:	就 被 一 只 鹿 弄 到 . 102409_103820
+%mor:	sconj|就 aux|被-Inf-S num|一 noun|只 noun|鹿 verb|弄-Inf-S verb|到-Inf-S .
+%gra:	1|6|MARK 2|6|AUX-PASS 3|5|NUMMOD 4|3|CLF 5|6|NSUBJ 6|0|ROOT 7|6|MARK 8|6|PUNCT
+*CHI:	然后 他 就 把 他 载 走 了 . 103820_108314
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 adp|把 pron|他-Int-S3 verb|载-Inf-S verb|走-Inf-S part|了 .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|MARK 4|5|CASE 5|6|OBL-PATIENT 6|0|ROOT 7|6|MARK 8|6|DISCOURSE 9|6|PUNCT
+*EXP:	他 就 把 他 载 走 . 108314_109250
+%mor:	pron|他-Int-S3 sconj|就 adp|把 pron|他-Int-S3 verb|载-Inf-S verb|走-Inf-S .
+%gra:	1|5|NSUBJ 2|5|MARK 3|4|CASE 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|PUNCT
+*CHI:	然后 它 就 把 他 丢 到 这 下面 . 109250_111509
+%mor:	adv|然后 pron|它-Int-S3 sconj|就 adp|把 pron|他-Int-S3 verb|丢-Inf-S verb|到-Inf-S det|这-Def noun|下面-Acc .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|MARK 4|5|CASE 5|6|OBL-PATIENT 6|0|ROOT 7|6|MARK 8|9|DET 9|6|OBJ 10|6|PUNCT
+*EXP:	把 他 丢 到 这 下面 . 111509_113144
+%mor:	adp|把 pron|他-Int-S3 verb|丢-Inf-S verb|到-Inf-S det|这-Def noun|下面-Acc .
+%gra:	1|2|CASE 2|3|OBL-PATIENT 3|0|ROOT 4|3|MARK 5|6|DET 6|3|OBJ 7|3|PUNCT
+*CHI:	然后 他 就 掉 到 泥巴 里面 . 113144_116469
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 verb|掉-Inf-S verb|到-Inf-S noun|泥巴-Acc noun|里面 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|4|OBJ 7|6|ACL 8|4|PUNCT
+*EXP:	掉 到 泥巴 里面 . 116469_117679
+%mor:	verb|掉-Inf-S verb|到-Inf-S noun|泥巴 noun|里面-Acc .
+%gra:	1|0|ROOT 2|1|MARK 3|4|NMOD 4|1|OBJ 5|1|PUNCT
+*CHI:	然后 呢 他 起来 的 时候 . 117679_121399
+%mor:	adv|然后 verb|呢-Inf-Neg-S pron|他-Int-S3 verb|起来-Inf-S sconj|的 noun|时候 .
+%gra:	1|2|ADVMOD 2|6|ACL-RELCL 3|4|NSUBJ 4|2|MARK 5|2|MARK-REL 6|0|ROOT 7|6|PUNCT
+*CHI:	兔子 在 他 头 上 . 121399_123547
+%mor:	noun|兔子 adp|在 pron|他-Int-S3 part|头 adp|上 .
+%gra:	1|0|ROOT 2|4|CASE 3|4|COMPOUND 4|1|CONJ 5|4|CASE 6|1|PUNCT
+*EXP:	起来 的时后 . 123547_124198
+%mor:	verb|起来-Inf-S noun|的时后-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*EXP:	<他 在> [//] 兔子 在 他 头 上 . 124198_125307
+%mor:	noun|兔子 adp|在 pron|他-Int-S3 part|头 adp|上 .
+%gra:	1|0|ROOT 2|4|CASE 3|4|COMPOUND 4|1|CONJ 5|4|CASE 6|1|PUNCT
+*CHI:	然后 他 就 说 . 125307_127305
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 verb|说-Inf-S .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|PUNCT
+*CHI:	+" 小 声 一 点 . 127305_127746
+%mor:	part|小 noun|声 num|一 noun|点 .
+%gra:	1|2|CASE 2|0|ROOT 3|4|NUMMOD 4|2|ACL 5|2|PUNCT
+*EXP:	小 声 一 点 . 127746_128444
+%mor:	part|小 noun|声 num|一 noun|点 .
+%gra:	1|2|CASE 2|0|ROOT 3|4|NUMMOD 4|2|ACL 5|2|PUNCT
+*CHI:	+^ 他 就 翻 过去 . 128444_130381
+%mor:	pron|他-Int-S3 sconj|就 verb|翻-Inf-S noun|过去-Acc .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	然后 就 这样 . 130381_133264
+%mor:	adv|然后 sconj|就 pron|这样-Int-S1 .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*CHI:	然后 他 就 听 到 一 个 声音 . 133264_135755
+%mor:	adv|然后 pron|他-Int-S3 sconj|就 verb|听-Inf-S verb|到-Inf-S num|一 noun|个 noun|声音-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|8|NUMMOD 7|6|CLF 8|4|OBJ 9|4|PUNCT
+*CHI:	然后 啊 他 就 找 到 青蛙 了 . 135755_139435
+%mor:	adv|然后 verb|啊-Inf-Neg-S pron|他-Int-S3 sconj|就 verb|找-Inf-S verb|到-Inf-S noun|青蛙-Acc part|了 .
+%gra:	1|5|ADVMOD 2|5|ADVCL 3|5|NSUBJ 4|5|MARK 5|0|ROOT 6|5|MARK 7|5|OBJ 8|5|DISCOURSE 9|5|PUNCT
+*EXP:	找 到 青蛙 了 . 139435_140588
+%mor:	verb|找-Inf-S verb|到-Inf-S noun|青蛙-Acc part|了 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|OBJ 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	好 . 140588_142505
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	讲 得 很 棒 喔 .
+%mor:	verb|讲-Inf-S part|得 adv|很 adj|棒-S1 adj|喔-S1 .
+%gra:	1|0|ROOT 2|1|COMPOUND-EXT 3|4|ADVMOD 4|1|XCOMP 5|1|XCOMP 6|1|PUNCT
+@End

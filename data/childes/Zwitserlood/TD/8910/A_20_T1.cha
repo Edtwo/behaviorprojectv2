@@ -1,0 +1,84 @@
+@UTF8
+@PID:	11312/a-00061461-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|8;01.01|female|TD||Target_Child|||
+@Media:	A_20_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_8910_A_20_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	nou .
+%mor:	adv|nou .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	papa kan je helpen met <dit> [///] een zeepkar maken ? 3511_6497
+%mor:	noun|papa-Acc aux|kunnen-Fin-Pres-S pron|je-Prs-Nom-S2 verb|helpen-Inf-S adp|met det|een-Ind noun|zeepkar verb|maken-Inf-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|8|OBL-ARG 8|4|XCOMP 9|4|PUNCT
+*CHI:	(0.724) uh (0.849) ja hoor dat wil ik best doen . 7341_10388
+%mor:	intj|uh intj|ja intj|hoor pron|dat-Dem-S3 verb|willen-Fin-Pres-S pron|ik-Prs-Nom-S1 adj|best-S1 verb|doen-Inf-S .
+%gra:	1|5|PARATAXIS 2|1|FIXED 3|1|FIXED 4|8|OBJ 5|0|ROOT 6|5|NSUBJ 7|8|ADVMOD 8|5|XCOMP 9|5|PUNCT
+*CHI:	(10.155) kom (0.302) gaan we van de heuvel af . 20371_22417
+%mor:	verb|komen-Fin-Pres-S verb|gaan-Fin-Pres-P pron|we-Prs-Nom-S1 adp|van det|de-Def noun|heuvel adp|af .
+%gra:	1|2|XCOMP 2|0|ROOT 3|2|NSUBJ 4|6|CASE 5|6|DET 6|2|OBL 7|2|COMPOUND-PRT 8|2|PUNCT
+*CHI:	(1.360) &=joepie daar gaan we . 24206_25309
+%mor:	adv|daar verb|gaan-Fin-Pres-P pron|we-Prs-Nom-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	(2.630) &=au (0.801) um (2.565) um .
+%mor:	x|um x|um .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(3.634) de <zeewaag> [//] (1.241) zee(p)wagen is kapot . 36720_40605
+%mor:	det|de-Def noun|zeewagen aux|zijn-Fin-Pres-S adj|kapot-S1 .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	(2.589) um (1.009) ze gaan huilend naar hun va:der toe . 41187_47717
+%mor:	intj|um pron|ze-Prs-S3 verb|gaan-Fin-Pres-P verb|huilen-Part-S adp|naar pron|hun-Prs-S3 noun|vader adp|toe .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVCL 5|7|CASE 6|7|NMOD-POSS 7|3|OBL 8|3|COMPOUND-PRT 9|3|PUNCT
+*CHI:	en hun vader maakt hem weer helemaal heel . 47658_49099
+%mor:	cconj|en pron|hun-Prs-S3 noun|vader verb|maken-Fin-Pres-S pron|hem-Prs-Acc-S3 adv|weer adv|helemaal adj|heel-S1 .
+%gra:	1|4|MARK 2|3|NMOD-POSS 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|ADVMOD 7|8|ADVMOD 8|4|ADVMOD 9|4|PUNCT
+*INV:	heel goed .
+%mor:	adj|heel-S1 adj|goed-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+@Comment:	Story Two
+*INV:	begin maar . 53410_54170
+%mor:	noun|begin-Neut cconj|maar .
+%gra:	1|0|ROOT 2|1|PARATAXIS 3|1|PUNCT
+*CHI:	mag ik alstublieft een patatzakje ? 54191_55773
+%mor:	verb|mogen-Fin-Pres-S pron|ik-Prs-Nom-S1 verb|alstublieft-Fin-Pres-S det|een-Ind noun|patatzak-Neut-Acc ?
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|ADVMOD 4|5|DET 5|1|OBJ 6|1|PUNCT
+*CHI:	(1.069) ja hoor . 56034_57876
+%mor:	intj|ja intj|hoor .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(1.514) &+jamjamjam (1.140) lekker . 61281_61781
+%mor:	adj|lekker-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(1.597) &=flup (0.469) op . 64265_64765
+%mor:	adp|op .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(1.395) &=jippie een ballon . 66007_67208
+%mor:	det|een-Ind noun|ballon .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	(2.951) nou jammer mijn ballon is weg . 70554_72826
+%mor:	adv|nou adj|jammer-S1 pron|mijn-Prs-S1 noun|ballon aux|zijn-Fin-Pres-S adv|weg .
+%gra:	1|2|ADVMOD 2|6|ADVMOD 3|4|NMOD-POSS 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|6|PUNCT
+*CHI:	(13.291) <papa> [/] (0.469) papa (0.279) mijn ballon . 85990_88673
+%mor:	noun|papa pron|mijn-Prs-S1 noun|ballon .
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|1|PARATAXIS 4|1|PUNCT
+*CHI:	(1.591) kijk hier is een clown . 90356_91918
+%mor:	verb|kijken-Fin-Pres-S adv|hier verb|zijn-Fin-Pres-S det|een-Ind noun|clown .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|COP 4|5|DET 5|1|NSUBJ 6|1|PUNCT
+*CHI:	die verkoopt ballonnen . 91758_92899
+%mor:	pron|die-Dem-S3 verb|verkopen-Fin-Pres-S noun|ballon-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	(0.635) wil je er een ? 93781_94702
+%mor:	verb|willen-Fin-Pres-S pron|je-Prs-Nom-S2 adv|er num|één ?
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|OBJ 4|3|NUMMOD 5|1|PUNCT
+*CHI:	(1.270) <ja> [/] ja hoor . 95864_97205
+%mor:	intj|ja intj|hoor .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(0.914) &=jippie nieuwe ballon . 98628_99529
+%mor:	adj|nieuw-S1 noun|ballon .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+@End

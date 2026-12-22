@@ -1,0 +1,78 @@
+@UTF8
+@PID:	11312/a-00061542-1
+@Begin
+@Languages:	nld
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	nld|Zwitserlood|CHI|4;01.|male|TD||Target_Child|||
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@Media:	A_17_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_A_17_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*CHI:	een kruiwagen .
+%mor:	det|een-Ind noun|kruiwaag .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	(3.743) <hij> [/] hij hamert . 7200_7941
+%mor:	pron|hij-Prs-Nom-S3 verb|hameren-Fin-Pres-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	(3.930) hij duwt . 7902_12954
+%mor:	pron|hij-Prs-Nom-S3 verb|duwen-Fin-Pres-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	vertel maar . 12775_13816
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	(0.967) uh (1.655) hij duwt wel . 16461_19285
+%mor:	intj|uh pron|hij-Prs-Nom-S3 verb|duwen-Fin-Pres-S adv|wel .
+%gra:	1|3|PARATAXIS 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	(1.422) en daar gaan ze superhard racen . 20968_23051
+%mor:	cconj|en adv|daar verb|gaan-Fin-Pres-P pron|ze-Prs-S3 adj|superhard-S1 verb|racen-Inf-S .
+%gra:	1|3|MARK 2|6|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|ADVMOD 6|3|XCOMP 7|3|PUNCT
+*CHI:	(2.147) daar <is> [///] (0.902) rijden ze tegen een boom aan . 23292_27919
+%mor:	adv|daar verb|rijden-Fin-Pres-P pron|ze-Prs-S3 adp|tegen det|een-Ind noun|boom adp|aan .
+%gra:	1|2|OBL-ARG 2|0|ROOT 3|2|NSUBJ 4|6|CASE 5|6|DET 6|2|OBL 7|1|CASE 8|2|PUNCT
+*CHI:	(1.012) en daar is tie kapot . 29801_31924
+%mor:	cconj|en adv|daar aux|zijn-Fin-Pres-S noun|tie adj|kapot-S1 .
+%gra:	1|5|MARK 2|5|ADVMOD 3|5|COP 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(1.208) en hij moet helemaal weer naar huis lopen . 32246_36714
+%mor:	cconj|en pron|hij-Prs-Nom-S3 aux|moeten-Fin-Pres-S adv|helemaal adv|weer adp|naar noun|huis-Neut verb|lopen-Inf-S .
+%gra:	1|8|MARK 2|8|NSUBJ 3|8|AUX 4|5|ADVMOD 5|8|ADVMOD 6|7|CASE 7|8|OBL 8|0|ROOT 9|8|PUNCT
+*CHI:	(1.171) en nou maakt ie het weer . 37076_39059
+%mor:	cconj|en adv|nou verb|maken-Fin-Pres-S pron|hij-Prs-Nom-S3 det|het-Def noun|weer-Neut-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+@Comment:	Story Two
+*CHI:	hij <beg> [///] <g> [/] gaat zeker een ijsje eten . 42104_44767
+%mor:	pron|hij-Prs-Nom-S3 verb|gaan-Fin-Pres-S adj|zeker-S1 det|een-Ind noun|ijs-Neut-Acc verb|eten-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|ADVMOD 4|5|DET 5|6|OBJ 6|2|XCOMP 7|2|PUNCT
+*CHI:	(1.755) en dan gaat ie hem (0.278) opeten . 46490_48873
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-S pron|hij-Prs-Nom-S3 pron|hem-Prs-Acc-S3 verb|opeten-Inf-S .
+%gra:	1|3|MARK 2|6|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|OBJ 6|3|XCOMP 7|3|PUNCT
+*CHI:	(0.994) en daarna gooit ie het weg . 50415_52437
+%mor:	cconj|en adv|daarna verb|weggooien-Fin-Pres-S pron|hij-Prs-Nom-S3 pron|het-Prs-S3 adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(1.108) en daarna had ie een ballon vast . 52098_53839
+%mor:	cconj|en adv|daarna verb|hebben-Fin-Past-S pron|hij-Prs-Nom-S3 det|een-Ind noun|ballon-Acc adj|vast-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.980) en daarna valt die om . 56381_58303
+%mor:	cconj|en adv|daarna verb|vallen-Fin-Pres-S pron|die-Dem-S3 adp|om .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*INV:	valt ze . 59205_60045
+%mor:	verb|vallen-Fin-Pres-S pron|ze-Prs-S3 .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|PUNCT
+*CHI:	(0.629) en daarna komt (0.442) papa . 60507_62529
+%mor:	cconj|en adv|daarna verb|komen-Fin-Pres-S noun|papa .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|PUNCT
+*CHI:	(0.506) en dan mag ze een ballon . 63030_64412
+%mor:	cconj|en adv|dan verb|mogen-Fin-Pres-S pron|ze-Prs-S3 det|een-Ind noun|ballon-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+*CHI:	<en dan> [/] (1.035) <en dan die> [//] <dan> [/] uh (0.269) dan heeft ze weer een ballon . 64673_69139
+%mor:	intj|uh adv|dan verb|hebben-Fin-Pres-S pron|ze-Prs-S3 adv|weer det|een-Ind noun|ballon-Acc .
+%gra:	1|3|PARATAXIS 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|7|DET 7|3|OBJ 8|3|PUNCT
+*INV:	uitverteld ?
+%mor:	verb|uitvertellen-Part-S ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	ja goed zo . 73174_74364
+%mor:	intj|ja adj|goed-S1 adv|zo .
+%gra:	1|3|PARATAXIS 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+@End

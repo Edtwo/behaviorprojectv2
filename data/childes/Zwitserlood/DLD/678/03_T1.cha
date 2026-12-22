@@ -1,0 +1,81 @@
+@UTF8
+@PID:	11312/a-00061735-1
+@Begin
+@Languages:	nld
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	nld|Zwitserlood|CHI|6;05.|female|DLD||Target_Child|||
+@ID:	nld|Zwitserlood|INV|||anonymous||Investigator|||
+@Media:	03_T1, audio
+@Location:	The Netherlands
+@Situation:	Child Zwitserlood_DLD_678_03_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, SLI
+*CHI:	<Jos> [//] (0.850) <nee> [//] (1.288) de Jos heet ie [: hij] . 5000_8714
+%mor:	det|de-Def propn|Jos verb|heten-Fin-Pres-S pron|hij-Prs-Nom-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|NSUBJ 5|3|PUNCT
+*INV:	ja . 8836_9336
+%mor:	intj|ja .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(0.656) Jos (1.509) e(n) (1.088) Ineke (2.138) die (0.387) hebben een nieuw(e) kinderwagen gekocht . 13440_18999
+%mor:	propn|Jos cconj|en propn|Ineke pron|die-Dem-S3 aux|hebben-Fin-Pres-P det|een-Ind adj|nieuw-S1 noun|kindwagen-Acc verb|kopen-Part-S .
+%gra:	1|9|NSUBJ 2|3|CC 3|1|CONJ 4|9|NSUBJ 5|9|AUX 6|8|DET 7|8|AMOD 8|9|OBJ 9|0|ROOT 10|9|PUNCT
+*CHI:	(2.770) en <toen> [/] (1.794) <toen een zus> [//] toen (0.337) die alle +... 27310_30953
+%mor:	cconj|en sconj|toen pron|die-Dem-S3 det|al-Def +...
+%gra:	1|4|MARK 2|4|MARK 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.681) buggy toen <k> [/] (0.393) kapot .
+%mor:	noun|buggy adv|toen adj|kapot-S1 .
+%gra:	1|0|ROOT 2|1|AMOD 3|1|PARATAXIS 4|1|PUNCT
+*CHI:	(2.682) toen (0.675) vader een andere buggy . 31453_38339
+%mor:	sconj|toen noun|vader det|een-Ind adj|ander-S1 noun|buggy .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	toen die heel hard rij(d)en . 41380_43162
+%mor:	sconj|toen pron|die-Dem-S3 adj|heel-S1 adj|hard-S1 verb|rijden-Fin-Pres-P .
+%gra:	1|5|MARK 2|5|NSUBJ 3|4|ADVMOD 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.569) en toen (1.457) help ! 43803_46126
+%mor:	cconj|en sconj|toen verb|help-Fin-Pres-S !
+%gra:	1|3|MARK 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*CHI:	(1.063) toen &=meeeh ! 47348_47848
+%mor:	adv|toen !
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(0.675) toen die was tegen gebo(t)st . 49471_51393
+%mor:	sconj|toen pron|die-Dem-S3 aux|zijn-Fin-Past-S adp|tegen verb|botsen-Part-S .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|AUX 4|5|COMPOUND-PRT 5|0|ROOT 6|5|PUNCT
+*CHI:	<toen> [/] (0.331) toen die <viel> [//] vallen . 51794_53836
+%mor:	sconj|toen pron|die-Dem-S3 verb|vallen-Fin-Pres-P .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	en toen (0.300) weer kapot was . 53977_55939
+%mor:	cconj|en adv|toen adv|weer adj|kapot-S1 aux|zijn-Fin-Past-S .
+%gra:	1|4|MARK 2|4|ADVMOD 3|4|ADVMOD 4|0|ROOT 5|4|COP 6|4|PUNCT
+*CHI:	toen (0.415) vader <heel> [/] (0.403) <heel> [/] (0.359) <heel> [/] (0.289) heel boos . 56500_60284
+%mor:	sconj|toen noun|vader adj|heel-S1 adj|boos-S1 .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+@Comment:	Story Two
+*CHI:	<en toen> [/] <en toen> [//] een meisje toen +... 60325_67013
+%mor:	det|een-Ind noun|meisje-Neut adv|toen +...
+%gra:	1|2|DET 2|0|ROOT 3|2|AMOD 4|2|PUNCT
+*CHI:	(0.594) en toen de winkel <toen> [/] open was , toen (0.419) heb (0.425) meneer een patatje (0.387) ge:koopt . 66894_71539
+%mor:	cconj|en sconj|toen det|de-Def noun|winkel adj|open-S1 aux|zijn-Fin-Past-S cm|cm adv|toen aux|hebben-Fin-Pres-S noun|meneer det|een-Ind noun|pata-Neut-Acc verb|kopen-Part-S .
+%gra:	1|13|MARK 2|5|MARK 3|4|DET 4|5|NSUBJ 5|13|ADVCL 6|5|COP 7|5|PUNCT 8|13|ADVMOD 9|13|AUX 10|13|NSUBJ 11|12|DET 12|13|OBJ 13|0|ROOT 14|13|PUNCT
+*CHI:	(0.303) toen hij een hapje gedaan . 72820_75021
+%mor:	sconj|toen pron|hij-Prs-Nom-S3 det|een-Ind noun|hapje-Neut-Acc verb|doen-Part-S .
+%gra:	1|5|MARK 2|5|NSUBJ 3|4|DET 4|5|OBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(1.607) <en toen> [/] (1.438) <en toen> [//] eh (3.714) hij (0.381) toen op de grond gevallen . 76822_87309
+%mor:	verb|opehten-Fin-Pres-S pron|hij-Prs-Nom-S3 adv|toen adp|op det|de-Def noun|grond verb|vallen-Part-S .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|7|ADVMOD 4|6|CASE 5|6|DET 6|7|OBL 7|1|XCOMP 8|1|PUNCT
+*CHI:	(1.175) kom help !
+%mor:	verb|komen-Fin-Pres-S noun|help-Acc !
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	(0.931) <en toen> [/] (0.400) en <toen> [/] (1.030) toen kom maar ! 90030_94696
+%mor:	cconj|en adv|toen verb|komen-Fin-Pres-S adv|maar !
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	<ha> [//] (1.100) hij had weer +...
+%mor:	pron|hij-Prs-Nom-S3 verb|hebben-Fin-Past-S adv|weer +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	(0.499) <wilt> [//] (0.462) <wil> [/] (0.379) wil je (0.847) ballon weer (0.878) hebben ? 97460_103729
+%mor:	verb|willen-Fin-Pres-S pron|je-Prs-S2 noun|ballon adv|weer verb|hebben-Inf-S ?
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|1|NSUBJ 4|5|ADVMOD 5|1|XCOMP 6|1|PUNCT
+*CHI:	(0.558) oké (0.731) ik (0.470) wil dat wel . 104150_107968
+%mor:	intj|oké pron|ik-Prs-Nom-S1 verb|willen-Fin-Pres-S pron|dat-Dem-S3 adv|wel .
+%gra:	1|3|PARATAXIS 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|3|PUNCT
+@End

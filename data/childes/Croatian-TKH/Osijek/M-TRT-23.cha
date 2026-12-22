@@ -1,0 +1,171 @@
+@UTF8
+@PID:	11312/a-00032481-1
+@Begin
+@Languages:	hrv
+@Participants:	CHI Target_Child, INV Maja Investigator
+@ID:	hrv|Croatian-TKH|CHI|4;02.21|male|||Target_Child|||
+@ID:	hrv|Croatian-TKH|INV|||||Investigator|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=hrv | 2026-05-04T05:51:47-04:00]
+@Media:	M-TRT-23, audio, missing
+@Location:	Osijek
+@Situation:	Story telling - Frog , where are you?
+@Transcriber:	Maja Mamula
+@Types:	cross, retell, TD
+*CHI:	<vidim kako on> [//] vidi pas žabu .
+%mor:	verb|vidjeti-Fin-Ind-Pres-S3 noun|pas-Masc-Acc noun|žaba-Fem-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|OBJ 4|1|PUNCT
+*INV:	može molim te samo malo glasnije ?
+%mor:	verb|moći-Fin-Ind-Pres-S3 verb|moliti-Fin-Ind-Pres-S1 cconj|te adv|samo adv|malo adv|glasno ?
+%gra:	1|0|ROOT 2|1|XCOMP 3|6|CC 4|5|ADVMOD 5|6|ADVMOD 6|1|ADVMOD 7|1|PUNCT
+*CHI:	dobro .
+%mor:	adv|dobro .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	pas vidi žabu .
+%mor:	noun|pas-Masc-Nom verb|vidjeti-Fin-Ind-Pres-S3 noun|žaba-Fem-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	i onda 0je pobjegla .
+%mor:	cconj|i adv|onda verb|pobjeći-Part-Past-S .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	i onda <tražila je> [* m] u čizmi .
+%err:	tražila je = je tražio
+%mor:	cconj|i adv|onda verb|tražiti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 adp|u noun|čizma-Fem-Acc .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|AUX 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	pas se ugur(a)o u bocu .
+%mor:	noun|pas-Masc-Nom pron|sebe-Prs-Acc-reflx-S1 verb|ugurati-Part-Past-S adp|u noun|boca-Fem-Acc .
+%gra:	1|3|NSUBJ 2|3|EXPL 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	liz(a)o ga je .
+%mor:	verb|lizati-Part-Past-S pron|on-Prs-Acc-S3 aux|biti-Fin-Ind-Pres-S3 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|AUX 4|1|PUNCT
+*CHI:	razbio <se u> [* m] bocu .
+%err:	se u = je
+%mor:	verb|razbiti-Part-Past-S pron|sebe-Prs-Acc-reflx-S1 adp|u noun|boca-Fem-Acc .
+%gra:	1|0|ROOT 2|1|EXPL 3|4|CASE 4|1|OBL 5|1|PUNCT
+*CHI:	<tra> [///] rek(a)o je +"/.
+%mor:	verb|reći-Part-Past-S aux|biti-Fin-Ind-Pres-S3 +"/.
+%gra:	1|0|ROOT 2|1|AUX 3|1|PUNCT
+*CHI:	+" ža:ba: [* m] gdje: si: ?
+%err:	zaba = žabo
+%mor:	noun|žaba-Fem-Nom adv|gdje aux|biti-Fin-Ind-Pres-S2 ?
+%gra:	1|0|ROOT 2|3|ADVMOD 3|1|COP 4|1|PUNCT
+*CHI:	tražio ga [* m] je .
+%err:	ga = ju
+%mor:	verb|tražiti-Part-Past-S pron|on-Prs-Acc-S3 aux|biti-Fin-Ind-Pres-S3 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|AUX 4|1|PUNCT
+*CHI:	htjeo [* m] 0ju je uzeti .
+%err:	htjeo = htio
+%mor:	verb|htjeti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 verb|uzeti-Inf-S .
+%gra:	1|0|ROOT 2|1|AUX 3|1|XCOMP 4|1|PUNCT
+*CHI:	0 .
+*CHI:	<vjeve> [//] je vjeverica +...
+%mor:	aux|biti-Fin-Ind-Pres-S3 noun|vjeverica-Fem-Nom +...
+%gra:	1|2|COP 2|0|ROOT 3|2|PUNCT
+*CHI:	zašto se ona <ski> [//] skriva ?
+%mor:	adv|zašto pron|sebe-Prs-Acc-reflx-S1 pron|on-Prs-Nom-S3 verb|skrivati-Fin-Ind-Pres-S3 ?
+%gra:	1|4|ADVMOD 2|4|EXPL 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	pas ose +...
+%mor:	noun|pas-Masc-Nom noun|osa-Fem-Gen +...
+%gra:	1|0|ROOT 2|1|NMOD 3|1|PUNCT
+*CHI:	zašto se ona skriva u rupi ?
+%mor:	adv|zašto pron|sebe-Prs-Acc-reflx-S1 pron|on-Prs-Nom-S3 verb|skrivati-Fin-Ind-Pres-S3 adp|u noun|rupi-Fem-Loc ?
+%gra:	1|4|ADVMOD 2|4|EXPL 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+*CHI:	ona se skriva u drveću .
+%mor:	pron|on-Prs-Nom-S3 pron|sebe-Prs-Acc-reflx-S1 verb|skrivati-Fin-Ind-Pres-S3 adp|u noun|drveće-Neut-Loc .
+%gra:	1|3|NSUBJ 2|3|EXPL 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	pale su .
+%mor:	verb|paliti-Part-Past-P aux|biti-Fin-Ind-Pres-P3 .
+%gra:	1|0|ROOT 2|1|AUX 3|1|PUNCT
+*CHI:	puno ih ima (.) osa .
+%mor:	det|puno-Def pron|oni-Prs-Gen-P3 verb|imati-Fin-Ind-Pres-S3 noun|osa-Fem-Plur-Gen .
+%gra:	1|2|DET-NUMGOV 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	<dok je> [/] dok je čika@d žile@n <pustio je pčele sve> [* m] .
+%err:	pustio je pčele sve = pustio sve pčele
+%mor:	sconj|dok aux|biti-Fin-Ind-Pres-S3 dia|čika neo|žile verb|pustiti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 noun|pčela-Fem-Plur-Acc det|sve-Neut-Def-Tot-Sing .
+%gra:	1|5|CC 2|5|AUX 3|5|DEP 4|3|DEP 5|0|ROOT 6|5|AUX 7|5|OBJ 8|5|OBJ 9|5|PUNCT
+*CHI:	ima ih puno .
+%mor:	verb|imati-Fin-Ind-Pres-S3 pron|oni-Prs-Gen-P3 adv|puno .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|ADVMOD 4|1|PUNCT
+*CHI:	a mi imamo dva [* m] ose kako [/] kako napadaju .
+%err:	dva = dvije
+%mor:	cconj|a pron|ja-Prs-Nom-P1 verb|imati-Fin-Ind-Pres-P1 num|dva noun|osa-Fem-Plur-Gen sconj|kako verb|napadati-Fin-Ind-Pres-P3 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|NUMMOD 5|3|OBJ 6|7|MARK 7|3|ADVCL 8|3|PUNCT
+*CHI:	pa ga 0je sova uplašila (.) malog dječaka .
+%mor:	cconj|pa pron|on-Prs-Acc-S3 noun|sovo-Fem-Nom verb|uplašiti-Part-Past-S adj|mali-Acc-S1 noun|dječak-Masc-Acc .
+%gra:	1|4|CC 2|4|OBJ 3|4|NSUBJ 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|PUNCT
+*CHI:	<s> [//] pa su ose .
+%mor:	cconj|pa aux|biti-Fin-Ind-Pres-P3 noun|osa-Fem-Plur-Nom .
+%gra:	1|3|CC 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	sova ga 0je uplašila .
+%mor:	noun|sovo-Fem-Nom pron|on-Prs-Acc-S3 verb|uplašiti-Part-Past-S .
+%gra:	1|3|NSUBJ 2|3|OBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	i rek(a)o je +"/.
+%mor:	cconj|i verb|reći-Part-Past-S aux|biti-Fin-Ind-Pres-S3 +"/.
+%gra:	1|2|CC 2|0|ROOT 3|2|AUX 4|2|PUNCT
+*CHI:	+" žaba [* m] gdje si ?
+%err:	žaba = žabo
+%mor:	noun|žaba-Fem-Nom adv|gdje aux|biti-Fin-Ind-Pres-S2 ?
+%gra:	1|0|ROOT 2|3|ADVMOD 3|1|COP 4|1|PUNCT
+*CHI:	ga drž(a)o i <d> [///] ne(m)am pojma .
+%mor:	pron|on-Prs-Acc-S3 verb|držati-Part-Past-S cconj|i verb|nemati-Fin-Ind-Pres-S1 noun|pojam-Masc-Gen .
+%gra:	1|2|OBJ 2|0|ROOT 3|4|CC 4|2|CONJ 5|4|OBJ 6|2|PUNCT
+*INV:	što vidiš ?
+%mor:	pron|što-Int,Rel-Acc-S1 verb|vidjeti-Fin-Ind-Pres-S2 ?
+%gra:	1|2|OBJ 2|0|ROOT 3|2|PUNCT
+*INV:	što vidiš na slici ?
+%mor:	pron|što-Int,Rel-Nom-S1 verb|vidjeti-Fin-Ind-Pres-S2 adp|na noun|slika-Fem-Loc ?
+%gra:	1|2|OBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	vidim sogove [* p] .
+%err:	sogove = rogove
+%mor:	verb|vidjeti-Fin-Ind-Pres-S1 noun|sog-Masc-Plur-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	to su sogovi [* p] .
+%err:	sogovi = rogovi
+%mor:	det|taj-Neut-Def-Dem-Sing aux|biti-Fin-Ind-Pres-P3 noun|sog-Masc-Plur-Nom .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	je l(i) znaš ?
+%mor:	aux|biti-Fin-Ind-Pres-S3 part|li verb|znati-Fin-Ind-Pres-S2 ?
+%gra:	1|3|AUX 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*INV:	dobro .
+%mor:	adv|dobro .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<bacio ga je> [/] <bacio ga je> [///] pao 0je .
+%mor:	verb|pasti-Part-Past-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	i bacio se .
+%mor:	cconj|i verb|baciti-Part-Past-S pron|sebe-Prs-Acc-reflx-S1 .
+%gra:	1|2|CC 2|0|ROOT 3|2|EXPL 4|2|PUNCT
+*CHI:	i onda 0je pao u vodu .
+%mor:	cconj|i adv|onda verb|pasti-Part-Past-S adp|u noun|voda-Fem-Acc .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	<i pas> [//] i smijao se .
+%mor:	cconj|i verb|smijati-Part-Past-S pron|sebe-Prs-Acc-reflx-S1 .
+%gra:	1|2|CC 2|0|ROOT 3|2|EXPL 4|2|PUNCT
+*CHI:	i onda vidio xxx .
+%mor:	cconj|i adv|onda verb|vidjeti-Part-Past-S .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	bio je tiho .
+%mor:	aux|biti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 adv|tiho .
+%gra:	1|3|COP 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	i onda <žabe su mu> [* m] +...
+%err:	žabe su mu = su mu žabe
+%mor:	cconj|i adv|onda noun|žaba-Fem-Plur-Nom aux|biti-Fin-Ind-Pres-P3 pron|on-Prs-Dat-S3 +...
+%gra:	1|2|DISCOURSE 2|3|ADVMOD 3|0|ROOT 4|3|COP 5|3|OBJ 6|3|PUNCT
+*CHI:	evo mala žaba .
+%mor:	part|evo adj|mali-Nom-S1 noun|žaba-Fem-Nom .
+%gra:	1|3|ADVMOD 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	i onda 0ju 0je uhvatio .
+%mor:	cconj|i adv|onda verb|uhvatiti-Part-Past-S .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	i volio 0ju je xxx .
+%mor:	cconj|i verb|voliti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 .
+%gra:	1|2|CC 2|0|ROOT 3|2|AUX 4|2|PUNCT
+*CHI:	vidi mala žabica .
+%mor:	verb|vidjeti-Fin-Ind-Pres-S3 adj|mali-Nom-S1 noun|žabica-Fem-Nom .
+%gra:	1|0|ROOT 2|3|AMOD 3|1|NSUBJ 4|1|PUNCT
+*CHI:	zašto ona neće skočit(i) (.) mala žabica .
+%mor:	adv|zašto pron|on-Prs-Nom-S3 aux|htjeti-Fin-Ind-Pres-Neg-S3 verb|skočiti-Inf-S adj|mali-Acc-S1 noun|žabica-Fem-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|PUNCT
+*CHI:	zašto ona neće ona [* m] skočit(i) za svojim prijateljima ?
+%err:	ona = 0
+%mor:	adv|zašto pron|on-Prs-Nom-S3 aux|htjeti-Fin-Ind-Pres-Neg-S3 pron|on-Prs-Nom-S3 verb|skočiti-Inf-S adp|za det|svoj-Masc-Def-Prs-Plur noun|prijatelj-Masc-Plur-Ins ?
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|8|CASE 7|8|DET 8|5|OBL 9|5|PUNCT
+@End

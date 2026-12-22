@@ -1,0 +1,66 @@
+@UTF8
+@PID:	11312/a-00061550-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;10.|male|TD||Target_Child|||
+@Media:	A_19_T3, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_A_19_T3 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	begin maar . 861_1601
+%mor:	noun|begin-Neut cconj|maar .
+%gra:	1|0|ROOT 2|1|PARATAXIS 3|1|PUNCT
+*CHI:	uh (1.115) ze hebben een poppenwagen . 1341_4706
+%mor:	intj|uh pron|ze-Prs-S3 verb|hebben-Fin-Pres-P det|een-Ind noun|poppenwagen-Acc .
+%gra:	1|3|PARATAXIS 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(2.092) en (2.693) <die was toen> [//] die ging toen kapot . 7431_13519
+%mor:	cconj|en pron|die-Dem-S3 verb|gaan-Fin-Past-S adv|toen adj|kapot-S1 .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|XCOMP 6|3|PUNCT
+*CHI:	(4.180) en toen kregen ze (0.780) <een> [/] uh (0.361) een nieuwe kar van hout . 17946_23853
+%mor:	cconj|en adv|toen verb|krijgen-Fin-Past-P pron|ze-Prs-S3 intj|uh det|een-Ind adj|nieuw-S1 noun|kar-Acc adp|van noun|hout-Neut .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|8|DET 7|8|AMOD 8|3|OBJ 9|10|CASE 10|8|NMOD 11|3|PUNCT
+*CHI:	(2.215) en ze gingen ermee rijden . 26298_27859
+%mor:	cconj|en pron|ze-Prs-S3 verb|gaan-Fin-Past-P adv|ermee verb|rijden-Inf-S .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|3|XCOMP 6|3|PUNCT
+*CHI:	en toen gingen ze van een berg . 27860_29802
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-P pron|ze-Prs-S3 adp|van det|een-Ind noun|berg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL-ARG 8|3|PUNCT
+*CHI:	(1.770) maar hun vielen tegen een boom aan . 31767_34271
+%mor:	cconj|maar pron|hun-Prs-Acc-S3 verb|vallen-Fin-Past-P adp|tegen det|een-Ind noun|boom adp|aan .
+%gra:	1|3|MARK 2|3|IOBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(1.678) en (0.430) de kar was kapot . 36015_38138
+%mor:	cconj|en det|de-Def noun|kar aux|zijn-Fin-Past-S adj|kapot-S1 .
+%gra:	1|5|MARK 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*CHI:	(1.248) <het jonge> [/] (0.281) het jongetje en het meisje moest toen huilen . 39720_43124
+%mor:	det|het-Def noun|jongen-Neut cconj|en det|het-Def noun|meisje-Neut aux|moeten-Fin-Past-S adv|toen verb|huilen-Inf-S .
+%gra:	1|2|DET 2|8|NSUBJ 3|5|CC 4|5|DET 5|2|CONJ 6|8|AUX 7|8|ADVMOD 8|0|ROOT 9|8|PUNCT
+*CHI:	en toen werd ie weer gemaakt . 43345_44786
+%mor:	cconj|en adv|toen aux|worden-Fin-Past-S pron|hij-Prs-Nom-S3 adv|weer verb|maken-Part-S .
+%gra:	1|6|MARK 2|6|ADVMOD 3|6|AUX-PASS 4|6|NSUBJ-PASS 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+@Comment:	Story Two
+*INV:	toe maar . 45849_46469
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	een: meneer ging <een ij> [/] <een ijsje> [///] um <nee> [///] een (0.440) zak friet kopen . 47691_54219
+%mor:	det|een-Ind noun|meneer verb|gaan-Fin-Past-S noun|um det|een-Ind noun|zak-Acc noun|friet verb|kopen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|8|OBJ 7|6|NMOD 8|3|XCOMP 9|3|PUNCT
+*CHI:	(4.079) en gooide (0.563) het zakje zomaar (0.276) weg . 58485_62329
+%mor:	cconj|en verb|gooien-Fin-Past-S det|het-Def noun|zak-Neut-Acc adv|zomaar adv|weg .
+%gra:	1|2|MARK 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	(4.270) <en> [/] (1.466) en toen had een meisje een ballon . 66695_70279
+%mor:	cconj|en adv|toen verb|hebben-Fin-Past-S det|een-Ind noun|meisje-Neut det|een-Ind noun|ballon-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|3|OBJ 8|3|PUNCT
+*CHI:	(3.277) <de b> [/] (1.009) de ballon waaide toen (0.467) weg . 73962_78065
+%mor:	det|de-Def noun|ballon verb|waaien-Fin-Past-S adv|toen adv|weg .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	en (1.099) <toen> [/] (0.897) toen uh (0.414) viel het meisje . 77985_82909
+%mor:	cconj|en sconj|toen intj|uh verb|vallen-Fin-Past-S det|het-Def noun|meisje-Neut .
+%gra:	1|4|MARK 2|4|MARK 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|NSUBJ 7|4|PUNCT
+*CHI:	(1.301) de meneer kwam eraan om een nieuwe te kopen . 84670_87766
+%mor:	det|de-Def noun|meneer verb|komen-Fin-Past-S adv|eraan adp|om det|een-Ind adj|nieuw-S1 adp|te verb|kopen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|9|CASE 5|9|MARK 6|7|DET 7|9|OBJ 8|9|MARK 9|3|ADVCL 10|3|PUNCT
+@End

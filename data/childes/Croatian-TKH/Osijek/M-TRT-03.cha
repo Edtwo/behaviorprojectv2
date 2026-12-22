@@ -1,0 +1,83 @@
+@UTF8
+@PID:	11312/a-00032438-1
+@Begin
+@Languages:	hrv
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	hrv|Croatian-TKH|CHI|4;04.12|female|||Target_Child|||
+@ID:	hrv|Croatian-TKH|INV|||||Investigator|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=hrv | 2026-05-07T09:48:11-04:00]
+@Media:	M-TRT-03, audio, missing
+@Location:	Osijek
+@Situation:	Story telling - Frog , where are you?
+@Transcriber:	Jelena Kuvač
+@Types:	cross, retell, TD
+*CHI:	pes@d .
+%mor:	dia|pes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	žaba .
+%mor:	noun|žaba-Fem-Nom .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	dečak [* p] .
+%err:	dečak = dječak
+%mor:	noun|dečak-Masc-Nom .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	žaba izlazi van .
+%mor:	noun|žaba-Fem-Nom verb|izlaziti-Fin-Ind-Pres-S3 noun|van-Masc-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	peso@d skočio na leđa .
+%mor:	dia|peso verb|skočiti-Part-Past-S adp|na noun|leđa-Neut-Plur-Acc .
+%gra:	1|2|DEP 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	čečko [///] [* p] peso ulazi u ove .
+%err:	čečko = dečko
+%mor:	noun|peso-Masc-Nom verb|ulaziti-Fin-Ind-Pres-S3 adp|u det|ovaj-Fem-Def-Dem-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	ide unutra .
+%mor:	verb|ići-Fin-Ind-Pres-S3 adv|unutra .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	dječak nešto dige [* p] .
+%err:	dige = digne
+%mor:	noun|dječak-Masc-Nom pron|nešto-Ind-Nom-S1 verb|dizati-Fin-Ind-Pres-S3 .
+%gra:	1|3|NSUBJ 2|3|OBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	dečko se primio pasku .
+%mor:	noun|dečko-Masc-Nom pron|sebe-Prs-Acc-reflx-S1 verb|primiti-Part-Past-S noun|paska-Fem-Acc .
+%gra:	1|3|NSUBJ 2|3|EXPL 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	dečak [* p] plače .
+%err:	dečak = dječak
+%mor:	noun|dečak-Masc-Nom verb|plačiti-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	dečak [* p] kopa .
+%err:	dečak = dječak
+%mor:	noun|dečak-Masc-Nom verb|kopati-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	draži pticu .
+%mor:	verb|dražiti-Fin-Ind-Pres-S3 noun|ptica-Fem-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	pas pticu .
+%mor:	noun|pas-Masc-Nom noun|ptica-Fem-Acc .
+%gra:	1|0|ROOT 2|1|NMOD 3|1|PUNCT
+*CHI:	hodaje [* m] po snijegu .
+%err:	hodaje = hodaju
+%mor:	verb|hodavati-Fin-Ind-Pres-P3 adp|po noun|snijeg-Masc-Loc .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*CHI:	jelen trči .
+%mor:	noun|jelen-Masc-Nom verb|trčiti-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	dečak [* p] je pao .
+%err:	dečak = dječak
+%mor:	noun|dečak-Masc-Nom aux|biti-Fin-Ind-Pres-S3 verb|pasti-Part-Past-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	u moru [* s] je .
+%err:	moru = bari
+%mor:	adp|u noun|more-Neut-Loc aux|biti-Fin-Ind-Pres-S3 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|COP 4|2|PUNCT
+*CHI:	digo [: digao] se iz vode .
+%mor:	verb|dići-Part-Past-S pron|sebe-Prs-Acc-reflx-S1 adp|iz noun|voda-Fem-Gen .
+%gra:	1|0|ROOT 2|1|EXPL 3|4|CASE 4|1|OBL 5|1|PUNCT
+*CHI:	žabe .
+%mor:	noun|žaba-Fem-Plur-Nom .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	dečak [* p] ima žabe .
+%err:	dečak = dječak
+%mor:	noun|dečak-Masc-Nom verb|imati-Fin-Ind-Pres-S3 noun|žaba-Fem-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+@End

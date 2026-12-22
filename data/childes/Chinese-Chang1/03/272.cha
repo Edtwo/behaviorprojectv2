@@ -1,0 +1,244 @@
+@UTF8
+@PID:	11312/a-00072126-1
+@Begin
+@Languages:	zho, nan
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|4;00.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-06T20:48:04-04:00]
+@Media:	272, audio
+@Types:	cross, retell, TD
+*EXP:	我 今天 喔 带 了 一 本 (.) 青蛙 的 故事 . 0_2429
+%mor:	pron|我-Int-S1 noun|今天 adv|喔 verb|带-Inf-S aux|了-Inf-Perf-S num|一 noun|本 noun|青蛙 part|的 noun|故事-Acc .
+%gra:	1|4|NSUBJ 2|4|NMOD-TMOD 3|4|ADVMOD 4|0|ROOT 5|4|AUX 6|8|NUMMOD 7|6|CLF 8|10|NMOD 9|8|CASE 10|4|OBJ 11|4|PUNCT
+*EXP:	要 给 你 看 . 2429_3002
+%mor:	aux|要-Inf-S verb|给-Inf-S pron|你-Int-S2 verb|看-Inf-S .
+%gra:	1|4|AUX 2|4|ADVCL 3|2|OBJ 4|0|ROOT 5|4|PUNCT
+*EXP:	<这 一 本> [//] 这 本 书 的 名字 叫作 . 3002_5880
+%mor:	det|这-Def noun|本 noun|书 part|的 noun|名字 verb|叫作-Inf-S .
+%gra:	1|2|DET 2|3|CLF 3|5|NMOD 4|3|CASE 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*EXP:	青蛙 你 在 哪里 . 5880_7173
+%mor:	noun|青蛙 pron|你-Int-S2 verb|在-Inf-S pron|哪里-Int-S1 .
+%gra:	1|3|NSUBJ 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*EXP:	这 本 书 是 讲 一 个 小 男孩 一 只 狗 . 7173_9946
+%mor:	det|这-Def noun|本 noun|书 verb|是-Inf-S verb|讲-Inf-S num|一 noun|个 part|小 noun|男孩 num|一 noun|只 noun|狗 .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|4|XCOMP 6|9|NUMMOD 7|6|CLF 8|9|CASE 9|5|IOBJ 10|12|NUMMOD 11|10|CLF 12|9|APPOS 13|4|PUNCT
+*EXP:	跟 什么 ? 9946_11940
+%mor:	adp|跟 pron|什么-Int-S1 ?
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*EXP:	一 只 一 只 青蛙 的 故事 . 11940_15495
+%mor:	num|一 noun|只 num|一 noun|只 noun|青蛙 part|的 noun|故事 .
+%gra:	1|5|NUMMOD 2|1|CLF 3|5|NUMMOD 4|3|CLF 5|7|NMOD 6|5|CASE 7|0|ROOT 8|7|PUNCT
+*EXP:	那 现在 要 请 Chi 猜猜 看 . 15495_17685
+%mor:	det|那-Def noun|现在 aux|要-Inf-S verb|请-Inf-S x|Chi verb|猜猜-Inf-S verb|看-Inf-S .
+%gra:	1|2|DET 2|7|NMOD-TMOD 3|7|AUX 4|7|ADVCL 5|4|OBJ 6|7|ADVCL 7|0|ROOT 8|7|PUNCT
+*EXP:	他们 发生 了 什么 事 喔 . 17685_19025
+%mor:	pron|他-Int-P3 verb|发生-Inf-S aux|了-Inf-Perf-S pron|什么-Int-S1 noun|事-Acc punct|喔 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|AUX 4|5|DET 5|2|OBJ 6|2|PUNCT 7|2|PUNCT
+*EXP:	那 你 先 看 一 下 这 本 书 . 19025_21496
+%mor:	pron|那-Int-S1 pron|你-Int-S2 adv|先 verb|看-Inf-S num|一 noun|下 det|这-Def noun|本 noun|书-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|NUMMOD 6|9|NMOD 7|8|DET 8|9|CLF 9|4|OBJ 10|4|PUNCT
+*EXP:	先 不 要 说 出来 . 21496_22318
+%mor:	sconj|先 adv|不 aux|要-Inf-S verb|说-Inf-S verb|出来-Inf-S .
+%gra:	1|4|MARK 2|4|ADVMOD 3|4|AUX 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*EXP:	等 一下 全部 看 完 之后 . 22318_24876
+%mor:	verb|等-Inf-S adv|一下 det|全部-Def verb|看-Inf-S verb|完-Inf-S adp|之后 .
+%gra:	1|0|ROOT 2|4|ADVMOD 3|4|OBL 4|1|XCOMP 5|4|MARK 6|4|MARK 7|1|PUNCT
+*EXP:	再 讲 给 . 24876_25708
+%mor:	adv|再 verb|讲-Inf-S verb|给-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	我 听 好 不 好 ? 25708_27120
+%mor:	pron|我-Int-S1 verb|听-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|ADVMOD 4|5|ADVMOD 5|2|XCOMP 6|2|PUNCT
+*EXP:	再 讲 给 . 27120_28191
+%mor:	adv|再 verb|讲-Inf-S verb|给-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	他们 两 个 听 . 28191_28874
+%mor:	pron|他-Int-P3 num|两 noun|个 verb|听-Inf-S .
+%gra:	1|4|NSUBJ 2|3|NUMMOD 3|4|OBL 4|0|ROOT 5|4|PUNCT
+*EXP:	<他们 两 个> [/] 他们 两 个 没 有 上 过 幼稚园 . 28874_32903
+%com:	意指玩偶
+%mor:	pron|他-Int-P3 num|两 noun|个 adv|没 verb|有-Inf-S verb|上-Inf-S aux|过-Inf-Perf-S noun|幼稚园-Acc .
+%gra:	1|5|NSUBJ 2|3|NUMMOD 3|5|OBL 4|5|ADVMOD 5|0|ROOT 6|5|XCOMP 7|6|AUX 8|6|OBJ 9|5|PUNCT
+*EXP:	不 会 看 书 . 32903_34280
+%mor:	adv|不 aux|会-Inf-S verb|看-Inf-S noun|书-Acc .
+%gra:	1|3|ADVMOD 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*EXP:	所以 你 讲 给 他们 两 个 听 好 不 好 ? 34280_35873
+%mor:	sconj|所以 pron|你-Int-S2 verb|讲-Inf-S verb|给-Inf-S pron|他-Int-P3 num|两 noun|个 verb|听-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|8|NSUBJ 6|7|NUMMOD 7|8|OBL 8|11|ADVCL 9|11|ADVMOD 10|11|ADVMOD 11|4|CCOMP 12|3|PUNCT
+*CHI:	小 兔 和 小 熊维尼 +/. 35873_38357
+%mor:	part|小 propn|兔 cconj|和 part|小 propn|熊维尼 +/.
+%gra:	1|2|CASE 2|0|ROOT 3|5|CC 4|5|CASE 5|2|CONJ 6|2|PUNCT
+*EXP:	对 . 38357_38979
+%mor:	noun|对 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	+, 不 会 讲话 . 38979_39857
+%mor:	adv|不 aux|会-Inf-S verb|讲话-Inf-S .
+%gra:	1|3|ADVMOD 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	还有 小 松鼠 呀 ! 39857_41140
+%mor:	verb|还有-Inf-S part|小 noun|松鼠-Acc part|呀 !
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBJ 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	对 呀 ! 41140_42400
+%mor:	adp|对 part|呀 !
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	可是 今天 只有 他们 两 个 来 . 42400_44160
+%mor:	sconj|可是 noun|今天 verb|只有-Inf-S pron|他-Int-P3 num|两 noun|个 verb|来-Inf-S .
+%gra:	1|3|MARK 2|3|NMOD-TMOD 3|0|ROOT 4|7|NSUBJ 5|6|NUMMOD 6|4|ACL 7|3|CCOMP 8|3|PUNCT
+*EXP:	所以 你 就 讲 给 . 44160_45161
+%mor:	sconj|所以 pron|你-Int-S2 sconj|就 verb|讲-Inf-S verb|给-Inf-S .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*EXP:	他们 两 个 听 好 不 好 ? 45161_45907
+%mor:	pron|他-Int-P3 num|两 noun|个 verb|听-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|4|NSUBJ 2|3|NUMMOD 3|4|OBL 4|0|ROOT 5|7|ADVMOD 6|7|ADVMOD 7|4|XCOMP 8|4|PUNCT
+*EXP:	要 讲 很 清楚 喔 ! 45907_47756
+%mor:	aux|要-Inf-S verb|讲-Inf-S adv|很 adj|清楚-S1 punct|喔 !
+%gra:	1|2|AUX 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|2|PUNCT 6|2|PUNCT
+*EXP:	啊 你 先 用 看 的 . 47756_48541
+%mor:	verb|啊-Inf-Neg-S pron|你-Int-S2 sconj|先 verb|用-Inf-S verb|看-Inf-S part|的 .
+%gra:	1|0|ROOT 2|4|NSUBJ 3|4|MARK 4|1|CCOMP 5|4|XCOMP 6|1|DISCOURSE 7|1|PUNCT
+*EXP:	看 完 之后 . 48541_49699
+%mor:	verb|看-Inf-S verb|完-Inf-S adp|之后 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|MARK 4|1|PUNCT
+*EXP:	再 讲 . 49699_50188
+%mor:	adv|再 verb|讲-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	讲 一 次 给 他们 听 . 50188_50868
+%mor:	verb|讲-Inf-S num|一 noun|次 verb|给-Inf-S pron|他-Int-P3 verb|听-Inf-S .
+%gra:	1|6|ADVCL 2|3|NUMMOD 3|4|OBL 4|6|ADVCL 5|4|OBJ 6|0|ROOT 7|6|PUNCT
+*EXP:	[- nan] hou$co ! 50868_51549
+*EXP:	啊 看 完 就 自己 翻 页 . 51549_60967
+%mor:	adv|啊 verb|看-Inf-S verb|完-Inf-S sconj|就 pron|自己-Int-S1 verb|翻-Inf-S noun|页-Acc .
+%gra:	1|2|ADVMOD 2|6|ADVCL 3|2|MARK 4|6|MARK 5|6|NSUBJ 6|0|ROOT 7|6|OBJ 8|6|PUNCT
+*EXP:	要 先 看 这 边 . 60967_63362
+%mor:	aux|要-Inf-S sconj|先 verb|看-Inf-S det|这-Def noun|边-Acc .
+%gra:	1|3|AUX 2|3|MARK 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*EXP:	再 看 这 边 . 63362_64123
+%mor:	adv|再 verb|看-Inf-S det|这-Def noun|边-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*EXP:	先 看 左 边 . 64123_65458
+%mor:	sconj|先 verb|看-Inf-S noun|左 noun|边-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|4|NMOD 4|2|OBJ 5|2|PUNCT
+*EXP:	再 看 右 边 . 65458_66526
+%mor:	adv|再 verb|看-Inf-S noun|右 noun|边-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NMOD 4|2|OBJ 5|2|PUNCT
+*CHI:	青蛙 在 这 个 玻璃 里面 . 201900_205770
+%mor:	noun|青蛙 adp|在 det|这-Def noun|个 noun|玻璃 noun|里面 .
+%gra:	1|6|NSUBJ 2|5|CASE 3|4|DET 4|5|CLF 5|0|ROOT 6|5|ACL 7|5|PUNCT
+*EXP:	你 跟 他们 两 个 讲 . 205770_206735
+%mor:	pron|你-Int-S2 adp|跟 pron|他-Int-P3 num|两 noun|个 noun|讲 .
+%gra:	1|6|NSUBJ 2|3|CASE 3|6|NMOD 4|6|NUMMOD 5|4|CLF 6|0|ROOT 7|6|PUNCT
+*EXP:	好 . 206735_207442
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	然后 呢 ? 207442_208321
+%mor:	adv|然后 part|呢 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	跟 狮子 讲 . 208321_209353
+%mor:	adp|跟 noun|狮子 verb|讲-Inf-S .
+%gra:	1|2|CASE 2|3|OBL 3|0|ROOT 4|3|PUNCT
+*CHI:	衣服 掉 下来 了 . 209353_211975
+%mor:	noun|衣服 verb|掉-Inf-S verb|下来-Inf-S part|了 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|DISCOURSE 5|2|PUNCT
+*CHI:	月亮 出现 了 . 211975_216654
+%mor:	noun|月亮 verb|出现-Inf-S part|了 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*CHI:	晚上 了 . 216654_218197
+%mor:	noun|晚上 part|了 .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	嗯 . 218197_218953
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	很 好 . 218953_219611
+%mor:	adv|很 adj|好-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	然后 呢 ? 219611_220430
+%mor:	adv|然后 part|呢 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	他 青蛙 跑 出去 . 220430_225307
+%mor:	pron|他-Int-S3 noun|青蛙 verb|跑-Inf-S verb|出去-Inf-S .
+%gra:	1|2|NMOD 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	啊 青蛙 不 见 了 . 225307_227333
+%mor:	part|啊 noun|青蛙 adv|不 verb|见-Inf-S part|了 .
+%gra:	1|2|CASE 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*CHI:	找 不 到 青蛙 . 227333_232065
+%mor:	verb|找-Inf-S adv|不 verb|到-Inf-S noun|青蛙-Acc .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|MARK 4|1|OBJ 5|1|PUNCT
+*CHI:	糟糕 . 232065_232968
+%mor:	adj|糟糕-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	青蛙 没 有 在 玻璃 . 232968_237809
+%mor:	noun|青蛙 adv|没 verb|有-Inf-S verb|在-Inf-S noun|玻璃-Acc .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|MARK 5|3|OBJ 6|3|PUNCT
+*CHI:	狗 在 玻璃 上 . 237809_244852
+%mor:	noun|狗 verb|在-Inf-S noun|玻璃-Acc noun|上 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|3|ACL 5|2|PUNCT
+*CHI:	蜜蜂 跑 出来 了 吗 ? 244852_251846
+%mor:	noun|蜜蜂 verb|跑-Inf-S verb|出来-Inf-S part|了 part|吗 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|DISCOURSE 5|2|DISCOURSE 6|2|PUNCT
+*EXP:	<嗯> [>] . 251846_253004
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<蜜蜂> [<] 是 在 这里 的 . 253004_255292
+%mor:	noun|蜜蜂 verb|是-Inf-S verb|在-Inf-S pron|这里-Int-S1 part|的 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|3|OBJ 5|2|DISCOURSE 6|2|PUNCT
+*EXP:	嗯 . 255292_256164
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<后> [//] 没 有 蜜蜂 . 256164_258000
+%mor:	adv|没 verb|有-Inf-S noun|蜜蜂-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	没 有 蜜蜂 . 258000_260438
+%mor:	adv|没 verb|有-Inf-S noun|蜜蜂-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	可是 还 有 个 蜜蜂 . 260815_262770
+%mor:	sconj|可是 sconj|还 verb|有-Inf-S noun|个 noun|蜜蜂-Acc .
+%gra:	1|3|MARK 2|3|MARK 3|0|ROOT 4|5|NMOD 5|3|OBJ 6|3|PUNCT
+*CHI:	这 个 是 蜜蜂 . 262770_264301
+%mor:	det|这-Def noun|个 aux|是-Inf-S noun|蜜蜂 .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	有 一 只 老鼠 跑 出来 了 . 264301_268868
+%mor:	verb|有-Inf-S num|一 noun|只 noun|老鼠 verb|跑-Inf-S verb|出来-Inf-S part|了 .
+%gra:	1|0|ROOT 2|4|NUMMOD 3|2|CLF 4|5|NSUBJ 5|1|CCOMP 6|5|MARK 7|1|DISCOURSE 8|1|PUNCT
+*EXP:	嗯 . 268868_269622
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	青蛙 还 不 见 了 . 269622_274795
+%mor:	noun|青蛙 sconj|还 adv|不 verb|见-Inf-S part|了 .
+%gra:	1|4|NSUBJ 2|4|MARK 3|4|ADVMOD 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*CHI:	猫头鹰鹰 <把> [/] <把> [/] 把 一 个 鞋 丢 下去 . 274795_285316
+%mor:	noun|猫头鹰鹰 adp|把 num|一 noun|个 noun|鞋 verb|丢-Inf-S verb|下去-Inf-S .
+%gra:	1|6|NSUBJ 2|5|CASE 3|5|NUMMOD 4|3|CLF 5|6|OBL-PATIENT 6|0|ROOT 7|6|MARK 8|6|PUNCT
+*CHI:	然后 小 鹿斑比 . 285316_297623
+%mor:	adv|然后 part|小 propn|鹿斑比 .
+%gra:	1|3|ADVMOD 2|3|CASE 3|0|ROOT 4|3|PUNCT
+*CHI:	(..) 青蛙 在 哪里 ? 297623_306680
+%mor:	noun|青蛙 verb|在-Inf-S pron|哪里-Int-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	青蛙 在 这里 . 306680_315322
+%mor:	noun|青蛙 verb|在-Inf-S pron|这里-Int-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	青蛙 跑 都 一直 跑 到 . 315322_320014
+%mor:	noun|青蛙 part|跑 sconj|都 adv|一直 verb|跑-Inf-S verb|到-Inf-S .
+%gra:	1|2|COMPOUND 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|5|MARK 7|5|PUNCT
+*CHI:	有 两 个 青蛙 . 320014_323266
+%mor:	verb|有-Inf-S num|两 noun|个 noun|青蛙-Acc .
+%gra:	1|0|ROOT 2|4|NUMMOD 3|2|CLF 4|1|OBJ 5|1|PUNCT
+*CHI:	还有 一 个 青蛙 . 323266_325294
+%mor:	verb|还有-Inf-S num|一 noun|个 noun|青蛙-Acc .
+%gra:	1|0|ROOT 2|4|NUMMOD 3|2|CLF 4|1|OBJ 5|1|PUNCT
+*CHI:	好 多 青蛙 唷 ! 325294_329363
+%mor:	adv|好 adj|多-S1 noun|青蛙 punct|唷 !
+%gra:	1|2|ADVMOD 2|3|AMOD 3|0|ROOT 4|3|PUNCT 5|3|PUNCT
+*EXP:	嗯 . 329363_330108
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	讲 完 了 吗 ? 330108_335397
+%mor:	verb|讲-Inf-S verb|完-Inf-S part|了 part|吗 ?
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	好 . 335397_336211
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	谢谢 . 336211_336300
+%mor:	propn|谢谢 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@End

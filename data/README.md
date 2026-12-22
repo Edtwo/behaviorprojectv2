@@ -29,6 +29,31 @@ Each corpus also has its own required citation, listed on its TalkBank corpus pa
 (https://talkbank.org/childes/ → browse by language group). Copy the exact citation from
 that page into any write-up.
 
+Citations for the corpora added in 2026-12 (from their TalkBank pages):
+
+- **Zwitserlood:** Zwitserlood, R., van Weerdenburg, M., Verhoeven, L., & Wijnen, F. (2015). Development of
+  morphosyntactic accuracy and grammatical complexity in Dutch school-age children with SLI. *Journal of
+  Speech, Language, and Hearing Research*, 58, 891-905. https://doi.org/10.1044/2015_JSLHR-L-14-0015
+  Corpus: doi:10.21415/0Y7F-Q730
+- **BiSLI:** Tribushinina, E., Dubinkina, E., & Sanders, T. (2015). Can connective use differentiate between
+  children with and without specific language impairment? *First Language*, 35(1), 3-26. Corpus: doi:10.21415/T5NG62
+- **EisenbergGuo:** Eisenberg, S. L., & Guo, L. Y. (2013). Differentiating children with and without language
+  impairment based on grammaticality. *Language, Speech, and Hearing Services in Schools*, 44, 20-31.
+  Corpus: doi:10.21415/M33V-QR74
+- **Rescorla:** Rescorla, L., Roberts, J., & Dahlsgaard, K. (1997). Late talkers at 2: Outcome at age 3. *Journal
+  of Speech, Language, and Hearing Research*, 40(3), 556-566. Corpus: doi:10.21415/T59D5W
+- **Dutch-AarssenBos:** Aarssen, J. (1996). *Relating events in two languages: Acquisition of cohesive devices by
+  Turkish-Dutch bilingual children at school age*. Tilburg University Press. Corpus: doi:10.21415/T5KC85
+- **Chinese-Chang1:** Chang, C., & McCabe, A. (2013). Evaluation in Mandarin Chinese children's personal
+  narratives. In A. McCabe & C. Chang (Eds.), *Chinese language narration: Culture, cognition, and emotion*
+  (pp. 33-56). John Benjamins. Corpus: doi:10.21415/4KS3-7263
+- **Croatian-TKH:** Trtanj, I., & Kuvač Kraljević, J. (2017). Language and speech characteristics of children's
+  narratives: the analysis of microstructure. *Govor*, 34(1), 53-69. doi:10.22210/govor.2017.34.03
+  Corpus: doi:10.21415/8ARR-NH60
+- **Hebrew-Berman:** Berman, R. A. (1994). Development of Linguistic Forms: Hebrew. In R. A. Berman & D. I. Slobin
+  (Eds.), *Relating events in narrative: A crosslinguistic developmental study* (pp. 285-328). Lawrence Erlbaum.
+  Corpus: doi:10.21415/T57W3B
+
 ## Corpora and how the project uses them
 
 | Folder | CHILDES section | Language | Role in this project |
@@ -44,6 +69,28 @@ that page into any write-up.
 | `Ornat/`, `Marrero/`, `FernAguado/` | Spanish | Spanish | Spanish premise check (data-limited) |
 | `Aksu/` | Other (Turkish) | Turkish | Typology test (hypothesis retracted, ISS-16) |
 | `ZhouNarratives/` | Chinese (Mandarin) | Mandarin | Typology test (hypothesis retracted, ISS-16) |
+| `Zwitserlood/` | Clinical-Other | Dutch | Added 2026-12, not analysed yet. Storytelling (TAK), 60 DLD + 94 TD children, 4-10 yr, 3 yearly visits each (462 files) |
+| `BiSLI/` | Biling | Russian, Dutch | Added 2026-12, not analysed yet. Picture stories: 103 Russian SLI + 163 Russian TD children, 3-9 yr; plus Dutch TD and Russian-Dutch bilingual children (1057 files) |
+| `EisenbergGuo/` | Clinical-Eng | English | Added 2026-12, not analysed yet. Picture description, 17 language-impaired + 17 TD children, age 3 |
+| `Rescorla/` | Clinical-Eng | English | Added 2026-12, not analysed yet. About 39 late talkers + 35 TD children by file ID, followed from age 3 (237 files) |
+| `Dutch-AarssenBos/` | Frogs | Dutch | Added 2026-12, not analysed yet. Frog story, TD only, 48 children followed over ages 4-10 (175 files) |
+| `Chinese-Chang1/` | Frogs | Mandarin | Added 2026-12, not analysed yet. Frog story, TD only, 232 files, 3-10 yr |
+| `Croatian-TKH/` | Frogs | Croatian | Added 2026-12, not analysed yet. Frog story, TD only, 157 children, 3-11 yr |
+| `Hebrew-Berman/` | Frogs | Hebrew | Added 2026-12, not analysed yet. Frog story, TD only, 77 children, 3-11 yr (adult files left out) |
+
+### Notes on the corpora added in 2026-12
+
+- **Changed from the TalkBank originals:** the `@Birth of ...` and `@Date` header lines were removed
+  from these eight folders so this public repo does not repost birthdates. Nothing else was edited.
+  Only `.cha` files and `0metadata.cdc` are included.
+- **Zwitserlood:** ID numbers restart in each age cohort (`DLD/678`, `DLD/8910`, `TD/456`, `TD/678`,
+  `TD/8910`), so a child is cohort folder + ID, not ID alone. The three visits are `T1`-`T3`.
+- **BiSLI:** the number in the file name is the child ID. Most Russian monolinguals told two stories, and
+  117 IDs appear in both bilingual folders. The Dutch children are all TD.
+- **Rescorla:** 2 file IDs appear in both `LT/` and `TD/`; check these before any group split.
+- **Dutch-AarssenBos:** these are the older hand-made transcripts from `0orig.zip` in the TalkBank
+  download. The main files there are unchecked speech recognition output and were not used. The ID is the
+  file name before the age, and the same children return at several ages.
 
 Scripts read these folders directly (paths are relative to the repo root), so a fresh clone
 can run the analyses without downloading anything: see the README "Setup" section.

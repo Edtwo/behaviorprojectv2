@@ -1,0 +1,84 @@
+@UTF8
+@PID:	11312/a-00061374-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;07.|female|TD||Target_Child|||
+@Media:	B_08_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_B_08_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 1241_2502
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	de kinderen hebben een wagen . 2222_3524
+%mor:	det|de-Def noun|kind-Plur verb|hebben-Fin-Pres-P det|een-Ind noun|wagen-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(1.018) en <toen> [/] (0.336) toen was de wagen stukgegaan . 4446_6848
+%mor:	cconj|en adv|toen aux|zijn-Fin-Past-S det|de-Def noun|wagen verb|stukgaan-Part-S .
+%gra:	1|6|MARK 2|6|ADVMOD 3|6|COP 4|5|DET 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*CHI:	(0.820) toen ging de vader nog een nieuwe wagen maken . 8431_11555
+%mor:	adv|toen verb|gaan-Fin-Past-S det|de-Def noun|vader adv|nog det|een-Ind adj|nieuw-S1 noun|wagen-Acc verb|maken-Inf-S .
+%gra:	1|9|ADVMOD 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|9|ADVMOD 6|8|DET 7|8|AMOD 8|9|OBJ 9|2|XCOMP 10|2|PUNCT
+*CHI:	(0.848) en toen duwde het meisje de jongen . 12297_14359
+%mor:	cconj|en adv|toen verb|duwen-Fin-Past-S det|het-Def noun|meisje-Neut det|de-Def noun|jongen-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|3|OBJ 8|3|PUNCT
+*CHI:	en sprong het meisje ook in de kar . 14340_17023
+%mor:	cconj|en verb|springen-Fin-Past-S det|het-Def noun|meisje-Neut adv|ook adp|in det|de-Def noun|kar .
+%gra:	1|2|MARK 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|ADVMOD 6|8|CASE 7|8|DET 8|2|OBL 9|2|PUNCT
+*CHI:	(1.74) en <toen vielen> [//] toen botsten ze tegen de boom aan . 18726_21809
+%mor:	cconj|en adv|toen verb|botsen-Fin-Past-P pron|ze-Prs-S3 adp|tegen det|de-Def noun|boom adp|aan .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL 8|3|COMPOUND-PRT 9|3|PUNCT
+*CHI:	toen vielen ze er allebei uit . 21509_23251
+%mor:	adv|toen verb|vallen-Fin-Past-P pron|ze-Prs-S3 adv|er pron|allebei-Ind-S1 adp|uit .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|OBL-ARG 5|2|OBL 6|4|CASE 7|2|PUNCT
+*CHI:	(0.449) toen was de kar stuk . 23312_24793
+%mor:	adv|toen aux|zijn-Fin-Past-S det|de-Def noun|kar noun|stuk-Neut .
+%gra:	1|5|ADVMOD 2|5|COP 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	en toen moesten hun huilen . 24794_26275
+%mor:	cconj|en adv|toen aux|moeten-Fin-Past-P pron|hun-Prs-Acc-S3 verb|huilen-Inf-S .
+%gra:	1|5|MARK 2|5|ADVMOD 3|5|AUX 4|5|IOBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.575) en toen ging papa de kar weer maken . 27077_29079
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S noun|papa det|de-Def noun|kar-Acc adv|weer verb|maken-Inf-S .
+%gra:	1|3|MARK 2|8|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|8|OBJ 7|8|ADVMOD 8|3|XCOMP 9|3|PUNCT
+@Comment:	Story Two
+*CHI:	de man die kreeg een zak met patat . 32610_35374
+%mor:	det|de-Def noun|man pron|die-Rel-S1 verb|krijgen-Fin-Past-S det|een-Ind noun|zak-Acc adp|met noun|patat .
+%gra:	1|2|DET 2|0|ROOT 3|4|NSUBJ 4|2|ACL-RELCL 5|6|DET 6|4|OBJ 7|8|CASE 8|6|NMOD 9|2|PUNCT
+*CHI:	en toen eet ie die patatjes op . 36116_38619
+%mor:	cconj|en adv|toen verb|eten-Fin-Pres-S pron|hij-Prs-Nom-S3 det|die-Def noun|patat-Plur-Acc adp|op .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.584) toen had ie z(ij)n zakje leeg . 39121_41003
+%mor:	adv|toen verb|hebben-Fin-Past-S pron|hij-Prs-Nom-S3 pron|zijn-Prs-S3 noun|zak-Neut-Acc adj|leeg-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|5|NMOD-POSS 5|2|OBJ 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	en toen gooide die (0.754) het zakje weg . 41204_44449
+%mor:	cconj|en adv|toen verb|gooien-Fin-Past-S pron|die-Dem-S3 det|het-Def noun|zak-Neut-Acc adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.345) en toen kwam er een meisje aan met een ballon . 44810_47173
+%mor:	cconj|en adv|toen verb|komen-Fin-Past-S adv|er det|een-Ind noun|meisje-Neut adp|aan adp|met det|een-Ind noun|ballon .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|ADVMOD 5|6|DET 6|3|NSUBJ 7|4|CASE 8|10|CASE 9|10|DET 10|3|OBL-ARG 11|3|PUNCT
+*CHI:	die stond toen op het zakje . 47354_49196
+%mor:	pron|die-Dem-S3 verb|staan-Fin-Past-S adv|toen adp|op det|het-Def noun|zak-Neut .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|6|CASE 5|6|DET 6|2|OBL 7|2|PUNCT
+*CHI:	en toen gleed ze uit . 49277_50719
+%mor:	cconj|en adv|toen verb|glijden-Fin-Past-S pron|ze-Prs-S3 adp|uit .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	(0.374) toen viel ze . 50740_51760
+%mor:	adv|toen verb|vallen-Fin-Past-S pron|ze-Prs-S3 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	en was de ballon weg . 51361_53002
+%mor:	cconj|en aux|zijn-Fin-Past-S det|de-Def noun|ballon adv|weg .
+%gra:	1|5|MARK 2|5|COP 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.521) toen stond er een clown . 53204_54525
+%mor:	adv|toen verb|staan-Fin-Past-S adv|er det|een-Ind noun|clown .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|ADVMOD 4|5|DET 5|2|NSUBJ 6|2|PUNCT
+*CHI:	en die (0.402) gaf haar weer een nieuwe . 54686_56889
+%mor:	cconj|en pron|die-Dem-S3 verb|geven-Fin-Past-S pron|haar-Prs-Acc-S3 adv|weer det|een-Ind adj|nieuw-S1 .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|3|ADVMOD 6|7|DET 7|3|OBJ 8|3|PUNCT
+*CHI:	(1.159) <en toen> [/] (0.565) en toen had ze weer een ballon . 58033_60707
+%mor:	cconj|en adv|toen verb|hebben-Fin-Past-S pron|ze-Prs-S3 adv|weer det|een-Ind noun|ballon-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|7|DET 7|3|OBJ 8|3|PUNCT
+@End

@@ -1,0 +1,60 @@
+@UTF8
+@PID:	11312/a-00061618-1
+@Begin
+@Languages:	nld
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	nld|Zwitserlood|CHI|5;07.|female|TD||Target_Child|||
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@Media:	C_34_T2, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_C_34_T2 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*CHI:	ik weet ze . 300_1060
+%mor:	pron|ik-Prs-Nom-S1 verb|weten-Fin-Pres-S pron|ze-Prs-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*INV:	toe maar . 660_2682
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	ze willen in een kar . 2583_4085
+%mor:	pron|ze-Prs-S3 verb|willen-Fin-Pres-P adp|in det|een-Ind noun|kar .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*CHI:	en dan <moet> [///] ging <ze> [/] ze rij(d)en . 4025_5988
+%mor:	cconj|en adv|dan verb|gaan-Fin-Past-S pron|ze-Prs-S3 verb|rijden-Inf-S .
+%gra:	1|3|MARK 2|5|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|XCOMP 6|3|PUNCT
+*CHI:	en toen uh (0.554) vielen ze tegen een boom . 5928_8652
+%mor:	cconj|en sconj|toen intj|uh verb|vallen-Fin-Past-P pron|ze-Prs-S3 adp|tegen det|een-Ind noun|boom .
+%gra:	1|4|MARK 2|4|MARK 3|4|ADVCL 4|0|ROOT 5|4|NSUBJ 6|8|CASE 7|8|DET 8|4|OBL-ARG 9|4|PUNCT
+*CHI:	(1.051) en toen moesten ze hem bouwen . 9654_11777
+%mor:	cconj|en adv|toen aux|moeten-Fin-Past-P pron|ze-Prs-S3 pron|hem-Prs-Acc-S3 verb|bouwen-Inf-S .
+%gra:	1|6|MARK 2|6|ADVMOD 3|6|AUX 4|6|NSUBJ 5|6|OBJ 6|0|ROOT 7|6|PUNCT
+*CHI:	en de papa was niet boos . 11777_13219
+%mor:	cconj|en det|de-Def noun|papa aux|zijn-Fin-Past-S adv|niet adj|boos-S1 .
+%gra:	1|6|MARK 2|3|DET 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	nou heb ik hem . 15810_16751
+%mor:	adv|nou verb|hebben-Fin-Pres-S pron|ik-Prs-Nom-S1 pron|hem-Prs-Acc-S3 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|OBJ 5|2|PUNCT
+@Comment:	Story Two
+*CHI:	toe maar . 17593_18213
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(1.812) een meneer ging even eten kopen . 18996_21519
+%mor:	det|een-Ind noun|meneer verb|gaan-Fin-Past-S adv|even verb|eten-Inf-S verb|kopen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|3|XCOMP 6|5|XCOMP 7|3|PUNCT
+*CHI:	<en toen> [/] (0.474) en toen ging die eten . 21420_23602
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|die-Def verb|eten-Inf-S .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*CHI:	en toen ging die het op de stoep <v> [///] (0.752) laten (0.416) liggen . 23383_27589
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S pron|die-Dem-S1 pron|het-Prs-S3 adp|op det|de-Def noun|stoep verb|laten-Inf-S verb|liggen-Inf-S .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|9|NSUBJ 5|10|OBJ 6|8|CASE 7|8|DET 8|10|OBL 9|3|CSUBJ 10|9|XCOMP 11|3|PUNCT
+*CHI:	en toen <viel> [///] ging (0.740) een meisje er overheen vallen . 27390_31918
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|een-Ind noun|meisje-Neut adv|er adp|overheen verb|vallen-Inf-S .
+%gra:	1|3|MARK 2|8|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|8|OBL-ARG 7|6|CASE 8|3|XCOMP 9|3|PUNCT
+*CHI:	(0.993) en toen ging de meneer hem helpen . 32681_34885
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|de-Def noun|meneer pron|hem-Prs-Acc-S3 verb|helpen-Inf-S .
+%gra:	1|3|MARK 2|7|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|OBJ 7|3|XCOMP 8|3|PUNCT
+*CHI:	en toen (0.337) gingen ze samen een andere kopen . 34745_36789
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-P pron|ze-Prs-S3 adv|samen det|een-Ind adj|ander-S1 noun|kopen-Plur-Acc .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|8|DET 7|8|AMOD 8|3|OBJ 9|3|PUNCT
+@End

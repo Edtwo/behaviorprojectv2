@@ -1,0 +1,66 @@
+@UTF8
+@PID:	11312/a-00061586-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;09.|female|TD||Target_Child|||
+@Media:	C_21_T3, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_C_21_T3 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	ze willen in de kar gaan rijden . 2060_3621
+%mor:	pron|ze-Prs-S3 verb|willen-Fin-Pres-P adp|in det|de-Def noun|kar verb|gaan-Inf-S verb|rijden-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|7|OBL 6|2|XCOMP 7|6|XCOMP 8|2|PUNCT
+*CHI:	(0.622) maar de kar ging kapot . 4163_5545
+%mor:	cconj|maar det|de-Def noun|kar verb|gaan-Fin-Past-S adj|kapot-S1 .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|XCOMP 6|4|PUNCT
+*CHI:	(0.287) papa bouwde een nieuwe kar . 5946_7869
+%mor:	noun|papa verb|bouwen-Fin-Past-S det|een-Ind adj|nieuw-S1 noun|kar-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*CHI:	(0.826) daar ging ze mee rijden . 8411_9932
+%mor:	adv|daar verb|gaan-Fin-Past-S pron|ze-Prs-S3 adp|mee verb|rijden-Inf-S .
+%gra:	1|5|OBL-ARG 2|0|ROOT 3|2|NSUBJ 4|1|CASE 5|2|XCOMP 6|2|PUNCT
+*CHI:	(0.779) maar (0.842) toen ging ze tegen een boom aan . 10654_13999
+%mor:	cconj|maar adv|toen verb|gaan-Fin-Past-S pron|ze-Prs-S3 adp|tegen det|een-Ind noun|boom adp|aan .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL 8|3|COMPOUND-PRT 9|3|PUNCT
+*CHI:	(0.523) kar was kapot . 14860_15900
+%mor:	noun|kar aux|zijn-Fin-Past-S adj|kapot-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	ze huilden heel erg . 15981_17282
+%mor:	pron|ze-Prs-S3 verb|huilen-Fin-Past-P adj|heel-S1 adj|erg-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|2|ADVMOD 5|2|PUNCT
+*CHI:	(0.764) toen weer naar papa . 17663_18804
+%mor:	sconj|toen adv|weer adp|naar noun|papa .
+%gra:	1|4|MARK 2|0|ROOT 3|4|CASE 4|2|PARATAXIS 5|2|PUNCT
+*CHI:	en toen maakt die (he)m weer . 18805_20747
+%mor:	cconj|en adv|toen verb|maken-Fin-Pres-S pron|die-Dem-S3 pron|hem-Prs-Acc-S3 adv|weer .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+@Comment:	Story Two.
+*CHI:	een meneer (0.507) koopt een (0.518) zakje friet . 20628_27336
+%mor:	det|een-Ind noun|meneer verb|kopen-Fin-Pres-S det|een-Ind noun|zak-Neut-Acc noun|friet .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|5|NMOD 7|3|PUNCT
+*CHI:	(0.523) gooide dat weg . 27878_29419
+%mor:	verb|gooien-Fin-Past-S pron|dat-Dem-S3 adv|weg .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|COMPOUND-PRT 4|1|PUNCT
+*CHI:	(1.130) een meisje had een (0.418) ballon . 30080_32523
+%mor:	det|een-Ind noun|meisje-Neut verb|hebben-Fin-Past-S det|een-Ind noun|ballon-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	maar toen valt ze . 32964_34386
+%mor:	cconj|maar adv|toen verb|vallen-Fin-Pres-S pron|ze-Prs-S3 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|PUNCT
+*CHI:	(0.805) um uh <e> [/] en: ging de ballon weg .
+%mor:	intj|um intj|uh cconj|en verb|gaan-Fin-Past-S det|de-Def noun|ballon adv|weg .
+%gra:	1|4|PARATAXIS 2|1|FIXED 3|4|CC 4|0|ROOT 5|6|DET 6|4|NSUBJ 7|4|COMPOUND-PRT 8|4|PUNCT
+*CHI:	(0.512) gingen hun samen weer naar de clown . 36550_39995
+%mor:	verb|gaan-Fin-Past-P pron|hun-Prs-Acc-S3 adv|samen adv|weer adp|naar det|de-Def noun|clown .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|ADVMOD 4|1|ADVMOD 5|7|CASE 6|7|DET 7|1|OBL 8|1|PUNCT
+*CHI:	en had de meisje weer een nieuwe ballon . 40035_42719
+%mor:	cconj|en verb|hebben-Fin-Past-S det|de-Def noun|meisje-Neut adv|weer det|een-Ind adj|nieuw-S1 noun|ballon-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|ADVMOD 6|8|DET 7|8|AMOD 8|2|OBJ 9|2|PUNCT
+@End

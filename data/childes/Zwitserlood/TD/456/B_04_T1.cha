@@ -1,0 +1,75 @@
+@UTF8
+@PID:	11312/a-00061563-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|4;09.|female|TD||Target_Child|||
+@Media:	B_04_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_B_04_T1 tells two stories presented in pictures to theinvestigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar . 711_1335
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	uh (2.075) een kinderwagen .
+%mor:	intj|uh det|een-Ind noun|kindwagen .
+%gra:	1|3|PARATAXIS 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	(1.324) de kinder:wagen gaat (s)tuk .
+%mor:	det|de-Def noun|kindwagen verb|gaan-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	(3.559) de kar gaat rijde(n) .
+%mor:	det|de-Def noun|kar verb|gaan-Fin-Pres-S verb|rijden-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	(1.372) het meisje duwt de jongen .
+%mor:	det|het-Def noun|meisje-Neut verb|duwen-Fin-Pres-S det|de-Def noun|jongen-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(0.989) zitten er samen in . 22760_25043
+%mor:	verb|zitten-Fin-Pres-P adv|er adv|samen adp|in .
+%gra:	1|0|ROOT 2|1|OBL 3|1|ADVMOD 4|2|CASE 5|1|PUNCT
+*CHI:	(1.308) en de kar gaat heel hard . 25504_28027
+%mor:	cconj|en det|de-Def noun|kar verb|gaan-Fin-Pres-S adj|heel-S1 adj|hard-S1 .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|ADVMOD 6|4|XCOMP 7|4|PUNCT
+*CHI:	(3.192) en ze vallen van de kar af . 28008_33476
+%mor:	cconj|en pron|ze-Prs-S3 verb|vallen-Fin-Pres-P adp|van det|de-Def noun|kar adp|af .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	de kar zaat [: gaat] stuk . 33757_35099
+%mor:	det|de-Def noun|kar verb|gaan-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	(0.654) een meisje en de jongen huilen . 35960_37661
+%mor:	det|een-Ind noun|meisje-Neut cconj|en det|de-Def noun|jongen verb|huilen-Inf-S .
+%gra:	1|2|DET 2|0|ROOT 3|5|CC 4|5|DET 5|2|CONJ 6|2|CONJ 7|2|PUNCT
+*CHI:	(0.973) papa vrolijkt ze op . 38744_40546
+%mor:	noun|papa verb|vrolijken-Fin-Pres-S pron|ze-Prs-S3 adp|op .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+@Comment:	Story Two
+*INV:	vertel maar . 42109_42990
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	uh de jongen heef(t) (0.280) patatjes . 42991_48198
+%mor:	intj|uh det|de-Def noun|jongen verb|hebben-Fin-Pres-S noun|patat-Plur-Acc .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	(1.229) hij eet er eentje op . 47938_49019
+%mor:	pron|hij-Prs-Nom-S3 verb|eten-Fin-Pres-S adv|er adv|één adp|op .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBL-ARG 4|2|ADVMOD 5|3|CASE 6|2|PUNCT
+*CHI:	<hij> [/] hij (0.662) gooit <ga> [///] (0.846) ze (0.462) weg . 48760_53487
+%mor:	pron|hij-Prs-Nom-S3 verb|weggooien-Fin-Pres-S pron|ze-Prs-S3 adv|weg .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*CHI:	(2.713) die meisje hebt een ballon . 53988_57673
+%mor:	det|die-Def noun|meisje-Neut verb|hebben-Fin-Pres-S det|een-Ind noun|ballon-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(0.582) toen niet meer . 58315_59216
+%mor:	adv|toen adv|niet adv|veel .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	(1.364) de papa tilde haar op . 59117_61319
+%mor:	det|de-Def noun|papa verb|optillen-Fin-Past-S pron|haar-Prs-Acc-S3 adp|op .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	(0.582) dan krijg een nieuwe ballon . 63420_64583
+%mor:	adv|dan verb|krijgen-Fin-Pres-S det|een-Ind adj|nieuw-S1 noun|ballon .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|NSUBJ 6|2|PUNCT
+*CHI:	(0.869) ze houdt hem goed vast . 65752_67418
+%mor:	pron|ze-Prs-S3 verb|houden-Fin-Pres-S pron|hem-Prs-Acc-S3 adj|goed-S1 adj|vast-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|ADVMOD 5|2|COMPOUND-PRT 6|2|PUNCT
+@End

@@ -1,0 +1,81 @@
+@UTF8
+@PID:	11312/a-00061431-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;06.06|male|TD||Target_Child|||
+@Media:	D_13_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_D_13_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	nou eerst was er een kinderwagen . 4060_5904
+%mor:	adv|nou adv|eerst verb|zijn-Fin-Past-S adv|er det|een-Ind noun|kindwagen .
+%gra:	1|3|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|ADVMOD 5|6|DET 6|3|NSUBJ 7|3|PUNCT
+*CHI:	en die gingen ze slopen . 6105_7407
+%mor:	cconj|en pron|die-Dem-S3 verb|gaan-Fin-Past-P pron|ze-Prs-S3 verb|binnensluipen-Inf-S .
+%gra:	1|3|MARK 2|5|OBJ 3|0|ROOT 4|3|NSUBJ 5|3|XCOMP 6|3|PUNCT
+*CHI:	(1.186) en toen ging de vader (0.369) een kar timmeren . 8932_11818
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|de-Def noun|vader det|een-Ind noun|kar-Acc verb|timmeren-Inf-S .
+%gra:	1|3|MARK 2|8|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|8|OBJ 8|3|XCOMP 9|3|PUNCT
+*CHI:	(0.952) <en toen gingen ze> [//] uh (1.292) het meisje ging die jongen duwen . 13061_18328
+%mor:	intj|uh det|het-Def noun|meisje-Neut verb|gaan-Fin-Past-S det|die-Def noun|jongen-Acc verb|duwen-Inf-S .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|7|OBJ 7|4|XCOMP 8|4|PUNCT
+*CHI:	en toen ging het meisje er ook in . 18209_20552
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|het-Def noun|meisje-Neut adv|er adv|ook adp|in .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|OBL-ARG 7|3|ADVMOD 8|6|CASE 9|3|PUNCT
+*CHI:	(0.748) en toen gingen ze heel hard . 21033_22835
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-P pron|ze-Prs-S3 adj|heel-S1 adj|hard-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|ADVMOD 6|3|ADVMOD 7|3|PUNCT
+*CHI:	(0.797) en toen vielen ze eruit . 23737_25339
+%mor:	cconj|en adv|toen verb|vallen-Fin-Past-P pron|ze-Prs-S3 adv|eruit .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|3|PUNCT
+*CHI:	en toen viel die tegen de boom . 25460_27703
+%mor:	cconj|en adv|toen verb|vallen-Fin-Past-S pron|die-Dem-S3 adp|tegen det|de-Def noun|boom .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL-ARG 8|3|PUNCT
+*CHI:	en toen was ie helemaal stuk . 28005_29747
+%mor:	cconj|en adv|toen aux|zijn-Fin-Past-S pron|hij-Prs-Nom-S3 adv|helemaal noun|stuk-Neut .
+%gra:	1|6|MARK 2|6|ADVMOD 3|6|COP 4|6|NSUBJ 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*CHI:	(0.826) en dat jongetje huilde en dat meisje ook . 30750_33574
+%mor:	cconj|en det|dat-Def noun|jongen-Neut verb|hulen-Fin-Past-S cconj|en det|dat-Def noun|meisje-Neut adv|ook .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|CC 6|7|DET 7|4|CONJ 8|7|AMOD 9|4|PUNCT
+*CHI:	en toen ging de vader een nieuwe voor hun bouwen . 33334_36038
+%mor:	cconj|en adv|toen verb|gaan-Fin-Past-S det|de-Def noun|vader det|een-Ind adj|nieuw-S1 adp|voor pron|hun-Prs-Acc-S3 verb|bouwen-Inf-S .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|3|XCOMP 8|10|CASE 9|10|NMOD-POSS 10|3|XCOMP 11|3|PUNCT
+@Comment:	Story Two
+*CHI:	nou de meneer ging (0.486) frietjes kopen . 41290_44554
+%mor:	adv|nou det|de-Def noun|meneer verb|gaan-Fin-Past-S noun|friet-Plur-Acc verb|kopen-Inf-S .
+%gra:	1|3|AMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|OBJ 6|4|XCOMP 7|4|PUNCT
+*CHI:	(0.816) en (0.709) hij deed er eentje in zijn mond . 44615_48459
+%mor:	cconj|en pron|hij-Prs-Nom-S3 verb|doen-Fin-Past-S adv|er noun|één-Acc adp|in pron|zijn-Prs-S3 noun|mond .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|OBJ 6|8|CASE 7|8|NMOD-POSS 8|3|OBL 9|3|PUNCT
+*CHI:	en hij (0.456) gooide hem weg . 48440_50642
+%mor:	cconj|en pron|hij-Prs-Nom-S3 verb|gooien-Fin-Past-S pron|hem-Prs-Acc-S3 adv|weg .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	(1.876) en dat meisje had een ballon . 50523_54247
+%mor:	cconj|en det|dat-Def noun|meisje-Neut verb|hebben-Fin-Past-S det|een-Ind noun|ballon-Acc .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*CHI:	(0.651) en daarzo lag dat frietzakje . 54128_55749
+%mor:	cconj|en adv|daarzo verb|liggen-Fin-Past-S det|dat-Def noun|frietzak-Neut .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*CHI:	(0.913) en daarzo (0.583) gleed dat meisje uit . 58310_61755
+%mor:	cconj|en adv|daarzo verb|glijden-Fin-Past-S det|dat-Def noun|meisje-Neut adp|uit .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(1.497) en toen (0.505) vloog de ballon weg . 63278_66322
+%mor:	cconj|en adv|toen verb|vliegen-Fin-Past-S det|de-Def noun|ballon adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(0.622) en de meneer ging hem helpen . 67024_68706
+%mor:	cconj|en det|de-Def noun|meneer verb|gaan-Fin-Past-S pron|hem-Prs-Acc-S3 verb|helpen-Inf-S .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|OBJ 6|4|XCOMP 7|4|PUNCT
+*CHI:	en die ging een nieuwe kopen . 68726_70589
+%mor:	cconj|en pron|die-Dem-S3 verb|gaan-Fin-Past-S det|een-Ind adj|nieuw-S1 noun|kopen .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|XCOMP 7|3|PUNCT
+*CHI:	(1.098) <en toen> [/] (0.942) en toen zei ze au (2.313) omdat het hierzo pijn deed . 73555_79368
+%mor:	cconj|en adv|toen verb|zeggen-Fin-Past-S pron|ze-Prs-S3 noun|Aé sconj|omdat pron|het-Prs-S3 adv|hierzo noun|pijn-Acc verb|doen-Fin-Past-S .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|COMPOUND-PRT 6|10|MARK 7|10|NSUBJ 8|10|ADVMOD 9|10|OBJ 10|3|ADVCL 11|3|PUNCT
+@End

@@ -1,0 +1,636 @@
+@UTF8
+@PID:	11312/a-00011415-1
+@Begin
+@Languages:	eng
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	eng|EisenbergGuo|INV|||||Investigator|||
+@ID:	eng|EisenbergGuo|CHI|3;07.|female|||Target_Child|||
+@Comment:	batchalign3 8e6fa18 | morphosyntax: stanza:1.12.2:noretok:native-mwt9 | 2026-09-09T08:17:10Z
+@Comment:	Language = English
+@Comment:	Participantid = 043MS
+@Comment:	ethnicity = biracial/white-black
+@Comment:	mother education = college
+@Comment:	father education = college
+@Comment:	SPELT-P2 = 103
+@Comment:	Context = picture
+@Comment:	Segment = c-unit
+@Time Start:	16:38
+@G:	Snow
+@Types:	cross, pictures, TD
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's skating .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|skate-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	he's making a snowman .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art noun|snowman-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	then he throws the ball at him .
+%mor:	adv|then pron|he-Prs-Nom-S3 verb|throw-Fin-Ind-Pres-S3 det|the-Def-Art noun|ball-Acc adp|at pron|he-Prs-Acc-S3 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|3|OBL 8|3|PUNCT
+*CHI:	then he shovels [^ earg] [^ eu] .
+%mor:	adv|then pron|he-Prs-Nom-S3 verb|shovel-Fin-Ind-Pres-S3 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	here you go [^ ns] .
+%mor:	adv|here pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 .
+%gra:	1|0|ROOT 2|3|NSUBJ 3|1|PARATAXIS 4|1|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he is throwing a ball .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 verb|throw-Part-Pres-S det|a-Ind-Art noun|ball-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+@G:	Sandbox
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's trying to xxx +...
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to +...
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	<he's> [/] he is wanting [^ elexical] it .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 verb|want-Part-Pres-S pron|it-Prs-Acc-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	but that boy is wanting [^ elexical] [^ other] it .
+%mor:	cconj|but det|that-Def-Dem-Sing noun|boy aux|be-Fin-Ind-Pres-S3 verb|want-Part-Pres-S pron|it-Prs-Acc-S3 .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*CHI:	but &~uh the girl said (.) “don't do that” , said [^ other] [^ eu] .
+%mor:	cconj|but det|the-Def-Art noun|girl verb|say-Fin-Ind-Past-S3-Irr aux|do-Fin-S~part|not verb|do-Inf-S pron|that-Dem cm|cm verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|AUX 6|7|ADVMOD 7|4|CCOMP 8|7|OBJ 9|4|PUNCT 10|4|PARATAXIS 11|4|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	nothing else [^ ns] .
+%mor:	pron|nothing-Neg-S1 adj|else-S1 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	let me see .
+%mor:	verb|let-Fin-Imp-S pron|I-Prs-Acc-S1 verb|see-Inf-S .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|1|PUNCT
+*INV:	tell me what else is happening in the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|what-Int-S1 adj|else-S1 aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|6|NSUBJ 4|3|ADVMOD 5|6|AUX 6|1|CCOMP 7|9|CASE 8|9|DET 9|6|OBL 10|1|PUNCT
+*CHI:	he's trying to pull it from the other boy .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|try-Part-Pres-S part|to verb|pull-Inf-S pron|it-Prs-Acc-S3 adp|from det|the-Def-Art adj|other-S1 noun|boy .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|10|CASE 8|10|DET 9|10|AMOD 10|5|OBL 11|3|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	then he <&~wan> [/] tries to get the sand out .
+%mor:	adv|then pron|he-Prs-Nom-S3 verb|try-Fin-Ind-Pres-S3 part|to verb|get-Inf-S det|the-Def-Art noun|sand-Acc adp|out .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|DET 7|5|OBJ 8|5|COMPOUND-PRT 9|3|PUNCT
+*CHI:	but the little old guy said “give me that” , he said [^ eu] .
+%mor:	cconj|but det|the-Def-Art adj|little-S1 adj|old-S1 noun|guy verb|say-Fin-Ind-Past-S3-Irr verb|give-Inf-S pron|I-Prs-Acc-S1 pron|that-Dem cm|cm pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|6|CC 2|5|DET 3|5|AMOD 4|5|AMOD 5|6|NSUBJ 6|12|CCOMP 7|6|CCOMP 8|7|IOBJ 9|7|OBJ 10|6|PUNCT 11|12|NSUBJ 12|0|ROOT 13|12|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the mom said “don't do that” .
+%mor:	det|the-Def-Art noun|mom verb|say-Fin-Ind-Past-S3-Irr aux|do-Fin-Imp-S~part|not verb|do-Fin-Imp-S pron|that-Dem .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|AUX 5|6|ADVMOD 6|3|CCOMP 7|6|OBJ 8|3|PUNCT
+@G:	Scissors
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's crawling .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|crawl-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the momma's sitting on the chair .
+%mor:	det|the-Def-Art noun|momma~part|s verb|sit-Ger-S adp|on det|the-Def-Art noun|chair .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|CASE 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	the dad say [* m:03s] [^ ev] “ssh , the mom is reading” [^ eu] .
+%mor:	det|the-Def-Art noun|dad verb|say-Fin-Ind-Pres-S noun|ssh-Acc cm|cm det|the-Def-Art noun|mom aux|be-Fin-Ind-Pres-S3 verb|read-Part-Pres-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|9|PUNCT 6|7|DET 7|9|NSUBJ 8|9|AUX 9|3|CCOMP 10|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	here you go [^ ns] .
+%mor:	adv|here pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 .
+%gra:	1|0|ROOT 2|3|NSUBJ 3|1|PARATAXIS 4|1|PUNCT
+*INV:	just tell me anything else about the picture .
+%mor:	adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|anything-Ind-S1 adj|else-S1 adp|about det|the-Def-Art noun|picture .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|2|OBJ 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|NMOD 9|2|PUNCT
+*CHI:	he's sitting .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|sit-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+@G:	Cat
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the cat is stuck in the tree .
+%mor:	det|the-Def-Art noun|cat aux|be-Fin-Ind-Pres-S3 adj|stuck-S1 adp|in det|the-Def-Art noun|tree .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and the girl said “I can't get you down” .
+%mor:	cconj|and det|the-Def-Art noun|girl verb|say-Fin-Ind-Past-S3-Irr pron|I-Prs-Nom-S1 aux|can-Fin-S~part|not verb|get-Inf-S pron|you-Prs-Acc-S2 adp|down .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|4|CCOMP 9|8|OBJ 10|8|COMPOUND-PRT 11|4|PUNCT
+*CHI:	<and the boy> [>] xxx +/.
+%mor:	cconj|and det|the-Def-Art noun|boy +/.
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%xov:	ERROR: Can't find matching closing overlap for line: <and the boy> [>]
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	and the boy says “I'm scared” .
+%mor:	cconj|and det|the-Def-Art noun|boy verb|say-Fin-Ind-Pres-S3 pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|scared-S1 .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|NSUBJ 6|7|COP 7|4|CCOMP 8|4|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	and the cat said “I will fall when I get down 0from [^ emorph] this bush” [^ eu] said [^ other] [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|cat verb|say-Fin-Ind-Past-S3-Irr pron|I-Prs-Nom-S1 aux|will-Fin-S verb|fall-Inf-S adv|when pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 adp|down det|this-Def-Dem-Sing noun|bush verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|CCOMP 8|10|ADVMOD 9|10|NSUBJ 10|7|ADVCL 11|13|CASE 12|13|DET 13|10|OBL 14|4|PARATAXIS 15|4|PUNCT
+*INV:	tell me that again .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|that-Dem adv|again .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|OBJ 4|1|ADVMOD 5|1|PUNCT
+*CHI:	down a bush [^ ns] .
+%mor:	adp|down det|a-Ind-Art noun|bush .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he said “I'm stuck in the tree” .
+%mor:	pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-Irr pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|stuck-S1 adp|in det|the-Def-Art noun|tree .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NSUBJ 4|5|COP 5|2|CCOMP 6|8|CASE 7|8|DET 8|5|OBL 9|2|PUNCT
+@G:	Breakfast
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's yawning [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|yawn-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	momma's cooking bread [^ eu] .
+%mor:	noun|momma~aux|be-Fin-Ind-Pres-S3 verb|cooking-Part-Pres-S noun|bread-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	and the dad is cooking bread .
+%mor:	cconj|and det|the-Def-Art noun|dad aux|be-Fin-Ind-Pres-S3 verb|cook-Part-Pres-S noun|bread .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|6|COMPOUND 6|0|ROOT 7|6|PUNCT
+*CHI:	he just fall [^ ev] asleep [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 adv|just verb|fall-Fin-Ind-Pres-S adj|asleep-S1 .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*INV:	tell me xxx +/.
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 +/.
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|PUNCT
+*CHI:	but the mom fall [^ ev] asleep [^ eu] .
+%mor:	cconj|but det|the-Def-Art noun|mom verb|fall-Fin-Ind-Pres-S adj|asleep-S1 .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|XCOMP 6|4|PUNCT
+*CHI:	and this one fall [^ ev] asleep [^ eu] .
+%mor:	cconj|and det|this-Def-Dem-Sing noun|one verb|fall-Fin-Ind-S adj|asleep-S1 .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|XCOMP 6|4|PUNCT
+*CHI:	<but the dad and the girl and he> [/] but her [^ ew:she] [^ epronoun] can't fall asleep [^ eu] .
+%mor:	cconj|but pron|her-Prs-Acc-S3 aux|can-Fin-S~part|not verb|fall-Inf-S adj|asleep-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|XCOMP 7|5|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	the dad is making bread .
+%mor:	det|the-Def-Art noun|dad aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S noun|bread-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	he falled [^ ew:fell] [^ ev] asleep [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|fall-Fin-Ind-Past-S3 adv|asleep .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+@G:	Supermarket
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	<&~um he's &~tr> [/] everything is falling down .
+%mor:	pron|everything-Tot-S1 aux|be-Fin-Ind-Pres-S3 verb|fall-Part-Pres-S adp|down .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and the girl is riding the what this xxx +...
+%mor:	cconj|and det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|ride-Part-Pres-S det|the-Def-Art pron|what-Int-S1 pron|this-Dem-S1 +...
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|7|ACL-RELCL 9|5|PUNCT
+*INV:	a shopping cart .
+%mor:	det|a-Ind-Art noun|shopping-Ger noun|cart .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*CHI:	a shopping cart [^ ns] .
+%mor:	det|a-Ind-Art noun|shopping-Ger noun|cart .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	&~um the girl is picking apples and strawberries .
+%mor:	det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|pick-Part-Pres-S noun|apple-Plur-Acc cconj|and noun|strawberry-Plur .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|CC 7|5|CONJ 8|4|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	&~um the mom is picking out something .
+%mor:	det|the-Def-Art noun|mom aux|be-Fin-Ind-Pres-S3 verb|pick-Part-Pres-S adp|out pron|something-Ind-S1 .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|COMPOUND-PRT 6|4|OBJ 7|4|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<the dad &~uh> [/] the girls picked apples .
+%mor:	det|the-Def-Art noun|girl-Plur verb|pick-Fin-Ind-Past-P3 noun|apple-Plur-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	and the boys picked strawberries .
+%mor:	cconj|and det|the-Def-Art noun|boy-Plur verb|pick-Fin-Ind-Past-P3 noun|strawberry-Plur-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+@G:	Doll
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's running .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|run-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	<his> [/] the girl's running to the dad .
+%mor:	det|the-Def-Art noun|girl~aux|be-Fin-Ind-Pres-S3 verb|running-Part-Pres-S adp|to det|the-Def-Art noun|dad .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|4|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	nothing else [^ ns] .
+%mor:	pron|nothing-Neg-S1 adj|else-S1 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	let me see .
+%mor:	verb|let-Fin-Imp-S pron|I-Prs-Acc-S1 verb|see-Inf-S .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|1|PUNCT
+*INV:	tell me about what else you see in the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adp|about pron|what-Int-S1 adj|else-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|in det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|4|CASE 4|1|OBL 5|4|ADVMOD 6|7|NSUBJ 7|4|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|1|PUNCT
+*CHI:	I see a picture of the girl .
+%mor:	pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Pres-S1 det|a-Ind-Art noun|picture-Acc adp|of det|the-Def-Art noun|girl .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|2|PUNCT
+*CHI:	I see the picture of the girl [^ ns] .
+%mor:	pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Pres-S1 det|the-Def-Art noun|picture-Acc adp|of det|the-Def-Art noun|girl .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|2|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	dad sees the girl .
+%mor:	noun|dad verb|see-Fin-Ind-Pres-S3 det|the-Def-Art noun|girl-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	&~um the dad sees the picture of the girl .
+%mor:	det|the-Def-Art noun|dad verb|see-Fin-Ind-Pres-S3 det|the-Def-Art noun|picture-Acc adp|of det|the-Def-Art noun|girl .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|3|PUNCT
+@G:	Washing
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	&~um he's putting water [^ earg] [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|put-Part-Pres-S noun|water-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	and he's splashing the water with [^ ew] [^ emorph] the dog [^ eu] .
+%mor:	cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|splash-Part-Pres-S det|the-Def-Art noun|water-Acc adp|with det|the-Def-Art noun|dog .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|4|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	the girl is making a knot in her hair .
+%mor:	det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art noun|knot-Acc adp|in pron|her-Prs-Gen-S3 noun|hair .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|NMOD-POSS 9|4|OBL 10|4|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	he washes the towel off .
+%mor:	pron|he-Prs-Nom-S3 verb|wash-Fin-Ind-Pres-S3 det|the-Def-Art noun|towel-Acc adp|off .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<then he puts> [/] then he brings the lunch box .
+%mor:	adv|then pron|he-Prs-Nom-S3 verb|bring-Fin-Ind-Pres-S3 det|the-Def-Art noun|lunch noun|box-Acc .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|COMPOUND 6|3|OBJ 7|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he's filling up [^ earg] 0with [^ emorph] water [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|fill-Part-Pres-S adp|up noun|water-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|3|OBJ 6|3|PUNCT
+@G:	Donut
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	&~um he's getting Dunkin_donuts .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Pres-S propn|Dunkindonut-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	he put the seatbelt on .
+%mor:	pron|he-Prs-Nom-S3 verb|put-Fin-Ind-Past-S3-Irr det|the-Def-Art noun|seatbelt-Acc adp|on .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|OBL 6|2|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	then he got a ticket .
+%mor:	adv|then pron|he-Prs-Nom-S3 verb|get-Fin-Ind-Past-S3-Irr det|a-Ind-Art noun|ticket-Acc .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	he takes the seatbelt off .
+%mor:	pron|he-Prs-Nom-S3 verb|take-Fin-Ind-Pres-S3 det|the-Def-Art noun|seatbelt-Acc adp|off .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	0 .
+%act:	unrelated utterance .
+*INV:	the children are taking the donuts from the bag .
+%mor:	det|the-Def-Art noun|child-Plur aux|be-Fin-Ind-Pres-P3 verb|take-Part-Pres-S det|the-Def-Art noun|donut-Plur-Acc adp|from det|the-Def-Art noun|bag .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|4|PUNCT
+*INV:	what will happen in just a little while ?
+%mor:	pron|what-Int-S1 aux|will-Fin-S verb|happen-Inf-S adp|in adv|just det|a-Ind-Art adj|little-S1 noun|while ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|8|CASE 5|8|ADVMOD 6|8|DET 7|8|AMOD 8|3|OBL 9|3|PUNCT
+*CHI:	&~um the mom drived [^ ew:drove] [^ ev] [^ earg] [^ eu] .
+%mor:	det|the-Def-Art noun|mom verb|drive-Fin-Ind-Past-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he 0is [^ ev] eating Dunkin_donuts [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|eat-Part-Pres-S propn|Dunkindonut-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+@G:	Bubbles
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	&~um he's spilling all the water .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|spill-Part-Pres-S det|all-Def-Tot det|the-Def-Art noun|water-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|DET-PREDET 5|6|DET 6|3|OBJ 7|3|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and the girl is picking up the feet .
+%mor:	cconj|and det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|pick-Part-Pres-S adp|up det|the-Def-Art noun|foot-Plur-Acc .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|COMPOUND-PRT 7|8|DET 8|5|OBJ 9|5|PUNCT
+*CHI:	and the other girl is not .
+%mor:	cconj|and det|the-Def-Art adj|other-S1 noun|girl aux|be-Fin-Ind-Pres-S3 part|not .
+%gra:	1|5|CC 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	nothing else [^ ns] .
+%mor:	pron|nothing-Neg-S1 adj|else-S1 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	[^ earg] blowing bubbles [^ eu] .
+%mor:	verb|blow-Ger-S noun|bubble-Plur-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*INV:	tell me about what else you see in the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adp|about pron|what-Int-S1 adj|else-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|in det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|4|CASE 4|1|OBL 5|4|ADVMOD 6|7|NSUBJ 7|4|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|1|PUNCT
+*CHI:	he's spilling [^ earg] [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|spill-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	I just did this [^ ns] .
+%mor:	pron|I-Prs-Nom-S1 adv|just verb|do-Fin-Ind-Past-S1-Irr pron|this-Dem-S1 .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	and what's going to happen next ?
+%com:	no response
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*INV:	oh no , the bubbles spilled .
+%mor:	intj|oh intj|no cm|cm det|the-Def-Art noun|bubble-Plur verb|spill-Fin-Ind-Past-P3 .
+%gra:	1|6|DISCOURSE 2|6|DISCOURSE 3|2|PUNCT 4|5|DET 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*INV:	what will happen in just a little while ?
+%mor:	pron|what-Int-S1 aux|will-Fin-S verb|happen-Inf-S adp|in adv|just det|a-Ind-Art adj|little-S1 noun|while ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|8|CASE 5|8|ADVMOD 6|8|DET 7|8|AMOD 8|3|OBL 9|3|PUNCT
+*CHI:	he spilled the water .
+%mor:	pron|he-Prs-Nom-S3 verb|spill-Fin-Ind-Past-S3 det|the-Def-Art noun|water-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	&~uh he spilled all the water .
+%mor:	pron|he-Prs-Nom-S3 verb|spill-Fin-Ind-Past-S3 det|all-Def-Tot det|the-Def-Art noun|water-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET-PREDET 4|5|DET 5|2|OBJ 6|2|PUNCT
+*INV:	just tell me anything else about the picture .
+%mor:	adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|anything-Ind-S1 adj|else-S1 adp|about det|the-Def-Art noun|picture .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|2|OBJ 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|NMOD 9|2|PUNCT
+*CHI:	&~uh they spilled the water .
+%mor:	pron|they-Prs-Nom-P3 verb|spill-Fin-Ind-Past-P3 det|the-Def-Art noun|water-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	all the bubbles came out .
+%mor:	det|all-Def-Tot det|the-Def-Art noun|bubble-Plur verb|come-Fin-Ind-Past-P3-Irr adp|out .
+%gra:	1|3|DET-PREDET 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+@G:	Leaves
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's on 0a [^ emorph] schoolbus [^ eu] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|on noun|schoolbus .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|4|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	she's playing in <the tree> [/] the leaf tree .
+%mor:	pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|play-Part-Pres-S adp|in det|the-Def-Art noun|leaf noun|tree .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|7|CASE 5|7|DET 6|7|COMPOUND 7|3|OBL 8|3|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	&~um he's making sand .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S noun|sand-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	he's laughing .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|laugh-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+@G:	Dressing
+*INV:	what's happening in the picture ?
+%com:	no response
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	just tell me what you see in the picture .
+%mor:	adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|in det|the-Def-Art noun|picture .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|6|OBJ 5|6|NSUBJ 6|2|CCOMP 7|9|CASE 8|9|DET 9|6|OBL 10|2|PUNCT
+*CHI:	I see [^ earg] putting hats on and shoes on [^ eu] .
+%mor:	pron|I-Prs-Nom-S1 verb|see-Fin-Ind-Pres-S1 verb|put-Ger-S noun|hat-Plur-Acc adp|on cconj|and noun|shoe-Plur adp|on .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|3|OBJ 5|3|COMPOUND-PRT 6|7|CC 7|5|CONJ 8|3|OBL 9|2|PUNCT
+*CHI:	then the dog picked up the mom's shoe .
+%mor:	adv|then det|the-Def-Art noun|dog verb|pick-Fin-Ind-Past-S3 adp|up det|the-Def-Art noun|mom~part|s noun|shoe-Acc .
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|COMPOUND-PRT 6|7|DET 7|9|NMOD-POSS 8|7|CASE 9|4|OBJ 10|4|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	then the mom looked at the dog .
+%mor:	adv|then det|the-Def-Art noun|mom verb|look-Fin-Ind-Past-S3 adp|at det|the-Def-Art noun|dog .
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	and then [^ earg] said woof_woof [^ eu] .
+%mor:	cconj|and adv|then verb|say-Fin-Ind-Past-S3-Irr propn|woofwoof-Acc .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	and [^ earg] said “dad give [^ ev] me that” [^ eu] .
+%mor:	cconj|and verb|say-Fin-Ind-Past-S3-Irr noun|dad verb|give-Fin-S pron|I-Prs-Acc-S1 pron|that-Dem .
+%gra:	1|2|CC 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|IOBJ 6|4|OBJ 7|2|PUNCT
+*CHI:	“that's mom's” .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 noun|mom~part|s .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|CASE 5|3|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	&~um he's putting hats on .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|put-Part-Pres-S noun|hat-Plur-Acc adp|on .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	shoes on [^ frag] [^ eu] .
+%mor:	noun|shoe-Plur adp|on .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	just tell me anything else you see in the picture .
+%mor:	adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|anything-Ind-S1 adj|else-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|in det|the-Def-Art noun|picture .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|2|OBJ 5|4|ADVMOD 6|7|NSUBJ 7|4|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|2|PUNCT
+*CHI:	the dad said “here you go” .
+%mor:	det|the-Def-Art noun|dad verb|say-Fin-Ind-Past-S3-Irr adv|here pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|NSUBJ 6|3|CCOMP 7|3|PUNCT
+*CHI:	“here's your scarf” .
+%mor:	adv|here~aux|be-Fin-Ind-Pres-S3 pron|your-Prs-Gen-S2 noun|scarf .
+%gra:	1|0|ROOT 2|1|COP 3|4|NMOD-POSS 4|1|NSUBJ 5|1|PUNCT
+@G:	Cookie
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	&~um he's falling off the chair .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|fall-Part-Pres-S adp|off det|the-Def-Art noun|chair .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	he's making a mad face .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art adj|mad-S1 noun|face-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|3|PUNCT
+*INV:	can you tell me that again ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 pron|that-Dem adv|again ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*CHI:	he's making a mad face [^ ns] .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art adj|mad-S1 noun|face-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|3|PUNCT
+*CHI:	the mom is making a mad face .
+%mor:	det|the-Def-Art noun|mom aux|be-Fin-Ind-Pres-S3 verb|make-Part-Pres-S det|a-Ind-Art adj|mad-S1 noun|face-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|PUNCT
+*CHI:	and all the water came out and spilled on the floor .
+%mor:	cconj|and det|all-Def-Tot det|the-Def-Art noun|water verb|come-Fin-Ind-Past-S3-Irr adp|out cconj|and verb|spill-Fin-Ind-Past-S3 adp|on det|the-Def-Art noun|floor .
+%gra:	1|5|CC 2|4|DET-PREDET 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|8|CC 8|5|CONJ 9|11|CASE 10|11|DET 11|8|OBL 12|5|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	the boy said “I can do it” .
+%mor:	det|the-Def-Art noun|boy verb|say-Fin-Ind-Past-S3-Irr pron|I-Prs-Nom-S1 aux|can-Fin-S verb|do-Inf-S pron|it-Prs-Acc-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|NSUBJ 5|6|AUX 6|3|CCOMP 7|6|OBJ 8|3|PUNCT
+*CHI:	“get the cookies before it falls” he said .
+%mor:	verb|get-Fin-Imp-S det|the-Def-Art noun|cookie-Plur-Acc sconj|before pron|it-Prs-Nom-S3 verb|fall-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|6|MARK 5|6|NSUBJ 6|1|ADVCL 7|8|NSUBJ 8|1|PARATAXIS 9|1|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	<it's> [/] all the water spilled on the floor .
+%mor:	det|all-Def-Tot det|the-Def-Art noun|water verb|spill-Fin-Ind-Past-S3 adp|on det|the-Def-Art noun|floor .
+%gra:	1|3|DET-PREDET 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+@G:	Cake
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	there's two couches .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 num|two noun|couch-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|NUMMOD 4|2|NSUBJ 5|2|PUNCT
+*CHI:	only one couch [^ ns] .
+%mor:	adv|only num|one noun|couch .
+%gra:	1|3|ADVMOD 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	all the dog xxx out and said xxx .
+%mor:	det|all-Def-Tot det|the-Def-Art noun|dog adp|out cconj|and verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|3|DET-PREDET 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|PUNCT
+*INV:	can you tell me that again ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 pron|that-Dem adv|again ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*CHI:	he have [^ ew:has] [^ ev] yellow hair [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|have-Fin-Ind-Pres-P3 adj|yellow-S1 noun|hair-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|2|PUNCT
+*CHI:	and the dog said “happy_birthday” said [^ other] [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|dog verb|say-Fin-Ind-Past-S3-Irr noun|happybirthday verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|4|PUNCT
+*INV:	<okay> [>] .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<xxx> [<] here .
+%mor:	adv|here .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	then “why 0do [^ ev] you have yellow hair” [^ earg] said [^ eu] .
+%mor:	adv|then adv|why pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 adj|yellow-S1 noun|hair-Acc verb|say-Part-Past-S-Irr .
+%gra:	1|2|ADVMOD 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|XCOMP 8|4|PUNCT
+*CHI:	“cause [: because] I'm a dog” [^ earg] said [^ eu] .
+%mor:	sconj|because pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 det|a-Ind-Art noun|dog verb|say-Part-Past-S-Irr .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|ACL 7|5|PUNCT
+*CHI:	“why are you so mad” ?
+%mor:	adv|why aux|be-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 adv|so adj|mad-S1 ?
+%gra:	1|5|ADVMOD 2|5|COP 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	“we didn't have a dog last week” [^ earg] said [^ eu] .
+%mor:	pron|we-Prs-Nom-P1 aux|do-Fin-Ind-Past-P1-Irr~part|not verb|have-Inf-S det|a-Ind-Art noun|dog-Acc adj|last-S1 noun|week verb|say-Fin-Ind-Past-S3-Irr .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|AMOD 8|4|OBL-UNMARKED 9|4|PARATAXIS 10|4|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	he blow [^ ew:blew] [^ ev] the candles out [^ eu] .
+%mor:	pron|he-Prs-Nom-S3 verb|blow-Fin-Ind-Pres-S det|the-Def-Art noun|candle-Plur-Acc adp|out .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	and everything [^ ew:everyone] [^ elexical] cried about him [^ eu] .
+%mor:	cconj|and pron|everything-Tot-S1 verb|cry-Fin-Ind-Past-S3 adp|about pron|he-Prs-Acc-S3 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	and the cake was melting .
+%mor:	cconj|and det|the-Def-Art noun|cake aux|be-Fin-Ind-Past-S3-Irr verb|melt-Part-Pres-S .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|PUNCT
+@G:	Bus
+*INV:	what's happening in the picture ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|the-Def-Art noun|picture ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	the dog said “you can't get him” .
+%mor:	det|the-Def-Art noun|dog verb|say-Fin-Ind-Past-S3-Irr pron|you-Prs-Nom-S2 aux|can-Fin-S~part|not verb|get-Inf-S pron|he-Prs-Acc-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|3|CCOMP 8|7|OBJ 9|3|PUNCT
+*CHI:	“I'm trying to stripe [^ elexical] you out” they said [^ eu] .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|try-Part-Pres-S part|to verb|stripe-Inf-S pron|you-Prs-Acc-S2 adp|out pron|they-Prs-Nom-P3 verb|say-Fin-Ind-Past-P3-Irr .
+%gra:	1|3|NSUBJ 2|3|AUX 3|9|CCOMP 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|5|COMPOUND-PRT 8|9|NSUBJ 9|0|ROOT 10|9|PUNCT
+*INV:	what else is happening in this picture ?
+%mor:	pron|what-Int-S1 adv|else aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adp|in det|this-Def-Dem-Sing noun|picture ?
+%gra:	1|4|OBJ 2|1|ADVMOD 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	and the cat <said> [/] said “you are not coming here” .
+%mor:	cconj|and det|the-Def-Art noun|cat verb|say-Fin-Ind-Past-S3-Irr pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Pres-S2 part|not verb|come-Part-Pres-S adv|here .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|4|CCOMP 9|8|ADVMOD 10|4|PUNCT
+*CHI:	and then the mom said “why 0do [^ ev] you have a bow on” [^ eu] .
+%mor:	cconj|and adv|then det|the-Def-Art noun|mom verb|say-Fin-Ind-Past-S3-Irr adv|why pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art noun|bow-Acc adp|on .
+%gra:	1|5|CC 2|5|ADVMOD 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|8|ADVMOD 7|8|NSUBJ 8|5|CCOMP 9|10|DET 10|8|OBJ 11|8|OBL 12|5|PUNCT
+*INV:	and what's going to happen next ?
+%mor:	cconj|and pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S part|to verb|happen-Inf-S adv|next ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	and <said> [/] the dad said “why 0do [^ ev] you have a silly face on” [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|dad verb|say-Fin-Ind-Past-S3-Irr adv|why pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|a-Ind-Art adj|silly-S1 noun|face-Acc adp|on .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|ADVMOD 6|7|NSUBJ 7|4|CCOMP 8|10|DET 9|10|AMOD 10|7|OBJ 11|7|XCOMP 12|4|PUNCT
+*INV:	tell me one more thing about the picture .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 num|one adj|more-Cmp-S1 noun|thing-Acc-Ger adp|about det|the-Def-Art noun|picture .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|NUMMOD 4|5|AMOD 5|1|OBJ 6|8|CASE 7|8|DET 8|5|NMOD 9|1|PUNCT
+*CHI:	and the lights came [^ ew:went] [^ elexical] off [^ eu] .
+%mor:	cconj|and det|the-Def-Art noun|light-Plur verb|come-Fin-Ind-Past-P3-Irr adp|off .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+@End

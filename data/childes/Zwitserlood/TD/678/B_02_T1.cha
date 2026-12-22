@@ -1,0 +1,82 @@
+@UTF8
+@PID:	11312/a-00061368-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;08.00|male|TD||Target_Child|||
+@Media:	B_02_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_B_02_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 360_1801
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	uh (0.807) (he)t kindje wilt in de kar . 2583_4965
+%mor:	intj|uh det|het-Def noun|kind-Neut verb|willen-Fin-Pres-S adp|in det|de-Def noun|kar .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	alleen (0.411) ze wilt een racebaan . 4946_7549
+%mor:	adv|alleen pron|ze-Prs-S3 verb|willen-Fin-Pres-S det|een-Ind noun|racebaan-Acc .
+%gra:	1|2|AMOD 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(1.053) <maar> [/] (0.866) maar de vader die gaat een (0.411) kar maken . 9172_14439
+%mor:	cconj|maar det|de-Def noun|vader pron|die-Rel-S1 verb|gaan-Fin-Pres-S det|een-Ind noun|kar-Acc verb|maken-Inf-S .
+%gra:	1|3|MARK 2|3|DET 3|0|ROOT 4|5|NSUBJ 5|3|ACL-RELCL 6|7|DET 7|8|OBJ 8|5|XCOMP 9|3|PUNCT
+*CHI:	(0.695) &=roetsj daar gaan ze . 16060_17180
+%mor:	adv|daar verb|gaan-Fin-Pres-P pron|ze-Prs-S3 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	(1.360) &=boem &=au .
+*CHI:	(0.851) de kar is stuk . 20386_21847
+%mor:	det|de-Def noun|kar aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.665) ze moeten nu helemaal naar de berg . 22609_24410
+%mor:	pron|ze-Prs-S3 verb|moeten-Fin-Pres-P adv|nu adv|helemaal adp|naar det|de-Def noun|berg .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|ADVMOD 5|7|CASE 6|7|DET 7|2|OBL 8|2|PUNCT
+*CHI:	(0.396) gelukkig (0.343) de kar is (0.784) weer gemaakt . 24771_28456
+%mor:	adj|gelukkig-S1 det|de-Def noun|kar aux|zijn-Fin-Pres-S adv|weer verb|maken-Part-S .
+%gra:	1|3|AMOD 2|3|DET 3|6|NSUBJ-PASS 4|6|AUX-PASS 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+@Comment:	Story Two
+*CHI:	hallo . 29037_29537
+%mor:	intj|hallo .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	mag ik een frietje kopen ? 30940_32744
+%mor:	aux|mogen-Fin-Pres-S pron|ik-Prs-Nom-S1 det|een-Ind noun|friet-Neut-Acc verb|kopen-Inf-S ?
+%gra:	1|5|AUX 2|5|NSUBJ 3|4|DET 4|5|OBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(1.143) uh (0.567) <ham> [//] (0.321) jam (0.328) wat lekker . 34210_37437
+%mor:	intj|uh noun|jam pron|wat-Int-S3 adj|lekker-S1 .
+%gra:	1|4|PARATAXIS 2|1|FIXED 3|4|OBL 4|0|ROOT 5|4|PUNCT
+*CHI:	(2.339) uh (1.233) uh uh (0.582) um (1.233) alleen deze die weet ik niet . 44610_46932
+%mor:	x|uh x|uh x|uh x|um adv|alleen det|deze-Def pron|die-Dem-S3 verb|weten-Fin-Pres-S pron|ik-Prs-Nom-S1 adv|niet .
+%gra:	1|8|PARATAXIS 2|1|FIXED 3|1|FIXED 4|1|FIXED 5|1|FIXED 6|7|DET 7|8|OBJ 8|0|ROOT 9|8|NSUBJ 10|8|ADVMOD 11|8|PUNCT
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(3.691) uh (1.184) gooit ie het zakje weg . 46552_55064
+%mor:	intj|uh verb|weggooien-Fin-Pres-S pron|hij-Prs-Nom-S3 det|het-Def noun|zak-Neut-Acc adv|weg .
+%gra:	1|2|PARATAXIS 2|0|ROOT 3|2|NSUBJ 4|5|DET 5|2|OBJ 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	alleen weet ik niet hoe het +... 54824_56425
+%mor:	adv|alleen verb|weten-Fin-Pres-S pron|ik-Prs-Nom-S1 adv|niet adv|hoe pron|het-Prs-S3 +...
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|ADVMOD 5|6|ADVMOD 6|2|OBJ 7|2|PUNCT
+*CHI:	(0.766) de man gooit het zakje weg . 56927_58609
+%mor:	det|de-Def noun|man verb|weggooien-Fin-Pres-S det|het-Def noun|zak-Neut-Acc adv|weg .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(1.718) oh wat een mooie ballon . 60250_61692
+%mor:	intj|oh pron|wat-Int-S3 det|een-Ind adj|mooi-S1 noun|ballon .
+%gra:	1|5|PARATAXIS 2|5|DET 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.638) aah ik glij uit . 62474_63855
+%mor:	intj|aah pron|ik-Prs-Nom-S1 verb|glaan-Fin-Pres-S adp|uit .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*CHI:	(1.184) m(ij)n ballon ! 64937_65617
+%mor:	pron|mijn-Prs-S1 noun|ballon !
+%gra:	1|2|NMOD-POSS 2|0|ROOT 3|2|PUNCT
+*CHI:	(0.406) oh sorry . 66279_67140
+%mor:	intj|oh intj|sorry .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(0.545) we kopen weer een nieuwe ballon . 67441_69884
+%mor:	pron|we-Prs-Nom-S1 verb|kopen-Fin-Pres-P adv|weer det|een-Ind adj|nieuw-S1 noun|ballon-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|6|DET 5|6|AMOD 6|2|OBJ 7|2|PUNCT
+*CHI:	(2.890) bedankt . 70105_70605
+%mor:	verb|bedanken-Part-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+@End
