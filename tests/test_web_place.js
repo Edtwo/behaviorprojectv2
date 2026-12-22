@@ -9,6 +9,9 @@ const { execFileSync } = require("child_process"), fs = require("fs"), os = requ
   assert.deepStrictEqual(p.lists, d.lists);
   const gap = Math.max(...d.kids.map((k, i) => Math.abs(P.score(k, p).score - d.scores[i])));
   assert(gap < 1e-9, "scores differ by " + gap);
+  assert.deepStrictEqual(Object.keys(p.line).sort(), Object.keys(d.line).sort());
+  for (const c in d.line) assert(Math.abs(p.line[c] - d.line[c]) < 1e-9, "flag line differs for " + c);
+  assert.deepStrictEqual(d.kids.map(k => P.flagged(k, p)), d.flags);
   assert.deepStrictEqual(P.sentences("Мальчик, пошёл!\nel niño's dog"), [["мальчик", "пошёл"], ["el", "niño's", "dog"]]);
   assert(!JSON.stringify(p).includes("stories"));
   console.log("web page and Python agree on", d.kids.length, "children (largest gap", gap.toExponential(1) + ")");

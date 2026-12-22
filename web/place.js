@@ -53,13 +53,20 @@ export function score(kid, p) {
   const parts = Object.fromEntries(Object.entries(z).map(([u, v]) => [u, mean(v)])), all = Object.values(parts);
   return all.length ? { score: mean(all), parts } : null;
 }
-// One story per place keeps the page simple. share = the part of typical local children sent for a closer look.
+const told = kid => Object.keys(kid.stories).filter(n => words(kid.stories[n]).length >= MIN_WORDS).sort();
+const subsets = names => names.reduce((a, n) => a.concat(a.map(x => [...x, n])), [[]]).slice(1);
+// share = the part of typical local children sent for a closer look. There is one flag line for every set of stories, so
+// a child who told one story is held to one-story scores. Setup children are scored by a setup that left them out.
 export function setup(kids, { share = 0.2, use = ["sentence", "variety"] } = {}) {
-  const held = [];
+  const held = {};
   for (let f = 0; f < FOLDS; f++) {
     const p = learn(kids.filter((_, i) => i % FOLDS !== f), use);
-    kids.forEach((k, i) => { if (i % FOLDS === f) { const s = score(k, p); if (s) held.push(s.score); } });
+    kids.forEach((k, i) => { if (i % FOLDS === f) for (const c of subsets(told(k))) {
+      const s = c.every(n => p.norm[n]) && score({ ...k, stories: Object.fromEntries(c.map(n => [n, k.stories[n]])) }, p); if (s) (held[c.join("+")] ||= []).push(s.score);
+    } });
   }
-  const ages = kids.map(k => k.age);
-  return { ...learn(kids, use), line: held.length ? quantile(held, share) : null, share, n: held.length, ages: [Math.min(...ages), Math.max(...ages)] };
+  const ages = kids.map(k => k.age), line = Object.fromEntries(Object.entries(held).filter(([, v]) => v.length >= 10).map(([c, v]) => [c, quantile(v, share)]));
+  return { ...learn(kids, use), line, share, n: kids.length, ages: [Math.min(...ages), Math.max(...ages)] };
 }
+// true = below the flag line, false = not, null = this set of stories has no line yet.
+export function flagged(kid, p) { const l = p.line[told(kid).join("+")], s = score(kid, p); return s && l !== undefined ? s.score < l : null; }

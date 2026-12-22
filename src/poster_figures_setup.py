@@ -91,7 +91,7 @@ def draw():
     words(fig, .94, ((k0 / 1040, "Language disorder", B), (.77, "Typical", "#6E6E6E")), 27); save(fig, "fig33_children.png")
     # 34 how it works: one real line, typical ENNI children, story A3
     import json; kids = json.load(open(os.path.join(os.path.dirname(RES), "web", "demo_children.json"))); kids = kids.get("kids", kids) if isinstance(kids, dict) else kids
-    pts = np.array([(k["age"], np.mean([len(l.split()) for l in k["text"].splitlines() if l.split()])) for k in kids]); m, c = np.polyfit(pts[:, 0], pts[:, 1], 1)
+    pts = np.array([(k["age"], np.mean([len(l.split()) for l in k["texts"][2].splitlines() if l.split()])) for k in kids]); m, c = np.polyfit(pts[:, 0], pts[:, 1], 1)
     fig = plt.figure(figsize=(1040 / s.PX, 740 / s.PX)); ax = fig.add_axes([.1, .15, .88, .72]); ax.plot(pts[:, 0] / 12, pts[:, 1], "o", ms=13, color=G); xs = np.array([48, 119]); ax.plot(xs / 12, m * xs + c, color=B, lw=7)
     ax.plot(6.5, 3.6, "D", ms=20, color=RED); ax.annotate("", (6.5, m * 78 + c - .1), (6.5, 3.95), arrowprops=dict(arrowstyle="<->,head_width=.6,head_length=.8", lw=4, color=RED)); ax.text(6.65, 3.55, "a new child (made up):\nfar below the line = flag", fontsize=28, color=RED, fontweight="bold", va="center")
     fig.text(.1, .95, f"{len(pts)} typical children, same story", fontsize=30, fontweight="bold", va="center"); ax.text(8.75, 5.15, "line = usual for age", ha="center", fontsize=28, color=B, fontweight="bold")

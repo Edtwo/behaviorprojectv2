@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <style>
  .steps label{font-weight:700;font-size:14px;display:block;margin:10px 0 4px} .steps input[type=text],.steps select{font-size:16px;padding:9px;border:2px solid var(--line);border-radius:5px;width:100%;min-height:44px;background:#fff;color:var(--ink)}
- .two{display:grid;grid-template-columns:1fr 1fr;gap:14px} .btn.alt{background:#fff;color:var(--ink)} .bar{height:18px;border:2px solid var(--line);border-radius:9px;background:#fff;overflow:hidden;margin:8px 0} .bar i{display:block;height:100%;background:var(--head)}
+ .wide{grid-column:1/-1} .two{display:grid;grid-template-columns:1fr 1fr;gap:14px} .btn.alt{background:#fff;color:var(--ink)} .bar{height:18px;border:2px solid var(--line);border-radius:9px;background:#fff;overflow:hidden;margin:8px 0} .bar i{display:block;height:100%;background:var(--head)}
  .chips span{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:3px 10px;margin:3px;font-size:14px} a{color:var(--line)} .note{background:#fff7e0;border:2px solid #8a6d00;border-radius:6px;padding:10px 14px;font-size:14px;margin:0 0 14px;color:#3b2f00}
  @media (max-width:640px){.two{grid-template-columns:1fr}}
 </style>
@@ -15,32 +15,31 @@
 <body>
 <div class="wrap steps">
  <div class="head"><h1>Set up for your community</h1>
-  <p>Teach the screen what is typical where you live. You need one picture story and about 60 local children with typical language. Children's stories stay on this device and are gone when you close the page.</p></div>
+  <p>Teach the screen what is typical where you live. You need three picture stories and about 60 local children with typical language. Children's stories stay on this device and are gone when you close the page.</p></div>
  <div class="body">
   <p style="margin-top:0"><a href="index.html">Back to the screen</a></p>
   <p class="note"><b>Research prototype.</b> Ask each family for permission first. This page has not been tested with a real community yet.</p>
 
   <div class="card"><div class="label">1. Your place</div><div class="pad two">
    <div><label for="place">Name of the place or school</label><input id="place" type="text" autocomplete="off"></div>
-   <div><label for="story">Story every child tells</label><input id="story" type="text" placeholder="the picture book about the lost frog" autocomplete="off"></div>
    <div><label for="lang">Language</label><select id="lang"><option value="en">English</option><option value="other">Another language</option></select></div>
    <div><label for="share">Typical children sent for a closer look</label><select id="share"><option value="0.1">About 10 in 100 (misses more children)</option><option value="0.2" selected>About 20 in 100</option><option value="0.35">About 35 in 100 (misses fewer children)</option></select></div>
+   <div><label for="count">Stories each child tells</label><select id="count"><option value="3">3 stories (what we tested, finds the most)</option><option value="2">2 stories</option><option value="1">1 story (quicker, misses more children)</option></select></div>
+   <div class="wide" id="names"></div>
   </div></div>
 
   <div class="card"><div class="label">2. Add typical local children</div><div class="pad">
    <div class="row">Age: <input id="ky" type="number" min="3" max="12" value="6" aria-label="Age, years"> years <input id="km" type="number" min="0" max="11" value="0" aria-label="Age, extra months"> months</div>
-   <div class="row"><button class="btn alt" id="krec">Record the story</button><span class="hint" id="krecMsg" role="status">Or type it. A recording stays on this device.</span></div>
-   <label for="ktext">What the child said, one sentence per line</label><textarea id="ktext"></textarea>
+   <div class="hint" style="margin:0 0 10px">Every child tells the same stories. Type or record what they said, one sentence per line. A recording stays on this device.</div><div id="kbox"></div>
    <div class="row"><button class="btn" id="add">Add child</button><button class="btn alt" id="undo">Remove last</button><button class="btn alt" id="demo">Try it with 60 example children</button></div>
-   <div class="bar" aria-hidden="true"><i id="fill" style="width:0"></i></div><div id="count" role="status" class="hint">0 of 60 children added.</div>
+   <div class="bar" aria-hidden="true"><i id="fill" style="width:0"></i></div><div id="tally" role="status" class="hint">0 of 60 children added.</div>
   </div></div>
 
   <div id="learned"></div>
 
   <div class="card hidden" id="screenCard"><div class="label">4. Check a child</div><div class="pad">
    <div class="row">Age: <input id="cy" type="number" min="3" max="12" value="6" aria-label="Child's age, years"> years <input id="cm" type="number" min="0" max="11" value="0" aria-label="Child's age, extra months"> months</div>
-   <div class="row"><button class="btn alt" id="crec">Record the story</button><span class="hint" id="crecMsg" role="status">Or type it. A recording stays on this device.</span></div>
-   <label for="ctext">What the child said about the same story, one sentence per line</label><textarea id="ctext"></textarea>
+   <div id="cbox"></div>
    <button class="btn big" id="check" style="margin-top:10px">Check this child</button><div id="out" role="status" style="margin-top:12px"></div>
   </div></div>
 

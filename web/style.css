@@ -43,3 +43,7 @@
  .scripts ol{margin:6px 0 0;padding-left:22px}
  @media (max-width:640px){.scripts{grid-template-columns:1fr}}
  @media (max-width:640px){.grid{grid-template-columns:1fr}.wrap{margin:0;border-radius:0;border-left:0;border-right:0}.body{padding:14px 16px}}
+ .story{border:2px solid var(--line);border-radius:6px;background:#efedfb;padding:10px 12px;margin-bottom:10px}
+ .story textarea{min-height:96px}
+ .story .row{margin:0 0 6px;justify-content:space-between}
+ .names{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
