@@ -6,6 +6,43 @@
 > the file is named so you can connect the idea to the code. Pair this with `READING_LIST.md`.
 
 ---
+# PART 0: THE CURRENT TOOL (read this first)
+---
+
+> Added 2026-12-22 by Claude (AI). Study notes, not board or plan text. **Parts 1 to 3 below are about our first
+> screen, which was trained on diagnosed children.** The board and the tool are now about the self-setup screen
+> described here. When an old section disagrees with this one, use this one.
+
+**The question:** can a story screen be set up from about 60 typical children only, and where does that stop working?
+
+**How it works (`src/story_screen.py`):**
+1. About 60 typical children, spread over the ages, tell the same three picture stories. Nobody in the 60 is diagnosed.
+2. Two measures per story: **words per sentence**, and **word variety** (the share of different words in every run of 30
+   words, averaged). A story with fewer than 30 words is not scored.
+3. For each story and measure, fit a straight line of measure against age. That is the usual value for each age.
+4. A new child's score is the distance from the line, divided by the usual spread around it. Average over the stories,
+   then over the two measures. Low means concern.
+5. **Flag line:** the score that 1 in 5 of the setup children fall below. Each setup child is scored by a setup that left
+   that child out, so the line is not too kind.
+6. No model learns from diagnosed children. They are used only to check how well the screen sorts.
+
+**What happened:**
+
+| Where | AUC | Caught | Typical flagged | Trained screen AUC |
+|---|---|---|---|---|
+| Canada, three stories | 0.84 | 75% | 21% | 0.83 |
+| USA | 0.79 | 65% | 23% | 0.83 |
+| Dutch | 0.71 | too few children to trust | | 0.72 (missed 0.75) |
+| Russian, the one locked test | **0.60, failed** (needed 0.75) | | | 0.61 |
+
+**Three things to be ready for:**
+- Canada, the USA and Dutch helped design the tool, so they are **development results, not tests**. Only Russian was a test.
+- **Is it how much a child talks?** Total words alone: 0.59 in Canada, 0.74 in the USA, 0.66 in Russian (above the tool's own 0.60).
+- **Fairness:** typical Black children were flagged 34% of the time, white children 19%.
+
+More: `docs/PITCH.md` (questions), `docs/SOURCE_SHEET.md` (who to cite), ISS-45 and ISS-46 in `PROJECT_HANDOFF.md`.
+
+---
 # PART 1 — THE SCIENCE
 ---
 
@@ -20,13 +57,9 @@ treats height-for-age.
 But not every child follows the schedule. **Developmental Language Disorder (DLD)** — historically called
 **Specific Language Impairment (SLI)** — is a condition where a child's language is significantly behind
 age expectations *without* an obvious cause like hearing loss, autism, or intellectual disability. It
-affects roughly **7% of children** (Tomblin et al., 1997) — more common than autism — yet it is
-dramatically **under-recognized and under-funded**. Left unaddressed, early language delay predicts later
-difficulties with reading, school, employment, and social-emotional wellbeing.
+affects roughly **7% of children** (Tomblin et al., 1997, who measured SLI in kindergartners), and in that study only 29% of the parents of affected children had been told of a speech or language problem. Affected kindergartners had a high risk of reading disabilities in grades 2 and 4 (Catts et al., 2002).
 
-The clinical catch: **early intervention works**, but screening is often *late, subjective, or gated
-behind specialists* that many families can't easily reach. That gap — a common, consequential, treatable
-condition that is nonetheless caught late — is the problem FirstWords addresses.
+The catch: a full evaluation takes a specialist and time, and many affected children are not noticed by kindergarten. That gap is the problem FirstWords addresses. Do not say "early treatment is proven to work" without a source: the 2024 US task force review found too little evidence to recommend for or against screening children 5 and under.
 
 **The core idea (say it in one sentence):** *language complexity rises with age so reliably that we can
 plot a child's talking against age norms — a "growth chart for language" — and flag children who look far
@@ -93,7 +126,7 @@ finding — not a bug.
 **Terminology note:** the field renamed "SLI" → "DLD" via the CATALISE consensus (Bishop et al., 2017).
 Your corpora are labeled "SLI" (older term); say "DLD (historically SLI)" to sound current.
 
-## 1.5 Cross-linguistic typology — why the best marker differs by language
+## 1.5 A retracted idea: does the best marker follow language type?
 
 Languages differ in *how* they package meaning:
 - **Analytic** languages (like English) use word order and separate words.
@@ -101,13 +134,10 @@ Languages differ in *how* they package meaning:
 - **Isolating** languages (like Cantonese) have very little word-ending morphology; meaning rides on
   word choice, particles, and classifiers.
 
-This predicts something your data confirmed: **sentence-length measures (MLU) are a weaker developmental
-index in isolating languages**, because length isn't where the complexity lives. In Cantonese, *vocabulary
-diversity* (MATTR) tracked age far better than MLU (0.71 vs. 0.38). Klee et al. (2004) report the same
-kind of pattern for Cantonese SLI. So the honest, sophisticated claim is: **the growth-chart *method* is
-universal, but the *best marker* is typology-dependent** — length/morphemes for inflected languages,
-lexical diversity for isolating ones. This is a real developmental-linguistics insight, and it's why your
-multilingual harness gates on the *strongest* marker per language rather than assuming MLU.
+> **RETRACTED (ISS-16).** We once claimed the best marker follows language type. Mandarin contradicted it. The text below is the old idea, kept so you understand what was tested. Do not present it as a finding.
+
+This predicted that **sentence-length measures (MLU) are a weaker developmental index in isolating languages**, because length isn't where the complexity lives. In Cantonese, *vocabulary
+diversity* (MATTR) tracked age far better than MLU (0.71 vs. 0.38). Klee et al. (2004) found that Cantonese children with SLI were lower on **both** sentence length and word variety. What still holds: no single measure was best everywhere, so each language has to be checked by itself.
 
 ## 1.6 The data — CHILDES, CHAT, and each corpus
 
@@ -128,7 +158,7 @@ The corpora you use, and their role:
 | **Gillam** | English | External delay validation | Independent US clinical corpus, **age-matched** to ENNI → clean external test |
 | **Conti-Ramsden 4** | English (UK) | External delay validation | Adolescents, different task → **out-of-range stress test** |
 | **Szagun (TD / CI)** | German | Multilingual level + cross-lingual delay | Toddlers, wide age; CI = cochlear-implant (language-delayed) group |
-| **HKU-70** | Cantonese | Multilingual level | Isolating language → the typology finding |
+| **HKU-70** | Cantonese | Multilingual level | Isolating language → part of the retracted typology idea |
 | **Ornat, Marrero, FernAguado** | Spanish | Multilingual (premise) | Confirm the premise within-child; too few wide-age children for a full estimator |
 
 *(Archived in `not_in_use/`: Shiro, BecaCESNo, DiezItza — Spanish corpora that were superseded.)*
@@ -186,7 +216,7 @@ amazing but doesn't work" failed here.
 
 **"Cross-validation" is how we test fairly without wasting data.** Split the children into 5 groups. Train
 on 4 groups, test on the 1 held-out group; then rotate so every child gets a turn being the held-out test —
-always judged by a model that never saw them. Average the 5 scores. It's like taking 5 practice exams, each
+always judged by a model that never saw them. Then pool all the held-out predictions and compute one score. It's like taking 5 practice exams, each
 on material you deliberately didn't study, and averaging your grades. The pooled predictions are called
 **"out-of-fold" (OOF)** — every prediction was made for a child the model hadn't seen.
 
@@ -247,7 +277,7 @@ norms.* (This is issue **ISS-01** in the handoff.)
 
 Before modeling, we simply checked: does language complexity correlate with age in the TD data, and do
 SLI children differ from TD? We measured **Pearson correlation** *r* (a number from −1 to +1 measuring how
-tightly two variables move together): corr(age, MLU) ≈ 0.68 pooled, and up to 0.90 *within* a single
+tightly two variables move together): corr(age, MLU) ≈ 0.68 pooled (214 recordings, but only **3 children**), and up to 0.90 *within* a single
 child. And SLI children had ~1 standard deviation lower MLU at matched age. **Only because this passed did
 we build anything.** This is the step that prevents building on noise.
 
@@ -261,8 +291,7 @@ the weights `w` that minimize squared error. **Ridge** adds a penalty on large w
 controlled by `alpha`) — this **regularization** discourages the model from over-relying on any one noisy
 feature, which improves generalization to new children. We **standardize** features first (subtract mean,
 divide by SD) so the penalty treats them fairly and so coefficients are comparable. We chose ridge because
-it's **linear = interpretable** (each feature has one weight with a clear sign) and it **won** — it beat
-gradient boosting (a complex nonlinear model). When the simple model wins, you keep it.
+it's **linear = interpretable** (each feature has one weight with a clear sign) and it was **about as good**: gradient boosting was off by 9.4 months and ridge by 10.0, less than the 1-month gap our rule needed to switch. When a simple model is about as good, you keep it. (For the delay flag, the simple model did win.)
 
 **Validation: GroupKFold by child.** To estimate honestly how the model does on *new* children, we use
 **k-fold cross-validation**: split the data into 5 "folds," train on 4, test on the held-out 1, rotate,
@@ -314,14 +343,14 @@ preserves the 79/21 class ratio so no fold accidentally has too few SLI children
   prevalence (0.21), ours = 0.64.
 - **Sensitivity** (recall) = fraction of truly-impaired children caught. **Specificity** = fraction of TD
   correctly cleared. A *screen* favors **high sensitivity** (don't miss affected kids), accepting more
-  false alarms. At our screening threshold: 91% sensitivity.
+  false alarms. At our first screen's threshold: 91% caught, but 36% of typical children were flagged too.
 - **Threshold / operating point.** The model outputs a probability; we pick a cutoff. Lower cutoff = catch
   more (higher sensitivity, lower specificity). The **Youden point** maximizes sensitivity+specificity−1.
 
 **★ The artifact check — the most important idea in the whole project.** The classic attack on automatic
 language screening is: *"you're not detecting impairment, you're detecting shorter transcripts or younger
 kids."* We tested this head-on by training the classifier on **only age** (AUC 0.42) and **only transcript
-length** (AUC 0.49) — both no better than chance. Meanwhile language features alone score 0.78. **So the
+length** (AUC 0.49, counting **utterances**) — both no better than chance. Total **words** alone scores higher (0.59 Canada, 0.74 USA, see Part 0), so never say "it has nothing to do with how much the child talks". Meanwhile language features alone score 0.78. **So the
 signal is genuinely linguistic, not a confound.** This is *confound control*, a graduate-level move, and
 it's your best slide. (A subtlety: age has the highest *SHAP* importance in the full model, yet age *alone*
 can't classify — because age is the **reference frame** that tells the model what MLU to *expect*; the flag
@@ -355,10 +384,9 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 - **Cross-corpus / external validation (`ext_crosscorpus.py`).** The gold standard for "does it
   generalize": train on one dataset, test on a *different lab's* dataset with **no retraining**. This
   measures robustness to **distribution shift**. Gillam (age-matched) → AUC 0.80–0.82; Conti4 (out-of-range)
-  → 0.70. These double as your **locked-box** sets (never used for tuning).
+  → 0.70. They were untouched at the time, but Gillam has since been reused many times and helped design the new tool, so do not call it untouched now. The sorting carried over; **the cutoff did not**: it caught 58% in the USA and 16% in the UK.
 - **Short-sample robustness (`ext_shortsample.py`).** Truncate each transcript to the first N utterances,
-  recompute features, re-measure AUC. It barely drops down to ~10 utterances → "a brief sample is enough,"
-  a key practicality argument.
+  recompute features, re-measure AUC. It drops from 0.86 to 0.82 at ~10 utterances: enough to sort a group, **not** enough for one child (two 10-sentence samples agree only 0.56).
 - **Fairness / subgroup audit (`ext_fairness.py`).** Break performance down by sex and age band to check
   the screen isn't biased. Honest reporting of a modest sex gap (small subgroups → noisy).
 - **Calibration (`ext_calibration.py`).** A probability is *calibrated* if "0.7" really means ~70% are
@@ -373,12 +401,12 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
   whether the flag *agrees* across samples. Out of range it didn't (r = 0.11) — an **honest negative** we
   reported as a limitation (scores compress out of the trained age range).
 - **Multilingual level estimator (`ext_multilingual.py`).** The same pipeline in German and Cantonese,
-  with the **gate on the strongest marker** per language (the typology insight). Reports within-child
+  with the **gate on the strongest marker** per language. Reports within-child
   correlation (the premise test) and a child-independent estimator with a bootstrap CI.
 - **★ Cross-lingual delay + a confound we caught (`ext_crosslingual_delay.py`).** German TD vs. cochlear-
   implant (language-delayed). The naive AUC was 0.99 — but the **artifact check flagged that age alone
   scored 0.92** (the impaired cohort was older). So we discarded the confounded number and reported the
-  **age-matched, language-only AUC 0.90**. This is the artifact-control discipline from Stage 3, applied
+  **age-matched, language-only AUC 0.90**. The matching is imperfect: age alone still scores 0.71 in that subset, so say so. This is the artifact-control discipline from Stage 3, applied
   again — and a showcase of catching your own confound (ISS-15).
 - **Decision-curve analysis (`ext_clinical_utility.py`; Vickers & Elkin, 2006).** Turns AUC into
   *usefulness*: across the range of "how sure before you refer" thresholds, does using the screen give more
@@ -387,9 +415,9 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 ## 2.8 Software practice & reproducibility (quietly important)
 
 - **Fixed random seeds** everywhere → every number reproduces exactly on re-run.
-- **Git** with small, message-clear commits; data is **gitignored** (never commit minors' transcripts).
+- **Git** with small, message-clear commits; the CHILDES transcripts are committed so results can be rerun; recordings and restricted data are not.
 - **The Issue & Decision Log** (handoff §0c): every confound/bug we found and fixed, dated, with evidence
-  (ISS-01 … ISS-15). This *is* your experimental-design paper trail — the thing that proves rigor.
+  (ISS-01 … ISS-46). This *is* your experimental-design paper trail — the thing that proves rigor.
 - Each stage is **run and verified** before the next; we report the *real* numbers, never hoped-for ones.
 
 ---
@@ -399,16 +427,16 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 | If a judge asks… | The answer is… | Lives in | Reading |
 |---|---|---|---|
 | "How do you know it didn't just memorize kids?" | Child-independent GroupKFold — no child in both train & test | Stage 2/3 | Kaufman 2012 |
-| "Isn't this just transcript length?" | Length-alone AUC = 0.49 (chance); MLU is per-utterance | Stage 3 artifact check | Richards 1987 |
+| "Isn't this just transcript length?" | Number of utterances alone = 0.49. Total words alone = 0.59 Canada, 0.74 USA, so in the USA talkativeness is part of it | Stage 3 artifact check | Richards 1987 |
 | "Isn't it just age?" | Age-alone AUC = 0.42; age is the *norm reference*, not the signal | Stage 3 artifact check | — |
-| "Does it work on new data?" | Gillam (diff. lab) AUC 0.82, no retraining | ext_crosscorpus | Steyerberg 2019 |
+| "Does it work on new data?" | First screen: sorting held in the USA (0.80), but its cutoff caught only 58%. New tool: failed in Russian (0.60) | ext_crosscorpus | Steyerberg 2019 |
 | "IPSyn of 22 at age 7 is wrong." | Correct — library index ≠ published scale; we relabeled it | ISS-01 | Scarborough 1990 |
-| "What's novel?" | Not the ML — the honest, interpretable, *usable* tool + the typology finding | whole project | Gabani 2009 |
+| "What's novel?" | Not the ML and not local norms. Checking how well 60 typical children sort, against a trained screen, with one locked test in a new language | whole project | Gabani 2009 |
 | "Is it actually useful, not just accurate?" | Decision curve beats refer-all / refer-none | ext_clinical_utility | Vickers 2006 |
 | "Why subordinate clauses, not tense?" | Tense deficit resolves by school age; deficit shifts to syntax | ext_morphprofile | Rice & Wexler 1996 |
-| "Why a different feature in Cantonese?" | Isolating language — diversity, not length, carries age | ext_multilingual | Klee 2004 |
-| "Your German delay AUC 0.99 seems high." | It was an age confound; honest number is age-matched 0.90 | ext_crosslingual_delay | ISS-15 |
-| "What are the limitations?" | (name them yourself: few young distinct children per language, CI≠SLI, screen not diagnosis, needs ASR for deployment) | handoff §9f | USPSTF 2006 |
+| "Why a different feature in Cantonese?" | We retracted that idea: Mandarin contradicted it (ISS-16) | ext_multilingual | Klee 2004 |
+| "Your German delay AUC 0.99 seems high." | It was an age confound; age-matched 0.90, but age alone still scores 0.71 there | ext_crosslingual_delay | ISS-15 |
+| "What are the limitations?" | (name them yourself: few young distinct children per language, CI≠SLI, screen not diagnosis, new tool not tested on recordings, failed in Russian, unfair flags) | Part 0 | USPSTF 2024 |
 
 ## Part 3b — Deeper answers to the questions judges actually ask
 *Longer, out-loud answers to the hard ones. Practice saying these in your own words.*
@@ -416,35 +444,30 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 **"Why should anyone trust a screening tool over a speech-language pathologist (SLP)?"**
 They shouldn't — and we never claim that. FirstWords is not a diagnosis and not a replacement for an SLP;
 it's an *accessible first look* that points families toward a professional sooner. The problem it solves is
-*access*: specialists are scarce, expensive, and often reached late, so many children are caught years
-after the window when intervention helps most. A free, interpretable screen that flags "this child looks
+*access*: a full evaluation takes a specialist and time, and many children are not noticed by kindergarten. A free, interpretable screen that flags "this child looks
 behind — consider an evaluation" democratizes that first step. The SLP remains the diagnostician; we just
 help more of the right children reach one.
 
 **"Your model is simple (linear). Wouldn't a deep neural network do better?"**
-We actually tested a nonlinear model (gradient boosting) at every stage — and it did **not** beat the
-simple ridge/logistic models. With a few hundred children and only 4–5 features, complex models tend to
+We tested a nonlinear model (gradient boosting). For the delay flag it did worse (0.80 vs 0.86). For language age it was slightly better, but by less than the 1-month margin we needed to switch. With a few hundred children and only 4–5 features, complex models tend to
 *overfit* (memorize noise) rather than generalize, and they're black boxes. The right amount of complexity
 belongs in the *problem and the validation*, not the architecture. A simple model that we can fully explain
-and that a judge can understand is a strength for a clinical tool, not a weakness. If the fancy model had
-won meaningfully, we'd have used it — it didn't.
+and that a judge can understand is a strength for a clinical tool, not a weakness. If the fancy model had won meaningfully, we'd have used it. The current tool is simpler still: two age lines and no trained model.
 
 **"How is this different from existing automatic SLI-detection research?"**
 Honestly: the machine-learning idea is not novel — automatic detection of language impairment from
 transcripts exists (e.g., Gabani et al., 2009). Our contribution is everything *around* the algorithm:
 (1) rigorous child-independent, **artifact-controlled** validation that answers the field's biggest
 critique (that such models detect transcript length, not impairment); (2) **interpretability** plus an
-actionable, age-normed readout; (3) a **working demo**; (4) **cross-corpus and cross-linguistic
-generalization**, including a genuine typology finding; and (5) a documented **self-audit** of our own
+actionable, age-normed readout; (3) a **working demo**; (4) tests in **other labs and languages**, including the ones that failed; and (5) a documented **self-audit** of our own
 confounds. It's the trustworthy, usable, accessible version of a known idea — which is exactly what turns
 research into a tool for real families.
 
 **"So what is genuinely novel here?"**
-Two things. First, the **cross-linguistic typology finding**: the growth-chart method works across three
-language families, but the *best marker changes with language type* — sentence length/morphemes in
-inflected languages (English, German), vocabulary diversity in an isolating one (Cantonese). Second, the
-**integration**: an interpretable screener whose generalization is demonstrated across labs *and* languages
-with explicit confound control — a level of validation rare at this scale.
+Not local norms (standard tests use them, and Miller and Chapman suggested them for sentence length in 1981), and not
+machine detection (Gabani et al., 2009). What we add: how well a small group of typical children alone can sort new
+children, compared with a trained screen, plus one test in a new language under a plan locked first. It failed there.
+The old "typology finding" was retracted (ISS-16). Do not use it.
 
 **"You have only 75 impaired children in ENNI. Isn't that too small to trust?"**
 It's modest, which is *why* we do two things. We report **confidence intervals** on every number so we
@@ -468,16 +491,15 @@ impaired cohort was older), discarded the inflated 0.99, and reported the honest
 our own confound is the point.
 
 **"The transcripts are made by researchers. Would this work on real-world recordings?"**
-That's an honest current limitation. A family recording at home would need reliable **automatic speech
-recognition (ASR)** to produce the transcript, and ASR for young children's speech is still poor. We screen
-*from transcripts*; the record-and-screen front-end is named as future work, not claimed. It doesn't
-undercut the science — it defines the deployment path.
+Our **first** screen was tested on 290 real recordings of school-age children: AUC 0.88 with nobody helping, against 0.82
+from typed transcripts of the same children. The **new self-setup** screen has not been tested on recordings yet, and our
+locked plan called for that test. Home recordings of toddlers are much harder, because parents get counted as the child.
 
-**"Could this be biased against certain dialects or socioeconomic backgrounds?"**
-A real risk for *any* language tool, and we don't dodge it. We ran a subgroup fairness audit across sex and
-age band and reported a modest gap honestly. Dialect and socioeconomic fairness is a key limitation:
-norms should ideally be built per dialect, and our current corpora don't let us fully test that. We name
-this ourselves as future work — naming your own limitations is more credible than hoping no one asks.
+**"Could this be biased against certain dialects or backgrounds?"**
+Yes, and we measured it. In the USA the new tool flagged 34% of typical Black children and 19% of typical white children
+(first screen: 31% and 14%). In the Russian data, 53% of typical bilingual children were flagged; that was planned as a
+description only (29 children), not a verdict. Setting up with Black children only cut false flags but also found fewer
+children with the disorder. We have no data on income, so we cannot say anything about poverty.
 
 **"How does the growth-chart percentile actually work, technically?"**
 With **quantile regression**. Ordinary regression predicts the *average* value; quantile regression predicts
@@ -488,11 +510,9 @@ height chart does. We validated it: about 10% of typical children fall below the
 exactly as they should if the bands are honest.
 
 **"When does your tool fail? What would falsify it?"**
-We can tell you precisely, because we tested it: it degrades **out of the trained age range** (on the
-language plateau, scores compress — we saw this in Cantonese Shiro and the cross-task test); it's
-**task-dependent** (a model trained on narratives shouldn't be trusted on casual conversation without
-re-checking); and it **can't build a norm where data doesn't exist** (Spanish cross-child). We demonstrated
-each of these limits ourselves rather than waiting to be caught.
+Our locked test did: we said Russian had to reach 0.75 and it got 0.60. Other failures: the first screen missed the same
+mark in Dutch (0.72); its cutoff caught 91% in Canada but 58% in the USA and 16% in the UK; a setup borrowed from another
+country flags the wrong share of children; one short story is not enough for one child; ages outside 4 to 10 are untested.
 
 **"Does this help literacy / long-term outcomes?"**
 Indirectly, and the link is well-established. Oral language is the foundation of reading — the "Simple View

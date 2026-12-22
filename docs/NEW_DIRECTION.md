@@ -18,8 +18,8 @@ sections below are about the **first screen** (trained on diagnosed children) an
 | Russian, locked test | 0.60 [0.47, 0.73], needed 0.75: **failed** | 0.61 | no flag given |
 
 - Wrongly flagged at the tool's own line (USA): typical Black children 34% [21, 48], n = 40; white 19% [15, 23], n = 273.
-- Wrongly flagged in the Russian data: bilingual 53% [35, 71], n = 29; Russian only 21% [10, 32], n = 40.
-- Setup size: with 60 children and three stories, 9 in 10 groups flag between 11% and 32% (Canada) or 14% and 35% (USA) of typical children. More children barely narrows it.
+- Wrongly flagged in the Russian data: bilingual 53% [35, 71], n = 29; Russian only 21% [10, 32], n = 40. Planned as a description, not a finding: the 21% is about 20% by design, and it ran from 0% to 50% depending on who was in the setup group.
+- Setup size: with 60 children and three stories, 9 in 10 groups flag between 11% and 32% (Canada) or 14% and 36% (USA) of typical children. More children barely narrows it.
 - The Canada, USA and Dutch children had been analysed before, and these intervals were worked out after the Russian run.
   They describe; only the Russian test was a locked test. Sources: `results/story_screen_setup.csv`, ISS-45.
 - Follow-up checks, also after the Russian run (`results/story_screen_followup.csv`, fig35, fig36):
@@ -29,7 +29,7 @@ sections below are about the **first screen** (trained on diagnosed children) an
   - Set up with 30 Black instead of 30 white children: typical Black children flagged 24% instead of 39% (n = 40), those with
     DLD found 51% instead of 67% (n = 26).
 - **Read before the fair:** the June 2026 CUNY thesis (K. Aharodnik) that used machine learning on stories by Russian and Russian-Dutch children and the BiSLI corpus page.
-  Do not say "first in Russian".
+  Our own notes once described its bilingual group two ways, so open it and check. Do not say "first in Russian".
 
 ## The question, as an idea to put in your own words
 What happens to a language screen when it leaves the lab it was built in? What keeps working, what breaks, and what

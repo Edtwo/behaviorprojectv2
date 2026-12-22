@@ -77,7 +77,7 @@ Citations for the corpora added in 2026-12 (from their TalkBank pages):
 | `Aksu/` | Other (Turkish) | Turkish | Typology test (hypothesis retracted, ISS-16) |
 | `ZhouNarratives/` | Chinese (Mandarin) | Mandarin | Typology test (hypothesis retracted, ISS-16) |
 | `Zwitserlood/` | Clinical-Other | Dutch | Added 2026-12. **Partly used already (ISS-44):** visit 1 of the 60 DLD children and the 60 TD children in `TD/678` and `TD/8910` was tested on 2026-12-12 (AUC 0.72, missed its 0.75 pass mark), so it is not an unseen test set. Storytelling (TAK), 60 DLD + 94 TD children, 4-10 yr, 3 yearly visits each (462 files) |
-| `BiSLI/` | Biling | Russian, Dutch | Added 2026-12, not analysed yet. Picture stories: 103 Russian SLI + 163 Russian TD children, 3-9 yr; plus Dutch TD and Russian-Dutch bilingual children (1057 files) |
+| `BiSLI/` | Biling | Russian, Dutch | Added 2026-12. **Used (ISS-45):** Russian children in the one locked test on 2026-12-22 (AUC 0.60, failed), so they are not unseen any more; Dutch children in the code rehearsal. Picture stories: 103 Russian SLI + 163 Russian TD children, 3-9 yr; plus Dutch TD and Russian-Dutch bilingual children (1057 files) |
 | `EisenbergGuo/` | Clinical-Eng | English | Added 2026-12, not analysed yet. Picture description, 17 language-impaired + 17 TD children, age 3 |
 | `Rescorla/` | Clinical-Eng | English | Added 2026-12, not analysed yet. About 39 late talkers + 35 TD children by file ID, followed from age 3 (237 files) |
 | `Dutch-AarssenBos/` | Frogs | Dutch | Added 2026-12, not analysed yet. Frog story, TD only, 48 children followed over ages 4-10 (175 files) |
@@ -99,8 +99,7 @@ Citations for the corpora added in 2026-12 (from their TalkBank pages):
   download. The main files there are unchecked speech recognition output and were not used. The ID is the
   file name before the age, and the same children return at several ages.
 
-Scripts read these folders directly (paths are relative to the repo root), so a fresh clone
-can run the analyses without downloading anything: see the README "Setup" section.
+Scripts read these folders directly (paths are relative to the repo root), so a fresh clone can run most analyses: see the README "Setup" section. Not in the repo, so their scripts will not run from a clone: `EllisWeismer` (toddlers), `Providence` (home recordings) and the ENNI recordings.
 
 `data/childes/not_in_use/` (superseded Spanish corpora) is kept locally only and is not
 committed; no script reads it.

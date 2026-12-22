@@ -18,7 +18,8 @@ _Updated 2026-12-22 (the self-setup story screen failed its locked Russian test,
 - **Honest ceiling:** genuine BEHA placement/finalist potential at Dallas Regional -> ISEF with strong execution + a live demo + the "helps kids" story. Not a guaranteed top prize; but it WILL complete and be a real, correctly-categorized, working tool.
 
 ================================================================================
-## 0h. WHY THE CUTOFF MOVES, HONEST SCORES, WHAT IS LEFT (Dec 20-21, read first)
+## 0h. WHY THE CUTOFF MOVES, HONEST SCORES, WHAT IS LEFT (Dec 20-21)
+**CURRENT QUESTION (Dec 22, newer than this section): can a story screen be set up from about 60 typical children only, and where does that stop working? Read ISS-45 and ISS-46 first.**
 ================================================================================
 **New since 0g (all on main, every planned test run once, plans committed before the runs):**
 - **ISS-42, why does the cutoff move between labs?** Inside one lab, the story the child tells changes how many typical children a fixed cutoff flags: the same 436 typical Gillam children, 59% to 75% depending on the story (PASSED; 5-sentence samples, and everyone told the stories in the same order, so story and order are mixed there). Why the share changes BETWEEN labs is still unexplained: the story predicted to match the home lab did not (T2 FAILED). Do not compare the story spread with the lab shift: different sample lengths. The tester and the typist showed no clear effect (FAILED). A single machine sentence rule seemed to close the gap between labs, but a check showed the rule had borrowed ENNI's sentence lengths, so the result was built in: RETRACTED.
@@ -125,7 +126,7 @@ _Updated 2026-12-22 (the self-setup story screen failed its locked Russian test,
 - `ext_fairness_ethnicity.py` (FINDING, interview only): ISS-17.
 - `ext_fairness_fix.py` (NOT CLEAR, interview only): dropping vocabulary diversity (sentence length + age only) keeps AUC (0.80 vs 0.81 on Gillam) and shrinks the ethnic false-alarm gap by 7-10 points in every comparison, but intervals are borderline (only Hispanic at 80% sensitivity excludes 0).
 - Cutoff transfer: ISS-18. Real-world numbers at 7% prevalence (sens 0.91 / spec 0.65): PPV ~16%, NPV ~99%, ~39% of a class flagged - interview prep only.
-- Published screeners (Berkman et al., 2015, Pediatrics; USPSTF evidence review): sensitivity 50-94%, specificity 45-96% across 23 studies -> ours is "comparable to published screeners" (safe one-liner).
+- Published screeners for children 5 and under (Wallace et al., 2015, Pediatrics; USPSTF evidence review): sensitivity 50-94%, specificity 45-96% across 23 studies. Those children are younger, so do not call ours "comparable".
 
 **November 2026 additions (AI-assisted session; all reproducible; full write-ups in 0c; ranked weaknesses in `docs/ISEF_SCORECARD.md`).**
 - Data added: EllisWeismer (toddler late talkers) and Providence (toddler home audio); see Section 4.
@@ -157,7 +158,7 @@ _Updated 2026-12-22 (the self-setup story screen failed its locked Russian test,
 - SLI preview (informal): SLI gap ~-16 mo vs TD ~0 -> ~1.3 yr lag, d~1.0. (Rigor = Stage 3.)
 - Outputs: results/features.csv (746 files), stage2_calibration.png, stage2_gap_preview.png. NOTE: history pre-Move-A was MAE 11.19/R2 0.76 on 281 children - Move A is a real improvement, not a restatement.
 ### Stage 3 RESULTS (2026-07-18, `src/stage3_delay_classifier.py`, ENNI-only, child-independent)
-- Set: 360 ENNI files, 345 distinct children, TD 285 vs SLI 75 (20.8% prevalence). ENNI-only (Brown excluded to avoid a task/age shortcut). Length-robust features (mluw, mlum, mattr50) + age covariate. StratifiedGroupKFold by header child_id (ISS-07).
+- Set: 360 ENNI files, 360 children (this said 345; corrected 2026-12-22, see ISS-46), TD 285 vs SLI 75 (20.8% prevalence). ENNI-only (Brown excluded to avoid a task/age shortcut). Length-robust features (mluw, mlum, mattr50) + age covariate. StratifiedGroupKFold by header child_id (ISS-07).
 - **Logistic regression WINS (interpretable): ROC-AUC 0.861 [95% CI 0.811..0.907], PR-AUC 0.639 [0.530..0.748]** (baseline prevalence PR-AUC = 0.21) vs grad-boosting AUC 0.793.
 - **Artifact check (the money slide): age-alone AUC 0.42, transcript-length-alone AUC 0.49 (both ~chance) -> the signal is genuinely LINGUISTIC, not a confound.** Language-only 0.78; +age 0.86.
 - Screening operating point (~90% sensitivity): thr 0.36 -> sens 0.91, spec 0.65 (misses 7 of 75 SLI). Youden point: sens 0.88, spec 0.74.
@@ -329,6 +330,23 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-46 | 2026-12-22 | FULL AUDIT | Every number, claim and source checked; what was wrong and what was fixed.**
+  - Method: five AI checkers (fair rules, board and pitch numbers, citations, an independent rebuild from the raw transcripts, background documents). AI-run, so the team still needs its own hand check (`docs/HAND_CHECK.md`).
+  - **Held:** the rebuild matched every headline English AUC within 0.002. No bug changes a conclusion. Plan and code unchanged since the lock.
+  - **Child count corrected:** ENNI has 360 children, not 345 (the old ID was birthdate plus sex, and 15 children matched by chance). No result changes. `docs/PLAN_STORY_SCREEN.md` still says 345 because it is locked.
+  - **Departures from the locked plan, disclosed here:**
+    1. The recordings test (S3) was required and has not been run.
+    2. The new tool replaces the trained screen in English only if S3 also holds. The first half was met (-0.015, limit -0.02); the second is open. The board already leads with the new tool.
+    3. The Russian children were scored a second time, by a separate script after the run (0.605 against 0.602). That script was not kept in `src/`. The result that counts is the single locked run.
+    4. The bilingual comparison was planned as a description with no verdict. The typical share (21%) is about 20% by design and must not be called a finding; over setups it ran from 0% to 50%. Its intervals leave out setup error.
+    5. The plan says a tie with the English screen was expected, because both read nearly the same measures. ISS-45 left that out.
+  - **Fixed descriptions that were only in the CSV:** all ages 0.620; same-typist setup 0.612, catching 33%; same age-year pairs 0.604; T3 minus T2 +0.016; robustness runs 0.597 to 0.622. Alone: word variety 0.664, total words 0.656, common words 0.652, sentence length 0.553. Three of the four beat the tool's 0.602; none reached 0.75.
+  - Two of the 39 impaired Russian children had too little speech to score, so 37 were used. The setup pool had no 7-year-olds and other typists. The typists probably knew the diagnoses.
+  - Timing: lock 01:08:15, version choice 01:09:01, Russian start 01:09:04, results 01:10:20 (UTC). The order is right, the steps ran automatically, and nobody reviewed the choice in between.
+  - New checks: `src/ext_story_screen_checks.py`, `results/story_screen_checks.csv` (total words alone 0.593 Canada, 0.739 USA).
+  - Documents fixed: EXPLAINER and METHODS_WALKTHROUGH (current tool added, retracted typology claim marked), PITCH, README, READING_LIST, data/README, NEW_DIRECTION, SCORECARD, BOARD_REVIEW. New: `docs/SOURCE_SHEET.md`, `docs/PLAN_AND_ABSTRACT_CHECK.md`.
+  - Still open: birthdates in this public repo; the team's plan and abstract have not been checked.
+
 - **ISS-45 | 2026-12-22 | LOCKED TEST FAILED (clearly) | A story screen that sets itself up from 60 typical children, tested once on Russian.**
   - Plan and code pushed first (33eb709, `docs/PLAN_STORY_SCREEN.md`), version choice second (9df2f5c), Russian run third. `src/ext_story_screen.py`, tool in `src/story_screen.py`. Results: `results/story_screen_russian.csv`, `results/story_screen_stage_a.csv`.
   - **Primary: AUC 0.602 [0.47, 0.73], pass mark 0.75. FAILED;** the interval excludes the mark. 40 typical and 37 impaired children aged 7-8, all typed by the same pair. A separate script written afterwards gave 0.605. No second try on Russian.
@@ -346,7 +364,7 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - `src/ext_dutch_transfer.py` (the same code as the Dec 12 run, only the data path changed; rerun Dec 21, identical numbers). Zwitserlood corpus (TalkBank Clinical-Other, Netherlands, doi 10.21415/0Y7F-Q730): 60 children with DLD and 60 typical children of the same ages, first session, storytelling tasks of a Dutch language test. Words-only screen (words per sentence, vocabulary, age) trained on ENNI only, no retraining.
   - Planned pass mark AUC 0.75. **Result 0.724 [0.63, 0.81]: FAILED.** Retrained on Dutch children (child-independent): 0.691, so the limit looks like what these simple measures can do in this group, not the switch of language. Secondary: about-6-year-old cohort 0.760, about-8 0.686 (choosing the passing cohort afterwards would be cherry-picking).
   - Do not use the Zwitserlood audio: the corpus page says the DLD children's recordings were digitized from old cassettes and the typical children's were made on a laptop, so audio would separate the groups by tape quality.
-  - First left out of the repo (Dec 12). Recorded now because a planned failure has to stay in the record. Data in `data/zwitserlood/`, local only (ignored by git). Summary: `results/dutch_transfer.csv`.
+  - First left out of the repo (Dec 12). Recorded now because a planned failure has to stay in the record. Data now committed at `data/childes/Zwitserlood/` and the script reads it from there. Summary: `results/dutch_transfer.csv`.
 
 - **ISS-43 | 2026-12-20 | DONE: S1 PASSED, S2 FAILED, S3 descriptive | Is it the story, or when the story was told? Is a mix of stories better than one?**
   - Plan and code pushed publicly before the run (51beb48, `docs/PLAN_STORY_OR_POSITION.md`). `src/ext_story_or_position.py`, run once. ENNI: every child told six stories (A1-A3, B1-B3); 178 told the A set first and 165 the B set first, which separates the story from its place in the session. Same sentence-length screen as ISS-42, first 5 sentences of each story.
@@ -470,7 +488,7 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
 ## 3. THE PROJECT, precisely
 ================================================================================
 ### Background
-Language delay affects ~10-15% of toddlers; early intervention markedly improves outcomes, but screening is often late, subjective, or needs a specialist many families can't easily reach. Child language complexity rises with age extremely reliably (MLU, vocabulary diversity, syntactic complexity) - the bedrock signal.
+Language delay affects ~10-15% of toddlers; early support may help (find a source before saying so), but screening is often late, subjective, or needs a specialist many families can't easily reach. Child language complexity rises with age extremely reliably (MLU, vocabulary diversity, syntactic complexity) - the bedrock signal.
 
 ### Target (two layers, deliberately)
 - **CORE (de-risked, guaranteed):** estimate developmental LEVEL from a transcript - predict developmental age/stage from language features; quantify a child's gap from age-expected norms.
@@ -615,7 +633,7 @@ self-caught over-claim (log it; it's a credibility POINT that we tested and retr
 "FirstWords is a growth chart for a child's language: paste a short speech sample, and it estimates the child's language-developmental age and flags likely language delay - an accessible, interpretable early screen, since early intervention is what changes a child's life."
 
 ### 9b. The 60-second elevator version (the arc)
-1. PROBLEM: 10-15% of toddlers have language delay; early intervention markedly improves outcomes; but screening is late, subjective, or gated behind specialists many families can't reach.
+1. PROBLEM: 10-15% of toddlers have language delay; early support may help (find a source before saying so); but screening is late, subjective, or gated behind specialists many families can't reach.
 2. IDEA: language complexity (sentence length, vocabulary, grammar) rises with age extremely reliably - so a child's language can be scored against age norms, exactly like height on a growth chart.
 3. WHAT I BUILT: two layers - (a) a level estimator that predicts language age from a transcript, and (b) a delay flag (typically-developing vs. language-impaired).
 4. RESULTS: level estimate within ~11 months, child-independent; delay flag AUC 0.86 on the same task; and I proved the flag isn't cheating on age or transcript length.

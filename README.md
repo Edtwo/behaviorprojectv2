@@ -43,7 +43,7 @@ themselves; the fair does not allow AI to write those. `scripts/export_ai_log.py
 
 ## Learn the older parts
 - [`docs/EXPLAINER.md`](docs/EXPLAINER.md): teaches the whole project from scratch: the science
-  (language development, DLD, the measures, cross-linguistic typology) then the computer science of
+  (language development, DLD, the measures, and one retracted idea) then the computer science of
   every step (models, validation, metrics, confound control, each extension), plus a judge-question crosswalk.
 - [`docs/READING_LIST.md`](docs/READING_LIST.md): curated background papers by topic, with why-read notes.
 - [`docs/METHODS_WALKTHROUGH.md`](docs/METHODS_WALKTHROUGH.md): granular, code-level walkthrough of each analysis + how to explain it (for the team).

@@ -8,13 +8,33 @@
 
 ---
 
+## The current tool, step by step (added 2026-12-22 by Claude, AI)
+
+> **Everything from section 0 on is the first screen**, trained on diagnosed children. The board is about this one.
+
+| Step | Script | What it does |
+|---|---|---|
+| Measure and score | `src/story_screen.py` | Words per sentence, word variety per 30 words, age lines from 60 typical children, flag line at the 20th percentile |
+| Choose the version | `src/ext_story_screen.py` (Stage A) | English and Dutch children already used. Chose two measures (T2) and dropped the common-word list by a rule fixed first |
+| The locked test | same script, Stage B | Russian, 40 typical and 37 impaired children, once. AUC 0.60 against a mark of 0.75: failed |
+| Follow-ups | `ext_story_screen_followup.py`, `_followup2.py`, `_borrowed.py`, `_checks.py` | Written after the test, on children already used. Descriptions, not tests |
+| Pictures | `src/poster_figures_setup.py` | The board figures |
+
+**Why 60 different groups of 60?** A school has only one group. We drew hundreds of groups and scored only children left out
+of each, so we could see how much the answer depends on who is in the 60: 11% to 35% of typical children get flagged.
+
+**Do not run the Russian test again.** The rule was one run. Section 9's advice to run every script does not cover
+`ext_story_screen.py` Stage B.
+
+---
+
 ## 0. The data flow (how the scripts connect)
 
 ```
 CHILDES .cha transcripts
         │  parse + measure (pylangacq)  ── stage2_level_estimator.py::extract()
         ▼
-results/features.csv   (one row per transcript: child_id, corpus, group, age, 4 features…)
+results/features.csv   (one row per transcript: child_id, corpus, group, age, 5 features…)
         │
         ├── stage2_level_estimator.py   → level estimator (predict age)         → calibration + gap figures
         ├── stage3_delay_classifier.py  → delay classifier (TD vs SLI)          → ROC + artifact check
@@ -65,15 +85,14 @@ typically-developing children? (Pearson correlation of age with each feature); (
 differ from typical ones at matched age? **Why first:** modeling a target with no real signal is how
 projects fail (our handoff's "hard lessons"). Only because both checks passed did we build models.
 
-*SAY:* "We refused to build a model until we'd shown, on held-out real data, that the signal exists — 
-correlation of age with sentence length was 0.68 across children, and up to 0.90 within a child."
+*SAY:* "We refused to build a model until we'd shown on real data that the signal exists: in 214 recordings of three children, age and sentence length correlated at 0.68, and up to 0.90 within one child."
 
 ---
 
 ## 3. The level estimator — every choice explained
 **Where:** `stage2_level_estimator.py::main()`.
 
-- **Task:** regression — predict age (months) from the 4–5 features.
+- **Task:** regression — predict age (months) from 5 features. (The delay model uses 3 plus age.)
 - **Model:** ridge regression inside a `StandardScaler` pipeline.
   - *Ridge vs plain linear:* ridge adds an L2 penalty (`alpha=1.0`) that shrinks the weights, reducing
     overfitting and improving generalization to new children.
@@ -119,12 +138,10 @@ interval computed by resampling children, not recordings."
 The classic attack on transcript-based screening: *"you're detecting transcript length or the child's age,
 not impairment."* We answer it directly by training the classifier on **only the suspected shortcut**:
 - age alone → AUC **0.42** (below chance)
-- transcript length alone → AUC **0.49** (chance)
+- number of utterances alone → AUC **0.49** (chance). Total **words** alone is higher: 0.59 Canada, 0.74 USA
 - language features alone → AUC **0.78**
 
-**Conclusion:** the signal is genuinely linguistic, not a confound. *SAY:* "We tried to predict impairment
-from age alone and from transcript length alone — both failed at chance — so the model must be using real
-language differences." (Subtlety worth knowing: age has the highest SHAP *importance* in the full model, yet
+**Conclusion:** age and the number of sentences do not explain it. How many words a child says does explain part of it, mostly in the USA. *SAY:* "Age alone and number of sentences alone were at chance. Total words did better, 0.74 in the USA, so talking less is part of what we pick up there." (Subtlety worth knowing: age has the highest SHAP *importance* in the full model, yet
 age *alone* can't classify — because age is the **reference frame** telling the model what to *expect*; the
 flag fires when language falls short of the age-expected norm.)
 
@@ -142,19 +159,19 @@ flag fires when language falls short of the age-expected norm.)
 
 ---
 
-## 6. External validation — the strongest evidence
+## 6. External validation: sorting carried over, the cutoff did not
 **Where:** `ext_crosscorpus.py`.
 
-Train on ENNI, test on a **different lab's** corpus with **no retraining** (the model never saw it — a true
-held-out / "locked-box" test). We report AUC with a bootstrap CI for both a full (with age) and a
+Train on ENNI, test on a **different lab's** corpus with **no retraining** (unseen at the time; Gillam has since been reused and helped design the new tool). We report AUC with a bootstrap CI for both a full (with age) and a
 language-only model, per task.
 - **Gillam** (US, age-matched to ENNI): AUC **0.80–0.82** — the clean headline. We verified Gillam's TD/SLI
   groups are age-matched (98 vs 97 months), so it isn't an age artifact.
 - **Conti-Ramsden 4** (UK, adolescents — out of our age range): AUC **0.70** — a stress test. Because it's
   out of range, we report the *language-only* model (the age feature would be extrapolated).
 
-*SAY:* "The strongest evidence a tool generalizes is that it works, unchanged, on data from a different lab —
-we did that twice."
+- **The part you must say too:** at the original cutoff it caught 91% in Canada (flagging 36% of typical children), but 58% in the USA and 16% in the UK.
+
+*SAY:* "In other labs it still ranked children in about the right order, but its cutoff stopped working. That is why we tried local setup."
 
 ---
 
@@ -162,7 +179,7 @@ we did that twice."
 - `ext_percentiles.py` — **quantile regression**: fit P10/25/50/75/90 curves of a marker vs age → a child's
   percentile, like a growth chart. Validated: ~10% of typical kids fall below P10.
 - `ext_shortsample.py` — truncate transcripts to the first N utterances, recompute length-robust features,
-  re-measure AUC vs N. Barely drops to ~10 utterances → "a brief sample suffices."
+  re-measure AUC vs N. 0.86 to 0.82 at ~10 utterances: fine for a group, not for one child (two samples agree 0.56).
 - `ext_fairness.py` — subgroup AUC/sensitivity/specificity by sex and age band (honest small-cell caveats).
 - `ext_calibration.py` — **Brier score** + reliability diagram; isotonic recalibration fixes the recall-tuned
   model's overstated probabilities.
@@ -171,7 +188,7 @@ we did that twice."
 - `ext_taskreliability.py` — do the same child's two task-samples agree? Out of range they don't (r=0.11) —
   an **honest negative** reported as a limitation.
 - `ext_crosslingual_delay.py` — German TD vs cochlear-implant (language-delayed). The artifact check caught a
-  group **age confound** (age-only 0.92), so we report the **age-matched** language-only AUC **0.90**.
+  group **age confound** (age-only 0.92), so we report the **age-matched** language-only AUC **0.90**. Matching was imperfect: age alone still scores 0.71.
 - `ext_clinical_utility.py` — **decision-curve analysis** (net benefit vs "refer all"/"refer none"): the
   screen wins across the plausible threshold range → it's *useful*, not just accurate.
 - `ext_multilingual.py` — the level estimator in German (MAE 3.1mo, R²0.79) and Cantonese (MAE 6.5mo). Gates
@@ -187,14 +204,12 @@ we did that twice."
 
 ## 8. Reproducibility & integrity practices
 - **Fixed seeds** (`random_state=0/42`) everywhere → every number reproduces on re-run.
-- **Git** with small commits; **data is gitignored** (never commit minors' transcripts).
-- **The Issue & Decision Log** (`PROJECT_HANDOFF.md` §0c, ISS-01…ISS-16): every confound/bug/retraction,
+- **Git** with small commits; the transcripts are committed so results can be rerun; recordings and restricted data are not.
+- **The Issue & Decision Log** (`PROJECT_HANDOFF.md` §0c, ISS-01…ISS-46): every confound/bug/retraction,
   dated, with evidence — this is the experimental-design paper trail.
 - **Every stage is run and verified** before the next; we report the real numbers.
 
-*SAY:* "The project's real strength isn't a clever algorithm — it's that every result is child-independent,
-confound-controlled, externally validated, and honestly audited, including the hypothesis we tested and
-retracted."
+*SAY:* "The project's real strength isn't a clever algorithm — it's that we fixed the pass mark first, reported the tests that failed, and scored only children the setup never saw."
 
 ---
 

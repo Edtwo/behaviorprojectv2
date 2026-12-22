@@ -152,6 +152,7 @@ def discover():
         if not os.path.isdir(base): continue
         for name in sorted(os.listdir(base)):
             if name == "not_in_use": continue          # archived, skip
+            if name == "BiSLI": continue               # locked test children (ISS-45): never rerun by accident
             p = os.path.join(base, name)
             if os.path.isdir(p) and glob.glob(os.path.join(p, "**/*.cha"), recursive=True):
                 found.append((name, p, corpus_language(p)))

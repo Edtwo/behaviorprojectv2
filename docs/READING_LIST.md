@@ -131,8 +131,7 @@ source yourself before you cite it, and write the references yourselves. For the
   deliberately simpler + more interpretable).
 - *(General principle, cite via §A Richards 1987 + the D/vocd literature)*: several automatic-assessment
   results can be **driven by transcript length** rather than true ability. Your **age-only / length-only
-  artifact checks** (age-alone AUC 0.42, length-alone 0.49) are the direct answer to this critique — the
-  single most important methodological point you have.
+  artifact checks** (age alone 0.42, number of utterances alone 0.49) answer part of this critique. Total words alone still scores 0.59 (Canada) and 0.74 (USA), so do not call it closed.
 
 ## E. Machine-learning methodology (so you can defend every modeling choice)
 
@@ -172,12 +171,11 @@ source yourself before you cite it, and write the references yourselves. For the
 ## F. Cross-linguistic acquisition (for the multilingual aspect)
 
 - ★ **Klee, T., Stokes, S. F., Wong, A. M.-Y., Fletcher, P., & Gavin, W. J. (2004). Utterance length and
-  lexical diversity in Cantonese-speaking children with and without SLI. *JSLHR*, 47, 1396–1410.**
+  lexical diversity in Cantonese-speaking children with and without SLI. *JSLHR*, 47, 1396–1410.** (Background only: our "best marker follows language type" idea was retracted, ISS-16.)
   → In Cantonese, children with SLI had **both** shorter sentences and lower word variety. In typical children, word variety followed
   age more closely (.73) than sentence length did (.44). So it does not show "variety, not length" for finding SLI.
 - **Slobin, D. I. (Ed.) (1985–1997). *The Crosslinguistic Study of Language Acquisition* (vols. 1–5).**
-  → The reference work on how acquisition differs across languages/typologies — the frame for "the best
-  marker depends on language type."
+  → The reference work on how acquisition differs across languages/typologies — background for the retracted language-type idea (ISS-16).
 - **Fletcher, P., Leung, S. C. S., Stokes, S. F., & Weizman, Z. O. (various). Cantonese child language /
   the HKU corpus.** → Background on your **HKU-70** Cantonese data.
 - **Szagun, G. (2001). Language acquisition in young German-speaking children with cochlear implants.

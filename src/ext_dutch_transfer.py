@@ -12,7 +12,7 @@
 # children's was recorded on a laptop (corpus page), so audio would separate the groups by tape quality.
 #
 # Data (not in the repo): Zwitserlood transcripts from TalkBank (CHILDES > Clinical-Other > Zwitserlood, free
-# login), unzipped to data/zwitserlood/{DLD,TD}/<cohort>/<child>_<T1|T2|T3>.cha. Citation: Zwitserlood, R.
+# login), in data/childes/Zwitserlood/{DLD,TD}/<cohort>/<child>_<T1|T2|T3>.cha. Citation: Zwitserlood, R.
 # (TalkBank), doi:10.21415/0Y7F-Q730.
 #
 # Run: python3 src/ext_dutch_transfer.py   -> prints results; writes results/dutch_transfer.csv (summary only)
@@ -25,7 +25,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.model_selection import StratifiedGroupKFold
 from sklearn.metrics import roc_auc_score
-ZW = os.path.join(ROOT, "data", "zwitserlood")
+ZW = os.path.join(ROOT, "data", "childes", "Zwitserlood")
 FILL = {"uh","uhm","um","ehm","eh","hm","mm","mhm","uhu"}
 def utts(path):
     txt = re.sub(r"\n\t", " ", open(path, encoding="utf-8", errors="ignore").read()); out = []
