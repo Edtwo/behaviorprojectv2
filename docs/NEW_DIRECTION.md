@@ -11,7 +11,8 @@ sections below are about the **first screen** (trained on diagnosed children) an
 
 | Place | Set up from 60 typical | Trained on diagnosed | At its own flag line |
 |---|---|---|---|
-| Canada (English) | AUC 0.86 [0.81, 0.91] | 0.86 | catches 80% [69, 90], flags 23% of typical |
+| Canada (English), three stories, as the tool asks | AUC 0.84 [0.78, 0.89] | 0.83 | catches 75% [64, 84], flags 21% of typical |
+| Canada, all six stories (older figures) | 0.86 [0.81, 0.91] | 0.86 | catches 80% [69, 90], flags 23% |
 | USA (English) | 0.79 [0.75, 0.84] | 0.83; the gap is clear, -0.03 [-0.07, -0.00] | catches 65% [55, 77], flags 23% |
 | Netherlands (Dutch) | 0.71 [0.55, 0.86] | 0.72 | catches 55%, flags 26% (too few children to trust) |
 | Russian, locked test | 0.60 [0.47, 0.73], needed 0.75: **failed** | 0.61 | no flag given |
@@ -21,6 +22,12 @@ sections below are about the **first screen** (trained on diagnosed children) an
 - Setup size: with 60 children, 9 in 10 groups flag between 14% and 35% of typical children. More children barely narrows it.
 - The Canada, USA and Dutch children had been analysed before, and these intervals were worked out after the Russian run.
   They describe; only the Russian test was a locked test. Sources: `results/story_screen_setup.csv`, ISS-45.
+- Follow-up checks, also after the Russian run (`results/story_screen_followup.csv`, fig35, fig36):
+  - Of 100 American children: 5 with DLD flagged, 2 missed, 21 typical flagged. About 1 in 5 flags is a child with DLD.
+  - Caught with 1, 2, 3 stories: Canada 62%, 68%, 75%; USA 59%, 63%, 63%. About 20% of typical children flagged each time.
+  - Sentence length alone: 0.82 Canada, 0.81 USA. Word variety did not clearly add to it.
+  - Set up with 30 Black instead of 30 white children: typical Black children flagged 24% instead of 39% (n = 40), those with
+    DLD found 51% instead of 67% (n = 26).
 - **Read before the fair:** the June 2026 CUNY thesis on Russian and Hebrew bilingual children and the BiSLI corpus page.
   Do not say "first in Russian".
 
