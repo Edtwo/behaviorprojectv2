@@ -1,0 +1,26 @@
+data,what,n,value,lo,hi
+ENNI,tool AUC,60,0.8589,0.8058,0.9093
+ENNI,present AUC,60,0.8561,0.8019,0.9021
+ENNI,AUC difference,60,0.0028,-0.0223,0.0274
+ENNI,caught at own line,60,0.8026,0.6933,0.9017
+ENNI,typical flagged at own line,60,0.2342,0.1249,0.3584
+ENNI,"typical flagged, setup size",24,0.2501,0.1226,0.3904
+ENNI,"typical flagged, setup size",36,0.2401,0.1153,0.3577
+ENNI,"typical flagged, setup size",60,0.2366,0.1396,0.3485
+ENNI,"typical flagged, setup size",90,0.2368,0.1473,0.3308
+Gillam,tool AUC,60,0.7948,0.7473,0.8424
+Gillam,present AUC,60,0.8293,0.7881,0.8703
+Gillam,AUC difference,60,-0.0345,-0.0651,-0.0041
+Gillam,caught at own line,60,0.6544,0.5494,0.7704
+Gillam,typical flagged at own line,60,0.2275,0.118,0.3615
+Gillam,"typical flagged, setup size",20,0.2295,0.0989,0.4029
+Gillam,"typical flagged, setup size",30,0.2243,0.1171,0.3405
+Gillam,"typical flagged, setup size",50,0.2291,0.1377,0.3174
+Gillam,"typical flagged, setup size",75,0.2275,0.1521,0.3301
+Gillam,typical Black flagged at own line,40,0.343,0.2128,0.4846
+Gillam,typical white flagged at own line,273,0.1863,0.1459,0.2261
+Dutch,tool AUC,60,0.7062,0.5547,0.8629
+Dutch,present AUC,60,0.7207,0.5522,0.8723
+Dutch,AUC difference,60,-0.0145,-0.0749,0.0509
+Dutch,caught at own line,60,0.5462,0.3707,0.7171
+Dutch,typical flagged at own line,60,0.2572,0.0,0.5716
