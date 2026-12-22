@@ -17,7 +17,7 @@ C. **What did 60 children lose compared with the trained screen?** Must include:
 D. **What does "locked" mean and how could I check it?** Must include: the public commit before the run, one run, the 0.75 mark. -> `docs/PLAN_STORY_SCREEN.md`
 E. **Why did it fail in Russian?** Must include: what you know, what you are only guessing. -> ISS-45
 F. **Who gets flagged unfairly, and what would you do about it?** -> fig31
-G. **Set it up by hand:** given ages and sentence lengths for 10 children on paper, draw the line and place a new child. Practice until you can.
+G. **Set it up by hand:** given ages and sentence lengths for 10 children on paper, draw the line and place a new child. Practice until you can. -> `docs/HAND_CHECK.md`
 H. **If your tool flags a child, how likely is it that the child has the disorder?** Must include: about 7 in 100, 5 found, 2 missed, 21 typical flagged. -> fig35
 I. **Why three stories and not one?** Must include: what each added story found in Canada, and that the USA gained less. -> fig36
 J. **Does word variety add anything to sentence length?** Must include: the honest answer. -> `results/story_screen_followup.csv`
