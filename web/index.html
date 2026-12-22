@@ -43,6 +43,8 @@
  .foot{font-size:12px;color:var(--soft);padding:12px 22px;border-top:2px solid var(--line);background:#ebe8f8}
  svg text{font-family:Arial,sans-serif}
  .hidden{display:none}
+ :focus-visible{outline:4px solid #D55E00;outline-offset:2px}
+ .tab,.btn,input[type=number]{min-height:44px}
  details.demo{margin-top:14px;text-align:left;background:#efedfb;border:2px solid var(--line);border-radius:6px;padding:10px 14px}
  details.demo summary{cursor:pointer;font-weight:700}
  details.demo p{font-size:14px;margin:10px 0}
@@ -60,25 +62,25 @@
  </div>
  <div class="body">
   <div class="tabs">
-   <button class="tab on" data-tab="file">Transcript or audio file</button>
-   <button class="tab" data-tab="type">Type what the child said</button>
-   <button class="tab" data-tab="rec">Record</button>
+   <button class="tab on" data-tab="file" aria-pressed="true">Transcript or audio file</button>
+   <button class="tab" data-tab="type" aria-pressed="false">Type what the child said</button>
+   <button class="tab" data-tab="rec" aria-pressed="false">Record</button>
   </div>
 
   <div id="tab-file" class="card"><div class="label">Drop a file</div><div class="pad">
-   <div id="drop">Drag a <b>.cha</b> transcript or an audio file here, or tap to choose one.</div>
-   <input id="file" type="file" accept=".cha,audio/*" class="hidden">
+   <div id="drop" role="button" tabindex="0">Drag a <b>.cha</b> transcript or an audio file here, or tap to choose one.</div>
+   <input id="file" aria-label="Transcript or audio file" type="file" accept=".cha,audio/*" class="hidden">
    <div class="hint">CHILDES transcripts (.cha) read the child's age from the file. Audio is transcribed on this device.</div>
   </div></div>
 
   <div id="tab-type" class="card hidden"><div class="label">Type the child's sentences, one per line</div><div class="pad">
-   <textarea id="typed" placeholder="the dog is running&#10;he want the ball&#10;where mommy go"></textarea>
-   <div class="hint">Use the child's exact words, one utterance per line. 10 or more utterances works best.</div>
+   <textarea id="typed" aria-label="What the child said, one sentence per line" placeholder="the dog is running&#10;he want the ball&#10;where mommy go"></textarea>
+   <div class="hint">Use the child's exact words, one sentence per line. The screen needs at least 10 sentences. English only for now.</div>
   </div></div>
 
   <div id="tab-rec" class="card hidden"><div class="label">Record the child talking</div><div class="pad" style="text-align:center">
    <button id="recBtn" class="btn">Record</button>
-   <div class="hint">Ask the child to tell a story or describe a picture. Short pauses between sentences help.</div>
+   <div class="hint">Ask the child to tell a story or describe a picture. Record only the child, because the screen cannot tell voices apart. It needs at least 10 sentences. English only for now.</div>
    <details class="demo">
     <summary>No child here? Read a demo script aloud</summary>
     <p>The screen measures <b>what</b> is said (sentence length and vocabulary), not the voice, so an adult can read a
@@ -98,15 +100,15 @@
   </div></div>
 
   <div class="row">Child's age:
-   <input id="yrs" type="number" min="1" max="12" value="5"> years
-   <input id="mos" type="number" min="0" max="11" value="0"> months</div>
+   <input id="yrs" aria-label="Child's age, years" type="number" min="1" max="12" value="5"> years
+   <input id="mos" aria-label="Child's age, extra months" type="number" min="0" max="11" value="0"> months</div>
   <div id="chosen" class="hint"></div>
   <div id="modelStatus" class="hint"></div>
   <button id="go" class="btn big">Analyze</button>
-  <div id="status"></div>
+  <div id="status" role="status"></div>
   <div id="result"></div>
  </div>
- <div class="foot">Prototype for research and science-fair demonstration. Words-only screen (sentence length, vocabulary diversity, age) trained on public CHILDES transcripts; on 345 children it never saw it scored AUC <span id="aucTxt">0.86</span> and caught about 9 in 10 children with a language disorder. The delay flag is validated for ages 4 to 10 only, and reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab with a larger speech recognizer; this laptop version itself has only been tested on five typical toddlers. Not a diagnosis: talk to a speech-language pathologist about any concern.</div>
+ <div class="foot">Prototype for research and science-fair demonstration. Words-only screen (sentence length, vocabulary diversity, age) trained on public CHILDES transcripts; on 345 children it never saw it scored AUC <span id="aucTxt">0.86</span> and caught about 9 in 10 children with a language disorder, but wrongly flagged about 4 in 10 without one. In a United States group, the same line caught only about 6 in 10, so it has to be reset for each new place. After a reset, typical Black children were still flagged more often than typical white children. The delay flag is validated for ages 4 to 10 only, and reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab with a larger speech recognizer; this laptop version itself has only been tested on five typical toddlers. Not a diagnosis: talk to a speech-language pathologist about any concern.</div>
 </div>
 <script type="module" src="app.js"></script>
 </body>

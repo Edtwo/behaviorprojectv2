@@ -70,6 +70,20 @@ export function features(utts) {
            n_utts: utts.length, n_words: words.length };
 }
 
+// The model only knows English. Refuse other languages instead of scoring them as English:
+// accented or non-Latin letters in many words, or almost none of the commonest English words.
+// Words that other languages also use (a, on, to, is, in) are left out on purpose.
+const COMMON = new Set(("the and he she it they you we his her him them my was are were of with that this there " +
+  "then but not what where get got go went going see saw look looked out down because when").split(" "));
+export function looksEnglish(text) {
+  const words = text.toLowerCase().match(/[\p{L}][\p{L}'-]*/gu) || [];
+  if (!words.length) return true;
+  if (words.filter(w => /[^\u0000-\u007f]/.test(w)).length / words.length > 0.1) return false;
+  return words.length < 20 || words.filter(w => COMMON.has(w)).length / words.length >= 0.1;
+}
+const MIN_UTTS = 10;   // below this no flag is shown: a few sentences could give a false all-clear
+const NOT_ENGLISH = "This does not look like English. The screen has only been set up for English so far, so it will not score this.";
+
 const lin = (m, xs) => m.intercept + xs.reduce((s, x, i) => s + m.coef[i] * (x - m.mean[i]) / m.scale[i], 0);
 const curve = (q, age) => MODEL.curves[q].intercept + MODEL.curves[q].coef[0] * age + MODEL.curves[q].coef[1] * age * age;
 
@@ -168,7 +182,7 @@ async function transcribe(blob) {
 }
 
 // ---------------------------------------------------------------- report
-const PRETTY = { mluw: "sentence length", mattr50: "vocabulary diversity" };
+const PRETTY = { mluw: "sentence length", mattr50: "word variety" };
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function growthSVG(mluw, age) {
@@ -193,14 +207,18 @@ function growthSVG(mluw, age) {
 
 function report(title, utts, feat, age, isAudio) {
   const r = screen(feat, age);
-  const lowCount = feat.n_utts < 10;
+  const lowCount = feat.n_utts < MIN_UTTS;
   let flagHTML;
-  if (!r.inRange) flagHTML = `<span class="flag na">NOT SCORED</span><div class="sub">The delay flag is validated for ages 4 to 10 only.</div>`;
-  else flagHTML = `<span class="flag ${r.elevated ? "elev" : "ok"}">${r.elevated ? "ELEVATED" : "NOT ELEVATED"}</span>
-    <div class="sub">risk score ${r.p.toFixed(2)} (flag at ${MODEL.cutoff.toFixed(2)}, tuned to catch about 90% of children with language impairment)</div>`;
+  if (!r.inRange) flagHTML = `<span class="flag na">Not scored</span><div class="sub">This check only works for ages 4 to 10.</div>`;
+  else if (lowCount) flagHTML = `<span class="flag na">Not enough speech</span><div class="sub">Only ${feat.n_utts} sentence${feat.n_utts === 1 ? "" : "s"}. The screen needs at least ${MIN_UTTS} to give a result. Ask the child to tell more of the story.</div>`;
+  else flagHTML = `<span class="flag ${r.elevated ? "elev" : "ok"}">${r.elevated ? "Worth a closer look" : "No flag from this sample"}</span>
+    <div class="sub">${r.elevated
+      ? "This does not mean the child has a disorder. Many children without one are flagged too. Share this page with a speech-language pathologist or the child's school and ask about a full language evaluation."
+      : "This does not rule out a language disorder, because the screen misses some children. If you are worried, ask a speech-language pathologist or the child's school anyway."}</div>
+    <div class="sub">Risk score ${r.p.toFixed(2)}, flagged at ${MODEL.cutoff.toFixed(2)} or higher. That line was set on Canadian children and works less well in other places.</div>`;
   const low = Object.entries(r.z).filter(([, v]) => v <= -1).sort((a, b) => a[1] - b[1]);
-  const drivers = low.length ? low.map(([f, v]) => `<li><b>${PRETTY[f]}</b>: ${Math.abs(v).toFixed(1)} SD below the age norm</li>`).join("")
-                             : "<li>Sentence length and vocabulary are within age norms.</li>";
+  const drivers = low.length ? low.map(([f, v]) => `<li><b>${PRETTY[f]}</b>: lower than most children this age (${Math.abs(v).toFixed(1)} standard deviations below average)</li>`).join("")
+                             : "<li>Sentence length and word variety are in the usual range for this age.</li>";
   const transcript = isAudio ? `<div class="card"><div class="label">Automatic transcript (${feat.n_utts} utterances, ${feat.n_words} words)</div>
       <div class="pad" style="font-size:14px">${utts.map(u => esc(u.join(" "))).join(". ")}.</div></div>` : "";
   if (!r.reliable) return transcript + `<div class="card"><div class="label">Could not screen this sample</div><div class="pad">
@@ -213,15 +231,16 @@ function report(title, utts, feat, age, isAudio) {
   // The lowest fitted curve is the 10th percentile: below it we only know "below the 10th".
   const pcTxt = pc >= 90 ? "90th or above" : r.pctl < 10 ? "Below the 10th" : ord(pc);
   const pcCol = r.pctl < 10 ? "#c4410f" : "#241f52";
+  if (lowCount) return `${transcript}<div class="card"><div class="label">Screening result</div><div class="pad">${flagHTML}</div></div>`;
   return `${transcript}
    <div class="grid">
     <div class="card"><div class="label">Growth-chart position</div><div class="pad">
       <div class="big" style="color:${pcCol}">${pcTxt}</div><div class="sub">percentile for sentence length, compared with typical children of the same age (${age.toFixed(0)} months)</div>
       <div class="sub" style="margin-top:8px">Rough language age: about ${r.langAge.toFixed(0)} months (typical error &plusmn;13 months)</div></div></div>
-    <div class="card"><div class="label">Delay screen</div><div class="pad">${flagHTML}</div></div>
+    <div class="card"><div class="label">Screening result</div><div class="pad">${flagHTML}</div></div>
    </div>
-   <div class="card"><div class="label">Markers below age norm</div><div class="pad"><ul>${drivers}</ul>
-     ${lowCount ? `<div class="sub">Only ${feat.n_utts} utterances: 10 or more gives a more reliable screen.</div>` : ""}</div></div>
+   <div class="card"><div class="label">What the screen noticed</div><div class="pad"><ul>${drivers}</ul>
+     </div></div>
    <div class="card"><div class="label">Language growth chart: ${esc(title)}</div><div class="pad">${growthSVG(feat.mluw, age)}</div></div>`;
 }
 
@@ -235,6 +254,8 @@ function choose(f, label) {
 
 export async function analyzeText(text, name, fallbackAge) {
   const utts = chaUtterances(text);
+  const lang = (text.match(/^@Languages:\s*(.+)$/m) || [])[1];
+  if ((lang && !/\beng\b/.test(lang)) || !looksEnglish(utts.flat().join(" "))) throw new Error(NOT_ENGLISH);
   const age = chaAgeMonths(text) ?? fallbackAge;
   const feat = features(utts);
   if (!feat) throw new Error("No child (*CHI) utterances found in this transcript.");
@@ -246,6 +267,7 @@ async function analyze() {
   try {
     let html;
     if (mode === "type") {
+      if (!looksEnglish($("typed").value)) throw new Error(NOT_ENGLISH);
       const utts = plainUtterances($("typed").value.split(/\n+/));
       const feat = features(utts);
       if (!feat) throw new Error("Type at least one sentence.");
@@ -256,6 +278,7 @@ async function analyze() {
         html = (await analyzeText(await chosen.text(), chosen.name, ageInput())).html;
       } else {
         const sents = await transcribe(chosen);
+        if (!looksEnglish(sents.join(" "))) throw new Error(NOT_ENGLISH);
         const utts = plainUtterances(sents), feat = features(utts);
         if (!feat) throw new Error("No speech was detected. Record again, closer to the microphone.");
         html = report(chosen.name, utts, feat, ageInput(), true);
@@ -270,13 +293,14 @@ async function analyze() {
 function wire() {
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
     mode = b.dataset.tab;
-    document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+    document.querySelectorAll(".tab").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
     for (const t of ["file", "type", "rec"]) $("tab-" + t).classList.toggle("hidden", t !== mode);
     if (mode === "type") $("chosen").textContent = "";
     if (mode === "rec") loadASR().catch(() => {});   // start the download while they record
   });
   const drop = $("drop"), file = $("file");
   drop.onclick = () => file.click();
+  drop.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); file.click(); } };
   file.onchange = e => e.target.files[0] && choose(e.target.files[0], e.target.files[0].name);
   ["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
   ["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
@@ -304,4 +328,4 @@ function wire() {
 MODEL = await (await fetch("model.json")).json();
 $("aucTxt").textContent = MODEL.validation.auc.toFixed(2);
 wire();
-window.FirstWords = { analyzeText, chaUtterances, plainUtterances, features, screen, transcribe, report };
+window.FirstWords = { analyzeText, chaUtterances, plainUtterances, features, screen, transcribe, report, looksEnglish };
