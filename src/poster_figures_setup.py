@@ -82,9 +82,9 @@ def draw():
     ax.set_yticks([]); ax.set_xticks([]); ax.axvline(0, color=K, lw=2.5); ax.set_xlim(0, .85); ax.set_ylim(-.35, 3.8); fig.text(.02, .045, "Bilingual: Russian and Dutch. Thin lines: 95% intervals", fontsize=24, va="center"); save(fig, "fig31_who_is_flagged.png")
     # 32 every test
     e, g2 = get("ENNI", "AUC, ages 7-8 only", fo), get("Gillam", "AUC, ages 7-8 only", fo); c0, c1 = (get("ENNI", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired")); u0, u1 = (get("Gillam", f"impaired caught, {n}", f2).value for n in ("60 typical", "4 of the 60 impaired"))
-    T = [("Pass mark set before the run", [("Self-setup screen in Russian", "AUC 0.60, needed 0.75. Locked, then run once", "NO"), ("First screen in Dutch", "AUC 0.72, needed 0.75. Too few children to settle", "NO"), ("First screen on real recordings", "AUC 0.88, needed 0.75", "YES"),
+    T = [("Pass mark set before the run", [("Self-setup screen in Russian", "AUC 0.60, needed 0.75. Locked, then run once", "NO"), ("First screen in Dutch", "AUC 0.72, needed 0.75. Too few children to settle", "NO"), ("First screen on real recordings", "AUC 0.88, needed 0.75. False flags: 50-82%", "YES"),
              ("Sentence breaks rebuilt from words", "lost 0.06 of AUC, limit 0.04", "NO"), ("Leaving out vocabulary narrows racial gap", "\u22128 points [\u221219, +4]", "NO")]),
-         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"it finds {100*(c0-c1):.0f} fewer in 100 (Canada), {100*(u0-u1):.0f} (USA): not certain", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, about 0.80 in English", ""), ("Is sentence length alone enough?", "0.78, not 0.84 (Canada); 0.81, not 0.79 (USA): unsure", "")])]
+         ("Self-setup screen, checked afterwards", [("What if 4 of the 60 have DLD and nobody knows?", f"of 100 with DLD, misses {100*(c0-c1):.0f} more (Canada), {100*(u0-u1):.0f} (USA): unsure", ""), ("Did Russian fail because of the ages (7-8)?", f"unlikely: English at 7-8 scored {e.value:.2f} and {g2.value:.2f}", ""), ("What broke in Russian?", f"sentence length: AUC {ru.loc['D2 sentence alone'].value:.2f} there, about 0.80 in English", ""), ("Is sentence length alone enough?", "0.78, not 0.84 (Canada); 0.81, not 0.79 (USA): unsure", "")])]
     fig, ax = canvas(1040, 1400); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(1400, 0); y, H = 0, 110
     for h, L in T:
         ax.text(0, y + 36, h, fontsize=37, fontweight="bold", va="center"); ax.plot([0, 1040], [y + 72, y + 72], color=K, lw=2.5); y += 92
@@ -100,7 +100,7 @@ def draw():
     for i, (n, a_, t_, p_, g_) in enumerate(R):
         y = 64 + i * 41; ax.text(0, y, n, fontsize=27, fontweight="bold", va="center")
         for x_, v, c in zip(X, ("" if a_ is None else a_, t_, p_, g_), (B, "#6E6E6E", K, K)): ax.text(x_, y, v, fontsize=27, va="center", ha="right", color=c, fontweight="bold" if c != K else "normal")
-    ax.text(0, 330, "Dutch, Russian: setup also used other typical children.\n* our first screen only. Setup children are never judged.", fontsize=24, va="center", linespacing=1.3); save(fig, "fig33_children.png")
+    ax.text(0, 330, "Typical = judged. Setup children are never judged, so Russian\nand Dutch needed extra typical children. * our first screen only", fontsize=24, va="center", linespacing=1.3); save(fig, "fig33_children.png")
     # 34 how it works: one real line, typical ENNI children, story A3
     import json; kids = json.load(open(os.path.join(os.path.dirname(RES), "web", "demo_children.json"))); kids = kids.get("kids", kids) if isinstance(kids, dict) else kids
     pts = np.array([(k["age"], np.mean([len(l.split()) for l in k["texts"][2].splitlines() if l.split()])) for k in kids]); m, c = np.polyfit(pts[:, 0], pts[:, 1], 1)

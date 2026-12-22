@@ -17,7 +17,7 @@
 | Measure and score | `src/story_screen.py` | Words per sentence, word variety per 30 words, age lines from 60 typical children, flag line at the 20th percentile |
 | Choose the version | `src/ext_story_screen.py` (Stage A) | English and Dutch children already used. Chose two measures (T2) and dropped the common-word list by a rule fixed first |
 | The locked test | same script, Stage B | Russian, 40 typical and 37 impaired children, once. AUC 0.60 against a mark of 0.75: failed |
-| Follow-ups | `ext_story_screen_followup.py`, `_followup2.py`, `_borrowed.py`, `_checks.py`, `_size.py`, `_line.py` | Written after the test, on children already used. Descriptions, not tests |
+| Follow-ups | `ext_story_screen_followup.py`, `_followup2.py`, `_borrowed.py`, `_checks.py`, `_size.py`, `_line.py`, `_cost.py` | Written after the test, on children already used. Descriptions, not tests |
 | Pictures | `src/poster_figures_setup.py` | The board figures |
 
 **Why 60 different groups of 60?** A school has only one group. We drew hundreds of groups and scored only children left out
