@@ -1,10 +1,12 @@
 # FirstWords - the self-setup story screen (engine only; it analyses nothing by itself).
 #
 # A place collects one picture story from about 60 typical local children. setup() learns, for each story:
-#   - which words those children use for these pictures (the story checklist),
+#   - the common words: word-starts that most of those children say in this story (the "checklist" below),
 #   - what is normal at each age for three counts: words per sentence, word variety, checklist words said.
-# score() says how far a new child is from local children of the same age. No diagnosed child is needed, nothing is
-# borrowed from another language, and there is no trained model: a straight line, a subtraction, a division, an average.
+# score() says how far a new child is from local children of the same age. No diagnosed child is needed to build it (the
+# 60 must have no known language problem). It carries no scores, norms or trained weights from another language, but the
+# recipe itself was designed on English and Dutch. The sums: a straight line, a subtraction, a division, an average.
+# Counting common words is not new: Shivabasappa, Pena and Bedore 2018 (doi:10.1080/17549507.2017.1374462).
 #
 # A child is a dict: {"id", "age" (months), "stories": {story name: [[word, ...], ...]}} (one word list per sentence).
 import re
@@ -17,7 +19,7 @@ ITEMS = 20          # words on a story's checklist. Only words of KEY letters or
 MEASURES = ("sentence", "variety", "checklist")
 FILL = {"uh", "um", "uhm", "ehm", "eh", "hm", "mm", "mhm", "uhu"}
 
-def sentences(text, skip_before_g=True):
+def sentences(text, skip_before_g=True, keep_repeats=False):
     """Child sentences from a CHAT transcript in any alphabet, split by @G story marker: {marker: [[word, ...], ...]}."""
     text = re.sub(r"\n\t", " ", text); has_g = bool(re.search(r"^@G:", text, re.M))
     out, cur = {}, None
@@ -26,7 +28,7 @@ def sentences(text, skip_before_g=True):
         if not ln.startswith("*CHI:"): continue
         if cur is None and has_g and skip_before_g: continue       # warm-up talk or practice story
         s = re.sub(r"\x15[^\x15]*\x15", " ", ln[5:])
-        s = re.sub(r"<[^<>]*>\s*\[/+\??\]", " ", s); s = re.sub(r"\S+\s*\[/+\??\]", " ", s)
+        if not keep_repeats: s = re.sub(r"<[^<>]*>\s*\[/+\??\]", " ", s); s = re.sub(r"\S+\s*\[/+\??\]", " ", s)
         s = re.sub(r"\[[^\]]*\]", " ", s).replace("<", " ").replace(">", " "); w = []
         for t in s.split():
             if t.startswith(("&", "0", "+", "(.")) or re.match(r"^\(?\d", t): continue
@@ -96,7 +98,8 @@ def setup(kids, flag_share=0.20, use=MEASURES, folds=10, seed=0):
         for k in kids[f::folds]:
             for c in sets:
                 if all(len(flat(k["stories"].get(x, []))) >= MIN_WORDS for x in c):
-                    held.setdefault(c, []).append(_score({**k, "stories": {x: k["stories"][x] for x in c}}, l, n)[0])
+                    s = _score({**k, "stories": {x: k["stories"][x] for x in c}}, l, n)[0]
+                    if s is not None: held.setdefault(c, []).append(s)      # None: fewer than 10 children told that story
     lists = build_checklists(kids)
     return dict(checklists=lists, norm=_lines(kids, lists, use), n=len(kids),
                 line={c: float(np.quantile(v, flag_share)) for c, v in held.items() if len(v) >= 10})
