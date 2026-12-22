@@ -19,7 +19,7 @@ sections below are about the **first screen** (trained on diagnosed children) an
 
 - Wrongly flagged at the tool's own line (USA): typical Black children 34% [21, 48], n = 40; white 19% [15, 23], n = 273.
 - Wrongly flagged in the Russian data: bilingual 53% [35, 71], n = 29; Russian only 21% [10, 32], n = 40.
-- Setup size: with 60 children, 9 in 10 groups flag between 14% and 35% of typical children. More children barely narrows it.
+- Setup size: with 60 children and three stories, 9 in 10 groups flag between 11% and 32% (Canada) or 14% and 35% (USA) of typical children. More children barely narrows it.
 - The Canada, USA and Dutch children had been analysed before, and these intervals were worked out after the Russian run.
   They describe; only the Russian test was a locked test. Sources: `results/story_screen_setup.csv`, ISS-45.
 - Follow-up checks, also after the Russian run (`results/story_screen_followup.csv`, fig35, fig36):
