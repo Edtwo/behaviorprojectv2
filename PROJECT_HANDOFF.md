@@ -330,13 +330,21 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-54 | 2026-12-23 | ROUND 8 WAS THE LOWEST YET (70.6), THEN THE BOARD WAS REBUILT AND WON A SIDE BY SIDE 4 TO 0 | No headline changed.**
+  - Round 8, four blind AI judges on the first thin board plus the binder pages: 72.5, 71, 71, 68. The seven earlier rounds ran 71.5 to 73.75. Cutting words alone did not help, and the binder showed judges more limits. Do not quote only the higher rounds.
+  - Side by side, four other blind AI judges, order swapped: all four picked the rebuilt board. Poster line 8.1 of 10 against 6.3 for page 2. That compares posters only; it is not a new project score.
+  - Rebuilt practice board = Canva page 6 (about 750 words, 7 figures). Back on the board: setup size and the 11% to 33% spread, exclusions, the 80% goal, AUCs for the recordings.
+  - Fixed after the comparison: the recordings panel said to use our screen where no diagnosed group exists, but the trained screen also needed only 60 local typical children for its line, so that reason was wrong. Russian children with DLD scored: 37, not 39 (2 said too little). Dutch leaves only 20 typical children to judge, which is why its interval is wide.
+  - Page 2 and older Canva pages still show 39 Russian children and the old recordings wording. Left untouched on purpose; do not present from them without fixing this.
+  - New pitch answers: Dutch interval, 37 or 39, a child who says too little, what word variety adds.
+
 - **ISS-53 | 2026-12-23 | TWO BLIND REBUILDS AGREE WITH OUR NUMBERS, PLUS A THINNER BOARD | No headline changed.**
   - Two AI agents rebuilt the self-setup screen from a written description without opening our code. Canada 0.84, USA 0.79 to 0.80, same counts in over 99% of 4,157 stories. Report: `docs/INDEPENDENT_CHECK.md`. Rerun in 8 seconds: `src/independent_check.py`. This is AI checking AI; the hand check is still NOT DONE.
   - Defects found, left in the locked scoring code and disclosed: the flag line runs at 21% to 23% instead of 20% (this also lifts "caught" 2 to 5 points); one American child with DLD is in the data twice (AUC 0.794 without the copy); 15 taken-back words kept and 48 stutter spellings; 4 typical American children dropped for age without months.
   - Number audit fixed in the practice docs: Canada leaves out 1 in 7 children with DLD (not 1 in 10); Russian typists overlap for 28 of 96 setup children; the second Russian scoring (0.605) is now said out loud; ranges are 11% to 33%; the two trained screens are named apart.
   - Locked plans are not edited, so these stay wrong there: `PLAN_STORY_SCREEN.md` line 38 says 345 children; `PLAN_WHY_CUTOFF_MOVES.md` lines 19 and 31 say 112 teens and 565 (the runs used 118 and 558). fig22 and fig28 also said 345 Canadian children with 72 impaired (it is 360 with 75; 345 counts merged birthday IDs): redrawn. The copies in the older Canva pages are not updated.
   - Test count confirmed: 20 with a verdict (4 passed, 16 failed) plus 2 taken back. More exact: 5 met their rule and we withdrew one. List: `docs/EVERY_TEST.md`. Rule-before-run is proven by commits for 16 of 21 rows.
-  - Canva page 6 is a new, thinner practice board (about 480 words, 6 figures). Page 2 is unchanged. Moved off the board: setup size, flag-line spread, all-tests table, checks. New figure: `fig39_flag_100.png`.
+  - Canva page 6 is a new, thinner practice board (first version about 480 words, 6 figures; replaced the same day, see ISS-54). Page 2 is unchanged. Moved off the board: all-tests table, checks. New figure: `fig39_flag_100.png`.
 
 - **ISS-52 | 2026-12-23 | ROUND 7 OF MOCK JUDGES, AND A REAL HAND CHECK KIT | Averaged 73.75 (72, 73, 75, 75).**
   - Highest of seven rounds (71.5 to 73.75), but the rise over round 6 (72.75) is about the size of the usual wobble. Do not claim a jump.

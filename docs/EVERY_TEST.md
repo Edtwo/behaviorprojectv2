@@ -65,6 +65,8 @@ The six tests the older board (page 2) shows in full are rows 15, 2, 7, 16, 17 a
 
 **Which count is right:** both, they are the same count split two ways. No number was adjusted to make them match.
 
+**Same-looking numbers that are different tests:** the trained screen in Dutch is 0.724 [0.63, 0.81] in row 2 (all 120 children) and 0.72 [0.55, 0.87] on the board (same screen family, but judged next to the 60-child setup, which leaves only 20 typical children each time).
+
 ## Where the count could fairly be argued
 
 - **Row 12 (R3)** passed its own rule. Say "5 met their rule, and we withdrew one after checking it". That is more exact than "4 of 20".
