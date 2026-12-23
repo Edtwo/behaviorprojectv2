@@ -49,3 +49,6 @@ Canada scored by the American-built screen, USA by the Canadian-built one. Inter
 
 **The headline changes to D4 only if, in BOTH countries,** D4 catches no fewer than 3 points below the 60-child version and flags no more than
 3 points above it. (Recordings already favour D4.) Otherwise the headline stays and D4 is one line on the board.
+
+**Round 2 result (run once, 2026-12-23): the headline STAYS.** USA met the rule (caught +3.1 points, flagged -2.2). Canada missed it: caught 3.7 points
+fewer, limit 3. Details: ISS-51 and `results/direction_travel.csv`.
