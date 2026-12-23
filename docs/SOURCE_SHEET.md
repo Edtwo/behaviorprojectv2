@@ -167,6 +167,20 @@ ABSTRACT = the abstract was read on PubMed. PARTS = some passages of the full te
 - Found: in rural Russian children, most story measures did not reliably separate groups at high and average risk of DLD.
 - Weakness: compared two populations by risk, not diagnosed vs typical children.
 
+**C. Gomozova, Lezzhova, Dragoy, Lopukhina (2024).** Testing the continuum/spectrum model in Russian-speaking children with and without DLD. J Speech Lang Hear Res 67(5):1461-1477. https://doi.org/10.1044/2024_JSLHR-23-00596 (PMID 38573830). ABSTRACT.
+- Did: 53 Russian children with DLD and 53 typical, ages 4-7, 11 tests.
+- Found: sorted by test scores alone, 24 of the 53 with DLD (45%) landed in the higher-scoring group with 45 typical children.
+- Use: even a full Russian test battery puts many diagnosed children among typical ones. Weakness: clusters, not a screening accuracy; younger than ours.
+
+**D. Lukacs, Kas, Leonard (2013).** Case marking in Hungarian children with SLI. First Language 33(4):331-353. https://doi.org/10.1177/0142723713490601 (PMID 25995530). ABSTRACT.
+- Found: in a language with many word endings, case errors in free speech were very rare, but children with SLI used fewer case-marked nouns and fewer different case endings.
+- Use: supports counting the range of word endings instead of sentence length. Weakness: Hungarian, not Russian.
+
+**E. What works in Russian: repeating sentences.** Armon-Lotem & Meir (2016). Int J Lang Commun Disord 51(6):715-731. https://doi.org/10.1111/1460-6984.12242 (PMID 26990037). ABSTRACT.
+- Did: 230 children aged 5;5-6;8, including 34 who speak only Russian (14 with SLI).
+- Found: repeating sentences and made-up words told the groups apart in Russian. Monolingual cutoffs did not work for bilingual children; bilingual cutoffs did.
+- Use: names a better Russian measure AND supports local, matched comparison groups. Weakness: small Russian-only group; needs a set task, not a story.
+
 **Dutch:** Zwitserlood et al. (2015), J Speech Lang Hear Res 58(3):891-905, https://doi.org/10.1044/2015_JSLHR-L-14-0015 (PMID 25812177). ABSTRACT. 30 Dutch children with SLI vs peers, stories over two years: clear gaps in grammar accuracy, but no gap in sentence complexity except at the last visit. From the makers of the project's Dutch data.
 **Disagreement:** a 2026 City University of New York dissertation by K. Aharodnik (SEARCH ONLY, https://academicworks.cuny.edu/gc_etds/6785) used machine learning on Russian stories, ages 4-9, and reports that telling the groups apart was viable. So Russian stories may carry a signal this screen's counts do not catch. Accuracy figures not seen.
 **Counterpoint:** Klee et al. (2004), J Speech Lang Hear Res 47(6):1396-1410, https://doi.org/10.1044/1092-4388(2004/104) (PMID 15842018), ABSTRACT: in Cantonese, which has little inflection, children with SLI had both shorter sentences and lower word variety.
