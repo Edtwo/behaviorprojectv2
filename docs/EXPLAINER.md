@@ -323,7 +323,7 @@ classification**.
 
 **The model: Logistic regression.** Like linear regression, but it squashes the output through a logistic
 (sigmoid) function to produce a **probability** between 0 and 1. Interpretable (one weight per feature),
-and it won against gradient boosting again.
+and gradient boosting was only slightly better here (9.4 against 10.0 months), so we kept the readable one.
 
 **ENNI only, on purpose.** We train and evaluate on ENNI alone because ENNI has TD and SLI on the *same
 task at matched age*. Mixing in other corpora would let the model cheat by detecting *task* or *age*
@@ -417,7 +417,7 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 - **Fixed random seeds** everywhere → every number reproduces exactly on re-run.
 - **Git** with small, message-clear commits; the CHILDES transcripts are committed so results can be rerun; recordings and restricted data are not.
 - **The Issue & Decision Log** (handoff §0c): every confound/bug we found and fixed, dated, with evidence
-  (ISS-01 … ISS-46). This *is* your experimental-design paper trail — the thing that proves rigor.
+  (ISS-01 … ISS-53). This *is* your experimental-design paper trail — the thing that proves rigor.
 - Each stage is **run and verified** before the next; we report the *real* numbers, never hoped-for ones.
 
 ---
@@ -513,7 +513,7 @@ exactly as they should if the bands are honest.
 **"When does your tool fail? What would falsify it?"**
 Our locked test did: we said Russian had to reach 0.75 and it got 0.60. Other failures: the first screen missed the same
 mark in Dutch (0.72); its cutoff caught 91% in Canada but 58% in the USA and 16% in the UK; a setup borrowed from another
-country flags the wrong share of children; one short story is not enough for one child; ages outside 4 to 10 are untested.
+country flags the wrong share of children; one short story is not enough for one child; the self-setup tool is untested outside ages 4 to 9.
 
 **"Does this help literacy / long-term outcomes?"**
 Indirectly, and the link is well-established. Oral language is the foundation of reading — the "Simple View
@@ -538,6 +538,6 @@ reporting that it failed is real science; a judge will respect the retraction fa
 
 **The through-line to remember:** the project's strength is not a fancy algorithm. It is a *real, verified
 signal* + *child-independent validation* + *confound control* + *interpretability* + *a working tool* +
-*honest self-audit*, applied to a common, consequential, under-served problem — and now shown to generalize
-across labs and language families. Every number is defensible, and you found your own mistakes before a
+*honest self-audit*, applied to a common, consequential, under-served problem. Sorting carried over to other
+English labs, but the flag line did not, and both tests in another language (Dutch, Russian) missed the mark. You found your own mistakes before a
 judge could. That is what good science looks like.

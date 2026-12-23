@@ -1,8 +1,7 @@
 # FirstWords: Strengths and Weaknesses for Judging (November 2026)
 
 > **Scores removed (2026-12-21).** This file used to hold Claude's own scores of its own work, which
-> were too generous. The only score estimate to use is the blind mock judge's in PROJECT_HANDOFF
-> Section 0h. The strengths, weaknesses and November additions below are still useful for coaching.
+> were too generous. For blind mock-judge results see PROJECT_HANDOFF ISS-47 to ISS-52. The strengths, weaknesses and November additions below are still useful for coaching.
 > **SUPERSEDED (2026-12-22).** It reviews the November board and the first screen. The figures, title and question have
 > changed. For the current project use `docs/PITCH.md` and `docs/SOURCE_SHEET.md`.
 

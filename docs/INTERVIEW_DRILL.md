@@ -23,7 +23,7 @@ I. **Why three stories and not one?** Must include: what each added story found 
 J. **Does word variety add anything to sentence length?** Must include: the honest answer. -> `results/story_screen_followup.csv`
 K. **What happens when Black children set the screen up?** Must include: both numbers, and how small the groups are. -> fig35
 L. **What if some of the 60 have an undiagnosed disorder?** Must include: what you hid in the 60 and what it cost. -> `results/story_screen_followup2.csv`
-M. **You tested 40 typical Russian children. Where did the 60 come from?** Must include: a separate group, typed by other people. -> fig33
+M. **You tested 40 typical Russian children. Where did the 60 come from?** Must include: a separate group of 96, on a different typist line; one typist overlaps (28 of 96). -> fig33
 N. **Did local setup make the screen better for Black children, or only stricter or looser?** Must include: the sorting numbers. -> fig35
 O. **Why does every school need its own setup?** Must include: what went wrong with the other country's setup in both directions, and what did not change. -> fig37
 
@@ -44,7 +44,7 @@ Format: question -> what a strong answer must include -> where to check it.
 5. **How do you know you didn't test on children you trained on?**
    Must include: splitting by child, not by file, and why that matters. -> fig10, ISS-07
 6. **What's your data, and where did it come from?**
-   Must include: CHILDES / TalkBank, de-identified, ~1,184 children, which corpora do what. -> fig8, Handoff section 4
+   Must include: CHILDES / TalkBank, de-identified, about 1,199 English-speaking children, plus Dutch (60 DLD, 94 typical) and Russian (39 with the disorder, 40 typical tested, 96 more for setup); which corpora do what. -> fig8, Handoff section 4
 7. **Is this a diagnosis?** -> PITCH.md "Lines for the new tool"
 
 ## Level 2: methods (BEHA judges with a stats background)

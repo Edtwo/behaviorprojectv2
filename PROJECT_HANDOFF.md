@@ -330,6 +330,14 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-53 | 2026-12-23 | TWO BLIND REBUILDS AGREE WITH OUR NUMBERS, PLUS A THINNER BOARD | No headline changed.**
+  - Two AI agents rebuilt the self-setup screen from a written description without opening our code. Canada 0.84, USA 0.79 to 0.80, same counts in over 99% of 4,157 stories. Report: `docs/INDEPENDENT_CHECK.md`. Rerun in 8 seconds: `src/independent_check.py`. This is AI checking AI; the hand check is still NOT DONE.
+  - Defects found, left in the locked scoring code and disclosed: the flag line runs at 21% to 23% instead of 20% (this also lifts "caught" 2 to 5 points); one American child with DLD is in the data twice (AUC 0.794 without the copy); 15 taken-back words kept and 48 stutter spellings; 4 typical American children dropped for age without months.
+  - Number audit fixed in the practice docs: Canada leaves out 1 in 7 children with DLD (not 1 in 10); Russian typists overlap for 28 of 96 setup children; the second Russian scoring (0.605) is now said out loud; ranges are 11% to 33%; the two trained screens are named apart.
+  - Locked plans are not edited, so these stay wrong there: `PLAN_STORY_SCREEN.md` line 38 says 345 children; `PLAN_WHY_CUTOFF_MOVES.md` lines 19 and 31 say 112 teens and 565 (the runs used 118 and 558). fig28 also says 345 Canadian children (it is 360): do not put it in the binder until fixed.
+  - Test count confirmed: 20 with a verdict (4 passed, 16 failed) plus 2 taken back. More exact: 5 met their rule and we withdrew one. List: `docs/EVERY_TEST.md`. Rule-before-run is proven by commits for 16 of 21 rows.
+  - Canva page 6 is a new, thinner practice board (about 480 words, 6 figures). Page 2 is unchanged. Moved off the board: setup size, flag-line spread, all-tests table, checks. New figure: `fig39_flag_100.png`.
+
 - **ISS-52 | 2026-12-23 | ROUND 7 OF MOCK JUDGES, AND A REAL HAND CHECK KIT | Averaged 73.75 (72, 73, 75, 75).**
   - Highest of seven rounds (71.5 to 73.75), but the rise over round 6 (72.75) is about the size of the usual wobble. Do not claim a jump.
   - All four want one locked test on English children never used. Not possible with the data checked: no other TalkBank clinical English set is suitable (checked Dec 21). DROPPED unless a new source turns up.

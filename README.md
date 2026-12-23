@@ -12,8 +12,8 @@ Children used for setup are never judged. AUC = how often a child with DLD score
 
 | Where | Result | What kind of result |
 |---|---|---|
-| Canada (ENNI, 3 stories) | AUC **0.84**; finds 75% of children with DLD, wrongly flags 21% of typical children. As good as our screen trained on diagnosed children (0.83) | Development: these children helped choose the design |
-| USA (Gillam) | AUC **0.79**; finds 65%, wrongly flags 23%. Slightly worse than the trained screen (0.83) | Development |
+| Canada (ENNI, 3 stories) | AUC **0.84**; finds 75% of children with DLD, wrongly flags 21% of typical children. As good as a comparison screen trained on diagnosed children with the same two measures plus age (0.83) | Development: these children helped choose the design |
+| USA (Gillam) | AUC **0.79**; finds 65%, wrongly flags 23%. Slightly worse than that comparison screen (0.83). Ages 5 to 9 | Development |
 | **Russian (BiSLI)** | AUC **0.60** [0.47, 0.73], needed 0.75: **failed** | **The locked test:** plan and code fixed first, run once |
 | Dutch (Zwitserlood) | AUC 0.71 [0.55, 0.86] | Development, few children |
 | Another country's setup | Canada: wrongly flags 57% instead of 22%. USA: finds 39% instead of 66%. Sorting barely changes | Checked afterwards |
@@ -24,7 +24,7 @@ Children used for setup are never judged. AUC = how often a child with DLD score
 Per 100 American children: about 7 have DLD; the tool finds 5, misses 2, and also flags 21 typical children.
 
 ## Earlier results: the first screen (`web/index.html`, learned from diagnosed children)
-- Home lab (Canada, 360 children): AUC 0.86; finds 91%, wrongly flags 36%. New lab (USA, 664 children): still sorts (0.80) but finds only 58% at the old cutoff. That is why we built the self-setup version.
+- This original screen uses four measures, so its numbers differ from the comparison screen above. Home lab (Canada, 360 children): AUC 0.86; finds 91%, wrongly flags 36%. New lab (USA, 664 children): still sorts (0.80) but finds only 58% at the old cutoff. That is why we built the self-setup version.
 - 290 real recordings, planned test, nobody helping: AUC 0.88, against 0.82 from typed transcripts of the same children. The self-setup screen also passed its planned recordings test: AUC 0.84 against 0.82 typed, 75% caught, 23% of typical children flagged (already-used children, one lab). It is a little weaker than the first screen on the same recordings (0.88).
 - Dutch, planned test: AUC 0.72, needed 0.75, failed. UK teenagers: 0.70.
 
@@ -57,12 +57,13 @@ themselves; the fair does not allow AI to write those. `scripts/export_ai_log.py
 ├── src/
 │   ├── story_screen.py             # THE TOOL: self-setup story screen (sentence length + word variety)
 │   ├── ext_story_screen.py         # its tests: English and Dutch development, the locked Russian run
-│   ├── ext_story_screen_followup.py, _followup2.py, _borrowed.py, _checks.py   # checks run afterwards
+│   ├── ext_story_screen_followup.py, _followup2.py, _borrowed.py, _checks.py, _size.py, _line.py, _cost.py   # checks run afterwards
+│   ├── independent_check.py        # the tool rebuilt from its description by a second AI agent, to check the first (docs/INDEPENDENT_CHECK.md)
 │   ├── ext_story_screen_audio.py   # planned recordings test of the tool (needs the ENNI audio; run once on Dec 22, passed)
 │   ├── ext_direction_line.py, _retest.py, _measure.py, _travel.py   # four new directions, all dropped (rules: docs/PLAN_DIRECTIONS.md)
 │   ├── hand_check_real.py          # you hand-count 12 real stories, then it compares (docs/HAND_CHECK.md, Part 5)
 │   ├── hand_check.py               # numbers for docs/HAND_CHECK.md
-│   ├── poster_figures_setup.py     # current board figures (fig26-fig37)
+│   ├── poster_figures_setup.py     # current board figures (fig29-fig38; fig26-28 are in poster_figures_board48.py)
 │   ├── stage1_check.py             # Stage 1: parse real data + verify core & delay signals
 │   ├── stage2_level_estimator.py   # Stage 2: child-independent developmental-level estimator
 │   ├── stage3_delay_classifier.py  # Stage 3: TD-vs-SLI delay classifier (ENNI, artifact-controlled)

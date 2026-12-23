@@ -20,8 +20,11 @@
 | Follow-ups | `ext_story_screen_followup.py`, `_followup2.py`, `_borrowed.py`, `_checks.py`, `_size.py`, `_line.py`, `_cost.py` | Written after the test, on children already used. Descriptions, not tests |
 | Pictures | `src/poster_figures_setup.py` | The board figures |
 
-**Why 60 different groups of 60?** A school has only one group. We drew hundreds of groups and scored only children left out
-of each, so we could see how much the answer depends on who is in the 60: 11% to 35% of typical children get flagged.
+**Why hundreds of different groups of 60?** A school has only one group. We drew hundreds of groups and scored only children left out
+of each, so we could see how much the answer depends on who is in the 60: 11% to 33% of typical children get flagged.
+
+**Exact settings, so anyone can rebuild it:** Canada uses three stories (sets A1 to A3 and B1 to B3, averaged) at ages 4 to 9. The
+USA uses its three stories at ages 5 to 9. The 60 are drawn evenly by year of age. A story under 30 words is not scored.
 
 **Do not run the Russian test again.** The rule was one run. Section 9's advice to run every script does not cover
 `ext_story_screen.py` Stage B.
@@ -205,7 +208,7 @@ language-only model, per task.
 ## 8. Reproducibility & integrity practices
 - **Fixed seeds** (`random_state=0/42`) everywhere → every number reproduces on re-run.
 - **Git** with small commits; the transcripts are committed so results can be rerun; recordings and restricted data are not.
-- **The Issue & Decision Log** (`PROJECT_HANDOFF.md` §0c, ISS-01…ISS-46): every confound/bug/retraction,
+- **The Issue & Decision Log** (`PROJECT_HANDOFF.md` §0c, ISS-01…ISS-53): every confound/bug/retraction,
   dated, with evidence — this is the experimental-design paper trail.
 - **Every stage is run and verified** before the next; we report the real numbers.
 

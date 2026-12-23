@@ -9,6 +9,7 @@
 #   fig33_children.png      who was tested, Russian added
 #   fig34_how_it_works.png  how the setup and the tests were done
 #   fig35_what_a_flag_means.png  100 American children; false flags by who set the screen up
+#   fig39_flag_100.png   the left half of fig35, for the thinner board
 #   fig36_how_many_stories.png   children found with one, two and three stories
 #   fig37_local_or_borrowed.png  typical children flagged: set up locally vs with the other country's children
 #   fig38_flag_line.png     children caught against typical children flagged, for flag lines from 5% to 40%
@@ -123,6 +124,7 @@ def draw():
         for j, (g, c) in enumerate((("white", G), ("Black", B))):
             v = f("Gillam", f"setup of 30 {g} children: {l}"); y = y0 + 85 + j * 120; ax.barh(y, v.value * 600, left=330, height=88, color=c); ax.plot([330 + v.lo * 600, 330 + v.hi * 600], [y, y], color=K, lw=2.5); ax.text(330 + v.hi * 600 + 18, y, f"{v.value:.0%}", fontsize=40, fontweight="bold", va="center"); ax.text(315, y, f"Set up with\n30 {g} children", fontsize=28, ha="right", va="center")
     ax.plot([330, 330], [130, 370], color=K, lw=2.5); ax.plot([330, 330], [500, 740], color=K, lw=2.5); q = [get("Gillam", f"Black children, AUC, set up by 30 {g}", f2).value for g in ("white", "Black")]; ax.text(0, 795, f"Sorting did not improve: AUC {q[0]:.2f}, then {q[1]:.2f}", fontsize=32, fontweight="bold", va="center"); ax.text(0, 843, "Mixed 60: 34% flagged. About 10 typical children left to judge each time", fontsize=24, va="center"); save(fig, "fig35_what_a_flag_means.png")
+    im = plt.imread(os.path.join(s.OUT, "fig35_what_a_flag_means.png")); plt.imsave(os.path.join(s.OUT, "fig39_flag_100.png"), im[:, :int(im.shape[1] * .51)]); print("wrote fig39_flag_100.png")
     # 36 how many stories
     fig, ax = canvas(1040, 550); fig.subplots_adjust(left=.02, right=.98, top=.83, bottom=.2)
     for j, (w, c, n) in enumerate((("ENNI", B, "Canada"), ("Gillam", RED, "USA"))):
