@@ -4,11 +4,11 @@
 
 Built on 2026-12-23 from PROJECT_HANDOFF.md (issue log 0c and sections 0g, 0h), docs/NEW_DIRECTION.md, docs/PLAN_*.md, the rule text at the top of the scripts, the git history, and results/*.csv. Read only. No transcript was opened. Numbers marked (csv) were checked against the results file; the others come from the log because no results file is in the repo.
 
-> **Updated later the same day: rows 22 and 23 were added. New totals: 22 tests with a verdict, 5 passed, 17 failed, plus 2 taken back.** The section below and the totals at the bottom describe rows 1 to 21.
+> **Totals: 22 tests with a verdict, 5 passed, 17 failed, plus 2 results taken back.** Rows 22 and 23 were added last (Dec 23).
 
-## Short answer on the claimed totals
+## How the count was checked before rows 22 and 23 were added
 
-**Both claims are right, and they agree with each other.**
+**At that point (rows 1 to 21) two counts were in use, and they agreed with each other.**
 
 - "4 passed of 20, plus 2 retractions" (docs/NEW_DIRECTION.md): 20 tests with a verdict = 4 passed + 16 failed. Plus 2 results taken back. 22 items.
 - "16 other tests: 2 held up, 12 did not, 2 taken back" (board figure fig32): the board names 6 tests in full (2 YES, 4 NO), then 16 others. 6 + 16 = 22. Held up 2 + 2 = 4. Did not 4 + 12 = 16. Taken back 2.
@@ -19,7 +19,7 @@ Three things a judge should hear with the count, because the plain count hides t
 2. The other "taken back" result (the July language-type idea, ISS-16) never had a pass rule. It is a withdrawn finding, not a test with a rule set first. Strictly, the list of tests with a rule set first has 21 rows: 4 held, 16 failed, 1 taken back.
 3. "Rule set before the run" is shown by a commit made before the result commit for 16 of the 21 rows (often only minutes before, since plan, run and write-up were pushed in one sitting). For the other 5 it rests on the project's own word (see the last column and the notes).
 
-## The table (21 rows, oldest first)
+## The table (23 rows, oldest first)
 
 Proof column: A = plan and rule committed before the result commit. B = rule is written in the script, but the script was first committed together with its result. C = the log says a rule was set first; nothing in the repo shows when.
 
@@ -57,15 +57,15 @@ Also taken back, but not a test with a rule set first:
 
 ## Totals
 
-| | My count from the records | Claimed |
+| | Count | Rows |
 |---|---|---|
-| Tests with a verdict | 20 | 20 |
-| Passed and kept | 4 (rows 7, 8, 13, 16) | 4 |
-| Failed | 16 (rows 1 to 6, 9 to 11, 14, 15, 17 to 21) | 16 (board: 4 shown + 12 "did not") |
-| Taken back | 2 (row 12 and the July idea) | 2 |
-| All items | 22 | 22 (board: 6 shown + 16 other) |
+| Tests with a verdict | 22 | all rows except 12 |
+| Passed and kept | 5 | 7, 8, 13, 16, 23 |
+| Failed | 17 | 1 to 6, 9 to 11, 14, 15, 17 to 22 |
+| Taken back | 2 | row 12 and the July idea |
+| All items | 24 | 23 rows plus the July idea |
 
-The six tests the older board (page 2) shows in full are rows 15, 2, 7, 16, 17 and 5 (YES for 7 and 16, NO for the other four). The 16 "other" are rows 1, 3, 4, 6, 9, 10, 11, 14, 18, 19, 20, 21 (12 that did not hold), rows 8 and 13 (2 that held), and row 12 plus the July idea (2 taken back). It adds up.
+The older board was made before rows 22 and 23. The six tests it (page 2) shows in full are rows 15, 2, 7, 16, 17 and 5 (YES for 7 and 16, NO for the other four). The 16 "other" are rows 1, 3, 4, 6, 9, 10, 11, 14, 18, 19, 20, 21 (12 that did not hold), rows 8 and 13 (2 that held), and row 12 plus the July idea (2 taken back). It adds up.
 
 **Which count is right:** both, they are the same count split two ways. No number was adjusted to make them match.
 
@@ -89,6 +89,7 @@ The six tests the older board (page 2) shows in full are rows 15, 2, 7, 16, 17 a
 
 ## Checks run without a rule set beforehand (exploratory, descriptions only)
 
+- English groups the size and age of the Russian test, what one setup of 60 gives, and quiet children counted as flagged (ISS-57, Dec 23).
 - Toddler and school-age transfer, and setting a cutoff from typical children only (ISS-34, ISS-35, ISS-31, ISS-28, Nov 24 to 25).
 - Real home recordings of five toddlers, and the child-voice filter built from the speech model (ISS-29, ISS-36, Nov 25).
 - Reproducing the board numbers from a fresh download (ISS-33), and the omission-code check (ISS-37).
