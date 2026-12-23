@@ -32,3 +32,20 @@ One run per direction after bug tests. No changing a rule after seeing a score. 
 - D1 needs only typical children to test, so if it survives it gets a fresh test in languages this tool has never scored,
   with its own pass mark committed first.
 - Fresh judges score the project only after something real has changed.
+
+---
+# Round 2: change the headline? (rule fixed 2026-12-23, after round 1, before the comparison was run)
+**Round 1 result:** D1, D2 and D3 all dropped.
+
+**D4. Travelling screen, local line.** The first screen, trained on diagnosed children in ANOTHER country and never retrained, with only its
+flag line set by 60 local typical children. An outside reviewer (another AI) suggested leading with it because it beat the 60-child version on recordings.
+
+**Already known, so not a blind test:** on Canadian recordings the American-built screen with a local line caught 84% and flagged 23%, against
+75% and 23% for the 60-child version. In the USA a local line on the Canadian-built screen caught about 64% at 20% (ISS-35). What has
+not been looked at is both screens with the same 60 children, the same test children and the same stories, in both countries.
+
+**Comparison:** typed stories, three per child, 600 random groups of 60 typical children. Both screens set to a local 20% line.
+Canada scored by the American-built screen, USA by the Canadian-built one. Intervals resample children.
+
+**The headline changes to D4 only if, in BOTH countries,** D4 catches no fewer than 3 points below the 60-child version and flags no more than
+3 points above it. (Recordings already favour D4.) Otherwise the headline stays and D4 is one line on the board.

@@ -1,0 +1,798 @@
+data,version,n,what,value,lo,hi
+ENNI,a,0,smallest size that fits (99 = none up to 75),75.0,,
+ENNI,a,0,smallest size from which all larger fit too (99 = none),75.0,,
+ENNI,a,10,no flag possible at this size,1.0,,
+ENNI,a,10,AUC,0.8249,,
+ENNI,a,15,"typical flagged, 5th percentile of setups",0.0664,0.0637,0.0745
+ENNI,a,15,"typical flagged, 95th percentile of setups",0.3976,0.3866,0.4126
+ENNI,a,15,share of setups within 10 points of 20%,0.665,0.6288,0.6975
+ENNI,a,15,"typical flagged, mean",0.2178,0.0995,0.3727
+ENNI,a,15,"impaired caught, mean",0.7062,0.5011,0.8516
+ENNI,a,15,AUC,0.8289,0.7711,0.88
+ENNI,a,15,"impaired caught, 5th to 95th percentile of setups",0.7344,0.46,0.8571
+ENNI,a,15,"sd over setups, raw",0.1023,,
+ENNI,a,15,sd from finite number of judged children,0.0251,,
+ENNI,a,15,sd from setup luck alone,0.0992,,
+ENNI,a,15,"sd from setup luck alone, by halves",0.099,,
+ENNI,a,15,"typical flagged, setup luck alone, 5th to 95th",0.2178,0.0705,0.3917
+ENNI,a,15,"share within 10 points of 20%, setup luck alone",0.6762,,
+ENNI,a,20,"typical flagged, 5th percentile of setups",0.0772,0.0738,0.0864
+ENNI,a,20,"typical flagged, 95th percentile of setups",0.382,0.3635,0.4106
+ENNI,a,20,share of setups within 10 points of 20%,0.6862,0.6538,0.715
+ENNI,a,20,"typical flagged, mean",0.2183,0.0926,0.3547
+ENNI,a,20,"impaired caught, mean",0.7207,0.5234,0.8667
+ENNI,a,20,AUC,0.8314,0.775,0.8787
+ENNI,a,20,"impaired caught, 5th to 95th percentile of setups",0.7385,0.5079,0.8462
+ENNI,a,20,"sd over setups, raw",0.0962,,
+ENNI,a,20,sd from finite number of judged children,0.0255,,
+ENNI,a,20,sd from setup luck alone,0.0927,,
+ENNI,a,20,"sd from setup luck alone, by halves",0.0926,,
+ENNI,a,20,"typical flagged, setup luck alone, 5th to 95th",0.2183,0.0821,0.376
+ENNI,a,20,"share within 10 points of 20%, setup luck alone",0.7125,,
+ENNI,a,25,"typical flagged, 5th percentile of setups",0.0843,0.0753,0.0962
+ENNI,a,25,"typical flagged, 95th percentile of setups",0.3542,0.3401,0.3807
+ENNI,a,25,share of setups within 10 points of 20%,0.7875,0.7599,0.8125
+ENNI,a,25,"typical flagged, mean",0.2088,0.1029,0.3441
+ENNI,a,25,"impaired caught, mean",0.7232,0.5485,0.8485
+ENNI,a,25,AUC,0.8333,0.7811,0.8785
+ENNI,a,25,"impaired caught, 5th to 95th percentile of setups",0.7385,0.5538,0.8312
+ENNI,a,25,"sd over setups, raw",0.083,,
+ENNI,a,25,sd from finite number of judged children,0.0255,,
+ENNI,a,25,sd from setup luck alone,0.0789,,
+ENNI,a,25,"sd from setup luck alone, by halves",0.0793,,
+ENNI,a,25,"typical flagged, setup luck alone, 5th to 95th",0.2088,0.0903,0.348
+ENNI,a,25,"share within 10 points of 20%, setup luck alone",0.805,,
+ENNI,a,30,"typical flagged, 5th percentile of setups",0.0902,0.0851,0.1021
+ENNI,a,30,"typical flagged, 95th percentile of setups",0.3391,0.3319,0.3527
+ENNI,a,30,share of setups within 10 points of 20%,0.8188,0.7875,0.8475
+ENNI,a,30,"typical flagged, mean",0.2081,0.1097,0.3278
+ENNI,a,30,"impaired caught, mean",0.7274,0.576,0.8472
+ENNI,a,30,AUC,0.8346,0.7824,0.8831
+ENNI,a,30,"impaired caught, 5th to 95th percentile of setups",0.7419,0.5692,0.8254
+ENNI,a,30,"sd over setups, raw",0.0767,,
+ENNI,a,30,sd from finite number of judged children,0.0259,,
+ENNI,a,30,sd from setup luck alone,0.0722,,
+ENNI,a,30,"sd from setup luck alone, by halves",0.0723,,
+ENNI,a,30,"typical flagged, setup luck alone, 5th to 95th",0.2081,0.0976,0.332
+ENNI,a,30,"share within 10 points of 20%, setup luck alone",0.84,,
+ENNI,a,40,"typical flagged, 5th percentile of setups",0.1071,0.0948,0.1154
+ENNI,a,40,"typical flagged, 95th percentile of setups",0.322,0.3097,0.3348
+ENNI,a,40,share of setups within 10 points of 20%,0.8725,0.85,0.8962
+ENNI,a,40,"typical flagged, mean",0.206,0.1167,0.3169
+ENNI,a,40,"impaired caught, mean",0.7366,0.6072,0.8606
+ENNI,a,40,AUC,0.8353,0.7826,0.8845
+ENNI,a,40,"impaired caught, 5th to 95th percentile of setups",0.746,0.6129,0.8198
+ENNI,a,40,"sd over setups, raw",0.0666,,
+ENNI,a,40,sd from finite number of judged children,0.0265,,
+ENNI,a,40,sd from setup luck alone,0.0612,,
+ENNI,a,40,"sd from setup luck alone, by halves",0.0614,,
+ENNI,a,40,"typical flagged, setup luck alone, 5th to 95th",0.206,0.1154,0.3118
+ENNI,a,40,"share within 10 points of 20%, setup luck alone",0.905,,
+ENNI,a,50,"typical flagged, 5th percentile of setups",0.1163,0.1096,0.1215
+ENNI,a,50,"typical flagged, 95th percentile of setups",0.3239,0.3046,0.3379
+ENNI,a,50,share of setups within 10 points of 20%,0.8988,0.8788,0.92
+ENNI,a,50,"typical flagged, mean",0.2088,0.1188,0.3126
+ENNI,a,50,"impaired caught, mean",0.7444,0.6115,0.8414
+ENNI,a,50,AUC,0.8358,0.7836,0.8794
+ENNI,a,50,"impaired caught, 5th to 95th percentile of setups",0.7538,0.6555,0.8095
+ENNI,a,50,"sd over setups, raw",0.0652,,
+ENNI,a,50,sd from finite number of judged children,0.0273,,
+ENNI,a,50,sd from setup luck alone,0.0592,,
+ENNI,a,50,"sd from setup luck alone, by halves",0.0592,,
+ENNI,a,50,"typical flagged, setup luck alone, 5th to 95th",0.2088,0.1244,0.3144
+ENNI,a,50,"share within 10 points of 20%, setup luck alone",0.9238,,
+ENNI,a,60,"typical flagged, 5th percentile of setups",0.109,0.1029,0.1188
+ENNI,a,60,"typical flagged, 95th percentile of setups",0.3081,0.2987,0.3186
+ENNI,a,60,share of setups within 10 points of 20%,0.8975,0.8775,0.9162
+ENNI,a,60,"typical flagged, mean",0.2044,0.1144,0.3101
+ENNI,a,60,"impaired caught, mean",0.7427,0.6359,0.8392
+ENNI,a,60,AUC,0.8363,0.7885,0.8807
+ENNI,a,60,"impaired caught, 5th to 95th percentile of setups",0.7538,0.6452,0.8095
+ENNI,a,60,"sd over setups, raw",0.061,,
+ENNI,a,60,sd from finite number of judged children,0.0278,,
+ENNI,a,60,sd from setup luck alone,0.0543,,
+ENNI,a,60,"sd from setup luck alone, by halves",0.0541,,
+ENNI,a,60,"typical flagged, setup luck alone, 5th to 95th",0.2044,0.1193,0.2964
+ENNI,a,60,"share within 10 points of 20%, setup luck alone",0.9438,,
+ENNI,a,75,"typical flagged, 5th percentile of setups",0.1176,0.1128,0.1231
+ENNI,a,75,"typical flagged, 95th percentile of setups",0.2945,0.2858,0.3054
+ENNI,a,75,share of setups within 10 points of 20%,0.9462,0.93,0.9612
+ENNI,a,75,"typical flagged, mean",0.2023,0.1181,0.3092
+ENNI,a,75,"impaired caught, mean",0.747,0.652,0.8386
+ENNI,a,75,AUC,0.8376,0.7846,0.884
+ENNI,a,75,"impaired caught, 5th to 95th percentile of setups",0.754,0.6825,0.8033
+ENNI,a,75,"sd over setups, raw",0.055,,
+ENNI,a,75,sd from finite number of judged children,0.0288,,
+ENNI,a,75,sd from setup luck alone,0.0469,,
+ENNI,a,75,"sd from setup luck alone, by halves",0.0472,,
+ENNI,a,75,"typical flagged, setup luck alone, 5th to 95th",0.2023,0.131,0.281
+ENNI,a,75,"share within 10 points of 20%, setup luck alone",0.9688,,
+ENNI,all,10,typical children judged,259.4625,,
+ENNI,all,15,typical children judged,254.1725,,
+ENNI,all,20,typical children judged,248.905,,
+ENNI,all,25,typical children judged,243.7562,,
+ENNI,all,30,typical children judged,238.4325,,
+ENNI,all,40,typical children judged,228.0462,,
+ENNI,all,50,typical children judged,217.5262,,
+ENNI,all,60,typical children judged,207.14,,
+ENNI,all,75,typical children judged,191.5438,,
+ENNI,b,0,smallest size that fits (99 = none up to 75),40.0,,
+ENNI,b,0,smallest size from which all larger fit too (99 = none),40.0,,
+ENNI,b,10,no flag possible at this size,1.0,,
+ENNI,b,10,AUC,0.8249,,
+ENNI,b,15,"typical flagged, 5th percentile of setups",0.0695,0.0625,0.0736
+ENNI,b,15,"typical flagged, 95th percentile of setups",0.332,0.3227,0.3506
+ENNI,b,15,share of setups within 10 points of 20%,0.7625,0.735,0.7913
+ENNI,b,15,"typical flagged, mean",0.1891,0.0879,0.3252
+ENNI,b,15,"impaired caught, mean",0.6801,0.4924,0.8319
+ENNI,b,15,AUC,0.8289,0.7711,0.88
+ENNI,b,15,"impaired caught, 5th to 95th percentile of setups",0.6984,0.4615,0.8254
+ENNI,b,15,"sd over setups, raw",0.086,,
+ENNI,b,15,sd from finite number of judged children,0.024,,
+ENNI,b,15,sd from setup luck alone,0.0826,,
+ENNI,b,15,"sd from setup luck alone, by halves",0.0825,,
+ENNI,b,15,"typical flagged, setup luck alone, 5th to 95th",0.1891,0.0735,0.3258
+ENNI,b,15,"share within 10 points of 20%, setup luck alone",0.7812,,
+ENNI,b,15,"typical flagged, change against a",-0.0287,-0.1346,0.0357
+ENNI,b,15,"impaired caught, change against a",-0.0261,-0.1417,0.0939
+ENNI,b,15,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,20,"typical flagged, 5th percentile of setups",0.0791,0.0738,0.0894
+ENNI,b,20,"typical flagged, 95th percentile of setups",0.3307,0.3118,0.343
+ENNI,b,20,share of setups within 10 points of 20%,0.7938,0.7675,0.82
+ENNI,b,20,"typical flagged, mean",0.1927,0.0877,0.3196
+ENNI,b,20,"impaired caught, mean",0.6999,0.5309,0.8366
+ENNI,b,20,AUC,0.8314,0.775,0.8787
+ENNI,b,20,"impaired caught, 5th to 95th percentile of setups",0.7143,0.5238,0.8254
+ENNI,b,20,"sd over setups, raw",0.0775,,
+ENNI,b,20,sd from finite number of judged children,0.0246,,
+ENNI,b,20,sd from setup luck alone,0.0735,,
+ENNI,b,20,"sd from setup luck alone, by halves",0.0737,,
+ENNI,b,20,"typical flagged, setup luck alone, 5th to 95th",0.1927,0.0845,0.3234
+ENNI,b,20,"share within 10 points of 20%, setup luck alone",0.8225,,
+ENNI,b,20,"typical flagged, change against a",-0.0256,-0.1008,0.0409
+ENNI,b,20,"impaired caught, change against a",-0.0208,-0.125,0.085
+ENNI,b,20,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,25,"typical flagged, 5th percentile of setups",0.0921,0.0887,0.0964
+ENNI,b,25,"typical flagged, 95th percentile of setups",0.3105,0.3001,0.3253
+ENNI,b,25,share of setups within 10 points of 20%,0.8612,0.8375,0.885
+ENNI,b,25,"typical flagged, mean",0.1917,0.0984,0.3066
+ENNI,b,25,"impaired caught, mean",0.7112,0.5415,0.8285
+ENNI,b,25,AUC,0.8333,0.7811,0.8785
+ENNI,b,25,"impaired caught, 5th to 95th percentile of setups",0.7231,0.5692,0.8095
+ENNI,b,25,"sd over setups, raw",0.0689,,
+ENNI,b,25,sd from finite number of judged children,0.0249,,
+ENNI,b,25,sd from setup luck alone,0.0642,,
+ENNI,b,25,"sd from setup luck alone, by halves",0.0646,,
+ENNI,b,25,"typical flagged, setup luck alone, 5th to 95th",0.1917,0.0984,0.3022
+ENNI,b,25,"share within 10 points of 20%, setup luck alone",0.8825,,
+ENNI,b,25,"typical flagged, change against a",-0.017,-0.0957,0.0464
+ENNI,b,25,"impaired caught, change against a",-0.0121,-0.1073,0.0886
+ENNI,b,25,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,30,"typical flagged, 5th percentile of setups",0.0944,0.0858,0.0992
+ENNI,b,30,"typical flagged, 95th percentile of setups",0.2991,0.2906,0.3066
+ENNI,b,30,share of setups within 10 points of 20%,0.88,0.855,0.9025
+ENNI,b,30,"typical flagged, mean",0.1924,0.1029,0.3034
+ENNI,b,30,"impaired caught, mean",0.7186,0.5773,0.8295
+ENNI,b,30,AUC,0.8346,0.7824,0.8831
+ENNI,b,30,"impaired caught, 5th to 95th percentile of setups",0.7258,0.5805,0.8095
+ENNI,b,30,"sd over setups, raw",0.064,,
+ENNI,b,30,sd from finite number of judged children,0.0253,,
+ENNI,b,30,sd from setup luck alone,0.0588,,
+ENNI,b,30,"sd from setup luck alone, by halves",0.0589,,
+ENNI,b,30,"typical flagged, setup luck alone, 5th to 95th",0.1924,0.1025,0.2907
+ENNI,b,30,"share within 10 points of 20%, setup luck alone",0.9188,,
+ENNI,b,30,"typical flagged, change against a",-0.0157,-0.0793,0.0347
+ENNI,b,30,"impaired caught, change against a",-0.0088,-0.0909,0.0817
+ENNI,b,30,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,40,"typical flagged, 5th percentile of setups",0.1096,0.1043,0.116
+ENNI,b,40,"typical flagged, 95th percentile of setups",0.2844,0.2812,0.2928
+ENNI,b,40,share of setups within 10 points of 20%,0.9462,0.93,0.9612
+ENNI,b,40,"typical flagged, mean",0.197,0.1106,0.2895
+ENNI,b,40,"impaired caught, mean",0.7323,0.6009,0.848
+ENNI,b,40,AUC,0.8353,0.7826,0.8845
+ENNI,b,40,"impaired caught, 5th to 95th percentile of setups",0.7419,0.619,0.8095
+ENNI,b,40,"sd over setups, raw",0.0562,,
+ENNI,b,40,sd from finite number of judged children,0.0261,,
+ENNI,b,40,sd from setup luck alone,0.0497,,
+ENNI,b,40,"sd from setup luck alone, by halves",0.0498,,
+ENNI,b,40,"typical flagged, setup luck alone, 5th to 95th",0.197,0.1196,0.2752
+ENNI,b,40,"share within 10 points of 20%, setup luck alone",0.9712,,
+ENNI,b,40,"typical flagged, change against a",-0.009,-0.0705,0.04
+ENNI,b,40,"impaired caught, change against a",-0.0043,-0.0627,0.0591
+ENNI,b,40,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,50,"typical flagged, 5th percentile of setups",0.1176,0.1131,0.1261
+ENNI,b,50,"typical flagged, 95th percentile of setups",0.2929,0.285,0.3037
+ENNI,b,50,share of setups within 10 points of 20%,0.9438,0.9288,0.9575
+ENNI,b,50,"typical flagged, mean",0.2002,0.1186,0.2849
+ENNI,b,50,"impaired caught, mean",0.7397,0.6225,0.8363
+ENNI,b,50,AUC,0.8358,0.7836,0.8794
+ENNI,b,50,"impaired caught, 5th to 95th percentile of setups",0.746,0.6562,0.8065
+ENNI,b,50,"sd over setups, raw",0.0548,,
+ENNI,b,50,sd from finite number of judged children,0.0269,,
+ENNI,b,50,sd from setup luck alone,0.0477,,
+ENNI,b,50,"sd from setup luck alone, by halves",0.0479,,
+ENNI,b,50,"typical flagged, setup luck alone, 5th to 95th",0.2002,0.1275,0.2797
+ENNI,b,50,"share within 10 points of 20%, setup luck alone",0.9675,,
+ENNI,b,50,"typical flagged, change against a",-0.0086,-0.0578,0.0326
+ENNI,b,50,"impaired caught, change against a",-0.0047,-0.0613,0.0508
+ENNI,b,50,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,60,"typical flagged, 5th percentile of setups",0.1196,0.1143,0.1238
+ENNI,b,60,"typical flagged, 95th percentile of setups",0.2872,0.2794,0.2936
+ENNI,b,60,share of setups within 10 points of 20%,0.9612,0.9462,0.9738
+ENNI,b,60,"typical flagged, mean",0.2003,0.121,0.2875
+ENNI,b,60,"impaired caught, mean",0.7438,0.6394,0.8392
+ENNI,b,60,AUC,0.8363,0.7885,0.8807
+ENNI,b,60,"impaired caught, 5th to 95th percentile of setups",0.748,0.6667,0.8065
+ENNI,b,60,"sd over setups, raw",0.0512,,
+ENNI,b,60,sd from finite number of judged children,0.0277,,
+ENNI,b,60,sd from setup luck alone,0.0431,,
+ENNI,b,60,"sd from setup luck alone, by halves",0.043,,
+ENNI,b,60,"typical flagged, setup luck alone, 5th to 95th",0.2003,0.1326,0.2738
+ENNI,b,60,"share within 10 points of 20%, setup luck alone",0.985,,
+ENNI,b,60,"typical flagged, change against a",-0.004,-0.0472,0.0341
+ENNI,b,60,"impaired caught, change against a",0.001,-0.0562,0.0657
+ENNI,b,60,"AUC, change against a",0.0,0.0,0.0
+ENNI,b,75,"typical flagged, 5th percentile of setups",0.1231,0.1176,0.1277
+ENNI,b,75,"typical flagged, 95th percentile of setups",0.2792,0.2742,0.2902
+ENNI,b,75,share of setups within 10 points of 20%,0.9662,0.9538,0.9775
+ENNI,b,75,"typical flagged, mean",0.2005,0.1209,0.2842
+ENNI,b,75,"impaired caught, mean",0.7475,0.6483,0.8385
+ENNI,b,75,AUC,0.8376,0.7846,0.884
+ENNI,b,75,"impaired caught, 5th to 95th percentile of setups",0.754,0.6774,0.7969
+ENNI,b,75,"sd over setups, raw",0.0484,,
+ENNI,b,75,sd from finite number of judged children,0.0288,,
+ENNI,b,75,sd from setup luck alone,0.0389,,
+ENNI,b,75,"sd from setup luck alone, by halves",0.0396,,
+ENNI,b,75,"typical flagged, setup luck alone, 5th to 95th",0.2005,0.1381,0.264
+ENNI,b,75,"share within 10 points of 20%, setup luck alone",0.995,,
+ENNI,b,75,"typical flagged, change against a",-0.0019,-0.0453,0.039
+ENNI,b,75,"impaired caught, change against a",0.0005,-0.04,0.0446
+ENNI,b,75,"AUC, change against a",0.0,0.0,0.0
+ENNI,c,0,"borrowed from Gillam: sentence slope, share of level a month",0.0052,,
+ENNI,c,0,"borrowed from Gillam: sentence spread, share of level",0.2088,,
+ENNI,c,0,"borrowed from Gillam: variety slope, share of level a month",0.0011,,
+ENNI,c,0,"borrowed from Gillam: variety spread, share of level",0.0754,,
+ENNI,c,0,borrowed from Gillam: spread of the three-story score,0.5769,,
+ENNI,c,0,smallest size that fits (99 = none up to 75),25.0,,
+ENNI,c,0,smallest size from which all larger fit too (99 = none),25.0,,
+ENNI,c,10,"typical flagged, 5th percentile of setups",0.0784,0.0748,0.0859
+ENNI,c,10,"typical flagged, 95th percentile of setups",0.3409,0.3229,0.3487
+ENNI,c,10,share of setups within 10 points of 20%,0.74,0.71,0.77
+ENNI,c,10,"typical flagged, mean",0.1939,0.0983,0.3314
+ENNI,c,10,"impaired caught, mean",0.6764,0.5175,0.8183
+ENNI,c,10,AUC,0.8232,0.7763,0.8792
+ENNI,c,10,"impaired caught, 5th to 95th percentile of setups",0.6769,0.4996,0.7937
+ENNI,c,10,"sd over setups, raw",0.0805,,
+ENNI,c,10,sd from finite number of judged children,0.0241,,
+ENNI,c,10,sd from setup luck alone,0.0768,,
+ENNI,c,10,"sd from setup luck alone, by halves",0.0768,,
+ENNI,c,10,"typical flagged, setup luck alone, 5th to 95th",0.1939,0.0826,0.3339
+ENNI,c,10,"share within 10 points of 20%, setup luck alone",0.7812,,
+ENNI,c,15,"typical flagged, 5th percentile of setups",0.0849,0.0837,0.0916
+ENNI,c,15,"typical flagged, 95th percentile of setups",0.3149,0.3074,0.3269
+ENNI,c,15,share of setups within 10 points of 20%,0.8275,0.8025,0.8525
+ENNI,c,15,"typical flagged, mean",0.193,0.1041,0.301
+ENNI,c,15,"impaired caught, mean",0.684,0.5607,0.8028
+ENNI,c,15,AUC,0.8233,0.7633,0.871
+ENNI,c,15,"impaired caught, 5th to 95th percentile of setups",0.6769,0.5714,0.7778
+ENNI,c,15,"sd over setups, raw",0.0674,,
+ENNI,c,15,sd from finite number of judged children,0.0244,,
+ENNI,c,15,sd from setup luck alone,0.0628,,
+ENNI,c,15,"sd from setup luck alone, by halves",0.0629,,
+ENNI,c,15,"typical flagged, setup luck alone, 5th to 95th",0.193,0.0931,0.3058
+ENNI,c,15,"share within 10 points of 20%, setup luck alone",0.8625,,
+ENNI,c,15,"typical flagged, change against a",-0.0248,-0.1317,0.0745
+ENNI,c,15,"impaired caught, change against a",-0.0222,-0.1466,0.1364
+ENNI,c,15,"AUC, change against a",-0.0055,-0.0267,0.0184
+ENNI,c,20,"typical flagged, 5th percentile of setups",0.0902,0.0857,0.0939
+ENNI,c,20,"typical flagged, 95th percentile of setups",0.3068,0.2965,0.3154
+ENNI,c,20,share of setups within 10 points of 20%,0.8488,0.825,0.8725
+ENNI,c,20,"typical flagged, mean",0.1913,0.1052,0.2906
+ENNI,c,20,"impaired caught, mean",0.6853,0.5654,0.7947
+ENNI,c,20,AUC,0.8235,0.7673,0.8729
+ENNI,c,20,"impaired caught, 5th to 95th percentile of setups",0.6769,0.5938,0.7656
+ENNI,c,20,"sd over setups, raw",0.0613,,
+ENNI,c,20,sd from finite number of judged children,0.0246,,
+ENNI,c,20,sd from setup luck alone,0.0561,,
+ENNI,c,20,"sd from setup luck alone, by halves",0.0562,,
+ENNI,c,20,"typical flagged, setup luck alone, 5th to 95th",0.1913,0.0967,0.2978
+ENNI,c,20,"share within 10 points of 20%, setup luck alone",0.8988,,
+ENNI,c,20,"typical flagged, change against a",-0.027,-0.1264,0.0649
+ENNI,c,20,"impaired caught, change against a",-0.0354,-0.1398,0.116
+ENNI,c,20,"AUC, change against a",-0.008,-0.0271,0.0131
+ENNI,c,25,"typical flagged, 5th percentile of setups",0.1004,0.0962,0.1088
+ENNI,c,25,"typical flagged, 95th percentile of setups",0.2892,0.2811,0.3014
+ENNI,c,25,share of setups within 10 points of 20%,0.9138,0.8938,0.9325
+ENNI,c,25,"typical flagged, mean",0.1898,0.1099,0.2951
+ENNI,c,25,"impaired caught, mean",0.6865,0.5796,0.7883
+ENNI,c,25,AUC,0.8233,0.7753,0.8705
+ENNI,c,25,"impaired caught, 5th to 95th percentile of setups",0.6769,0.6032,0.7619
+ENNI,c,25,"sd over setups, raw",0.0552,,
+ENNI,c,25,sd from finite number of judged children,0.0249,,
+ENNI,c,25,sd from setup luck alone,0.0492,,
+ENNI,c,25,"sd from setup luck alone, by halves",0.0499,,
+ENNI,c,25,"typical flagged, setup luck alone, 5th to 95th",0.1898,0.1085,0.2788
+ENNI,c,25,"share within 10 points of 20%, setup luck alone",0.9438,,
+ENNI,c,25,"typical flagged, change against a",-0.0189,-0.1005,0.0569
+ENNI,c,25,"impaired caught, change against a",-0.0368,-0.1309,0.093
+ENNI,c,25,"AUC, change against a",-0.01,-0.0266,0.0101
+ENNI,c,30,"typical flagged, 5th percentile of setups",0.1021,0.0936,0.1073
+ENNI,c,30,"typical flagged, 95th percentile of setups",0.284,0.2727,0.2936
+ENNI,c,30,share of setups within 10 points of 20%,0.9212,0.9025,0.9388
+ENNI,c,30,"typical flagged, mean",0.1883,0.1142,0.2816
+ENNI,c,30,"impaired caught, mean",0.6857,0.5724,0.777
+ENNI,c,30,AUC,0.8234,0.7699,0.87
+ENNI,c,30,"impaired caught, 5th to 95th percentile of setups",0.6769,0.6154,0.7619
+ENNI,c,30,"sd over setups, raw",0.0509,,
+ENNI,c,30,sd from finite number of judged children,0.0251,,
+ENNI,c,30,sd from setup luck alone,0.0443,,
+ENNI,c,30,"sd from setup luck alone, by halves",0.0448,,
+ENNI,c,30,"typical flagged, setup luck alone, 5th to 95th",0.1883,0.1103,0.2718
+ENNI,c,30,"share within 10 points of 20%, setup luck alone",0.9525,,
+ENNI,c,30,"typical flagged, change against a",-0.0198,-0.1002,0.0542
+ENNI,c,30,"impaired caught, change against a",-0.0417,-0.1336,0.0717
+ENNI,c,30,"AUC, change against a",-0.0112,-0.0261,0.0102
+ENNI,c,40,"typical flagged, 5th percentile of setups",0.1121,0.1027,0.12
+ENNI,c,40,"typical flagged, 95th percentile of setups",0.2661,0.2607,0.2724
+ENNI,c,40,share of setups within 10 points of 20%,0.9538,0.94,0.9675
+ENNI,c,40,"typical flagged, mean",0.1885,0.1146,0.2602
+ENNI,c,40,"impaired caught, mean",0.6871,0.5884,0.7765
+ENNI,c,40,AUC,0.8232,0.7738,0.8727
+ENNI,c,40,"impaired caught, 5th to 95th percentile of setups",0.6769,0.625,0.746
+ENNI,c,40,"sd over setups, raw",0.045,,
+ENNI,c,40,sd from finite number of judged children,0.0258,,
+ENNI,c,40,sd from setup luck alone,0.0369,,
+ENNI,c,40,"sd from setup luck alone, by halves",0.0369,,
+ENNI,c,40,"typical flagged, setup luck alone, 5th to 95th",0.1885,0.1223,0.2526
+ENNI,c,40,"share within 10 points of 20%, setup luck alone",0.9838,,
+ENNI,c,40,"typical flagged, change against a",-0.0175,-0.0964,0.0457
+ENNI,c,40,"impaired caught, change against a",-0.0496,-0.1337,0.0427
+ENNI,c,40,"AUC, change against a",-0.0121,-0.0267,0.0059
+ENNI,c,50,"typical flagged, 5th percentile of setups",0.1221,0.1168,0.1296
+ENNI,c,50,"typical flagged, 95th percentile of setups",0.2646,0.2601,0.2715
+ENNI,c,50,share of setups within 10 points of 20%,0.9688,0.9575,0.98
+ENNI,c,50,"typical flagged, mean",0.1905,0.119,0.2706
+ENNI,c,50,"impaired caught, mean",0.6881,0.5923,0.7698
+ENNI,c,50,AUC,0.8228,0.7684,0.8659
+ENNI,c,50,"impaired caught, 5th to 95th percentile of setups",0.6825,0.6308,0.7385
+ENNI,c,50,"sd over setups, raw",0.0428,,
+ENNI,c,50,sd from finite number of judged children,0.0265,,
+ENNI,c,50,sd from setup luck alone,0.0335,,
+ENNI,c,50,"sd from setup luck alone, by halves",0.0337,,
+ENNI,c,50,"typical flagged, setup luck alone, 5th to 95th",0.1905,0.1368,0.2496
+ENNI,c,50,"share within 10 points of 20%, setup luck alone",0.9925,,
+ENNI,c,50,"typical flagged, change against a",-0.0183,-0.0808,0.038
+ENNI,c,50,"impaired caught, change against a",-0.0563,-0.1292,0.0201
+ENNI,c,50,"AUC, change against a",-0.013,-0.0265,0.0001
+ENNI,c,60,"typical flagged, 5th percentile of setups",0.1266,0.119,0.1324
+ENNI,c,60,"typical flagged, 95th percentile of setups",0.2654,0.2559,0.2702
+ENNI,c,60,share of setups within 10 points of 20%,0.98,0.97,0.9888
+ENNI,c,60,"typical flagged, mean",0.1897,0.1179,0.2611
+ENNI,c,60,"impaired caught, mean",0.6888,0.5906,0.7811
+ENNI,c,60,AUC,0.8225,0.7722,0.8686
+ENNI,c,60,"impaired caught, 5th to 95th percentile of setups",0.6825,0.6349,0.7302
+ENNI,c,60,"sd over setups, raw",0.0396,,
+ENNI,c,60,sd from finite number of judged children,0.0272,,
+ENNI,c,60,sd from setup luck alone,0.0288,,
+ENNI,c,60,"sd from setup luck alone, by halves",0.0282,,
+ENNI,c,60,"typical flagged, setup luck alone, 5th to 95th",0.1897,0.142,0.2451
+ENNI,c,60,"share within 10 points of 20%, setup luck alone",0.9988,,
+ENNI,c,60,"typical flagged, change against a",-0.0147,-0.0732,0.0413
+ENNI,c,60,"impaired caught, change against a",-0.0539,-0.1224,0.0319
+ENNI,c,60,"AUC, change against a",-0.0138,-0.0276,0.001
+ENNI,c,75,"typical flagged, 5th percentile of setups",0.1237,0.1212,0.1323
+ENNI,c,75,"typical flagged, 95th percentile of setups",0.2565,0.25,0.264
+ENNI,c,75,share of setups within 10 points of 20%,0.9838,0.9738,0.9912
+ENNI,c,75,"typical flagged, mean",0.188,0.12,0.2612
+ENNI,c,75,"impaired caught, mean",0.6881,0.5999,0.7718
+ENNI,c,75,AUC,0.8228,0.7679,0.8742
+ENNI,c,75,"impaired caught, 5th to 95th percentile of setups",0.6825,0.6452,0.7302
+ENNI,c,75,"sd over setups, raw",0.0369,,
+ENNI,c,75,sd from finite number of judged children,0.0282,,
+ENNI,c,75,sd from setup luck alone,0.0238,,
+ENNI,c,75,"sd from setup luck alone, by halves",0.0251,,
+ENNI,c,75,"typical flagged, setup luck alone, 5th to 95th",0.188,0.1469,0.2375
+ENNI,c,75,"share within 10 points of 20%, setup luck alone",0.9988,,
+ENNI,c,75,"typical flagged, change against a",-0.0144,-0.0696,0.0368
+ENNI,c,75,"impaired caught, change against a",-0.0589,-0.1251,0.0063
+ENNI,c,75,"AUC, change against a",-0.0147,-0.0295,-0.0021
+Gillam,a,0,smallest size that fits (99 = none up to 75),99.0,,
+Gillam,a,0,smallest size from which all larger fit too (99 = none),99.0,,
+Gillam,a,10,no flag possible at this size,1.0,,
+Gillam,a,10,AUC,0.7854,,
+Gillam,a,15,"typical flagged, 5th percentile of setups",0.0921,0.0786,0.1057
+Gillam,a,15,"typical flagged, 95th percentile of setups",0.4364,0.4119,0.4663
+Gillam,a,15,share of setups within 10 points of 20%,0.6775,0.63,0.72
+Gillam,a,15,"typical flagged, mean",0.2362,0.0679,0.4885
+Gillam,a,15,"impaired caught, mean",0.6421,0.3593,0.8723
+Gillam,a,15,AUC,0.7911,0.7329,0.8407
+Gillam,a,15,"impaired caught, 5th to 95th percentile of setups",0.6434,0.4192,0.8392
+Gillam,a,15,"sd over setups, raw",0.107,,
+Gillam,a,15,sd from finite number of judged children,0.0214,,
+Gillam,a,15,sd from setup luck alone,0.1048,,
+Gillam,a,15,"sd from setup luck alone, by halves",0.1048,,
+Gillam,a,15,"typical flagged, setup luck alone, 5th to 95th",0.2362,0.0951,0.4324
+Gillam,a,15,"share within 10 points of 20%, setup luck alone",0.6875,,
+Gillam,a,20,"typical flagged, 5th percentile of setups",0.0989,0.0905,0.1125
+Gillam,a,20,"typical flagged, 95th percentile of setups",0.3738,0.3599,0.3848
+Gillam,a,20,share of setups within 10 points of 20%,0.75,0.7025,0.795
+Gillam,a,20,"typical flagged, mean",0.2259,0.0815,0.3971
+Gillam,a,20,"impaired caught, mean",0.6428,0.3845,0.8189
+Gillam,a,20,AUC,0.7927,0.7452,0.8386
+Gillam,a,20,"impaired caught, 5th to 95th percentile of setups",0.6434,0.4476,0.7902
+Gillam,a,20,"sd over setups, raw",0.0846,,
+Gillam,a,20,sd from finite number of judged children,0.0215,,
+Gillam,a,20,sd from setup luck alone,0.0818,,
+Gillam,a,20,"sd from setup luck alone, by halves",0.0818,,
+Gillam,a,20,"typical flagged, setup luck alone, 5th to 95th",0.2259,0.1031,0.3689
+Gillam,a,20,"share within 10 points of 20%, setup luck alone",0.7625,,
+Gillam,a,25,"typical flagged, 5th percentile of setups",0.1142,0.1057,0.1253
+Gillam,a,25,"typical flagged, 95th percentile of setups",0.3628,0.3454,0.3851
+Gillam,a,25,share of setups within 10 points of 20%,0.7925,0.755,0.8301
+Gillam,a,25,"typical flagged, mean",0.2314,0.0997,0.3984
+Gillam,a,25,"impaired caught, mean",0.6526,0.4381,0.8196
+Gillam,a,25,AUC,0.7934,0.7446,0.8394
+Gillam,a,25,"impaired caught, 5th to 95th percentile of setups",0.6503,0.5175,0.7766
+Gillam,a,25,"sd over setups, raw",0.0778,,
+Gillam,a,25,sd from finite number of judged children,0.0219,,
+Gillam,a,25,sd from setup luck alone,0.0747,,
+Gillam,a,25,"sd from setup luck alone, by halves",0.0749,,
+Gillam,a,25,"typical flagged, setup luck alone, 5th to 95th",0.2314,0.1189,0.3575
+Gillam,a,25,"share within 10 points of 20%, setup luck alone",0.805,,
+Gillam,a,30,"typical flagged, 5th percentile of setups",0.1016,0.0904,0.113
+Gillam,a,30,"typical flagged, 95th percentile of setups",0.3504,0.3362,0.3729
+Gillam,a,30,share of setups within 10 points of 20%,0.795,0.755,0.835
+Gillam,a,30,"typical flagged, mean",0.2239,0.0783,0.3806
+Gillam,a,30,"impaired caught, mean",0.6433,0.4444,0.8167
+Gillam,a,30,AUC,0.7939,0.7412,0.8447
+Gillam,a,30,"impaired caught, 5th to 95th percentile of setups",0.6434,0.4962,0.7692
+Gillam,a,30,"sd over setups, raw",0.0765,,
+Gillam,a,30,sd from finite number of judged children,0.0218,,
+Gillam,a,30,sd from setup luck alone,0.0734,,
+Gillam,a,30,"sd from setup luck alone, by halves",0.0734,,
+Gillam,a,30,"typical flagged, setup luck alone, 5th to 95th",0.2239,0.1066,0.3452
+Gillam,a,30,"share within 10 points of 20%, setup luck alone",0.81,,
+Gillam,a,40,"typical flagged, 5th percentile of setups",0.1221,0.1134,0.1366
+Gillam,a,40,"typical flagged, 95th percentile of setups",0.343,0.3257,0.3663
+Gillam,a,40,share of setups within 10 points of 20%,0.8475,0.8125,0.885
+Gillam,a,40,"typical flagged, mean",0.2274,0.1056,0.4013
+Gillam,a,40,"impaired caught, mean",0.6533,0.5038,0.7947
+Gillam,a,40,AUC,0.7946,0.7459,0.8389
+Gillam,a,40,"impaired caught, 5th to 95th percentile of setups",0.6503,0.5664,0.7552
+Gillam,a,40,"sd over setups, raw",0.0687,,
+Gillam,a,40,sd from finite number of judged children,0.0223,,
+Gillam,a,40,sd from setup luck alone,0.065,,
+Gillam,a,40,"sd from setup luck alone, by halves",0.0644,,
+Gillam,a,40,"typical flagged, setup luck alone, 5th to 95th",0.2274,0.1278,0.3367
+Gillam,a,40,"share within 10 points of 20%, setup luck alone",0.865,,
+Gillam,a,50,"typical flagged, 5th percentile of setups",0.1316,0.1228,0.1377
+Gillam,a,50,"typical flagged, 95th percentile of setups",0.3175,0.3114,0.3205
+Gillam,a,50,share of setups within 10 points of 20%,0.88,0.8475,0.9125
+Gillam,a,50,"typical flagged, mean",0.2259,0.1197,0.3399
+Gillam,a,50,"impaired caught, mean",0.6522,0.5384,0.777
+Gillam,a,50,AUC,0.7947,0.7453,0.8379
+Gillam,a,50,"impaired caught, 5th to 95th percentile of setups",0.6503,0.5731,0.7343
+Gillam,a,50,"sd over setups, raw",0.0585,,
+Gillam,a,50,sd from finite number of judged children,0.0227,,
+Gillam,a,50,sd from setup luck alone,0.0539,,
+Gillam,a,50,"sd from setup luck alone, by halves",0.0535,,
+Gillam,a,50,"typical flagged, setup luck alone, 5th to 95th",0.2259,0.139,0.3103
+Gillam,a,50,"share within 10 points of 20%, setup luck alone",0.9025,,
+Gillam,a,60,"typical flagged, 5th percentile of setups",0.1326,0.1204,0.1387
+Gillam,a,60,"typical flagged, 95th percentile of setups",0.3304,0.3181,0.3395
+Gillam,a,60,share of setups within 10 points of 20%,0.87,0.835,0.9025
+Gillam,a,60,"typical flagged, mean",0.2305,0.1129,0.364
+Gillam,a,60,"impaired caught, mean",0.6551,0.5447,0.7741
+Gillam,a,60,AUC,0.7946,0.7535,0.8403
+Gillam,a,60,"impaired caught, 5th to 95th percentile of setups",0.6503,0.5804,0.7346
+Gillam,a,60,"sd over setups, raw",0.06,,
+Gillam,a,60,sd from finite number of judged children,0.0232,,
+Gillam,a,60,sd from setup luck alone,0.0554,,
+Gillam,a,60,"sd from setup luck alone, by halves",0.0559,,
+Gillam,a,60,"typical flagged, setup luck alone, 5th to 95th",0.2305,0.1402,0.3226
+Gillam,a,60,"share within 10 points of 20%, setup luck alone",0.8925,,
+Gillam,a,75,"typical flagged, 5th percentile of setups",0.1392,0.1359,0.1456
+Gillam,a,75,"typical flagged, 95th percentile of setups",0.3172,0.3076,0.3333
+Gillam,a,75,share of setups within 10 points of 20%,0.8975,0.8675,0.93
+Gillam,a,75,"typical flagged, mean",0.2268,0.1077,0.3522
+Gillam,a,75,"impaired caught, mean",0.6536,0.5469,0.7585
+Gillam,a,75,AUC,0.7953,0.7454,0.8351
+Gillam,a,75,"impaired caught, 5th to 95th percentile of setups",0.6503,0.5944,0.7203
+Gillam,a,75,"sd over setups, raw",0.0543,,
+Gillam,a,75,sd from finite number of judged children,0.0237,,
+Gillam,a,75,sd from setup luck alone,0.0489,,
+Gillam,a,75,"sd from setup luck alone, by halves",0.049,,
+Gillam,a,75,"typical flagged, setup luck alone, 5th to 95th",0.2268,0.1479,0.3081
+Gillam,a,75,"share within 10 points of 20%, setup luck alone",0.9225,,
+Gillam,all,10,typical children judged,374.0,,
+Gillam,all,15,typical children judged,369.0,,
+Gillam,all,20,typical children judged,364.0,,
+Gillam,all,25,typical children judged,359.0,,
+Gillam,all,30,typical children judged,354.0,,
+Gillam,all,40,typical children judged,344.0,,
+Gillam,all,50,typical children judged,334.0,,
+Gillam,all,60,typical children judged,324.0,,
+Gillam,all,75,typical children judged,309.0,,
+Gillam,b,0,smallest size that fits (99 = none up to 75),50.0,,
+Gillam,b,0,smallest size from which all larger fit too (99 = none),75.0,,
+Gillam,b,10,no flag possible at this size,1.0,,
+Gillam,b,10,AUC,0.7854,,
+Gillam,b,15,"typical flagged, 5th percentile of setups",0.0759,0.0623,0.0812
+Gillam,b,15,"typical flagged, 95th percentile of setups",0.374,0.3442,0.4065
+Gillam,b,15,share of setups within 10 points of 20%,0.7025,0.6575,0.7451
+Gillam,b,15,"typical flagged, mean",0.1962,0.0557,0.4291
+Gillam,b,15,"impaired caught, mean",0.5889,0.3132,0.8349
+Gillam,b,15,AUC,0.7911,0.7329,0.8407
+Gillam,b,15,"impaired caught, 5th to 95th percentile of setups",0.5944,0.3776,0.7832
+Gillam,b,15,"sd over setups, raw",0.096,,
+Gillam,b,15,sd from finite number of judged children,0.0201,,
+Gillam,b,15,sd from setup luck alone,0.0938,,
+Gillam,b,15,"sd from setup luck alone, by halves",0.0939,,
+Gillam,b,15,"typical flagged, setup luck alone, 5th to 95th",0.1962,0.0785,0.37
+Gillam,b,15,"share within 10 points of 20%, setup luck alone",0.71,,
+Gillam,b,15,"typical flagged, change against a",-0.04,-0.196,0.0473
+Gillam,b,15,"impaired caught, change against a",-0.0532,-0.2466,0.0792
+Gillam,b,15,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,20,"typical flagged, 5th percentile of setups",0.0878,0.0797,0.0962
+Gillam,b,20,"typical flagged, 95th percentile of setups",0.3324,0.3159,0.3492
+Gillam,b,20,share of setups within 10 points of 20%,0.775,0.7374,0.815
+Gillam,b,20,"typical flagged, mean",0.197,0.067,0.3602
+Gillam,b,20,"impaired caught, mean",0.603,0.3525,0.7792
+Gillam,b,20,AUC,0.7927,0.7452,0.8386
+Gillam,b,20,"impaired caught, 5th to 95th percentile of setups",0.6084,0.4259,0.7486
+Gillam,b,20,"sd over setups, raw",0.0786,,
+Gillam,b,20,sd from finite number of judged children,0.0205,,
+Gillam,b,20,sd from setup luck alone,0.0759,,
+Gillam,b,20,"sd from setup luck alone, by halves",0.0759,,
+Gillam,b,20,"typical flagged, setup luck alone, 5th to 95th",0.197,0.0915,0.3277
+Gillam,b,20,"share within 10 points of 20%, setup luck alone",0.8025,,
+Gillam,b,20,"typical flagged, change against a",-0.0289,-0.1375,0.0477
+Gillam,b,20,"impaired caught, change against a",-0.0398,-0.1918,0.072
+Gillam,b,20,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,25,"typical flagged, 5th percentile of setups",0.1031,0.0975,0.1142
+Gillam,b,25,"typical flagged, 95th percentile of setups",0.3316,0.3148,0.3482
+Gillam,b,25,share of setups within 10 points of 20%,0.86,0.825,0.895
+Gillam,b,25,"typical flagged, mean",0.1984,0.094,0.3567
+Gillam,b,25,"impaired caught, mean",0.6137,0.4222,0.7904
+Gillam,b,25,AUC,0.7934,0.7446,0.8394
+Gillam,b,25,"impaired caught, 5th to 95th percentile of setups",0.6154,0.4755,0.7483
+Gillam,b,25,"sd over setups, raw",0.0719,,
+Gillam,b,25,sd from finite number of judged children,0.0207,,
+Gillam,b,25,sd from setup luck alone,0.0688,,
+Gillam,b,25,"sd from setup luck alone, by halves",0.069,,
+Gillam,b,25,"typical flagged, setup luck alone, 5th to 95th",0.1984,0.1071,0.326
+Gillam,b,25,"share within 10 points of 20%, setup luck alone",0.88,,
+Gillam,b,25,"typical flagged, change against a",-0.033,-0.1577,0.0421
+Gillam,b,25,"impaired caught, change against a",-0.0389,-0.1773,0.0541
+Gillam,b,25,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,30,"typical flagged, 5th percentile of setups",0.096,0.0904,0.1045
+Gillam,b,30,"typical flagged, 95th percentile of setups",0.3137,0.2994,0.3223
+Gillam,b,30,share of setups within 10 points of 20%,0.8775,0.8425,0.9051
+Gillam,b,30,"typical flagged, mean",0.197,0.0815,0.3267
+Gillam,b,30,"impaired caught, mean",0.6133,0.4247,0.782
+Gillam,b,30,AUC,0.7939,0.7412,0.8447
+Gillam,b,30,"impaired caught, 5th to 95th percentile of setups",0.6154,0.4892,0.7343
+Gillam,b,30,"sd over setups, raw",0.0677,,
+Gillam,b,30,sd from finite number of judged children,0.0209,,
+Gillam,b,30,sd from setup luck alone,0.0644,,
+Gillam,b,30,"sd from setup luck alone, by halves",0.0643,,
+Gillam,b,30,"typical flagged, setup luck alone, 5th to 95th",0.197,0.101,0.308
+Gillam,b,30,"share within 10 points of 20%, setup luck alone",0.895,,
+Gillam,b,30,"typical flagged, change against a",-0.0269,-0.1266,0.0527
+Gillam,b,30,"impaired caught, change against a",-0.0301,-0.1279,0.0783
+Gillam,b,30,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,40,"typical flagged, 5th percentile of setups",0.1076,0.1017,0.1134
+Gillam,b,40,"typical flagged, 95th percentile of setups",0.3052,0.2965,0.3256
+Gillam,b,40,share of setups within 10 points of 20%,0.9125,0.8825,0.9375
+Gillam,b,40,"typical flagged, mean",0.1985,0.0887,0.3323
+Gillam,b,40,"impaired caught, mean",0.62,0.4677,0.7671
+Gillam,b,40,AUC,0.7946,0.7459,0.8389
+Gillam,b,40,"impaired caught, 5th to 95th percentile of setups",0.6224,0.5168,0.7203
+Gillam,b,40,"sd over setups, raw",0.0629,,
+Gillam,b,40,sd from finite number of judged children,0.0213,,
+Gillam,b,40,sd from setup luck alone,0.0592,,
+Gillam,b,40,"sd from setup luck alone, by halves",0.0586,,
+Gillam,b,40,"typical flagged, setup luck alone, 5th to 95th",0.1985,0.1129,0.2989
+Gillam,b,40,"share within 10 points of 20%, setup luck alone",0.9325,,
+Gillam,b,40,"typical flagged, change against a",-0.0289,-0.1378,0.0511
+Gillam,b,40,"impaired caught, change against a",-0.0333,-0.1456,0.0346
+Gillam,b,40,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,50,"typical flagged, 5th percentile of setups",0.1168,0.1138,0.1228
+Gillam,b,50,"typical flagged, 95th percentile of setups",0.2964,0.2846,0.3024
+Gillam,b,50,share of setups within 10 points of 20%,0.965,0.945,0.9825
+Gillam,b,50,"typical flagged, mean",0.1993,0.1063,0.3145
+Gillam,b,50,"impaired caught, mean",0.6233,0.5035,0.7464
+Gillam,b,50,AUC,0.7947,0.7453,0.8379
+Gillam,b,50,"impaired caught, 5th to 95th percentile of setups",0.6224,0.5524,0.6997
+Gillam,b,50,"sd over setups, raw",0.0554,,
+Gillam,b,50,sd from finite number of judged children,0.0217,,
+Gillam,b,50,sd from setup luck alone,0.0509,,
+Gillam,b,50,"sd from setup luck alone, by halves",0.0507,,
+Gillam,b,50,"typical flagged, setup luck alone, 5th to 95th",0.1993,0.1234,0.2886
+Gillam,b,50,"share within 10 points of 20%, setup luck alone",0.98,,
+Gillam,b,50,"typical flagged, change against a",-0.0266,-0.1118,0.0389
+Gillam,b,50,"impaired caught, change against a",-0.0289,-0.1189,0.0307
+Gillam,b,50,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,60,"typical flagged, 5th percentile of setups",0.1233,0.1173,0.1265
+Gillam,b,60,"typical flagged, 95th percentile of setups",0.3026,0.281,0.3117
+Gillam,b,60,share of setups within 10 points of 20%,0.9425,0.92,0.965
+Gillam,b,60,"typical flagged, mean",0.2038,0.1,0.3219
+Gillam,b,60,"impaired caught, mean",0.6262,0.5137,0.7334
+Gillam,b,60,AUC,0.7946,0.7535,0.8403
+Gillam,b,60,"impaired caught, 5th to 95th percentile of setups",0.6224,0.5594,0.6997
+Gillam,b,60,"sd over setups, raw",0.0543,,
+Gillam,b,60,sd from finite number of judged children,0.0222,,
+Gillam,b,60,sd from setup luck alone,0.0496,,
+Gillam,b,60,"sd from setup luck alone, by halves",0.0502,,
+Gillam,b,60,"typical flagged, setup luck alone, 5th to 95th",0.2038,0.1303,0.294
+Gillam,b,60,"share within 10 points of 20%, setup luck alone",0.9575,,
+Gillam,b,60,"typical flagged, change against a",-0.0267,-0.1127,0.032
+Gillam,b,60,"impaired caught, change against a",-0.0289,-0.102,0.0233
+Gillam,b,60,"AUC, change against a",0.0,0.0,0.0
+Gillam,b,75,"typical flagged, 5th percentile of setups",0.1165,0.1131,0.1228
+Gillam,b,75,"typical flagged, 95th percentile of setups",0.2945,0.288,0.301
+Gillam,b,75,share of setups within 10 points of 20%,0.9575,0.935,0.9775
+Gillam,b,75,"typical flagged, mean",0.2033,0.0955,0.3323
+Gillam,b,75,"impaired caught, mean",0.6277,0.5211,0.7376
+Gillam,b,75,AUC,0.7953,0.7454,0.8351
+Gillam,b,75,"impaired caught, 5th to 95th percentile of setups",0.6224,0.5661,0.6993
+Gillam,b,75,"sd over setups, raw",0.0551,,
+Gillam,b,75,sd from finite number of judged children,0.0227,,
+Gillam,b,75,sd from setup luck alone,0.0502,,
+Gillam,b,75,"sd from setup luck alone, by halves",0.0503,,
+Gillam,b,75,"typical flagged, setup luck alone, 5th to 95th",0.2033,0.1242,0.2864
+Gillam,b,75,"share within 10 points of 20%, setup luck alone",0.9725,,
+Gillam,b,75,"typical flagged, change against a",-0.0236,-0.0898,0.0277
+Gillam,b,75,"impaired caught, change against a",-0.0259,-0.0923,0.0233
+Gillam,b,75,"AUC, change against a",0.0,0.0,0.0
+Gillam,c,0,"borrowed from ENNI: sentence slope, share of level a month",0.0045,,
+Gillam,c,0,"borrowed from ENNI: sentence spread, share of level",0.1776,,
+Gillam,c,0,"borrowed from ENNI: variety slope, share of level a month",0.0011,,
+Gillam,c,0,"borrowed from ENNI: variety spread, share of level",0.0889,,
+Gillam,c,0,borrowed from ENNI: spread of the three-story score,0.5357,,
+Gillam,c,0,smallest size that fits (99 = none up to 75),99.0,,
+Gillam,c,0,smallest size from which all larger fit too (99 = none),99.0,,
+Gillam,c,10,"typical flagged, 5th percentile of setups",0.1123,0.1043,0.1175
+Gillam,c,10,"typical flagged, 95th percentile of setups",0.3611,0.3451,0.3828
+Gillam,c,10,share of setups within 10 points of 20%,0.7875,0.7475,0.8251
+Gillam,c,10,"typical flagged, mean",0.2294,0.0981,0.4007
+Gillam,c,10,"impaired caught, mean",0.6716,0.49,0.8612
+Gillam,c,10,AUC,0.8035,0.7619,0.845
+Gillam,c,10,"impaired caught, 5th to 95th percentile of setups",0.6573,0.5175,0.8045
+Gillam,c,10,"sd over setups, raw",0.0855,,
+Gillam,c,10,sd from finite number of judged children,0.0213,,
+Gillam,c,10,sd from setup luck alone,0.0828,,
+Gillam,c,10,"sd from setup luck alone, by halves",0.0829,,
+Gillam,c,10,"typical flagged, setup luck alone, 5th to 95th",0.2294,0.116,0.3569
+Gillam,c,10,"share within 10 points of 20%, setup luck alone",0.8025,,
+Gillam,c,15,"typical flagged, 5th percentile of setups",0.1165,0.1084,0.1192
+Gillam,c,15,"typical flagged, 95th percentile of setups",0.3551,0.339,0.3713
+Gillam,c,15,share of setups within 10 points of 20%,0.8125,0.7774,0.8475
+Gillam,c,15,"typical flagged, mean",0.2301,0.1044,0.3854
+Gillam,c,15,"impaired caught, mean",0.6754,0.5105,0.8432
+Gillam,c,15,AUC,0.8039,0.7597,0.8449
+Gillam,c,15,"impaired caught, 5th to 95th percentile of setups",0.6643,0.5734,0.8042
+Gillam,c,15,"sd over setups, raw",0.0773,,
+Gillam,c,15,sd from finite number of judged children,0.0216,,
+Gillam,c,15,sd from setup luck alone,0.0742,,
+Gillam,c,15,"sd from setup luck alone, by halves",0.074,,
+Gillam,c,15,"typical flagged, setup luck alone, 5th to 95th",0.2301,0.121,0.3502
+Gillam,c,15,"share within 10 points of 20%, setup luck alone",0.825,,
+Gillam,c,15,"typical flagged, change against a",-0.0061,-0.1478,0.1401
+Gillam,c,15,"impaired caught, change against a",0.0333,-0.1367,0.2341
+Gillam,c,15,"AUC, change against a",0.0128,-0.0122,0.0525
+Gillam,c,20,"typical flagged, 5th percentile of setups",0.1181,0.1126,0.1236
+Gillam,c,20,"typical flagged, 95th percentile of setups",0.3326,0.3269,0.3413
+Gillam,c,20,share of setups within 10 points of 20%,0.8725,0.835,0.9025
+Gillam,c,20,"typical flagged, mean",0.2268,0.1019,0.3503
+Gillam,c,20,"impaired caught, mean",0.6724,0.5343,0.8079
+Gillam,c,20,AUC,0.8038,0.7621,0.8415
+Gillam,c,20,"impaired caught, 5th to 95th percentile of setups",0.6608,0.5804,0.7762
+Gillam,c,20,"sd over setups, raw",0.0662,,
+Gillam,c,20,sd from finite number of judged children,0.0217,,
+Gillam,c,20,sd from setup luck alone,0.0626,,
+Gillam,c,20,"sd from setup luck alone, by halves",0.0625,,
+Gillam,c,20,"typical flagged, setup luck alone, 5th to 95th",0.2268,0.1241,0.3267
+Gillam,c,20,"share within 10 points of 20%, setup luck alone",0.885,,
+Gillam,c,20,"typical flagged, change against a",0.0009,-0.125,0.122
+Gillam,c,20,"impaired caught, change against a",0.0296,-0.1157,0.2088
+Gillam,c,20,"AUC, change against a",0.0111,-0.011,0.0379
+Gillam,c,25,"typical flagged, 5th percentile of setups",0.1226,0.1142,0.1336
+Gillam,c,25,"typical flagged, 95th percentile of setups",0.3234,0.3121,0.3398
+Gillam,c,25,share of setups within 10 points of 20%,0.8725,0.8425,0.9051
+Gillam,c,25,"typical flagged, mean",0.2303,0.118,0.3547
+Gillam,c,25,"impaired caught, mean",0.6748,0.544,0.8068
+Gillam,c,25,AUC,0.8039,0.7637,0.8475
+Gillam,c,25,"impaired caught, 5th to 95th percentile of setups",0.6573,0.5874,0.7692
+Gillam,c,25,"sd over setups, raw",0.0617,,
+Gillam,c,25,sd from finite number of judged children,0.022,,
+Gillam,c,25,sd from setup luck alone,0.0576,,
+Gillam,c,25,"sd from setup luck alone, by halves",0.058,,
+Gillam,c,25,"typical flagged, setup luck alone, 5th to 95th",0.2303,0.1297,0.3173
+Gillam,c,25,"share within 10 points of 20%, setup luck alone",0.9,,
+Gillam,c,25,"typical flagged, change against a",-0.0011,-0.1202,0.1316
+Gillam,c,25,"impaired caught, change against a",0.0222,-0.1014,0.174
+Gillam,c,25,"AUC, change against a",0.0105,-0.0081,0.0373
+Gillam,c,30,"typical flagged, 5th percentile of setups",0.1243,0.1215,0.1379
+Gillam,c,30,"typical flagged, 95th percentile of setups",0.3278,0.3167,0.339
+Gillam,c,30,share of setups within 10 points of 20%,0.8675,0.8325,0.8976
+Gillam,c,30,"typical flagged, mean",0.23,0.1167,0.3407
+Gillam,c,30,"impaired caught, mean",0.6744,0.5417,0.8209
+Gillam,c,30,AUC,0.804,0.7591,0.8471
+Gillam,c,30,"impaired caught, 5th to 95th percentile of setups",0.6573,0.5944,0.7692
+Gillam,c,30,"sd over setups, raw",0.0612,,
+Gillam,c,30,sd from finite number of judged children,0.0222,,
+Gillam,c,30,sd from setup luck alone,0.0571,,
+Gillam,c,30,"sd from setup luck alone, by halves",0.057,,
+Gillam,c,30,"typical flagged, setup luck alone, 5th to 95th",0.23,0.1315,0.3212
+Gillam,c,30,"share within 10 points of 20%, setup luck alone",0.8975,,
+Gillam,c,30,"typical flagged, change against a",0.0061,-0.1061,0.1106
+Gillam,c,30,"impaired caught, change against a",0.031,-0.0815,0.176
+Gillam,c,30,"AUC, change against a",0.0101,-0.0091,0.0384
+Gillam,c,40,"typical flagged, 5th percentile of setups",0.1512,0.1453,0.157
+Gillam,c,40,"typical flagged, 95th percentile of setups",0.3081,0.3023,0.3259
+Gillam,c,40,share of setups within 10 points of 20%,0.915,0.8875,0.94
+Gillam,c,40,"typical flagged, mean",0.2332,0.1268,0.3354
+Gillam,c,40,"impaired caught, mean",0.6752,0.5555,0.8
+Gillam,c,40,AUC,0.8038,0.7623,0.8449
+Gillam,c,40,"impaired caught, 5th to 95th percentile of setups",0.6643,0.6014,0.7552
+Gillam,c,40,"sd over setups, raw",0.0501,,
+Gillam,c,40,sd from finite number of judged children,0.0227,,
+Gillam,c,40,sd from setup luck alone,0.0447,,
+Gillam,c,40,"sd from setup luck alone, by halves",0.0441,,
+Gillam,c,40,"typical flagged, setup luck alone, 5th to 95th",0.2332,0.16,0.3
+Gillam,c,40,"share within 10 points of 20%, setup luck alone",0.945,,
+Gillam,c,40,"typical flagged, change against a",0.0058,-0.0973,0.1024
+Gillam,c,40,"impaired caught, change against a",0.022,-0.1009,0.1387
+Gillam,c,40,"AUC, change against a",0.0092,-0.0091,0.0333
+Gillam,c,50,"typical flagged, 5th percentile of setups",0.1497,0.1407,0.1615
+Gillam,c,50,"typical flagged, 95th percentile of setups",0.3024,0.2994,0.3054
+Gillam,c,50,share of setups within 10 points of 20%,0.9375,0.9149,0.9575
+Gillam,c,50,"typical flagged, mean",0.2319,0.128,0.3278
+Gillam,c,50,"impaired caught, mean",0.6749,0.5496,0.7959
+Gillam,c,50,AUC,0.8038,0.7594,0.8447
+Gillam,c,50,"impaired caught, 5th to 95th percentile of setups",0.6643,0.6014,0.7483
+Gillam,c,50,"sd over setups, raw",0.0465,,
+Gillam,c,50,sd from finite number of judged children,0.023,,
+Gillam,c,50,sd from setup luck alone,0.0404,,
+Gillam,c,50,"sd from setup luck alone, by halves",0.0399,,
+Gillam,c,50,"typical flagged, setup luck alone, 5th to 95th",0.2319,0.1605,0.2932
+Gillam,c,50,"share within 10 points of 20%, setup luck alone",0.9825,,
+Gillam,c,50,"typical flagged, change against a",0.0061,-0.0769,0.0938
+Gillam,c,50,"impaired caught, change against a",0.0227,-0.0698,0.1339
+Gillam,c,50,"AUC, change against a",0.0091,-0.0087,0.0275
+Gillam,c,60,"typical flagged, 5th percentile of setups",0.1636,0.1481,0.1698
+Gillam,c,60,"typical flagged, 95th percentile of setups",0.3026,0.2994,0.3117
+Gillam,c,60,share of setups within 10 points of 20%,0.94,0.915,0.9625
+Gillam,c,60,"typical flagged, mean",0.2373,0.129,0.3395
+Gillam,c,60,"impaired caught, mean",0.6792,0.5655,0.7947
+Gillam,c,60,AUC,0.8033,0.7621,0.8492
+Gillam,c,60,"impaired caught, 5th to 95th percentile of setups",0.6783,0.6084,0.7483
+Gillam,c,60,"sd over setups, raw",0.0451,,
+Gillam,c,60,sd from finite number of judged children,0.0235,,
+Gillam,c,60,sd from setup luck alone,0.0385,,
+Gillam,c,60,"sd from setup luck alone, by halves",0.0393,,
+Gillam,c,60,"typical flagged, setup luck alone, 5th to 95th",0.2373,0.1744,0.293
+Gillam,c,60,"share within 10 points of 20%, setup luck alone",0.965,,
+Gillam,c,60,"typical flagged, change against a",0.0068,-0.0826,0.0834
+Gillam,c,60,"impaired caught, change against a",0.0241,-0.0724,0.1223
+Gillam,c,60,"AUC, change against a",0.0088,-0.0058,0.0259
+Gillam,c,75,"typical flagged, 5th percentile of setups",0.1618,0.1519,0.1683
+Gillam,c,75,"typical flagged, 95th percentile of setups",0.301,0.2977,0.3074
+Gillam,c,75,share of setups within 10 points of 20%,0.93,0.9049,0.955
+Gillam,c,75,"typical flagged, mean",0.2372,0.1356,0.3347
+Gillam,c,75,"impaired caught, mean",0.6782,0.5659,0.7833
+Gillam,c,75,AUC,0.8033,0.7546,0.8451
+Gillam,c,75,"impaired caught, 5th to 95th percentile of setups",0.6713,0.6084,0.7413
+Gillam,c,75,"sd over setups, raw",0.0417,,
+Gillam,c,75,sd from finite number of judged children,0.0241,,
+Gillam,c,75,sd from setup luck alone,0.034,,
+Gillam,c,75,"sd from setup luck alone, by halves",0.0337,,
+Gillam,c,75,"typical flagged, setup luck alone, 5th to 95th",0.2372,0.1757,0.2892
+Gillam,c,75,"share within 10 points of 20%, setup luck alone",0.99,,
+Gillam,c,75,"typical flagged, change against a",0.0103,-0.0614,0.0937
+Gillam,c,75,"impaired caught, change against a",0.0246,-0.0541,0.1112
+Gillam,c,75,"AUC, change against a",0.008,-0.0071,0.0226
+both,a,0,passes the rule in Canada and USA (1 = yes),0.0,,
+both,b,0,passes the rule in Canada and USA (1 = yes),0.0,,
+both,c,0,passes the rule in Canada and USA (1 = yes),0.0,,
