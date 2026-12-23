@@ -60,6 +60,7 @@ themselves; the fair does not allow AI to write those. `scripts/export_ai_log.py
 │   ├── ext_story_screen_followup.py, _followup2.py, _borrowed.py, _checks.py   # checks run afterwards
 │   ├── ext_story_screen_audio.py   # planned recordings test of the tool (needs the ENNI audio; run once on Dec 22, passed)
 │   ├── ext_direction_line.py, _retest.py, _measure.py, _travel.py   # four new directions, all dropped (rules: docs/PLAN_DIRECTIONS.md)
+│   ├── hand_check_real.py          # you hand-count 12 real stories, then it compares (docs/HAND_CHECK.md, Part 5)
 │   ├── hand_check.py               # numbers for docs/HAND_CHECK.md
 │   ├── poster_figures_setup.py     # current board figures (fig26-fig37)
 │   ├── stage1_check.py             # Stage 1: parse real data + verify core & delay signals

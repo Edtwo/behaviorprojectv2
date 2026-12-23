@@ -330,6 +330,13 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-52 | 2026-12-23 | ROUND 7 OF MOCK JUDGES, AND A REAL HAND CHECK KIT | Averaged 73.75 (72, 73, 75, 75).**
+  - Highest of seven rounds (71.5 to 73.75), but the rise over round 6 (72.75) is about the size of the usual wobble. Do not claim a jump.
+  - All four want one locked test on English children never used. Not possible with the data checked: no other TalkBank clinical English set is suitable (checked Dec 21). DROPPED unless a new source turns up.
+  - Three of four want the students to hand-score 10 to 20 real stories. Built `src/hand_check_real.py` (12 random stories, no diagnosis shown, answers hidden until all rows are filled). NOT DONE YET: only the students can do it.
+  - Fixed on the practice board: "first screen" meant two versions (one trained in Canada, one in the USA), now named; recordings text says it passed the mark but lost to the trained screen; same-children typed score labelled; 65% vs 66% wording.
+  - Left on purpose: the site still says recording is untested with this screen, because the page's own recorder (base.en) is not what was tested (small.en), and says 11 to 35 where the board says 11 to 33 (the site is not to be touched for now).
+
 - **ISS-51 | 2026-12-23 | FOUR NEW DIRECTIONS TRIED, ALL FOUR DROPPED | The tool and the headline stay as they are.**
   - Keep-or-drop rules were pushed before any score was seen: `docs/PLAN_DIRECTIONS.md`. One scored run each, on English development data. A second agent recomputed D1 to D3 with its own code and agreed; D4 had a scrambled-label check only.
   - **D1, a calculated flag line** (`src/ext_direction_line.py`): DROP, close call. With 40 children in setup, false flags in the USA ran 10.8% to 30.5% (limit 10% to 30%). Read word for word, the rule ("9 in 10 groups within 10 points") is barely met at 91%; we kept the stricter reading. It would need about a third fewer setup children for the same steadiness, as theory predicts. It sorts no better.

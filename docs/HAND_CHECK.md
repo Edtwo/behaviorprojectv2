@@ -79,3 +79,24 @@ which it was.
 - Why 30-word windows, instead of different words / all words?
 - Why is the line drawn from typical children only?
 - What would happen to Child 2 if the 60 children were all from a place where short sentences are normal?
+
+
+## Part 5: check the code on 12 real stories (about 2 hours, split it)
+
+Judges asked for this more than anything else you can still add. The program picks 12 random stories from the Canadian
+data, without telling you who has a diagnosis. You count first. The code's answers stay hidden until every row is filled.
+
+```bash
+.venv/bin/python src/hand_check_real.py
+```
+
+Count from `data/hand_check/worksheet.txt` (the rules are at the top) and fill in `data/hand_check/answers.csv`. Then:
+
+```bash
+.venv/bin/python src/hand_check_real.py --mark
+```
+
+- Each of you counts all 12 alone, or at least 3 in common, so you can also say how often the two of you agree.
+- Report the first result, whatever it is ("exact on _ of 12"). A mismatch you can explain is a good answer in an interview.
+- If the code turns out to be wrong somewhere, that is a real finding: write it down and tell the AI.
+- Do not post the worksheet or paste it into a chat. It holds children's words.
