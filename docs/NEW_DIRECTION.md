@@ -157,7 +157,7 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 | "Marker depends on language type" (July) | Mandarin contradicted it | Retracted | ISS-16 |
 
 What the list teaches: sorting children survives most moves, the cutoff does not, and the story is one thing that
-moves it. Lead with that, not with the count (4 passed of 20, plus 2 retractions; four later tries, D1 to D4 in ISS-51, all missed). Be ready to say that the board's
+moves it. Lead with that, not with the count (5 passed of 22, plus 2 retractions, counting two tests added in ISS-56; four later tries, D1 to D4 in ISS-51, all missed). Be ready to say that the board's
 first four hypotheses (summer and fall) did not have pass marks set in advance; this list covers tests that did.
 Showing it shows you did not only keep what worked.
 

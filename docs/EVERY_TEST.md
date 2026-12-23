@@ -4,6 +4,8 @@
 
 Built on 2026-12-23 from PROJECT_HANDOFF.md (issue log 0c and sections 0g, 0h), docs/NEW_DIRECTION.md, docs/PLAN_*.md, the rule text at the top of the scripts, the git history, and results/*.csv. Read only. No transcript was opened. Numbers marked (csv) were checked against the results file; the others come from the log because no results file is in the repo.
 
+> **Updated later the same day: rows 22 and 23 were added. New totals: 22 tests with a verdict, 5 passed, 17 failed, plus 2 taken back.** The section below and the totals at the bottom describe rows 1 to 21.
+
 ## Short answer on the claimed totals
 
 **Both claims are right, and they agree with each other.**
@@ -44,6 +46,8 @@ Proof column: A = plan and rule committed before the result commit. B = rule is 
 | 19 | D2: a second look at flagged children cuts false flags | Dec 23 | False flags fall by at least 7 points, catch falls by no more than 3 | False flags fell 9 to 13 points, catch fell 13 to 26 (csv) | Failed (dropped) | ISS-51 D2 | A |
 | 20 | D3: one extra automatic measure sorts better | Dec 23 | AUC gain of at least 0.03 in both countries, interval above 0 in both, corrected for six tried | Best of six: +0.052 USA [0.021, 0.085], +0.018 Canada [-0.028, 0.063] (csv) | Failed (dropped) | ISS-51 D3 | A |
 | 21 | D4: lead with the first screen moved to a new country, with a local flag line | Dec 23 | In both countries, catch no more than 3 points lower and false flags no more than 3 points higher than the 60-child version | USA met it (catch +3.1, flags -2.2). Canada missed: catch 3.7 points lower (csv) | Failed (dropped), close call | ISS-51 D4 | A |
+| 22 | Self-setup screen on UK teenagers, one story, run once | Dec 23 | AUC at least 0.75 | 0.694 [0.521, 0.848], 118 teens (csv). Caught 54%, flagged 22%. An older model had already scored these teens (0.70) | Failed | ISS-56 A | A |
+| 23 | Typical children are flagged evenly across ages (Croatian, Mandarin, Hebrew) | Dec 23 | Largest gap between age thirds, languages pooled, under 10 points | 6.8 points [1.8, 15.2], 463 children (csv). Hebrew alone: 24 points | Passed when pooled, uneven in Hebrew | ISS-56 B | A |
 
 Also taken back, but not a test with a rule set first:
 

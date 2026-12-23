@@ -330,6 +330,14 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-56 | 2026-12-23 | TWO MORE LOCKED ONE-TIME TESTS: UK TEENS FAILED (0.694), EVEN FLAGS BY AGE PASSED WHEN POOLED BUT UNEVEN IN HEBREW | Tally is now 22 tests with a verdict: 5 passed, 17 failed, 2 taken back.**
+  - Plan `docs/PLAN_TEENS_AND_AGES.md` was committed and pushed (48811fd) before the run. Code `src/ext_teens_and_ages.py`. Each run refuses to run twice.
+  - A. UK teens (Conti-Ramsden 4, 99 typical, 19 impaired, ages 13 to 15, one story): AUC 0.694 [0.521, 0.848], mark 0.75. Caught 54%, flagged 22%. These teens were not unseen: an older model had scored them 0.70. Claims are now limited to ages 4 to 9.
+  - B. Typical children only (Croatian 157, Mandarin 229, Hebrew 77): flagged by age third 23.6 / 16.8 / 20.7%, gap 6.8 points [1.8, 15.2], limit 10. Hebrew alone has a 24 point gap. No child with a disorder is in this test, so it says nothing about catching them.
+  - No confirmed open, unused English set with per-child labels was found. Best lead: ALPS on LDbase (1,037 US children, K to 3); label and licence not confirmed, site blocked from here.
+  - Missing ranges filled in with `src/ext_story_screen_ranges.py` (already used children, descriptions, not tests). At 7% prevalence 18% (USA) to 21% (Canada) of flags are right.
+  - Age is ruled out as the reason Russian failed: ages 7 to 8 alone in English score 0.85 (Canada) and 0.81 (USA).
+  - DROPPED: no second try on Russian, the teens or the age test.
 - **ISS-55 | 2026-12-23 | ROUND 9 OF BLIND AI JUDGES ON THE REBUILT BOARD: 71.25 (72, 73, 69, 71) | Same range as every round. No headline changed.**
   - Nine rounds now run 70.6 to 73.75. Poster line 7.5, 7, 8, 8. A better board has not moved the total. More layout rounds are DROPPED as a direction.
   - What all four said is missing: a locked English test on children never used (4 to 5 points, no data found) and proof the students can do and explain the scoring by hand (about 4 points). Three to four also want feedback from a speech-language pathologist (2 points; check approval first).
