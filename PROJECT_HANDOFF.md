@@ -330,6 +330,12 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-55 | 2026-12-23 | ROUND 9 OF BLIND AI JUDGES ON THE REBUILT BOARD: 71.25 (72, 73, 69, 71) | Same range as every round. No headline changed.**
+  - Nine rounds now run 70.6 to 73.75. Poster line 7.5, 7, 8, 8. A better board has not moved the total. More layout rounds are DROPPED as a direction.
+  - What all four said is missing: a locked English test on children never used (4 to 5 points, no data found) and proof the students can do and explain the scoring by hand (about 4 points). Three to four also want feedback from a speech-language pathologist (2 points; check approval first).
+  - Wording fixed on Canva page 6: which country is 0.78 and which 0.81, and that word variety helped only in Canada; where each trained screen was trained; 82% is of typical Canadian children; our recordings result missed its second rule; Dutch setup arithmetic; the 39% is from a separate 30-child test; 16 of 20 rule-first tests failed is now on the board.
+  - Left on purpose: "this practice text" in the credits (the text is AI practice text until the students write their own), and the two old lines on the site.
+
 - **ISS-54 | 2026-12-23 | ROUND 8 WAS THE LOWEST YET (70.6), THEN THE BOARD WAS REBUILT AND WON A SIDE BY SIDE 4 TO 0 | No headline changed.**
   - Round 8, four blind AI judges on the first thin board plus the binder pages: 72.5, 71, 71, 68. The seven earlier rounds ran 71.5 to 73.75. Cutting words alone did not help, and the binder showed judges more limits. Do not quote only the higher rounds.
   - Side by side, four other blind AI judges, order swapped: all four picked the rebuilt board. Poster line 8.1 of 10 against 6.3 for page 2. That compares posters only; it is not a new project score.
