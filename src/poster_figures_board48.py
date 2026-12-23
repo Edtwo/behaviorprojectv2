@@ -108,7 +108,7 @@ def fig_bias(t):
     words(fig, .94, ((.27, "Original cutoff", "#6E6E6E"), (.55, "After the reset", BLUE)), 28); fig.text(.27, .05, "thin lines: 95% intervals", fontsize=24, va="center"); save(fig, "fig21_bias_60.png")
 
 def fig_children():
-    R = [("Home lab, Canada", 345, 72, "4-9"), ("New lab, USA", 664, 171, "5-11"), ("New lab, UK", 118, 19, "13-15"),
+    R = [("Home lab, Canada", 360, 75, "4-9"), ("New lab, USA", 664, 171, "5-11"), ("New lab, UK", 118, 19, "13-15"),
          ("Recordings, Canada", 290, 54, "4-9"), ("New language, Dutch", 120, 60, "6-8")]
     fig, ax = canvas(1040, 390); fig.subplots_adjust(left=.005, right=.995, top=.86, bottom=0); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(-4.5, .5); k0, u = 405, .56
     for i, (n, k, m, a) in enumerate(R):
@@ -161,7 +161,7 @@ def fig_recordings():
 def fig_validation():
     fig, ax = canvas(1040, 740); fig.subplots_adjust(0, 0, 1, 1); ax.axis("off"); ax.set_xlim(0, 1040); ax.set_ylim(740, 0)
     def box(x, y, w, h, s, c, fs): ax.add_patch(plt.Rectangle((x, y), w, h, color=c, lw=0)); ax.text(x + w / 2, y + h / 2, s, ha="center", va="center", fontsize=fs, fontweight="bold", color="white" if c == BLUE else DARK, linespacing=1.2)
-    ax.text(0, 28, "Home lab: 345 children, 5 rounds", va="center", fontsize=32, fontweight="bold")
+    ax.text(0, 28, "Home lab: 360 children, 5 rounds", va="center", fontsize=32, fontweight="bold")
     for i in range(5): box(i * 211, 65, 196, 150, "test" if i == 4 else "train", BLUE if i == 4 else "#D9D9D9", 32)
     ax.text(0, 250, "each child tested once, while left out of training", va="center", fontsize=28)
     ax.annotate("", (520, 385), (520, 290), arrowprops=dict(arrowstyle="-|>,head_width=.8,head_length=1", lw=6, color=DARK))
