@@ -151,11 +151,13 @@ All of these use a simple screen (words per sentence + age, trained on ENNI, our
 | One sentence rule closes the gap between labs | Passed by plan, built into the rule | Retracted | ISS-42 R3 |
 | Story, not position, moves the flags (ENNI) | 11 points, p = 0.028 | Passed | ISS-43 S1 |
 | Self-setup screen in Russian (pass 0.75) | 0.60 [0.47, 0.73] | Failed | ISS-45 |
+| Self-setup screen on real recordings (pass 0.75, lose at most 0.07) | 0.84 [0.78, 0.91] vs 0.82 typed | Passed | ISS-50 |
+| Self-setup screen replaces the trained one in English (lose at most 0.03 on recordings) | Lost 0.036 | Failed | ISS-50 |
 | Mix of stories more consistent than one | +0.08, p = 0.059 | Failed | ISS-43 S2 |
 | "Marker depends on language type" (July) | Mandarin contradicted it | Retracted | ISS-16 |
 
 What the list teaches: sorting children survives most moves, the cutoff does not, and the story is one thing that
-moves it. Lead with that, not with the count (3 passed of 14, plus 2 retractions). Be ready to say that the board's
+moves it. Lead with that, not with the count (4 passed of 16, plus 2 retractions). Be ready to say that the board's
 first four hypotheses (summer and fall) did not have pass marks set in advance; this list covers tests that did.
 Showing it shows you did not only keep what worked.
 

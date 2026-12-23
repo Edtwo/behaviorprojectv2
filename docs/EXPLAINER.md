@@ -436,7 +436,7 @@ and a **non-diagnostic** recommendation. It reuses the exact validated pieces (`
 | "Why subordinate clauses, not tense?" | Tense deficit resolves by school age; deficit shifts to syntax | ext_morphprofile | Rice & Wexler 1996 |
 | "Why a different feature in Cantonese?" | We retracted that idea: Mandarin contradicted it (ISS-16) | ext_multilingual | Klee 2004 |
 | "Your German delay AUC 0.99 seems high." | It was an age confound; age-matched 0.90, but age alone still scores 0.71 there | ext_crosslingual_delay | ISS-15 |
-| "What are the limitations?" | (name them yourself: few young distinct children per language, CI≠SLI, screen not diagnosis, new tool not tested on recordings, failed in Russian, unfair flags) | Part 0 | USPSTF 2024 |
+| "What are the limitations?" | (name them yourself: few young distinct children per language, CI≠SLI, screen not diagnosis, new tool tested on recordings from one lab only, failed in Russian, unfair flags) | Part 0 | USPSTF 2024 |
 
 ## Part 3b — Deeper answers to the questions judges actually ask
 *Longer, out-loud answers to the hard ones. Practice saying these in your own words.*
@@ -492,8 +492,9 @@ our own confound is the point.
 
 **"The transcripts are made by researchers. Would this work on real-world recordings?"**
 Our **first** screen was tested on 290 real recordings of school-age children: AUC 0.88 with nobody helping, against 0.82
-from typed transcripts of the same children. The **new self-setup** screen has not been tested on recordings yet, and our
-locked plan called for that test. Home recordings of toddlers are much harder, because parents get counted as the child.
+from typed transcripts of the same children. The **new self-setup** screen passed
+its planned recordings test (0.84, against 0.82 typed; 75% caught, 23% of typical children flagged), but the first screen did
+a little better on the same recordings. Home recordings of toddlers are much harder, because parents get counted as the child.
 
 **"Could this be biased against certain dialects or backgrounds?"**
 Yes, and we measured it. In the USA the new tool flagged 34% of typical Black children and 19% of typical white children
