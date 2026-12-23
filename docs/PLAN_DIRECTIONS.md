@@ -1,0 +1,34 @@
+# Which direction next? Keep-or-drop rules, fixed before running (2026-12-23)
+
+Written by Claude (AI) as an analysis plan for the code, not as the students' research plan. Committed before any script below existed.
+
+**What stays the same:** a free tool that listens to a child's story, compares it with typical local children, and says who
+needs a closer look. **What may change:** how it is set up, what it measures, how it is used.
+
+**Honest status:** Canada (ENNI) and USA (Gillam) have been analysed many times. Anything found on them is development, not
+proof. Trying several directions raises the chance that one looks good by luck, so every direction tried is reported.
+
+## Dropped now, without another try
+| Direction | Why |
+|---|---|
+| Rescue the Russian or Dutch result | Russian was locked and failed. No second try. |
+| Another fix for the Black-white gap in flags | Tried three ways, none clear. 40 typical and 26 impaired Black children are too few to settle it. It stays a stated limit. |
+| Moving the flag line | No line reaches 80% caught and 80% cleared. |
+
+## Tested now
+Baseline for all: the present tool (T2, 60 typical children, three stories, own 20% line), same 200 random setups for both versions,
+scored only on children left out of the setup. Each must hold in BOTH Canada and USA. Intervals resample children.
+
+| Direction | Keep only if | Otherwise |
+|---|---|---|
+| **D1 Smarter line.** Replace the counted 20th percentile with a line calculated from the setup group's average and spread; second version also borrows the age slope and spread from the other country, so local children set only the level | the smallest setup where 9 in 10 groups flag within 10 points of 20% is 40 or fewer (now: about 72 in Canada, more than 75 in the USA), and at 60 children the share caught is no more than 3 points lower | drop |
+| **D2 Second look.** Only children flagged on their first story or stories tell more, and stay flagged only if low again | typical children flagged at the end fall by at least 7 points against the one-time tool, and the share caught falls by no more than 3 points | drop |
+| **D3 Better measure.** Add one automatic measure learned from typical children only. At most six candidates, listed in the script before any score | average AUC rises by at least 0.03 in both, with the 95% interval of the gain above 0 in both, after correcting for the number tried | drop |
+
+One run per direction after bug tests. No changing a rule after seeing a score. A direction that misses is dropped, not tuned.
+
+## Then
+- A survivor is checked by a second agent who tries to break it.
+- D1 needs only typical children to test, so if it survives it gets a fresh test in languages this tool has never scored,
+  with its own pass mark committed first.
+- Fresh judges score the project only after something real has changed.
