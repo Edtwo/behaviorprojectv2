@@ -24,7 +24,7 @@
 
 **A:** *(panel 6)* And a new school wouldn't need any diagnosed kids to set it up, just about 60 typical ones. We learned that the hard way. With our earlier version, a flag line set in Canada caught only 30 percent of the American kids with a problem. A line set on 60 local kids caught 57. It's like a growth chart. You need one that fits the children in front of you.
 
-**B:** *(panel 7)* So what does a flag mean? Out of 100 American kids, about 7 have a problem. In our practice numbers it catches 5 of them, and it flags about 26 others too. So a flag means "look closer." It's never a diagnosis.
+**B:** *(panel 7)* So what does a flag mean? Out of 100 American kids, about 7 have a problem. In our practice numbers it catches 5 of them, and it flags about 26 others too. So a flag means "look closer." It's never a diagnosis. We asked a speech therapist here in Allen which mistake worries them more, and they said missing a child. So we checked a more careful line. In one American group it caught 84 percent instead of 72. In the other it barely helped, and it flags more typical kids. So that's a choice each school would have to make.
 
 **A:** *(panel 8)* Here's what isn't solved yet. The computer mishears kids with DLD more often, and that alone scores 0.90. When we only compared kids who were misheard about equally, our score was 0.80. It also flags more typical Black children than white children, and that has to be fixed before anyone uses it. And we haven't tested word surprise on brand new children yet. That's next, and our pass mark is already set.
 
@@ -40,7 +40,7 @@
 
 1. **B:** This is running live, right on this laptop. *(Press "He ran", then "He runned".)* I only changed one word. See it jump?
 2. *(Press "Shuffle the words".)* Same words, random order, and the average goes up. So it isn't just counting words. It's using the order.
-3. *(Press "Very short sentences", then "Check this story".)* It says "worth a closer look," and it was sure after 54 words, so it stopped there.
+3. *(Press "Very short sentences", then "Check this story".)* It says "worth a closer look," and it was sure after 54 words, so it stopped there. *(Point to "To bring to a speech therapist".)* These questions came from a real speech therapist. We asked what they'd want to know.
 4. *(Press "A close call", then check.)* This one's near the line, so it kept listening until word 155. Want to type your own?
 
 **If a judge types a story full of mistakes and gets "No flag":** "It noticed the words, they're the red ones. But it averages three things, and the long sentences outweighed them. That's a real limit, and it's one reason a specialist still has to check."
@@ -165,6 +165,12 @@ The 0.84 is the same tool with word surprise taken out: just sentence length and
 
 **36. Hasn't someone already done this with AI?**
 Yes, flagging DLD from transcripts isn't new. A 2025 ISEF project from Plano did it, and so have research teams. Here's what we add. We use word surprise, and we showed it depends on word order. It needs only 60 typical kids to set up, not kids with a diagnosis. And it stops listening once it's sure. *(Their 92% is accuracy, and our 0.92 is a sorting score. They aren't the same thing, so never compare them. Read [their abstract](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26551) before the fair.)*
+
+**37. Did you talk to a professional?**
+Yes. Johnathan emailed Sydney Perricone, a certified speech-language pathologist who directs speech therapy at a clinic in Allen. They said DLD is under-diagnosed and easily missed, and that they'd be much more concerned about missing a child than flagging one who's fine. They also told us what they'd want to see with a result, so we added those questions to the demo. *(Don't say they tested, approved or recommended our tool. They gave advice by email. It's one person's advice, not data.)*
+
+**38. Why not flag more kids, so you miss fewer?**
+You could. If the line lets 3 in 10 typical kids cross instead of 2 in 10, it catches 84 percent instead of 72 in our first US group, 89 instead of 85 in Canada, but only 73 instead of 70 in our second US group. The cost is more false flags, and more typical Black children flagged: 54 percent instead of 42 in the first group. These are practice numbers. Our next test keeps 2 in 10, because we locked that first.
 
 ---
 
