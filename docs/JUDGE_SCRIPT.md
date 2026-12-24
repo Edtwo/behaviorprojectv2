@@ -26,7 +26,7 @@
 
 **B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we counted only the words it heard right. It still got 0.90.
 
-**A:** *(panel 7, the chart)* And this is the newest part. Those recordings run about eight and a half minutes. But if a child is nowhere near the line, why keep going? So every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. It needed about 4 minutes instead of eight and a half, and it gave the same answer as the whole recording 99 percent of the time.
+**A:** *(panel 7, the chart)* And this is the newest part. Those recordings run about eight and a half minutes. But if a child is nowhere near the line, why keep going? So every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. In practice runs it needed about 4 minutes instead of eight and a half, and it gave the same answer as the whole recording 99 percent of the time.
 
 **B:** It doesn't need any diagnosed kids to set up, just about 60 typical ones. That's something a school could collect. And it can all run on one laptop, so a child's words never have to leave the school.
 
