@@ -73,7 +73,7 @@ Our first version scored 0.74 on 403 new US children, and our mark was 0.75. So 
 7 of 26. We wrote each rule first, and the binder has all of them. Four of the 7 use the same recordings, so they aren't four separate proofs: version one, a copy set up on 60 typical kids, and two for version two. Two more show the story itself changes who gets flagged, and one shows flags stay even across ages. The failures told us what to fix, like setting the line locally.
 
 **5. Is it fair to every child?**
-Not yet. With word surprise it wrongly flagged 42 percent of typical Black children in one US group and 28 percent in the other, against 17 and 19 percent of white children. It also got a bit worse than before. Part of it may be dialect. We rewrote typical kids' stories using four forms of dialect grammar, and in the first US lab false flags went up 5 points. But the gap there is 25 points, so most of it is something else. We also tried five fixes and none worked. Most of the gap in that lab was there before we added word surprise. Nobody should use it until that's fixed.
+Not yet. With word surprise it wrongly flagged 42 percent of typical Black children in one US group and 28 percent in the other, against 17 and 19 percent of white children. It also got a bit worse than before. Dialect could be a small part of it. We rewrote typical kids' stories using four forms of dialect grammar every time they could fit, which is more than anyone really does. In the first US lab, false flags went up 5 points. The gap there is 25 points, so those four forms don't explain most of it. We also tried five fixes and none worked. Most of the gap in that lab was there before we added word surprise. Nobody should use it until that's fixed.
 
 **6. Does it work in other languages?**
 We haven't shown that. Dutch scored 0.72 and Russian 0.60, and both missed 0.75. So it gives no flag outside English. Word surprise only works in English right now.
@@ -127,7 +127,7 @@ It's possible, because some of these transcripts are public. It wouldn't have kn
 We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters. We also looked at words that experts had marked as mistakes. They were more surprising than the same kid's other words 96 percent of the time in Canada and 71 percent in a US lab. But leaving those words out didn't change the score, so it's picking up more than mistakes.
 
 **23. So is the 0.92 about language, or about unclear speech?**
-Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. If we only count words it heard right, version two gets 0.90. From typed stories, where nothing is misheard, it gets about 0.89. So most of it holds up without the mishearing.
+Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. If we count word surprise only on the words it heard right, version two gets 0.90. From typed stories, where nothing is misheard, it gets about 0.89. So most of it holds up without the mishearing.
 
 **24. Would a child get the same answer twice?**
 Usually. We split each child's stories in half. Both halves gave the same answer for 86 percent of kids in Canada, 77 percent in one US group and 73 percent in the other. That's a reason to use whole stories, not short bits.
@@ -138,7 +138,7 @@ Usually. We split each child's stories in half. Both halves gave the same answer
 
 Judges will read the board while you talk, so the script has to match it.
 
-- **0.88 is version one, 0.92 is version two.** Both are on the same recordings. Every time you say 0.92, say the catch too: the computer mishears kids with DLD more often, and with only the words it heard right it's 0.90.
+- **0.88 is version one, 0.92 is version two.** Both are on the same recordings. Every time you say 0.92, say the catch too: the computer mishears kids with DLD more often, and with word surprise counted only on words it heard right, it's 0.90.
 - **55 to 70 is the fair comparison** for word surprise. Don't say 57 to 70. Those are two different setups.
 - Say **"practice runs"** for word surprise on typed stories. On recordings it passed two rules we wrote first, on children used before. Don't call that a test on new children.
 - Say **"language problem"** for the new US children, and **"DLD"** for Canada.

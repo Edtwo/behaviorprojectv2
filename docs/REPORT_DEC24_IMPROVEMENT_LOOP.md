@@ -2,7 +2,20 @@
 
 > Written by Claude (AI). Practice results use children we have already used, so none of them is proof. Newest status first.
 
-**Status: all seven research agents are back. Both rounds are finished.**
+**Status: finished. Seven research agents, two rounds of tests, two rounds of judging. The loop stopped because the weekly limit was close (86% used).**
+
+## Short version
+- **Biggest gain:** version 2 (with word surprise) passed both rules we set before running it on the 290 recordings: 0.92 against 0.84 without word surprise. The catch: the computer mishears children with DLD more often, and that alone scores 0.90.
+- **Biggest problem, still open:** version 2 wrongly flags 42% of typical Black children in the first US lab, against 17% of white children. Five fixes failed. Four forms of dialect grammar explain at most about 5 of those 25 points.
+- **Judges (AI, project only, out of 75):** morning board against the one before it, 58 and 59 against 56 and 56. Board with round 2 against the morning board, 57 and 57 against 56 and 55. The second gain (+1 and +2) is small enough to be noise. The same morning board got 58 and 59 in one round and 56 and 55 in the next, so read only the difference inside a round.
+- **After that, both judges' corrections were made on the board. That last version has not been scored.**
+
+## Waiting for Mihir and Johnathan
+1. Lock version 2 with a pass mark (0.80 suggested) and a fairness limit before any new data arrives?
+2. Push these commits to the public GitHub? Nothing from today has been pushed.
+3. Does Johnathan agree to lead with the tool?
+4. Was the email to the Australian lab sent? The board and script say it was, but it is not in the connected Gmail.
+5. The board and script text are AI drafts. ISEF does not allow that in the final version, so both need rewriting in your own words.
 
 ## Done today before the loop
 - Seven agents searched for new languages: nothing open is big enough. Six research teams emailed.
@@ -16,11 +29,11 @@
 | 3 | Story content score that learns the story's usual words from local typical children | Creativity agent | Average score 0.009 lower [-0.021, +0.003] | No |
 | 4 | Control: is word surprise just "uses rare words"? | Execution agent | No. Rarity instead of surprise scores 0.847, 0.777, 0.760 against 0.902, 0.837, 0.797 (Canada, first US lab, new US). In the new US group the range just reaches zero | Yes, it answers a question judges will ask |
 | 5 | Grammar mistakes judged by what is normal locally | Language agent | US average +0.019 [0.002, 0.035]; needed 0.02. Flags more typical Black children (gap 0.26 to 0.37 in the first US lab) | No |
-| 6 | Version 2 on the 290 real recordings (two rules, counted in the tally) | Claude, speech agent | **Both passed.** 0.92 [0.87, 0.96] against 0.84 without word surprise. But the machine mishears children with DLD twice as often, and that alone scores 0.90. Only counting words heard right: 0.90, still 0.06 better | Yes, always with the catch |
+| 6 | Version 2 on the 290 real recordings (two rules, counted in the tally) | Claude, speech agent | **Both passed.** 0.92 [0.87, 0.96] against 0.84 without word surprise. But the machine mishears children with DLD twice as often, and that alone scores 0.90. With surprise counted only on words heard right: 0.90, still 0.06 better | Yes, always with the catch |
 | 7 | Control: same words in shuffled order | Computing and execution agents | Scores drop 0.07 to 0.13, and the whole gain disappears. The model really uses word order | Yes |
 | 8 | The model reads local typical stories before scoring a child | Fairness agent | No change at all (0.000) | No |
 | 9 | Do the two halves of a child's stories give the same answer? | Execution agent | Same answer for 86% (Canada), 77% and 73% (US groups). Steady in Canada only | Yes, as a limit |
-| 10 | Can dialect grammar alone cause false flags? Typical children's stories rewritten with four dialect forms | Fairness agent | Yes, but only partly. Flags rose 5 points in the first US lab and 12 in Canada when used at every chance, 1 and 4 points at 1 chance in 4. The real gap in that US lab is 25 points | Yes, it is the first real answer to "why" |
+| 10 | Can dialect grammar alone cause false flags? Typical children's stories rewritten with four dialect forms | Fairness agent | It can cause some, but these forms explain little of the gap. Flags rose 5 points in the first US lab and 12 in Canada when used at every chance, 1 and 4 points at 1 chance in 4. The real gap in that US lab is 25 points | Yes, it is the first real answer to "why" |
 | 11 | Are words experts marked as mistakes more surprising? | Execution and speech agents | Yes: 96% of the time in Canada, 71% in the first US lab. But leaving those words out does not change the score | Yes, in the script. It must be said with its second half |
 
 ## What the research changed about our claims
