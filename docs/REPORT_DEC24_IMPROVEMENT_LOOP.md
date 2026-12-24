@@ -2,7 +2,7 @@
 
 > Written by Claude (AI). Practice results use children we have already used, so none of them is proof. Newest status first.
 
-**Status: all seven research agents are back. Round 1 is finished.**
+**Status: all seven research agents are back. Both rounds are finished.**
 
 ## Done today before the loop
 - Seven agents searched for new languages: nothing open is big enough. Six research teams emailed.
@@ -20,6 +20,8 @@
 | 7 | Control: same words in shuffled order | Computing and execution agents | Scores drop 0.07 to 0.13, and the whole gain disappears. The model really uses word order | Yes |
 | 8 | The model reads local typical stories before scoring a child | Fairness agent | No change at all (0.000) | No |
 | 9 | Do the two halves of a child's stories give the same answer? | Execution agent | Same answer for 86% (Canada), 77% and 73% (US groups). Steady in Canada only | Yes, as a limit |
+| 10 | Can dialect grammar alone cause false flags? Typical children's stories rewritten with four dialect forms | Fairness agent | Yes, but only partly. Flags rose 5 points in the first US lab and 12 in Canada when used at every chance, 1 and 4 points at 1 chance in 4. The real gap in that US lab is 25 points | Yes, it is the first real answer to "why" |
+| 11 | Are words experts marked as mistakes more surprising? | Execution and speech agents | Yes: 96% of the time in Canada, 71% in the first US lab. But leaving those words out does not change the score | Yes, in the script. It must be said with its second half |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".

@@ -73,7 +73,7 @@ Our first version scored 0.74 on 403 new US children, and our mark was 0.75. So 
 7 of 26. We wrote each rule first, and the binder has all of them. Four of the 7 use the same recordings, so they aren't four separate proofs: version one, a copy set up on 60 typical kids, and two for version two. Two more show the story itself changes who gets flagged, and one shows flags stay even across ages. The failures told us what to fix, like setting the line locally.
 
 **5. Is it fair to every child?**
-Not yet. With word surprise it wrongly flagged 42 percent of typical Black children in one US group and 28 percent in the other, against 17 and 19 percent of white children. It also got a bit worse than before. It may be partly dialect, but we haven't shown that. We tried five fixes and none worked. In the first US lab, most of the gap was there before we added word surprise. Nobody should use it until that's fixed.
+Not yet. With word surprise it wrongly flagged 42 percent of typical Black children in one US group and 28 percent in the other, against 17 and 19 percent of white children. It also got a bit worse than before. Part of it may be dialect. We rewrote typical kids' stories using four forms of dialect grammar, and in the first US lab false flags went up 5 points. But the gap there is 25 points, so most of it is something else. We also tried five fixes and none worked. Most of the gap in that lab was there before we added word surprise. Nobody should use it until that's fixed.
 
 **6. Does it work in other languages?**
 We haven't shown that. Dutch scored 0.72 and Russian 0.60, and both missed 0.75. So it gives no flag outside English. Word surprise only works in English right now.
@@ -124,7 +124,7 @@ A lot of it. On its own it scored 0.69, 0.80 and 0.82. Version two scored 0.80, 
 It's possible, because some of these transcripts are public. It wouldn't have known which kids had a disorder. The test on new, private stories would settle that.
 
 **22. Is word surprise just counting rare words, or mistakes in typing?**
-We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters, which is what grammar is about.
+We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters. We also looked at words that experts had marked as mistakes. They were more surprising than the same kid's other words 96 percent of the time in Canada and 71 percent in a US lab. But leaving those words out didn't change the score, so it's picking up more than mistakes.
 
 **23. So is the 0.92 about language, or about unclear speech?**
 Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. If we only count words it heard right, version two gets 0.90. From typed stories, where nothing is misheard, it gets about 0.89. So most of it holds up without the mishearing.
