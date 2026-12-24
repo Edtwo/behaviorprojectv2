@@ -115,7 +115,7 @@ Two things. The new version hasn't been tested on new children, and it isn't fai
 English, because version two only works in English. We asked a lab in Australia that has stories from 129 typical children and 91 with DLD, and a US team whose study had 538 children tell stories. We're waiting to hear back. *(Johnathan: only say Australia if you did send that email. Change this if anyone replies.)*
 
 **20. Does sentence length do most of the work?**
-A lot of it. On its own it scored 0.69, 0.80 and 0.82. Version two scored 0.80, 0.84 and 0.90. That's 0.07 better on average, but only 0.04 better in our first US lab. On the recordings, length alone got 0.88 and version two got 0.92. The board shows all of these.
+A lot of it. On its own it scored 0.69, 0.80 and 0.82. Version two scored 0.80, 0.84 and 0.90. That's 0.07 better on average, but only 0.04 better in our first US lab. On the recordings, length alone got 0.88 and version two got 0.92. The board shows all of these. *(If a judge says the chart's numbers don't average to 0.07 or 0.05: we averaged before rounding. The exact averages are 0.073 over length alone and 0.053 from adding word surprise.)*
 
 **21. Could the language model have read these stories before?**
 It's possible, because some of these transcripts are public. It wouldn't have known which kids had a disorder. The test on new, private stories would settle that.
