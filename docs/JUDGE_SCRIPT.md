@@ -12,7 +12,7 @@
 
 ## The pitch
 
-**A:** *(point to the title)* Hi, I'm ___, and this is ___. Picture a classroom of thirty kids. About two of them have a language disorder called DLD. Learning and using language is hard for them. In one US study, only 29 percent of kindergartners who had it had parents who'd been told. So most of those families didn't know.
+**A:** *(point to the title)* Hi, I'm ___, and this is ___. Picture a classroom of thirty kids. About two of them have a language disorder called DLD. Learning and using language is hard for them. In one US study, only 29 percent of kindergartners who had it had parents who'd been told. That's fewer than 1 in 3.
 
 **B:** *(panel 1)* Finding it usually takes a specialist, one child at a time. So we asked: could a computer do the first check, just from a child telling a story?
 
@@ -42,7 +42,7 @@
 
 ## If you only get 20 seconds
 
-About 2 kids in every classroom have a language disorder, and many families haven't been told. We built a first check that needs only a story and a laptop. It scored 0.88 on 290 real recordings, and our newest measure raised the score in all three English groups we tried.
+About 2 kids in every classroom have a language disorder, and many families haven't been told. We built a first check that needs only a story and a laptop. It scored 0.88 on 290 real recordings, and in practice runs our newest measure raised the score in all three English groups we tried.
 
 ---
 
@@ -51,7 +51,7 @@ About 2 kids in every classroom have a language disorder, and many families have
 Answer first, then stop talking. One or two sentences is enough.
 
 **1. Did you use AI? Who wrote the code?**
-Yes. An AI called Claude wrote the analysis code, the web page and the graphs. It's cited on the board and we have a log. What we did ourselves was ___. *(Fill this in only with things you really did. Each of you needs your own answer.)*
+Yes. An AI called Claude wrote the analysis code, the web page and the graphs. It's cited on the board and we have a log. What we did ourselves was ___. *(Fill this in only with things you really did. Each of you needs your own answer. Export the log first: `scripts/export_ai_log.py`.)*
 
 **2. Is word surprise proven?**
 Not yet. Those were practice runs on children we'd already used, and we picked that version after seeing the scores. A larger version did meet a rule we wrote first: it had to gain 0.03 and it gained 0.07. We also haven't tried it on recordings yet. The one-time test on new children comes next.
