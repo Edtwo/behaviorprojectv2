@@ -81,22 +81,27 @@ which it was.
 - What would happen to Child 2 if the 60 children were all from a place where short sentences are normal?
 
 
-## Part 5: check the code on 12 real stories (about 2 hours, split it)
+## Part 5: check the code on 30 real stories (about 2 to 3 hours each, split it over a few days)
 
-Judges asked for this more than anything else you can still add. The program picks 12 random stories from the Canadian
-data, without telling you who has a diagnosis. You count first. The code's answers stay hidden until every row is filled.
+Every judge in the last two rounds asked for this. It is worth more than anything else you can still add, because it is
+the one part of the project an AI cannot do for you. The program picks 30 random stories from the Canadian data and does
+not tell you who has a diagnosis. **You both count all 30, alone.** The code's answers stay hidden until both of you are done.
 
 ```bash
 .venv/bin/python src/hand_check_real.py
 ```
 
-Count from `data/hand_check/worksheet.txt` (the rules are at the top) and fill in `data/hand_check/answers.csv`. Then:
+Count from `data/hand_check/worksheet.txt` (the rules are at the top). Mihir fills in `data/hand_check/answers_mihir.csv`,
+Johnathan fills in `data/hand_check/answers_johnathan.csv`. Then:
 
 ```bash
 .venv/bin/python src/hand_check_real.py --mark
 ```
 
-- Each of you counts all 12 alone, or at least 3 in common, so you can also say how often the two of you agree.
-- Report the first result, whatever it is ("exact on _ of 12"). A mismatch you can explain is a good answer in an interview.
+It compares the two of you, then each of you with the code: how often the counts were the same, the average difference,
+and an agreement score (ICC, 1 = the same every time).
+
+- Report the first result, whatever it is. A mismatch you can explain is a good answer to a judge.
 - If the code turns out to be wrong somewhere, that is a real finding: write it down and tell the AI.
 - Do not post the worksheet or paste it into a chat. It holds children's words.
+- The stories come from TalkBank, so if you work on two computers, move the files by USB stick, not by a public link.
