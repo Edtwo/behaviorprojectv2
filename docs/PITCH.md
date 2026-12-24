@@ -1,5 +1,7 @@
 # FirstWords: the pitch
 
+> **Older pitch, kept for its answers only.** The current one, which matches the new board, is [JUDGE_SCRIPT.md](JUDGE_SCRIPT.md). Don't mix the two: this page is about an earlier version of the tool with different numbers.
+
 > **Updated 2026-12-22 for the self-setup tool.** Practice material written by Claude (AI). Say it in your own words and
 > log it with your other AI use. Numbers for the new tool are in `results/story_screen_*.csv` (setup, followup, followup2, borrowed, checks, russian, size, line, cost, audio); the four dropped directions are in `results/direction_*.csv`. First-screen numbers are in `results/reset_60.csv` and `results/enni_audio.csv`; the older lines at the bottom are recorded in `PROJECT_HANDOFF.md`. Outside sources to name are in `docs/SOURCE_SHEET.md`.
 > The tool now asks for **three stories**, so the Canada numbers are 0.84, 75% and 21%. The older 0.86, 80% and 23% came from
@@ -113,7 +115,7 @@ Shape: **problem, what broke, our question, the tool (demo), what held, what fai
 
 > **Ask first.** The Dallas page says no prototypes at the booth, but allows a video on a battery device. Ask the fair in writing whether a live offline demo is allowed, and whether a judge may type or speak into it. Make a short screen recording as the safe version. ISEF does not allow internet at the booth unless it is approved ahead of time.
 >
-> The steps below show the **first** screen (`index.html`). The self-setup screen is `setup.html`: press the button for example children, then type three made-up stories.
+> The steps below show the **first** screen (`screen.html`). The self-setup screen is `setup.html`: press the button for example children, then type three made-up stories.
 
 **Use the web demo on the laptop, in this order (about 60 seconds):**
 1. **Drag in a typical child's transcript** (demo/transcripts/typical_1_age103mo.cha). The result is not elevated: 78th percentile for sentence length.

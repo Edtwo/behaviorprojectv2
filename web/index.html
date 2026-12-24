@@ -1,71 +1,18 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FirstWords Screen</title>
-<meta name="description" content="Screen a child's language from a transcript, typed sentences, or a recording. Runs entirely in your browser.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FirstWords: word surprise</title><meta name="description" content="See how unexpected each word in a story is to a computer, and how that helps flag language disorder.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237b6fce'/%3E%3Cpath d='M7 23 L12 17 L17 19 L25 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="wrap">
- <div class="head">
-  <h1>FirstWords: Language Screen</h1>
-  <p>Screen a child's language from a transcript, typed sentences, or a recording. Everything runs on this device; nothing is uploaded. A screening aid, not a diagnosis.</p>
- </div>
- <div class="body">
-  <p class="hint" style="margin-top:0"><b>This page runs our earlier version 1.</b> It looks at sentence length and different words, not at mistakes like "runned". Version 2 also scores how unexpected each word is. It needs a bigger language model, so it runs on our laptop, not on this page.</p>
-  <p class="hint">This screen was built on Canadian children. <a href="setup.html" style="color:var(--line);font-weight:700">Set it up for the children where you live</a></p>
-  <div class="tabs">
-   <button class="tab on" data-tab="file" aria-pressed="true">Transcript or audio file</button>
-   <button class="tab" data-tab="type" aria-pressed="false">Type what the child said</button>
-   <button class="tab" data-tab="rec" aria-pressed="false">Record</button>
-  </div>
-
-  <div id="tab-file" class="card"><div class="label">Drop a file</div><div class="pad">
-   <div id="drop" role="button" tabindex="0">Drag a <b>.cha</b> transcript or an audio file here, or tap to choose one.</div>
-   <input id="file" aria-label="Transcript or audio file" type="file" accept=".cha,audio/*" class="hidden">
-   <div class="hint">CHILDES transcripts (.cha) read the child's age from the file. Audio is transcribed on this device.</div>
-  </div></div>
-
-  <div id="tab-type" class="card hidden"><div class="label">Type the child's sentences, one per line</div><div class="pad">
-   <textarea id="typed" aria-label="What the child said, one sentence per line" placeholder="the dog is running&#10;he want the ball&#10;where mommy go"></textarea>
-   <div class="hint">Use the child's exact words, one sentence per line. The screen needs at least 10 sentences. English only for now.</div>
-  </div></div>
-
-  <div id="tab-rec" class="card hidden"><div class="label">Record the child talking</div><div class="pad" style="text-align:center">
-   <button id="recBtn" class="btn">Record</button>
-   <div class="hint">Ask the child to tell a story or describe a picture. Record only the child, because the screen cannot tell voices apart. It needs at least 10 sentences. English only for now.</div>
-   <details class="demo">
-    <summary>No child here? Read a demo script aloud</summary>
-    <p>The screen measures <b>what</b> is said (sentence length and vocabulary), not the voice, so an adult can read a
-     child-style script. Set the age to <b>6 years 0 months</b>, tap Record, read one sentence at a time with a short pause after each, then Stop and Analyze.</p>
-    <div class="scripts">
-     <div><b>Script A: on track for age 6</b><ol>
-      <li>The boy had a pet frog.</li><li>At night the frog got out.</li><li>The jar was empty in the morning.</li>
-      <li>He looked inside his boots.</li><li>The dog got stuck in the jar.</li><li>They went outside to find it.</li>
-      <li>An owl flew out of the tree.</li><li>A deer carried the boy away.</li><li>They fell into the pond.</li>
-      <li>Then they found the frog family.</li></ol></div>
-     <div><b>Script B: short, simple sentences (screens as a delay)</b><ol>
-      <li>The boy has a frog.</li><li>The frog is in a jar.</li><li>The boy is sleeping.</li><li>The frog gets out.</li>
-      <li>The boy looks.</li><li>He looks in the boot.</li><li>The dog looks too.</li><li>The dog falls down.</li>
-      <li>They go outside.</li><li>They look and look.</li><li>They see the frog.</li><li>The boy is happy.</li></ol></div>
-    </div>
-   </details>
-  </div></div>
-
-  <div class="row">Child's age:
-   <input id="yrs" aria-label="Child's age, years" type="number" min="1" max="12" value="5"> years
-   <input id="mos" aria-label="Child's age, extra months" type="number" min="0" max="11" value="0"> months</div>
-  <div id="chosen" class="hint"></div>
-  <div id="modelStatus" class="hint"></div>
-  <button id="go" class="btn big">Analyze</button>
-  <div id="status" role="status"></div>
-  <div id="result"></div>
- </div>
- <div class="foot">Prototype for research and science-fair demonstration. Words-only screen (sentence length, vocabulary diversity, age) trained on public CHILDES transcripts; on 360 children it never saw it scored AUC <span id="aucTxt">0.86</span> and caught about 9 in 10 children with a language disorder, but wrongly flagged about 4 in 10 without one. Our poster uses a stricter line, set to wrongly flag about 2 in 10. In two United States groups, that stricter Canadian line caught only 30% and 42% of children with a language problem, so the line has to be reset for each new place. After a reset, typical Black children were still flagged more often than typical white children. The delay flag is validated for ages 4 to 10 only, and reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab. That test ran entirely on our laptop, with a larger speech recognizer than a web page can comfortably load. This page uses a smaller one, which we have only tried on five typical toddlers. Not a diagnosis: talk to a speech-language pathologist about any concern.</div>
-</div>
-<script type="module" src="app.js"></script>
-</body>
-</html>
+<style>.bars{display:flex;flex-wrap:wrap;gap:6px 4px;align-items:flex-end;background:#fff;border-radius:6px;padding:14px;color:#1a1a1a}.bars span{display:flex;flex-direction:column;align-items:center;font-size:14px}.bars i{display:block;width:100%;min-width:22px;background:#0072bd;border-radius:3px 3px 0 0}.bars small{font-size:11px;color:#444}.bars .hi i{background:#a2142f}.bars .hi{font-weight:700}.bars .off{opacity:.4}.bars.large span{font-size:19px}.bars.large i{min-width:52px}.bars.large small{font-size:15px;font-weight:700}
+.btn.alt{background:#fff;color:var(--ink)}.btn.on{outline:4px solid #D55E00}table{border-collapse:collapse;width:100%;background:#fff;color:#1a1a1a;font-size:15px}td,th{padding:7px 10px;border-bottom:1px solid #ccc;text-align:left}a{color:var(--line);font-weight:700}input[type=text]{width:100%;font-size:16px;padding:9px;border:2px solid var(--line);border-radius:5px;margin:10px 0;color:var(--ink)}svg{display:block;width:100%;height:auto;background:#fff;border-radius:6px}</style></head><body>
+<div class="wrap"><div class="head"><h1>FirstWords</h1><p>A child tells a story. The computer checks sentence length, word variety and word surprise, and says who may need a closer look.</p></div><div class="body">
+<p class="hint" id="mode" style="margin-top:0"></p>
+<div class="card"><div class="label">1. Word surprise: how unexpected is each word?</div><div class="pad">
+<div class="row"><button class="btn alt" data-w="ran">He ran</button><button class="btn alt" data-w="runned">He runned</button><button class="btn alt" id="mix">Shuffle the words</button></div>
+<input id="line" class="hidden" type="text" maxlength="300" aria-label="A sentence"><button class="btn hidden" id="score" style="margin-bottom:10px">Score my sentence</button><div id="words" role="status"></div></div></div>
+<div class="card"><div class="label">2. Check a story</div><div class="pad"><div class="row" id="picks"></div>
+<div class="row">Age: <input id="y" type="number" min="4" max="9" value="6" aria-label="Age, years"> years <input id="m" type="number" min="0" max="11" value="0" aria-label="Age, extra months"> months</div>
+<textarea id="t" aria-label="Story, one sentence per line"></textarea><button class="btn big" id="go">Check this story</button><div id="msg" class="hint" role="status"></div></div></div><div id="out"></div>
+<p class="hint" id="more"></p></div>
+<div class="foot">Not a diagnosis, and not ready for real use. All stories here are made up. This version has not been tested on new children yet, and it wrongly flags more typical Black children. It can miss a child who uses long sentences with many mistakes. This page compares with one group of 60 typical Canadian children aged 4 to 9 (ENNI, TalkBank) and holds only their averages. With that group it flagged 88 in 100 Canadian children with DLD and 30 in 100 other typical ones; we aim for 20. Word surprise: Qwen2.5-1.5B (Alibaba). Code written with Claude (Anthropic).</div></div>
+<script src="surprise.js"></script></body></html>

@@ -23,7 +23,7 @@ Children used for setup are never judged. AUC = how often a child with DLD score
 
 Per 100 American children: about 7 have DLD; the tool finds 5, misses 2, and also flags 21 typical children.
 
-## Earlier results: the first screen (`web/index.html`, learned from diagnosed children)
+## Earlier results: the first screen (`web/screen.html`, learned from diagnosed children)
 - This original screen uses four measures, so its numbers differ from the comparison screen above. Home lab (Canada, 360 children): AUC 0.86; finds 91%, wrongly flags 36%. New lab (USA, 664 children): still sorts (0.80) but finds only 58% at the old cutoff. That is why we built the self-setup version.
 - 290 real recordings, planned test, nobody helping: AUC 0.88, against 0.82 from typed transcripts of the same children. The self-setup screen also passed its planned recordings test: AUC 0.84 against 0.82 typed, 75% caught, 23% of typical children flagged (already-used children, one lab). It is a little weaker than the first screen on the same recordings (0.88).
 - Dutch, planned test: AUC 0.72, needed 0.75, failed. UK teenagers: 0.70.
@@ -114,7 +114,7 @@ themselves; the fair does not allow AI to write those. `scripts/export_ai_log.py
 │   ├── ext_dutch_transfer.py       # Dec 2026: English screen on Dutch children (ISS-44, failed its pass mark)
 │   ├── poster_figures_moves.py     # Dec 2026: fig15-fig18 for the new question (--stories: fig18 only)
 │   └── verify_pipeline.py          # no-download smoke test of the CHAT->features pipeline
-├── web/                    # Browser web demo (index.html, app.js, model.json); web/models/ gitignored
+├── web/                    # Web demo: index.html + surprise.js (word surprise, saved made-up examples), screen.html + app.js (earlier version), setup.html; web/models/ gitignored
 ├── scripts/                # fetch_web_model.sh (speech model files for the web demo)
 ├── docs/                   # EXPLAINER, METHODS_WALKTHROUGH, READING_LIST, PITCH, ISEF_SCORECARD, BOARD_REVIEW, INTERVIEW_DRILL
 ├── data/childes/           # the public CHILDES corpora used (CC BY-NC-SA; see data/README.md)
