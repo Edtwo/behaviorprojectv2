@@ -104,6 +104,11 @@ Shape: **problem, what broke, our question, the tool (demo), what held, what fai
   - *One tool across ages.* The same marker, sentence length in word parts, separates late talkers at 2½ and DLD at school age, and a model trained on either age ranks the other (fig12).
 - **"Isn't setting the cutoff from typical kids just norm-referencing?"** Yes, and that is the point: it is how standardized language tests already work, so a clinic can use it. What we showed is that about 30 typical local children are enough to set it reliably, with no diagnosed children needed.
 - **"So late talkers grow up to have DLD?"** We can't say that. We showed the same *measure* separates both groups, not that the same children go on to DLD. That needs following kids over years. Also, "late talker" is defined by small vocabulary at age 2, so some of the 0.92 at 2½ is expected.
+- **"Did you talk to any professionals?"** (Coaching outline; say it in your own words. Point to the box in panel 5.)
+  - We emailed 27 researchers, specialists and clinics. The first real answer came from Sydney Perricone, M.S., CCC-SLP, a speech-language pathologist in Allen.
+  - We asked which mistake is worse. The answer: "I would be much more concerned about missing cases."
+  - What it means for the tool: the setup page already lets a school choose how many typical children to send for a closer look (10, 20 or 35 in 100). The advice supports the higher choice where specialists have time. The cost is more false alarms.
+  - Do not say: that Sydney tested, approved or endorsed the tool, or that we changed the tool because of the email. It is one person's general advice.
 - **"Is this a diagnosis?"** No. It's a screen that says who should see a specialist sooner.
 - **"Who did what / how did you use AI?"** Answer honestly and specifically, matching what you wrote in your references and notebook.
 

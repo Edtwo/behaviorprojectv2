@@ -330,6 +330,10 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-62 | 2026-12-24 | FIRST REAL ADVICE: SYDNEY PERRICONE, M.S., CCC-SLP (Allen), ANSWERED BY EMAIL** | Gave written permission to use name and credentials. Keep the dated email in the binder.
+  - Said missing a child is the bigger worry, and that a family should bring the screening result, daily struggles and how long they have lasted.
+  - Added: quote box in board panel 5, one line in the handout, an interview answer in `docs/PITCH.md`. Board count is now 19 of 24 failed. The tool did not change: the 10, 20 or 35 in 100 choice was already there.
+  - One person's general advice, not an endorsement or a test of the tool.
 - **ISS-61 | 2026-12-24 | ADVICE EMAILS: 27 PEOPLE AND CLINICS ASKED SO FAR, NO REAL ANSWERS YET (two auto-replies)** | 16 earlier, 2 data requests (ISS-60), 9 today, each with one question:
   - Russian measures; measures across languages; how the ALPS children were grouped; children who say too little; bilingual over-flagging; help or harm at under 1 in 5 correct flags; is 80/20 the right goal; which speech recognition mistakes to check first; one measure to add to sentence length.
   - **What may be said:** "we asked 27". Say "we got advice" only after a real reply, and "we changed X because of it" only if X was changed. Keep every reply with its date. Ask before naming or quoting anyone.

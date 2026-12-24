@@ -44,12 +44,12 @@ The usual goal is to catch 80% and wrongly flag no more than 20%. We tried 800 s
 
 For English speakers aged 4 to 9, 60 typical children can start a first screen, but it isn't ready for a school. The biggest lesson was that **a flag line doesn't travel.** Set it somewhere else, and it can miss kids or flag too many.
 
-We've run 24 tests with a pass rule. **Nineteen failed, and we kept every one in our binder,** because they show where this tool should not be used. (Our board says 17 of 22. Two more failed this week: the one above, and one asking whether grammar measures have to be learned locally.)
+We've run 24 tests with a pass rule. **Nineteen failed, and we kept every one in our binder,** because they show where this tool should not be used. (The two newest: the one above, and one asking whether grammar measures have to be learned locally.)
 
 ## What's next
 
 1. Give the 60-child version its own locked test on new English-speaking children.
-2. Get advice from specialists. We just wrote to 27 language researchers, specialists and clinics.
+2. Get more advice. We wrote to 27 researchers, specialists and clinics. Sydney Perricone, M.S., CCC-SLP, a speech-language pathologist in Allen, told us missing a child is the worse mistake (panel 5).
 3. Try it in a school, with approval first. No school, family or clinic has used it yet.
 4. Fix the gap for Black and bilingual children.
 
