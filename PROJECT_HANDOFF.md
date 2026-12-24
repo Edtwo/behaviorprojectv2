@@ -333,6 +333,7 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
 - **ISS-60 | 2026-12-24 | MORE LANGUAGES: TALKBANK CHECKED, NOTHING DOWNLOADED | One corpus fits, and it is under embargo.**
   - Read the public TalkBank index pages (Clinical-Other, narrative, MAIN, Frogs, bilingual). A test needs stories, ages 4 to 9, 60 typical children for setup plus enough left over, and a language disorder group.
   - **Best fit: [Mandarin-SLI](https://talkbank.org/childes/access/Clinical-Other/Mandarin-SLI.html)** (Li Sheng, Hong Kong Polytechnic University, doi:10.21415/t2s3-am62): 83 with DLD, 140 typical, ages 6 to 8, four stories each. Its page says it is under embargo until after December 2027. Do not use it without the contributor's written permission. It would also need a word splitter for Chinese, fixed before any score is seen.
+  - 2026-12-24: the students emailed the contributor to ask for early access, or for a run of our code on their side with totals only. Waiting for an answer.
   - Do not fit: HongKong-SLI (15 with SLI, toy play), Dutch Bol/Kuiken (20 with SLI, typical group is toddlers), Spanish Oviedo (one child with SLI), Hebrew Levy (neurological conditions), French Le Normand (7).
   - Typical-only story sets exist in several languages. They cannot show that the screen catches DLD, so they would not support a new claim.
 - **ISS-59 | 2026-12-24 | JUDGE HANDOUT WRITTEN AND SCORED: 69.75 (71, 69, 69, 70) | `handouts/judge_handout.pdf` and `.md`, practice draft by Claude (AI). The students must rewrite it.**
