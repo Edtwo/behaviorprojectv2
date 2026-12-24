@@ -45,7 +45,7 @@ You said limits can wait for questions, so these aren't in the pitch. The feedba
 
 ## The demo (30 seconds, if they say yes)
 
-**B:** This page runs our earlier version, without word surprise. *(Open "Set up for your community", press "Try it with 60 example children", then type three short made-up stories.)* These 60 are examples. I'll type a story a child might tell. Here's where that child lands. When I close the page, the stories are gone.
+**B:** This page runs our earlier version, without word surprise. *(Open "Set up for your community", press "Try it with 60 example children", then type three short made-up stories, at least 30 words each. The web link and the laptop copy are the same page.)* This example learned from 60 typical Canadian kids. I'll type a story a child might tell. Here's where that child lands. When I close the page, the stories are gone.
 
 ## If you only get 20 seconds
 

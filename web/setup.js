@@ -4,7 +4,7 @@ import { loadASR, onSpeech, recordButton, transcribe } from "./speech.js";
 const $ = id => document.getElementById(id), NEED = 60, FEWEST = 40, KIND = "firstwords-setup-2";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const NAMES = { sentence: "words per sentence", variety: "different words used", checklist: "story words used" };
-let kids = [], place = null, stories = 3;
+let kids = [], place = null, stories = 3, demo = null;   // demo: the ready-made example setup, one per flag share
 const count = () => +$("count").value, ids = n => Array.from({ length: n }, (_, i) => String(i + 1)), title = i => $("name" + i).value.trim() || "Story " + i;
 
 // One name per story, and one box per story in each card. Each box can be typed in or recorded into.
@@ -66,20 +66,22 @@ $("add").onclick = () => {
   const st = told("k"), bad = short(st), missing = ids(count()).filter(i => !st[i]).map(title), so = ` ${kids.length} of ${NEED} children added.`;
   if (missing.length) return say(`Still needed: ${missing.join(", ")}. Setup children tell every story.` + so);
   if (bad) return say(bad + so);
-  kids.push({ age: age("ky", "km"), stories: st }); ids(3).forEach(i => { $("ktext" + i).value = ""; $("kmsg" + i).textContent = ""; }); refresh("Added.");
+  demo = null; kids.push({ age: age("ky", "km"), stories: st }); ids(3).forEach(i => { $("ktext" + i).value = ""; $("kmsg" + i).textContent = ""; }); refresh("Added.");
 };
 $("undo").onclick = () => { if (kids.pop()) refresh("Removed."); };
 $("demo").onclick = async () => {
-  if (kids.length && !confirm("Replace the children you added with the example children?")) return;
-  const d = await (await fetch("demo_children.json")).json(); $("count").value = "3"; stories = 3;
-  kids = d.map(k => ({ age: k.age, stories: Object.fromEntries(k.texts.map((t, i) => [String(i + 1), sentences(t)])) }));
-  $("place").value ||= "Example town"; ids(3).forEach(i => { $("name" + i).value ||= "ENNI story A" + i; }); boxes(); refresh("Example children loaded.");
+  if (kids.length && !confirm("Replace the children you added with the example setup?")) return;
+  let d; try { const r = await fetch("demo_setup.json"); if (!r.ok) throw 0; d = await r.json(); } catch { return say("The example did not load. Check the connection and try again."); }
+  demo = d; kids = []; $("count").value = "3"; stories = 3; $("out").innerHTML = "";
+  $("place").value ||= "Example town"; ids(3).forEach(i => { $("name" + i).value ||= "ENNI story A" + i; }); redo();
+  $("fill").style.width = "100%"; say("Example loaded: what the screen learned from 60 typical Canadian children. Adding a child starts your own setup.");
 };
-const redo = () => { boxes(); if (kids.length) refresh(); else if (place) { place = { ...place, name: $("place").value, stories: ids(count()).map(title), lang: $("lang").value }; show(); } };
+const named = p => ({ ...p, name: $("place").value, stories: ids(count()).map(title), lang: $("lang").value });
+const redo = () => { boxes(); if (kids.length) refresh(); else if (place || demo) { place = named(demo ? demo[$("share").value] : place); show(); } };
 ["place", "lang", "share", "name1", "name2", "name3"].forEach(i => { $(i).onchange = redo; });
 $("count").onchange = () => {
   if ((kids.length || place) && !confirm("Changing the number of stories starts the setup again. Go on?")) { $("count").value = String(stories); return; }
-  stories = count(); kids = []; place = null; boxes(); $("out").innerHTML = ""; refresh();
+  stories = count(); kids = []; place = demo = null; boxes(); $("out").innerHTML = ""; refresh();
 };
 $("check").onclick = () => {
   const st = told("c"), kid = { age: age("cy", "cm"), stories: st }, a = kid.age, bad = short(st), tell = h => { $("out").innerHTML = h; };
@@ -104,7 +106,7 @@ $("file").onchange = async e => {
     const p = JSON.parse(await f.text()), num = Number.isFinite, N = Object.keys(p.norm || {}); if (p.kind !== KIND || !N.length || N.some(n => !Array.isArray(p.lists?.[n]) || !/^[123]$/.test(n))) throw 0;
     if (!N.every(n => Object.keys(NAMES).filter(u => p.norm[n][u]).length === Object.keys(p.norm[n]).length && Object.values(p.norm[n]).every(v => v.length === 3 && v.every(num)))) throw 0;
     if (!Object.values(p.line).every(num) || !p.ages.every(num) || !num(p.share) || p.stories.length !== N.length) throw 0;
-    kids = []; place = p; $("count").value = String(N.length); stories = N.length; p.stories.forEach((t, i) => { $("name" + (i + 1)).value = String(t); });
+    kids = []; demo = null; place = p; $("count").value = String(N.length); stories = N.length; p.stories.forEach((t, i) => { $("name" + (i + 1)).value = String(t); });
     $("place").value = p.name || ""; $("lang").value = p.lang === "en" ? "en" : "other"; $("share").value = p.share; $("fill").style.width = 0; boxes(); $("out").innerHTML = "";
     say("Setup opened. You can check a child now."); show();
   } catch { say("That file is not a FirstWords setup."); }
