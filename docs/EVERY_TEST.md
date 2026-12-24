@@ -4,7 +4,7 @@
 
 Built on 2026-12-23 from PROJECT_HANDOFF.md (issue log 0c and sections 0g, 0h), docs/NEW_DIRECTION.md, docs/PLAN_*.md, the rule text at the top of the scripts, the git history, and results/*.csv. Read only. No transcript was opened. Numbers marked (csv) were checked against the results file; the others come from the log because no results file is in the repo.
 
-> **Totals: 24 tests with a verdict, 5 passed, 19 failed, plus 2 results taken back.** Rows 22 to 25 were added last (Dec 23).
+> **Totals: 26 tests with a verdict, 7 passed, 19 failed, plus 2 results taken back.** Rows 26 and 27 were added last (Dec 24). Four of the 7 passes (rows 7, 16, 26, 27) use the same 290 recordings, so they are not four separate proofs.
 
 ## How the count was checked before rows 22 and 23 were added
 
@@ -19,7 +19,7 @@ Three things a judge should hear with the count, because the plain count hides t
 2. The other "taken back" result (the July language-type idea, ISS-16) never had a pass rule. It is a withdrawn finding, not a test with a rule set first. Strictly, the list of tests with a rule set first has 21 rows: 4 held, 16 failed, 1 taken back.
 3. "Rule set before the run" is shown by a commit made before the result commit for 16 of the 21 rows (often only minutes before, since plan, run and write-up were pushed in one sitting). For the other 5 it rests on the project's own word (see the last column and the notes).
 
-## The table (25 rows, oldest first)
+## The table (27 rows, oldest first)
 
 Proof column: A = plan and rule committed before the result commit. B = rule is written in the script, but the script was first committed together with its result. C = the log says a rule was set first; nothing in the repo shows when.
 
@@ -50,6 +50,8 @@ Proof column: A = plan and rule committed before the result commit. B = rule is 
 | 23 | Typical children are flagged evenly across ages (Croatian, Mandarin, Hebrew) | Dec 23 | Largest gap between age thirds, languages pooled, under 10 points | 6.8 points [1.8, 15.2], 463 children (csv). Hebrew alone: 24 points | Passed when pooled, uneven in Hebrew | ISS-56 B | A |
 | 24 | Screen trained in Canada, used on US children never scored before, run once | Dec 23 | AUC at least 0.75 | 0.740 [0.661, 0.814], 403 children, 50 with a language problem (score plus plan or parent concern, not a clinic diagnosis) | Failed, near miss | ISS-58 | A |
 | 25 | Grammar measures must be learned locally while the core travels (same children, run once) | Dec 23 | Extra loss from borrowing above 0, 95% interval leaves out 0 | +0.007 [-0.034, +0.053] | Failed | ISS-58 | A |
+| 26 | Version 2 (with word surprise) on real recordings, nobody helping | Dec 24 | AUC at least 0.80, lower end of interval at least 0.70 | 0.923 [0.873, 0.960], 290 recordings of 276 children (csv). Caught 90%, flagged 22%. Same recordings as rows 7 and 16. Part of this score comes from the machine mishearing children with DLD more often; see ISS-68 | Passed | ISS-68 | A |
+| 27 | Word surprise still helps on recordings | Dec 24 | At least +0.02 over length and variety, interval above 0 | +0.083 [0.036, 0.130] (csv). Counting surprise only on words the machine heard right: +0.057 [0.005, 0.113], checked afterwards | Passed | ISS-68 | A |
 
 Also taken back, but not a test with a rule set first:
 
@@ -61,11 +63,11 @@ Also taken back, but not a test with a rule set first:
 
 | | Count | Rows |
 |---|---|---|
-| Tests with a verdict | 24 | all rows except 12 |
-| Passed and kept | 5 | 7, 8, 13, 16, 23 |
+| Tests with a verdict | 26 | all rows except 12 |
+| Passed and kept | 7 | 7, 8, 13, 16, 23, 26, 27 |
 | Failed | 19 | 1 to 6, 9 to 11, 14, 15, 17 to 22, 24, 25 |
 | Taken back | 2 | row 12 and the July idea |
-| All items | 26 | 25 rows plus the July idea |
+| All items | 28 | 27 rows plus the July idea |
 
 The older board was made before rows 22 and 23. The six tests it (page 2) shows in full are rows 15, 2, 7, 16, 17 and 5 (YES for 7 and 16, NO for the other four). The 16 "other" are rows 1, 3, 4, 6, 9, 10, 11, 14, 18, 19, 20, 21 (12 that did not hold), rows 8 and 13 (2 that held), and row 12 plus the July idea (2 taken back). It adds up.
 
@@ -89,13 +91,14 @@ The older board was made before rows 22 and 23. The six tests it (page 2) shows 
   - Row 6 was tried twice under the same rule and row 18 had two versions; row 20 had six candidate measures. Each is counted once.
 - **Before November:** the summer work used "gates" (for example the Spanish level estimator failed its gate in July), but no pass mark for them is written down with a date, and NEW_DIRECTION.md says plainly that the board's first four hypotheses had no pass marks set first. They are outside this list.
 
-## Practice runs with word surprise (not counted in the 24)
+## Practice runs with word surprise (not counted in the 26)
 
 These used children who had already been used, so they can't pass or fail as tests. They are listed here because the board shows version 2.
 
 - **Larger version** (word surprise plus a grammar corrector, trained on two groups and scored on the third): the plan, written first, asked for a gain of at least 0.03 with a range above 0. It got 0.073 [0.048, 0.100]. This met the rule, but it is practice, so it is not counted as a pass (ISS-64, `docs/PLAN_RICHER_MODEL.md`).
 - **Version 2 on the board** (length, variety, word surprise, 60 typical local children): picked after seeing scores. Next to length and variety it gained 0.053 [0.030, 0.078] on average. Next to sentence length alone it gained 0.073 [0.050, 0.096] on average, and only 0.035 [0.007, 0.062] in the first US lab (`results/simple_version.csv`).
 - **It flags more typical Black children:** 36% to 42% in the first US lab, 23% to 28% in the new US group. White children: 17% to 17% and 20% to 19%.
+- **Improvement loop, Dec 24 (ISS-68, `docs/REPORT_DEC24_IMPROVEMENT_LOOP.md`):** each idea had a keep-or-drop rule written first. Kept: the check against rare words, the check against shuffled words, the setup card. Dropped: four fixes for the Black and white gap, reading local stories first, a story content score, locally judged grammar. Not steady enough: two halves of one child's stories in the US groups.
 - **Dutch look:** 0.698 to 0.825, but typed corrections appear only in files of children with DLD, so part of this may be the typist. No claim is made.
 
 ## Checks run without a rule set beforehand (exploratory, descriptions only)
