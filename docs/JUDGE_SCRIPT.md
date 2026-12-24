@@ -6,7 +6,7 @@
 >
 > **If a judge asks about AI, tell them straight away.** Question 1 below.
 
-**A** and **B** are the two of you. Swap if you like. It runs about 4 and a half minutes at a normal pace. In a hurry? Skip the panel 6 part. Words in *(brackets)* are things to do, not say.
+**A** and **B** are the two of you. Swap if you like. It runs a little under 5 minutes at a normal pace. In a hurry? Skip the panel 6 part. Words in *(brackets)* are things to do, not say.
 
 ---
 
@@ -14,7 +14,7 @@
 
 **A:** *(point to the title)* Hi, I'm ___, and this is ___. Picture a classroom of thirty kids. About two of them have a language disorder called DLD. Learning and using language is hard for them. In one US study, only 29 percent of kindergartners who had it had parents who'd been told. That's fewer than 1 in 3.
 
-**B:** *(panel 1)* Listening to how a child really talks is a good way to spot it, but it takes a specialist a lot of time. So we asked: could a computer do the first check, just from a child telling a story?
+**B:** *(panel 1)* Listening to how a child really talks is a good way to spot it, but it takes a lot of time. In a US survey, about 3 in 4 speech therapists who don't do it said time was the reason. So we asked: could a computer do the first check, just from a child telling a story?
 
 **B:** *(panel 2)* A child tells a story from pictures. The computer looks at how long the sentences are and how many different words they use. Then it compares that child with kids of about the same age. If the score crosses this line, it says: take a closer look. It isn't a diagnosis. It's a way to know who to check first.
 
@@ -24,7 +24,7 @@
 
 **A:** *(panel 5, then the "runned" chart in panel 2)* So we built a second version, with a new measure we call word surprise. A small language model reads the story and scores how unexpected each word is. "Ran" scores 4. "Runned" scores 10. In practice runs with more than 1,400 children, it raised the score in all three of our English groups. For those new American kids, the same setup caught 55 percent without it and 70 percent with it, and it flagged about the same number of typical kids.
 
-**B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we counted only the words it heard right. It still got 0.90.
+**B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we tried to break our own result. With the same stories typed by people, where nothing is misheard, it still got 0.89. But when we only compared kids who were misheard about equally often, it dropped to 0.80. So part of that 0.92 is mishearing.
 
 **A:** *(panel 7, the chart)* And this is the newest part. Those recordings run about eight and a half minutes. But if a child is nowhere near the line, why keep going? So every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. In practice runs it needed about 4 minutes instead of eight and a half, and it gave the same answer as the whole recording 99 percent of the time.
 
@@ -125,10 +125,10 @@ It's possible, because some of these transcripts are public. It wouldn't have kn
 We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters. We also looked at words that experts had marked as mistakes. They were more surprising than the same kid's other words 96 percent of the time in Canada and 71 percent in a US lab. But leaving those words out didn't change the score, so it's picking up more than mistakes.
 
 **23. So is the 0.92 about language, or about unclear speech?**
-Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. If we count word surprise only on the words it heard right, version two gets 0.90. From typed stories, where nothing is misheard, it gets about 0.89. So most of it holds up without the mishearing.
+Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. From the same stories typed by people, where nothing is misheard, version two still gets 0.89, so it doesn't need the mishearing to work. But if we only compare kids who were misheard about equally often for their age, it gets 0.80, and the range is wide, 0.65 to 0.93, because only half of the kids with DLD had a match. There its lead over sentence length and word variety could be luck.
 
 **24. Would a child get the same answer twice?**
-Usually. We split each child's stories in half. Both halves gave the same answer for 86 percent of kids in Canada, 77 percent in one US group and 73 percent in the other. That's a reason to use whole stories, not short bits.
+Usually. We split each child's stories in half. Both halves gave the same answer for 86 percent of kids in Canada, 77 percent in one US group and 73 percent in the other. That's a reason to use whole stories, not short bits. The close calls are the shaky ones. When the first half was clearly far from the line, the second half agreed 93, 87 and 82 percent of the time. We wanted 90 in both US groups and didn't get it, so we don't claim it.
 
 **25. How does it know when to stop?**
 It learns that from the 60 typical local children. At 50 words, 100 words and so on, we see how much their scores still change by the end of the story. If a new child is further from the line than twice that amount, more story almost never changes the answer. So it stops.
@@ -142,13 +142,19 @@ We compared them. With the same number of words, one fixed length matched the wh
 **28. You picked version two after seeing the scores. Isn't that cheating?**
 It's why we call it practice. We also checked it another way: we let two groups pick the best of 63 mixes of measures and scored that pick on the third group. It picked the same mix all three times, and that mix beat version two by 0.025. But it flagged about 5 more in every 100 typical Black children, so we didn't use it.
 
+**29. If it says it's sure, does that mean it's right?**
+No. Sure only means the rest of this story is unlikely to change the answer. The answer can still be wrong, and a different story could come out differently. That's why a specialist checks every flag.
+
+**30. Does stopping early make it less fair?**
+We checked. The gap between Black and white children stayed about the same, 23 points instead of 25 in one US group and 7 instead of 6 in the other. So it doesn't fix the problem or make it clearly worse.
+
 ---
 
 ## Keep these words in
 
 Judges will read the board while you talk, so the script has to match it.
 
-- **0.88 is version one, 0.92 is version two.** Both are on the same recordings. Every time you say 0.92, say the catch too: the computer mishears kids with DLD more often, and with word surprise counted only on words it heard right, it's 0.90.
+- **0.88 is version one, 0.92 is version two.** Both are on the same recordings. Every time you say 0.92, say the catch too: the computer mishears kids with DLD more often, typed by people it's 0.89, and with kids matched on mishearing it's 0.80.
 - **55 to 70 is the fair comparison** for word surprise. Don't say 57 to 70. Those are two different setups.
 - Say **"practice runs"** for word surprise on typed stories. On recordings it passed two rules we wrote first, on children used before. Don't call that a test on new children.
 - Say **"practice"** for stopping early too. It's "about half the time" on the recordings, and a third to a half fewer words in the US stories. It gives the same answer as the whole story, which isn't the same as the right answer.
@@ -167,4 +173,4 @@ Pick some, do them, and keep dated notes. Only say the ones you did.
 
 ---
 
-Numbers come from `results/simple_version.csv`, `results/surprise_audio.csv`, `results/surprise_audio_check.csv`, `results/loop_language_model.csv`, `results/loop_halves.csv`, `results/enni_audio.csv`, `results/fresh_us.csv`, `results/round4.csv`, `results/round5.csv`, `results/round6.csv` and `docs/EVERY_TEST.md`. The 2025 review on new places is Lammert et al., [doi 10.1044/2024_JSLHR-24-00515](https://doi.org/10.1044/2024_JSLHR-24-00515). For "one length for every child", see Heilmann et al. 2010 and Wilder et al. 2022. Read them before you quote them.
+Numbers come from `results/simple_version.csv`, `results/surprise_audio.csv`, `results/surprise_audio_check.csv`, `results/loop_language_model.csv`, `results/loop_halves.csv`, `results/enni_audio.csv`, `results/fresh_us.csv`, `results/round4.csv`, `results/round5.csv`, `results/round6.csv`, `results/round7.csv`, `results/round8.csv` and `docs/EVERY_TEST.md`. The 2025 review on new places is Lammert et al., [doi 10.1044/2024_JSLHR-24-00515](https://doi.org/10.1044/2024_JSLHR-24-00515). The survey about time is Wilder & Redmond 2024, [doi 10.1044/2024_LSHSS-24-00035](https://doi.org/10.1044/2024_LSHSS-24-00035). For "one length for every child", see Heilmann et al. 2010 and Wilder et al. 2022. Read them before you quote them.

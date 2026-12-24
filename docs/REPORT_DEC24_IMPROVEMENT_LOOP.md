@@ -2,10 +2,11 @@
 
 > Written by Claude (AI). Practice results use children we have already used, so none of them is proof. Newest status first.
 
-**Status: finished. Seven research agents, three rounds of tests, four rounds of judging. The loop stopped because the weekly limit was close (about 89% used).**
+**Status: still running. Seven research agents, eight rounds of tests, judged after each board change.**
 
 ## Short version
-- **Biggest gain:** version 2 (with word surprise) passed both rules we set before running it on the 290 recordings: 0.92 against 0.84 without word surprise. The catch: the computer mishears children with DLD more often, and that alone scores 0.90.
+- **Biggest gain:** version 2 (with word surprise) passed both rules we set before running it on the 290 recordings: 0.92 against 0.84 without word surprise. The catch: the computer mishears children with DLD more often, and that alone scores 0.90. Checked further in round 8: with children matched on mishearing it falls to 0.80. The same stories typed by people score 0.89.
+- **Newest idea that worked (practice):** the tool stops listening once it is sure. On the 290 recordings it needed 4.2 minutes instead of 8.6 and gave the same answer as the whole recording 99% of the time. It caught 88% instead of 90%.
 - **Biggest problem, still open:** version 2 wrongly flags 42% of typical Black children in the first US lab, against 17% of white children. Five fixes failed. Four forms of dialect grammar explain at most about 5 of those 25 points.
 - **Judges (AI, project only, out of 75):** morning board against the one before it, 58 and 59 against 56 and 56. Board with round 2 against the morning board, 57 and 57 against 56 and 55. The second gain (+1 and +2) is small enough to be noise. The same morning board got 58 and 59 in one round and 56 and 55 in the next, so read only the difference inside a round.
 - **Two more board rounds, same judges' wording.** Shorter and larger text: 56 and 55.5 against 55.5 and 55.5. Then the cut facts put back in the empty space: 55.5 and 58 against 54.5 and 57. Both were kept because neither judge scored either change lower. Each gain is 1 point or less, so it could be noise.
@@ -38,6 +39,17 @@
 | 10 | Can dialect grammar alone cause false flags? Typical children's stories rewritten with four dialect forms | Fairness agent | It can cause some, but these forms explain little of the gap. Flags rose 5 points in the first US lab and 12 in Canada when used at every chance, 1 and 4 points at 1 chance in 4. The real gap in that US lab is 25 points | Yes, it is the first real answer to "why" |
 | 11 | Are words experts marked as mistakes more surprising? | Execution and speech agents | Yes: 96% of the time in Canada, 71% in the first US lab. But leaving those words out does not change the score | Yes, in the script. It must be said with its second half |
 | 12 | Round 3: when a child is flagged, list their 5 most surprising words so a specialist knows where to look | Claude | **Failed its rule** (10 points better than the child's 5 rarest words in both labs). List holds a marked mistake: Canada 66% against 38% for rarest words, first US lab 42% against 46% | No. The language model is not needed for this in the US lab |
+| 13 | Round 4: stop listening when sure, first try | Claude | **Failed.** It stopped too soon and caught 6 points fewer in Canada | No |
+| 14 | Round 4: let two groups pick the best of 63 mixes, score it on the third | Claude | **Failed its rule.** The same mix was picked all three times, but without plain word surprise in it | No |
+| 15 | Round 4: is the fairness gap wrong sorting or a wrong line? | Claude | No steady answer across the two US groups | No |
+| 16 | Round 5: stop when sure, setting picked on Canada only | Claude | **Met its rule in both US groups.** 49% and 34% fewer words, same answer as the whole story 99% of the time, against 91% for one fixed length | Yes, as practice |
+| 17 | Round 5: use the mix from round 4 | Claude | Scores 0.025 higher than version 2, but flags about 5 more in 100 typical Black children | No |
+| 18 | Round 5: a fairer mix, chosen honestly | Claude | **Failed.** The gap did not shrink | No |
+| 19 | Round 6: stop when sure on the 290 recordings, one run | Claude | **Met its rule.** 4.2 minutes instead of 8.6, same answer 99%, caught 88% instead of 90% | Yes, as practice |
+| 20 | Round 7: when it is sure, does a second story agree? | Claude | **Failed.** 87% and 82% in the US groups, needed 90% | No, but it is in the script |
+| 21 | Round 7: is the recordings score only mishearing? | Claude | My matching was broken (it ignored age), so its 0.88 is not used | No |
+| 22 | Round 8: the same check, repaired | Claude | 0.80 [0.65, 0.93] among children misheard equally often for their age. The rule was not met, because the gain could be zero | Yes, it limits our claim, so it is on the board |
+| 23 | Round 7: does stopping early make the fairness gap worse? | Claude | No clear change: 23 points against 25, and 7 against 6 | Yes, in the script |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".
