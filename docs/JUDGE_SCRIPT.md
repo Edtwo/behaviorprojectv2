@@ -12,40 +12,39 @@
 
 ## The pitch
 
-**A:** *(point to the title)* Hi, I'm ___, and this is ___. Picture a classroom of thirty kids. About two of them have a language disorder called DLD. Learning and using language is hard for them. In one US study, only 29 percent of kindergartners who had it had parents who'd been told. That's fewer than 1 in 3.
+**A:** *(point to the title)* Hi, I'm ___, and this is ___. Picture a classroom of thirty kids. About two of them have a language disorder called DLD. Learning and using language is hard for them. In one US study, fewer than 1 in 3 kindergartners who had it had parents who'd been told.
 
-**B:** *(panel 1)* Listening to how a child really talks is a good way to spot it, but it takes a lot of time. In a US survey, about 3 in 4 speech therapists who don't do it said time was the reason. So we asked: could a computer do the first check, just from a child telling a story?
+**B:** *(panel 1)* Listening to how a child really talks is a good way to spot it, but it takes a lot of time. So we asked: could a computer do the first check, just from a child telling a story?
 
 **B:** *(panel 2)* A child tells a story from pictures. The computer looks at how long the sentences are and how many different words they use. Then it compares that child with kids of about the same age. If the score crosses this line, it says: take a closer look. It isn't a diagnosis. It's a way to know who to check first.
 
-**A:** *(panel 4)* So does it work? We gave our first version 290 real recordings from 276 Canadian children, and nobody typed a word. We set our pass mark before we looked, 0.75. It scored 0.88. So if you pick one child with DLD and one without, it puts them in the right order 88 percent of the time. We also tried a copy that had only ever learned from American kids. On those same Canadian recordings, it got 0.88 too.
+**A:** *(panel 4)* So does it work? We gave our first version 290 real recordings of Canadian kids, and nobody typed a word. We set our pass mark before we looked, 0.75. It scored 0.88. So if you pick one child with DLD and one without, it puts them in the right order 88 percent of the time. A copy that had only ever learned from American kids got 0.88 too. It didn't win everywhere, though. On new American kids it got 0.74, just under our mark. We wrote 26 pass rules in all, and 7 passed.
 
-**B:** *(panel 6)* Going to a new place taught us something, though. The line we set in Canada caught only 30 percent of new American kids with a language problem. When we set the line with 60 local kids, that went up to 57. It's like a growth chart. You need one that fits the children in front of you.
+**B:** *(panel 6)* Going to a new place taught us something. The line we set in Canada caught only 30 percent of those new American kids with a language problem. When we set it with 60 local kids, it caught 57. It also flagged more typical kids, about 1 in 5, which is what we aim for. It's like a growth chart. You need one that fits the children in front of you.
 
-**A:** *(panel 5, then the "runned" chart in panel 2)* So we built a second version, with a new measure we call word surprise. A small language model reads the story and scores how unexpected each word is. "Ran" scores 4. "Runned" scores 10. In practice runs with more than 1,400 children, it raised the score in all three of our English groups. For those new American kids, the same setup caught 55 percent without it and 70 percent with it, and it flagged about the same number of typical kids.
+**A:** *(panel 5, then the "runned" chart in panel 2)* So we built a second version, with a measure we call word surprise. A small language model reads the story and scores how unexpected each word is. "Ran" scores 4. "Runned" scores 10. In practice runs, it raised the score in all three of our English groups. But it has a problem we have to fix: it wrongly flags more typical Black children, so nobody should use it yet.
 
-**B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we tried to break our own result. With the same stories typed by people, where nothing is misheard, it still got 0.89. But when we only compared kids who were misheard about equally often, it dropped to 0.80. So some of that 0.92 may be mishearing, and we can't say how much yet.
+**B:** *(panel 7)* Then we gave version two the same recordings, and it scored 0.92. We didn't want to just trust that, so we tried to break it. The computer mishears kids with DLD about twice as often, and counting misheard words alone scores 0.90. So was it hearing language, or unclear speech? When people typed the stories, so nothing was misheard, it still got 0.89. But when we only compared kids who were misheard about equally often, it dropped to 0.80. So we can't say yet how much of the 0.92 is mishearing.
 
-**A:** *(panel 7, the chart)* And this is the newest part. Those recordings run about eight and a half minutes. But if a child is nowhere near the line, why keep going? So every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. In practice runs it needed about 4 minutes instead of eight and a half, and it gave the same answer as the whole recording 99 percent of the time.
+**A:** *(panel 7, the chart)* And this is the newest part. If a child is nowhere near the line, why keep going? Every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. In practice runs it needed about half the time, and it gave the same answer as the whole recording 99 percent of the time.
 
-**B:** It doesn't need any diagnosed kids to set up, just about 60 typical ones. That's something a school could collect. And it can all run on one laptop, so a child's words never have to leave the school.
+**B:** It doesn't need any diagnosed kids to set up, just about 60 typical ones. And both versions ran on one laptop, so a child's words never have to leave the school.
 
 **A:** *(panel 10)* Next, we lock version two and test it once, in English, on children it has never seen. We've asked labs in Australia and the US for stories. The goal is simple: a child tells a short story, and a school knows sooner who needs help.
 
 **A:** Would you like to see it run, or is there something you want to dig into?
 
-### Two lines worth adding
-
-You said limits can wait for questions, so these aren't in the pitch. The feedback you got says to say them, and I agree. The board shows both in big print, so a judge will likely see them anyway, and it sounds better coming from you. They take about 15 seconds.
-
-- *After the 0.88 part:* "It didn't win everywhere. On new American kids it got 0.74, just under our mark, and Dutch got 0.72. Of the 26 rules we wrote, 7 passed."
-- *After the 70 percent part:* "It also has a problem we have to fix. It wrongly flags more typical Black children, so nobody should use it yet."
-
 ---
 
-## The demo (30 seconds, if they say yes)
+## The demo (30 to 60 seconds, if they say yes)
 
-**B:** This page runs our earlier version, without word surprise. *(Open "Set up for your community", press "Try it with 60 example children", then type three short made-up stories, at least 30 words each. The web link and the laptop copy are the same page.)* This example learned from 60 typical Canadian kids. I'll type a story a child might tell. Here's where that child lands. When I close the page, the stories are gone.
+**Before the judges come:** open Terminal in the project folder, type `.venv/bin/python src/demo_v2.py`, wait for "Ready", and open http://localhost:5052 in the browser. It needs no internet, but it only works on the laptop with the language model on it (Mihir's).
+
+**B:** This is version two, running on this laptop. *(Press "Same story, many mistakes", then "Check this story".)* Each bar is how surprised the computer was by that word. See "keeped" and "runned"? *(Point to the red bars.)* But look at the answer: no flag. This story has long sentences and lots of different words, and the answer is the average of all three. So it can miss a child like this. *(Press "Very short sentences", then check.)* This one gets a flag, after about 50 words. Want to type your own?
+
+**If a judge types a story full of mistakes and gets "No flag":** "It noticed the words, they're the red ones. But long sentences outweighed them. That's a real limit, and it's one reason a specialist still has to check." *Don't say version two fixes this. We tried it, and it doesn't.*
+
+**Backup:** the web page (`setup.html`) runs version one. It doesn't score mistakes at all, and the page says so. Press "Try it with 60 example children", then type three made-up stories, at least 30 words each.
 
 ## If you only get 20 seconds
 
@@ -83,7 +82,7 @@ In our US practice numbers, about 7 have it. It would catch 5 and miss 2, and it
 The usual goal is to catch 80 percent. In practice runs we caught 85 in Canada, 72 in one US group and 70 in the other. So we're not there yet everywhere.
 
 **9. Were the recordings from new children?**
-Not from a new place. They're from the same Canadian lab the tool learned from, but no version ever judged a child it had learned from. That's why the American copy matters: it had never seen any child from that lab, and it also got 0.88. We planned that check before the run, but it didn't have its own pass mark.
+No. They're 276 of the same 360 Canadian children, from the lab our first version learned from. No version ever judged a child it had learned from. But we picked version two after seeing scores on that group, so the 0.92 isn't a fully fresh test. That's also why the American copy matters: it had never seen any child from that lab, and it also got 0.88. We planned that check before the run, but it didn't have its own pass mark.
 
 **10. Why did recordings beat typed stories, 0.88 to 0.82?**
 We're not sure. The computer ends sentences at pauses, and kids with DLD paused more. The sound also differed a little between groups, so we don't say it beats a person.
@@ -150,6 +149,18 @@ We checked. The gap between Black and white children moved by only 1 or 2 points
 
 **31. If a lab sends you new children, will it pass?**
 We worked out the chances before asking for a mark. With a group the size of the Australian one, our tool would reach 0.75 about 9 times in 10, even if those children were as hard to sort as our newest US group. It would reach 0.80 only about half the time. New children could be harder than that, which is why we need the test. *(Update this once you two pick the mark.)*
+
+**32. Can it really run on one laptop?**
+Yes. All 290 recordings were turned into words on our laptop, and both versions ran on it too. The web page is different: it uses a smaller speech recognizer, because the bigger one is a lot for a web page to load. We've only tried that smaller one on five toddlers, so we don't make claims about it.
+
+**33. Why didn't it flag my story? It was full of mistakes.**
+It gave each wrong word a high score, but it averages that with sentence length and how many different words you used. Long, varied sentences pulled it back. A real child who talks like that could be missed.
+
+**34. What about children who speak two languages?**
+Don't use it for them. In a small test on Russian stories, with an earlier setup, it flagged about half of the 29 typical bilingual children. They need their own comparison group.
+
+**35. What's the 0.84 next to the 0.92? Didn't version one get 0.88?**
+The 0.84 is version two with word surprise taken out: just sentence length and word variety, set up on 60 typical kids. Version one got 0.88 on the same recordings, but it learned from 360 kids, and 75 of them had DLD. So version two is 0.04 above version one, and we haven't tested whether that gap could be luck.
 
 ---
 

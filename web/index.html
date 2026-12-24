@@ -15,7 +15,8 @@
   <p>Screen a child's language from a transcript, typed sentences, or a recording. Everything runs on this device; nothing is uploaded. A screening aid, not a diagnosis.</p>
  </div>
  <div class="body">
-  <p class="hint" style="margin-top:0">This screen was built on Canadian children. <a href="setup.html" style="color:var(--line);font-weight:700">Set it up for the children where you live</a></p>
+  <p class="hint" style="margin-top:0"><b>This page runs our earlier version 1.</b> It looks at sentence length and different words, not at mistakes like "runned". Version 2 also scores how unexpected each word is. It needs a bigger language model, so it runs on our laptop, not on this page.</p>
+  <p class="hint">This screen was built on Canadian children. <a href="setup.html" style="color:var(--line);font-weight:700">Set it up for the children where you live</a></p>
   <div class="tabs">
    <button class="tab on" data-tab="file" aria-pressed="true">Transcript or audio file</button>
    <button class="tab" data-tab="type" aria-pressed="false">Type what the child said</button>
@@ -63,7 +64,7 @@
   <div id="status" role="status"></div>
   <div id="result"></div>
  </div>
- <div class="foot">Prototype for research and science-fair demonstration. Words-only screen (sentence length, vocabulary diversity, age) trained on public CHILDES transcripts; on 360 children it never saw it scored AUC <span id="aucTxt">0.86</span> and caught about 9 in 10 children with a language disorder, but wrongly flagged about 4 in 10 without one. In a United States group, the same line caught only about 6 in 10, so it has to be reset for each new place. After a reset, typical Black children were still flagged more often than typical white children. The delay flag is validated for ages 4 to 10 only, and reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab with a larger speech recognizer; this laptop version itself has only been tested on five typical toddlers. Not a diagnosis: talk to a speech-language pathologist about any concern.</div>
+ <div class="foot">Prototype for research and science-fair demonstration. Words-only screen (sentence length, vocabulary diversity, age) trained on public CHILDES transcripts; on 360 children it never saw it scored AUC <span id="aucTxt">0.86</span> and caught about 9 in 10 children with a language disorder, but wrongly flagged about 4 in 10 without one. Our poster uses a stricter line, set to wrongly flag about 2 in 10. In two United States groups, that stricter Canadian line caught only 30% and 42% of children with a language problem, so the line has to be reset for each new place. After a reset, typical Black children were still flagged more often than typical white children. The delay flag is validated for ages 4 to 10 only, and reading the speech from a recording was tested on 290 recordings of 4- to 9-year-olds from one lab. That test ran entirely on our laptop, with a larger speech recognizer than a web page can comfortably load. This page uses a smaller one, which we have only tried on five typical toddlers. Not a diagnosis: talk to a speech-language pathologist about any concern.</div>
 </div>
 <script type="module" src="app.js"></script>
 </body>

@@ -46,7 +46,7 @@ function show() {
   const pct = Math.round(place.share * 100);
   $("learned").innerHTML = `<div class="card"><div class="label">3. What the screen learned${place.name ? " about " + esc(place.name) : ""}</div><div class="pad">
     <div class="grid">${measures().map(u => `<div style="background:#fff;border-radius:6px;padding:6px">${chart(u)}</div>`).join("")}</div>
-    <div class="sub">Black line: typical for each age. Gray band: where most typical children fall.${place.share === 0.2 ? ` Aims to flag about ${pct} in 100 typical children. In tests on Canadian and American children, a group of 60 landed anywhere from about 11 to 35 in 100.` : ` Aims to flag about ${pct} in 100 typical children, but a group this small can miss that mark by a lot.`}</div></div></div>`;
+    <div class="sub">Black line: typical for each age. Gray band: where most typical children fall.${place.share === 0.2 ? ` Aims to flag about ${pct} in 100 typical children. In tests on Canadian and American children, 9 in 10 groups of 60 landed between about 11 and 33 in 100.` : ` Aims to flag about ${pct} in 100 typical children, but a group this small can miss that mark by a lot.`}</div></div></div>`;
 }
 // Record instead of typing: the words land in the box so a person can fix them before they count.
 for (const c of ["k", "c"]) for (const i of ids(3)) {
