@@ -24,3 +24,8 @@ The version is chosen inside the two training places only (learn from one, score
 ## Rule, fixed now
 Worth a locked test if the chosen version beats the present tool (trained on the same children) by at least **0.03 AUC on average over the three places**, and the 95% range of that average is above 0. Children are redrawn within each place, 2,000 times.
 Also reported whatever happens: every version in every place, children caught when 1 in 5 typical children are flagged, and typical Black and white children flagged.
+
+## Change made before any score was seen (2026-12-23)
+A check of the measures, without looking at who has a disorder, showed 4.9 "extra" words per 100 in the new US stories and about 0.5 elsewhere. Cause: those typists left repeated words in ("the the boy", 3.9 per 100 words against 0.3), while the other two groups' files mark them and our cleaning drops them. So repeats of 1 to 4 words are now dropped the same way in all three groups before measures 1 to 5. Sentence length and word variety stay exactly as in the earlier tests.
+Still different and not fixable: restarts with new words ("the boy the girl went") are marked in two places and not in the third.
+Agreement with mistakes marked by hand in the files (rank correlation, before this change): 0.34 Canada, 0.36 first US lab. That is weak to moderate; hand marks are also incomplete (about half the children have none).
