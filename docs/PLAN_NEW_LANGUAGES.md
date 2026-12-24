@@ -9,10 +9,12 @@ Set up with typical children who speak a language, does version 2 sort children 
 A dataset gets a one-time test with a pass mark only if all of these are true:
 1. The language is not English, and no child in it was ever scored by this project. **No second try on Russian or on the Dutch Zwitserlood children.**
 2. It has typed stories or connected speech (or recordings we can type automatically), each child's age, and a label for each child.
-3. At least 40 typical children and 20 with a disorder have enough speech (50 words or more), with overlapping ages.
+3. At least 40 typical children and 15 with a disorder (20 until the change below) have enough speech (50 words or more), with overlapping ages.
 4. The label is not tied to who typed the file, where it was recorded or which task was used. If it is, it is a description only.
 
-Smaller sets are a **look**: reported with their range, no pass mark, not in the tally, never called a success.
+**Change on 2026-12-24, asked for by Mihir, before any story from a set that could be tested was opened:** the minimum with a disorder went from 20 to 15. We already knew the Portuguese set has 17, so say that if asked. A simulation showed the cost is small. With 100 typical children, a tool whose true score is 0.80 passes 84% of the time with 20 children, 81% with 15 and 71% with 10. A weak tool (true score 0.65) passes by luck 6%, 9% and 12% of the time. So 15 is nearly as good as 20, and 10 is clearly worse. The pass mark did not move, and the minimum will not change again.
+
+Smaller sets, down to 10 with a disorder, are a **look**: reported with their range, no pass mark, not in the tally, never called a success.
 
 ## The screen (nothing is adjusted after seeing results)
 - Three measures per child: words per sentence, word variety (average over runs of 50 words), and word surprise (Qwen2.5-1.5B, run on this laptop).
@@ -34,4 +36,8 @@ Allowed: counting children, ages, files and words, and checking how the files we
 Pass or fail, it goes in `PROJECT_HANDOFF.md` and `docs/EVERY_TEST.md` and counts in the tally. A pass may be claimed for that language, those ages and that task only.
 
 ## Datasets (filled in before each run)
-None yet.
+**Waiting: Dutch VALID collection (archive down on 2026-12-24, nothing opened).** Kentalis: 63 with SLI and 24 typical in one source, 65 and 30 in another, ages 5 to 12, frog story. Amsterdam (Parigger 2012): 19 and 22, ages 7 to 8, frog story.
+- Neither has 40 typical children alone. Joined, they might (46 to 52), but only if both told the same story and overlap in age. That has to be decided here before any file is opened for scoring.
+- **Not fully unseen:** a search agent read the Amsterdam thesis for its methods and its text included published group results, sentence length among them. No file was opened. This must be said beside any result.
+- **Label problem:** the Amsterdam SLI children were chosen partly for grammar problems, so sentence length is partly built into the label.
+- Zwitserlood children stay out of it.
