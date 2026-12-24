@@ -2,13 +2,15 @@
 
 > Written by Claude (AI). Practice results use children we have already used, so none of them is proof. Newest status first.
 
-**Status: finished. Seven research agents, two rounds of tests, two rounds of judging. The loop stopped because the weekly limit was close (86% used).**
+**Status: finished. Seven research agents, three rounds of tests, four rounds of judging. The loop stopped because the weekly limit was close (about 89% used).**
 
 ## Short version
 - **Biggest gain:** version 2 (with word surprise) passed both rules we set before running it on the 290 recordings: 0.92 against 0.84 without word surprise. The catch: the computer mishears children with DLD more often, and that alone scores 0.90.
 - **Biggest problem, still open:** version 2 wrongly flags 42% of typical Black children in the first US lab, against 17% of white children. Five fixes failed. Four forms of dialect grammar explain at most about 5 of those 25 points.
 - **Judges (AI, project only, out of 75):** morning board against the one before it, 58 and 59 against 56 and 56. Board with round 2 against the morning board, 57 and 57 against 56 and 55. The second gain (+1 and +2) is small enough to be noise. The same morning board got 58 and 59 in one round and 56 and 55 in the next, so read only the difference inside a round.
-- **After that, both judges' corrections were made on the board. That last version has not been scored.**
+- **Two more board rounds, same judges' wording.** Shorter and larger text: 56 and 55.5 against 55.5 and 55.5. Then the cut facts put back in the empty space: 55.5 and 58 against 54.5 and 57. Both were kept because neither judge scored either change lower. Each gain is 1 point or less, so it could be noise.
+- **Rule from now on (Mihir):** a change stays only if neither judge scores it below the old board in the same round. A result that limits a claim is never cut for points.
+- **After the last round, two sentences were reworded on the board** (panels 5 and 9). That last wording has not been scored.
 
 ## Waiting for Mihir and Johnathan
 1. Lock version 2 with a pass mark (0.80 suggested) and a fairness limit before any new data arrives?
