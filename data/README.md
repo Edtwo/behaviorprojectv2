@@ -103,3 +103,7 @@ Scripts read these folders directly (paths are relative to the repo root), so a 
 
 `data/childes/not_in_use/` (superseded Spanish corpora) is kept locally only and is not
 committed; no script reads it.
+
+## Not in the repo: LDbase, ALPS project (used in ISS-58)
+
+US story samples, grades K to 3. Files `training.csv`, `test.csv`, `tworaters.csv` and `AJSLP-22-00365 Data Analysis File.sav` from [LDbase](https://ldbase.org/projects/9239a83d-c214-4833-bf21-7421ea805fa3) and [the ALPS project page](https://ldbase.org/projects/e99f4c53-c17b-4ca2-b7a6-4eb9e27ae82f). Licence: Open Data Commons Attribution (ODC-By). Credit: Enayati, Yang, Vucetic and Spencer (2024), doi:10.33009/ldbase.1714615997.1925; Spencer, Tolentino and Foster (2023), doi:10.1044/2023_AJSLP-22-00365. **Keep these files on one computer: they hold birthdates.** Put them in `data/ldbase/` (ignored by git; save the .sav file as `ajslp_analysis.sav`).
