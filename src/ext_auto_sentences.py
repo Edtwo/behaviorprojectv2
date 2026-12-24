@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # FirstWords - can a program find the sentence breaks, so nobody has to mark them?
-# (code written by Claude; plan from a mock-judge review, 2026-12-16)
+# (plan from a mock-judge review, 2026-12-16)
 #
 # Why: the screen's strongest measure is words per sentence, and ISS-25 showed that missed sentence breaks, not wrong
 # words, are what break it. Until now a trained person marked every break. Here all breaks and punctuation are removed,

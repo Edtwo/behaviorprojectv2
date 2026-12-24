@@ -1,9 +1,8 @@
 # New main question: fact sheet (2026-12-16, updated 2026-12-21)
 
 **What this is:** checked facts and where they come from. **What this is not:** board text.
-ISEF's 2027 rules say AI may not write the research plan, abstract, poster or conclusions, not even as a first
-draft. Both of you write those from a blank page, then use this to check your numbers. (Organised by Claude:
-log it on Form 2A with the rest.)
+ISEF's 2027 rules say the research plan, abstract, poster and conclusions must be your own writing, first drafts
+included. Both of you write those from a blank page, then use this to check your numbers. (See the README disclosure.)
 
 ## The question, as an idea to put in your own words
 What happens to a language screen when it leaves the lab it was built in? What keeps working, what breaks, and what
@@ -156,10 +155,10 @@ Showing it shows you did not only keep what worked.
 - **Fix:** the "10 sentences" claim (see above). Add a Dutch line to the list of what did not work.
 - **Smaller:** growth chart (keep it in the demo).
 - **Cut:** toddler comparison (fig12), the German and Cantonese samples, "one shared signal", "language has none".
-- **Add:** AI disclosure, prior work (machine detection of language impairment from transcripts is not new: Gabani et
+- **Add:** the disclosure from README.md, prior work (machine detection of language impairment from transcripts is not new: Gabani et
   al.; read it before citing it), and a short list of what you tested that failed (build it from the test list above).
 
-## Questions to answer in your own words (3-4 sentences each, no AI)
+## Questions to answer in your own words (3-4 sentences each, unaided)
 1. Why should anyone care whether a screen still works in a new place?
 2. What did you do, so clearly that another student could repeat it?
 3. What held, what broke, and what fixed it?

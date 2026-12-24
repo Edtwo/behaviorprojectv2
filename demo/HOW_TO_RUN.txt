@@ -38,7 +38,7 @@ You would run one command in the Terminal on your own laptop. The judge still
 only sees the browser page that comes out, not your code. Steps:
    1. Open the "Terminal" app (this is NOT MATLAB; MATLAB is a different program).
    2. Copy-paste this line and press Enter:
-        cd /Users/mihir/Documents/Claude/bearv2
+        cd path/to/this/repo
    3. Then copy-paste this line (change the file if you want a different child):
         .venv/bin/python src/demo_report.py --file "demo/transcripts/impaired_1_age62mo.cha"
    4. It prints "wrote results/demo_....html". Double-click that file to open it.
@@ -49,7 +49,7 @@ files are inside the safe range.
 
 IF YOU NEED TO REMAKE ALL FOUR REPORTS (for example after a code change)
    1. Open Terminal.
-   2. cd /Users/mihir/Documents/Claude/bearv2
+   2. cd path/to/this/repo
    3. for f in demo/transcripts/*.cha; do .venv/bin/python src/demo_report.py --file "$f"; done
    4. The new HTML files land in results/. Move them into demo/reports/.
 

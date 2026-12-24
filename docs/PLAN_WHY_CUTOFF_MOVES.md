@@ -1,7 +1,7 @@
 # Analysis plan: why does the cutoff move? (ISS-42)
 
-Written by Claude on 2026-12-20, before any of these results were computed. This is the analysis plan for code
-that Claude writes. It is NOT the ISEF research plan: the team writes that themselves.
+Written on 2026-12-20, before any of these results were computed. This is the analysis plan for the code
+(authorship: README disclosure). It is NOT the ISEF research plan: the team writes that themselves.
 Status: locked by a local git commit (plan + code) on 2026-12-20, before the code was run. Mihir chose not to push
 it first, so the lock is a local timestamp, not a public one. Code: `src/ext_why_cutoff.py`.
 

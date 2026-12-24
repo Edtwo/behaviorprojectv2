@@ -1,6 +1,6 @@
 # FirstWords: Strengths and Weaknesses for Judging (November 2026)
 
-> **Scores removed (2026-12-21).** This file used to hold Claude's own scores of its own work, which
+> **Scores removed (2026-12-21).** This file used to hold self-assigned scores, which
 > were too generous. The only score estimate to use is the blind mock judge's in PROJECT_HANDOFF
 > Section 0h. The strengths, weaknesses and November additions below are still useful for coaching.
 > It is a **coaching document for the team, not board text**, and parts of it predate the Dec 16
@@ -16,7 +16,7 @@
 
 ## Weaknesses, ranked by points at risk
 
-1. **Ownership of the work (interview, up to ~10 points).** Heavy AI involvement in code and stats. Judges ask "walk me through how you split the data" or "why logistic regression". If the team can't answer without notes, scores drop fast, and misrepresenting authorship can disqualify. *Fix: team only.* Re-run every script yourselves, read EXPLAINER.md, and be able to draw the validation diagram from memory.
+1. **Ownership of the work (interview, up to ~10 points).** Heavy outside assistance with code and stats (see README disclosure). Judges ask "walk me through how you split the data" or "why logistic regression". If the team can't answer without notes, scores drop fast, and misrepresenting authorship can disqualify. *Fix: team only.* Re-run every script yourselves, read EXPLAINER.md, and be able to draw the validation diagram from memory.
 2. **"Early screen" with no early data (partly fixed, see A).** The signal ranks late talkers at 2.5 yr (AUC 0.92), but the current cutoff flags every toddler. Never say "the flag works on toddlers".
 3. **Recording path on real children (now tested, see B).** Works on child-only audio. Raw home audio counts parents' speech; a child-voice filter (ISS-36) fixes most of that on full recordings but not on short clips; it is an opt-in option in the offline demo only (refuses to screen with fewer than 10 child sentences).
 4. **Real-world usefulness at the screening cutoff.** At 7% prevalence (strict cutoff: sens 0.91, spec 0.64), PPV ~16% and ~40% of a class flagged. A sharp judge will ask "so most flags are false alarms?" *Answer:* yes, that is normal for a first-line screen tuned to miss few kids; NPV ~99% means a pass is trustworthy; published screeners have similar tradeoffs (sensitivity 50-94%, specificity 45-96%). *Added Nov 2026:* `src/ext_operating_points.py` prints the full tradeoff per 100 children (e.g. catch 6.4 of 7 with about 37 false alarms, vs catch 3.5 of 7 with about 8; exact values shift by about 1 between data downloads). Note this table uses a simple in-sample cutoff rule, so its 91% row shows specificity ~0.59; the board's number is the strict nested one (0.64), so you can explain the choice instead of defending one number.

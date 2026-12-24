@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# FirstWords - the story or its place in the session? One story or several? (ISS-43)   (code written by Claude)
+# FirstWords - the story or its place in the session? One story or several? (ISS-43)
 # Plan written BEFORE any of these results were computed: docs/PLAN_STORY_OR_POSITION.md. Runs once. Totals only.
 # USAGE: .venv/bin/python src/ext_story_or_position.py
 #        WHY_SMOKE=1 .venv/bin/python src/ext_story_or_position.py   bug test, every label scrambled (meaningless)
@@ -12,7 +12,7 @@ from sklearn.metrics import roc_auc_score
 import stage3_delay_classifier as s3, ext_operating_point as op, ext_why_cutoff as w, ext_crosscorpus as cc, ext_fairness_ethnicity as ef
 
 SMOKE = os.environ.get("WHY_SMOKE") == "1"
-OUT = os.path.join(w.RES, "story_position.csv") if not SMOKE else "/private/tmp/claude-501/s/660819660125/scratchpad/story_smoke.csv"
+OUT = os.path.join(w.RES, "story_position.csv") if not SMOKE else os.path.join(__import__("tempfile").gettempdir(), "story_smoke.csv")
 K, NPERM, NBOOT = 5, (10000 if not SMOKE else 30), (2000 if not SMOKE else 50)
 ST = ("A1", "A2", "A3", "B1", "B2", "B3"); ORDERS = {"A": ST, "B": ("B1", "B2", "B3", "A1", "A2", "A3")}
 rng = np.random.default_rng(43); lr = op.lr

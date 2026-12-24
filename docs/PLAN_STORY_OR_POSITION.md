@@ -1,7 +1,7 @@
 # Analysis plan: the story or its place in the session? One story or several? (ISS-43)
 
-Written by Claude on 2026-12-20, after ISS-42 and before any of these results were computed. Analysis plan for code
-Claude writes; NOT the ISEF research plan (the team writes that). Code: `src/ext_story_or_position.py`.
+Written on 2026-12-20, after ISS-42 and before any of these results were computed. Analysis plan for the code
+(authorship: README disclosure); NOT the ISEF research plan (the team writes that). Code: `src/ext_story_or_position.py`.
 Locked by a public push of this plan with its code before the real run.
 
 ## Why

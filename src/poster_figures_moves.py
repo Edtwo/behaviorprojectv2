@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # FirstWords - board figures for the question "what happens when the screen leaves the lab it was built in?"
-# (code written by Claude, 2026-12-16; the team writes every heading on the board itself)
+# (2026-12-16; the team writes every heading on the board itself)
 #   fig15_cutoff_moves.png   share of impaired children caught: original cutoff vs one reset with local typical children
 #   fig16_how_many_local.png how many local typical children it takes to reset the cutoff (outside lab, Gillam)
 #   fig17_recordings.png     the same children, typed by a person vs heard by the machine: ranking, then our usual cutoff

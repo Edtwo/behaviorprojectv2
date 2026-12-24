@@ -67,7 +67,7 @@ Shape: **problem → question → what we found → why it matters**, then the d
 - **"Isn't setting the cutoff from typical kids just norm-referencing?"** Yes, and that is the point: it is how standardized language tests already work, so a clinic can use it. What we showed is that about 30 typical local children are enough to set it reliably, with no diagnosed children needed.
 - **"So late talkers grow up to have DLD?"** We can't say that. We showed the same *measure* separates both groups, not that the same children go on to DLD. That needs following kids over years. Also, "late talker" is defined by small vocabulary at age 2, so some of the 0.92 at 2½ is expected.
 - **"Is this a diagnosis?"** No. It's a screen that says who should see a specialist sooner.
-- **"Who did what / how did you use AI?"** Answer honestly and specifically, matching what you wrote in your references and notebook.
+- **"Who did what / what help did you have?"** Answer honestly and specifically, matching the README disclosure and what you wrote in your references and notebook.
 
 ---
 

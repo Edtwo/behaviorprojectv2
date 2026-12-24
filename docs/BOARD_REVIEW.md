@@ -1,7 +1,7 @@
 # FirstWords: Board Review (Nov 25, 2026)
 
 Review of the Canva board ("Science fair poster board", page 1) against the current results.
-**Coaching only: no board wording here.** ISEF bars AI-written poster text, so every fix below
+**Coaching only: no board wording here.** The team must write its own poster text, so every fix below
 says *what* is wrong and *why*; the team writes the words.
 
 ## 1. Must fix (accuracy: a judge can catch these)

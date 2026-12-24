@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # FirstWords - what happens when the screen moves from typed transcripts to REAL RECORDINGS of 4- to 9-year-olds,
-# including children diagnosed with a language impairment?   (code written by Claude; plan from a mock-judge review)
+# including children diagnosed with a language impairment?   (plan from a mock-judge review)
 #
 # The recordings: ENNI (same children as our main dataset): one examiner, one child telling picture stories, ~8 min each.
 # Every recording already has a human transcript with time stamps, so each machine step can be checked against a person.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# FirstWords - trying to break the ENNI recording result (ISS-41)   (code written by Claude)
+# FirstWords - trying to break the ENNI recording result (ISS-41)
 #
 # WRITTEN 2026-12-16 AFTER the one final test was seen (fully automatic 0.881, human transcript 0.821). Nothing here can
 # change that verdict. These are extra checks, not planned ones: the machine beating the person was a surprise, and a

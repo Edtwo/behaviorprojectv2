@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# FirstWords - why does the cutoff move? The story, the tester or the typing? (ISS-42)   (code written by Claude)
+# FirstWords - why does the cutoff move? The story, the tester or the typing? (ISS-42)
 # Plan written BEFORE any of these results were computed: docs/PLAN_WHY_CUTOFF_MOVES.md. Runs once.
 # Prints totals only. USAGE: .venv/bin/python src/ext_why_cutoff.py
 #        .venv/bin/python src/ext_why_cutoff.py --dry   (checks the data and prints expected interval widths only)
@@ -15,7 +15,7 @@ import ext_crosscorpus as cc, ext_fairness_ethnicity as ef, ext_operating_point 
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); RES = os.path.join(ROOT, "results")
 SMOKE = os.environ.get("WHY_SMOKE") == "1"
-OUT = os.path.join(RES, "why_cutoff.csv") if not SMOKE else "/private/tmp/claude-501/s/660819660125/scratchpad/why_smoke.csv"
+OUT = os.path.join(RES, "why_cutoff.csv") if not SMOKE else os.path.join(__import__("tempfile").gettempdir(), "why_smoke.csv")
 K, MIN_GROUP, NPERM, NBOOT, TTR_WORDS = 5, 15, (10000 if not SMOKE else 30), (2000 if not SMOKE else 50), 25
 STORIES = ("McDonalds", "LateForSchool", "Aliens"); SHORT = dict(McDonalds="McDonald's", LateForSchool="Late for School", Aliens="Aliens")
 lr, rng = op.lr, np.random.default_rng(2026)

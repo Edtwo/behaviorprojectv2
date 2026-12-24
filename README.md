@@ -1,3 +1,17 @@
+> [!IMPORTANT]
+> # AI USE DISCLOSURE
+> **This project was built with heavy use of AI (Claude, by Anthropic).** This notice covers the whole
+> repository, so individual files do not repeat it.
+>
+> - **Code:** AI wrote most of the code in `src/`, `web/` and `scripts/`, and contributed to the statistical design.
+> - **Documents:** AI wrote or helped write the project documents, including `PROJECT_HANDOFF.md`, the analysis
+>   plans (`docs/PLAN_*.md`), the fact sheet, the pitch notes and the interview drill.
+> - **Reviews and scores:** the "mock judge" reviews and score estimates came from AI, not from human judges.
+> - **Commit history:** 107 of the 109 commits up to `038b3d4` credit Claude. Earlier versions of the files, with
+>   their original per-file AI notes and the prompt-log tool (`scripts/export_ai_log.py`), are in that history.
+>
+> Board, abstract and research plan text must be written by the team, not by AI.
+
 # FirstWords
 _ISEF project, Behavioral & Cognitive Sciences (Developmental Psychology)._
 
@@ -44,7 +58,7 @@ plan: [`docs/PITCH.md`](docs/PITCH.md). Team ownership exercise: [`exercises/`](
 ```
 .
 ├── README.md               # this file
-├── PROJECT_HANDOFF.md      # FULL plan, all lessons, data facts, agent rules - READ THIS FIRST
+├── PROJECT_HANDOFF.md      # FULL plan, all lessons, data facts, working rules - READ THIS FIRST
 ├── requirements.txt        # pinned deps (verified on Python 3.14)
 ├── src/
 │   ├── stage1_check.py             # Stage 1: parse real data + verify core & delay signals

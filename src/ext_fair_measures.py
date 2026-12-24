@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # FirstWords - WHICH measures still work on a new lab's children, and who pays when the wrong one is used?
-# (code written by Claude; plan from a mock-judge review, 2026-12-16)
+# (plan from a mock-judge review, 2026-12-16)
 #
 # Background: ISS-17 found that the screen falsely flags typical Black children more often than typical white
 # children (Gillam), carried by vocabulary diversity. ext_fairness_fix.py saw the gap shrink without vocabulary, but

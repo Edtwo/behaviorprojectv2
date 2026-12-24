@@ -1,7 +1,7 @@
 # FirstWords: Interview Drill
 
 Practice sheet for the 25-point interview. **No scripted answers on purpose.** Judges test whether
-you understand the work, and AI wrote most of the code, so the answers have to come from you.
+you understand the work, so the answers have to come from you.
 
 How to use it:
 1. Have someone who hasn't seen the project read questions at random.
@@ -68,8 +68,8 @@ Format: question -> what a strong answer must include -> where to check it.
 
 ## Level 4: ownership (expect at least one of these)
 
-24. **How much of this did you do, and how much did AI do?**
-    Answer honestly and specifically; it must match your AI-use disclosure and references. -> Handoff section 2, ISS-22
+24. **How much of this did you do yourselves, and what help did you have?**
+    Answer honestly and specifically; it must match the disclosure at the top of README.md and your references. -> README.md, ISS-22
 25. **Walk me through how you'd re-run your main result from scratch.**
     Know the commands: venv, data folder, `stage2_level_estimator.py`, `stage3_delay_classifier.py`. -> README.md
 26. **Change one thing in the model right now: what would you expect to happen if you removed age?**

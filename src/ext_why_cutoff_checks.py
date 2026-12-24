@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# FirstWords - checks on ISS-42 added AFTER its one real run was seen (code written by Claude). Not part of the plan.
+# FirstWords - checks on ISS-42 added AFTER its one real run was seen. Not part of the plan.
 #  1. The R3 splitter (attempt 2) uses how long sentences usually are in ENNI's children. That could pull Gillam's
 #     sentences toward ENNI's lengths and make the cutoff match partly by construction. Rerun R3 with attempt 1
 #     (break wherever the words alone say so; no sentence-length rule) to see whether the match survives.
