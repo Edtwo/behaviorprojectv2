@@ -14,10 +14,10 @@
 import os,sys,time,pickle; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 B=os.environ["FIRSTWORDS_WORK"].rstrip("/")+"/"
-def words(name="Qwen2.5-1.5B"):                              # same windows as ext_richer_prep.lm, but keeps every word's own number
+def each_word(full,name="Qwen2.5-1.5B"):                     # full = one list of words per story set; same windows as ext_richer_prep.lm, keeps every word's own number
     import torch; from transformers import AutoTokenizer,AutoModelForCausalLM
-    D=pickle.load(open(B+"kids.pkl","rb")); m="Qwen/"+name; tk=AutoTokenizer.from_pretrained(m,local_files_only=True); M=AutoModelForCausalLM.from_pretrained(m,dtype=torch.float16,local_files_only=True).to("mps").eval(); BS=16; t0=time.time(); W=[]
-    full=[[x for q in s for x in q] for s in D.s]; out=[np.full(len(w),np.nan) for w in full]
+    m="Qwen/"+name; tk=AutoTokenizer.from_pretrained(m,local_files_only=True); M=AutoModelForCausalLM.from_pretrained(m,dtype=torch.float16,local_files_only=True).to("mps").eval(); BS=16; t0=time.time(); W=[]
+    out=[np.full(len(w),np.nan) for w in full]
     for k,w in enumerate(full):
         for i in range(0,len(w),100): a=max(0,i-10); W.append((k,w[a:i+100],i-a,a))
     W.sort(key=lambda z:sum(map(len,z[1]))); bos=tk.encode("\n"); memo={}
@@ -36,6 +36,9 @@ def words(name="Qwen2.5-1.5B"):                              # same windows as e
             for r,(k,w,lead,a0) in enumerate(W[b:b+BS]):
                 own=np.array(O[r]); sp=np.zeros(len(w)); np.add.at(sp,own[1:][own[1:]>=0],lp[r,:len(own)-1][own[1:]>=0]); out[k][a0+lead:a0+len(w)]=sp[lead:]
             if b//BS%20==0: print(b,"of",len(W),round(time.time()-t0),"s",flush=True)
+    return out
+def words(name="Qwen2.5-1.5B"):
+    D=pickle.load(open(B+"kids.pkl","rb")); full=[[x for q in s for x in q] for s in D.s]; out=each_word(full,name)
     old=np.load(B+f"lm_{name}.npz")["surprise"]; new=np.array([np.mean(s) for s in out]); print("missing",int(sum(np.isnan(s).sum() for s in out)),"| largest change from the saved averages",float(np.abs(old-new).max()))
     pickle.dump(dict(words=full,surprise=out),open(B+"word_surprise_en.pkl","wb"))
 if __name__=="__main__":
