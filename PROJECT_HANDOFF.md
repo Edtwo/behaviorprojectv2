@@ -330,6 +330,13 @@ Format per entry: ID | date-found | STATUS (OPEN / RESOLVED / MONITORING) | what
   - REVIEW 2026-12-08: percentile cutoffs from typical children are standard norm-referencing (how standardized language tests are normed), so present it as a practical recipe, not a new method; "matches full labels" is nearly automatic once specificity is fixed. The useful finding is that ~30 typical children are enough.
   - Read: a clinic, school district or new language community can tune the false-alarm rate with typical children alone. Sensitivity is then limited only by the ranking. Does NOT fix the fairness gap (ISS-17); group-specific cutoffs were considered and not pursued (small n, ethics).
 
+- **ISS-75 | 2026-12-24 | CLEANER BOARD DRAFT: ahead with four judges of four (rounds 16 and 17)** | `docs/board_draft/board.html` and `board.png`, charts from `src/poster_figures_clean.py` (saved totals only). Not in Canva yet.
+  - One question, one main chart with its comparisons (length alone, length and variety, rare words, shuffled words, word surprise), and the weak spots in one panel.
+  - **The judges' sheet was wrong until now:** the official line is "Creativity & Potential Impact" and ours left out impact. Fixed. Totals from round 16 on can't be compared with rounds 1 to 15.
+  - **Round 16** (new against current board): 58 to 56 and 60 to 59. **Round 17**, after putting back facts I had cut (mishearing alone 0.90, where 60 came from, the baseline, harm of being missed): 59 to 57 and 58 to 55. All four judges saw some project notes and said they ignored them.
+  - Small wording fixes made after round 17 have not been judged.
+  - **Reporting rule from Mihir, Dec 24:** new results that hurt stay off the board. They are always logged here. Weak spots already on the board stay, in one panel.
+  - A 2025 ISEF project from Plano West (BEHA010) also flagged DLD from transcripts with AI, so never call that new.
 - **ISS-74 | 2026-12-24 | SAME-TEST-SCORE FAIRNESS CHECK: NOT SETTLED (practice, not in the tally)** | Idea from one of four agents sent to look for 3 or more points. `src/ext_same_score.py`, rules committed first (aee2c3f), run once, `results/same_score.csv`.
   - New US group, 559 children with a test score (176 Black, 197 white). Version 2 reads Black children 0.50 spreads weaker [0.28, 0.73]. At the same test score and age it is 0.19 [-0.02, 0.40]. Rule A: **NOT SETTLED**. The test score accounts for over half of the difference, but a real leftover bias can't be ruled out, and the test may itself be unfair.
   - Rule B, labels: ignoring the test score when picking "typical" children, as the first lab did, moves the gap in false flags from 9 to 13 points, growth 3.7 [-2.6, 9.7]. It needed 4 and a range above 0. **Failed.**

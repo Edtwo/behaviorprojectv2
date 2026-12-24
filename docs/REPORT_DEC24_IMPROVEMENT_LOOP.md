@@ -54,6 +54,7 @@
 | 25 | On the recordings, does version 2 beat sentence length alone? (checked afterwards) | Claude | Yes, by 0.05 [0.02, 0.08]: 0.92 against 0.88. Smaller than the 0.08 over length and variety that we had shown | Yes, it limits our claim, so it is on the board |
 | 26 | At the same language test score, does version 2 still read Black children as weaker? (new US group) | Fairness agent | **Not settled.** 0.50 spreads before allowing for the score, 0.19 [-0.02, 0.40] after. A real leftover bias can't be ruled out | No |
 | 27 | Does the way "typical" was defined cause the gap? | Fairness agent | **Failed its rule.** The gap grew 3.7 points [-2.6, 9.7], needed 4 | No |
+| 28 | Cleaner board: one question, one main chart, weak spots in one panel | Structure agent, judge rounds 16 and 17 | **Ahead with all four judges:** +2, +1, then +2, +3 | Yes, draft (not in Canva yet) |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".
