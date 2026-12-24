@@ -6,7 +6,7 @@
 >
 > **If a judge asks about AI, tell them straight away.** Question 1 below.
 
-**A** and **B** are the two of you. Swap if you like. It runs about 4 minutes at a normal pace. Words in *(brackets)* are things to do, not say. It follows the **new** board (`docs/board_draft/board.png`), not Canva page 6.
+**A** and **B** are the two of you. Swap if you like. It runs about 4 minutes at a normal pace. Words in *(brackets)* are things to do, not say. It follows the **new** board, Canva page 7 (same as `docs/board_draft/board.png`), not page 5 or 6.
 
 ---
 

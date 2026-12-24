@@ -8,20 +8,20 @@ table{width:100%;border-collapse:collapse;font-size:21px}td,th{padding:4px 2px;t
 .p.m .b{font-size:25px;line-height:1.3}.p.m .c{font-size:15px}</style></head><body>
 <div class="hd"><h1>Can a Computer Flag Language Disorder From a Child's Stories?</h1><div class="n">Mihir Barman Roy and Johnathan Luu</div><div class="g">Goal: a free first check from a child's story, so fewer children with a language disorder are missed.</div></div>
 
-<div class="p" style="left:21px;top:236px;width:548px;height:644px"><h2>1&nbsp; THE QUESTION</h2><div class="b">
+<div class="p" style="left:21px;top:236px;width:548px;height:604px"><h2>1&nbsp; THE QUESTION</h2><div class="b">
 <p>About 7 in 100 children have Developmental Language Disorder (DLD): learning and using language is hard for them. In one US study, only 29% of kindergartners with DLD had parents who had been told of a problem. Young adults with a history of DLD had lower qualifications and left education earlier.</p>
 <p>A child's stories can show it, but checking them by hand is slow. In a US survey, 40% of therapists had not analyzed a child's talk that year, and 74% of them blamed time.</p>
 <p class="k mid">Can a computer flag DLD from a child's stories?</p><p class="k mid">Our idea: check how unexpected each word is in its sentence.</p></div></div>
 
-<div class="p" style="left:21px;top:898px;width:548px;height:684px"><h2>2&nbsp; HOW IT WORKS</h2><div class="b">
+<div class="p" style="left:21px;top:858px;width:548px;height:684px"><h2>2&nbsp; HOW IT WORKS</h2><div class="b">
 <p style="font-weight:bold;margin-bottom:2px">Word surprise, on a made-up sentence</p><img src="../../results/poster/fig49_word_surprise.png"><p class="c">Graph 1. Made with Python, code by Claude (AI), Dec 2026.</p>
 <ol><li>A child tells picture stories.</li><li>The computer measures sentence length, word variety and <b>word surprise</b>.</li><li>It compares the child with 60 typical local children, allowing for age.</li><li>It flags children past a line that 1 in 5 typical children cross.</li></ol>
 <p class="k" style="margin-top:6px">A flag is not a diagnosis.</p></div></div>
 
-<div class="p" style="left:21px;top:1600px;width:548px;height:434px"><h2>3&nbsp; HOW WE TESTED IT</h2><div class="b">
+<div class="p" style="left:21px;top:1560px;width:548px;height:474px"><h2>3&nbsp; HOW WE TESTED IT</h2><div class="b">
 <table><tr><th>English group</th><th>Problem</th><th>Typical</th><th>Ages</th></tr><tr><td>USA, second group*</td><td>50</td><td>353</td><td>5-9</td></tr><tr><td>USA, first group</td><td>170</td><td>492</td><td>5-11</td></tr><tr><td>Canada</td><td>75</td><td>285</td><td>4-9</td></tr><tr><td>Canada, recordings**</td><td>54</td><td>236</td><td>4-9</td></tr></table>
 <p style="margin-top:10px"><b>Kept the same each time:</b> the children, the age adjustment and the 1 in 5 line. No child helped set up its own test.</p>
-<p style="font-size:17px;line-height:1.25">* Low test score plus a school plan or a parent's concern, not a clinic diagnosis. 164 in-between children were left out, which makes sorting easier. ** From 276 of the same 360 Canadian children.</p></div></div>
+<p style="font-size:17px;line-height:1.25">* Low test score plus a school plan or a parent's concern, not a clinic diagnosis. 164 in-between children were left out, which makes sorting easier. ** From 276 of the same 360 Canadian children; 14 came twice. Practice: children we had used before.</p></div></div>
 
 <div class="p" style="left:21px;top:2050px;width:548px;height:238px"><h2>SOURCES AND THANKS</h2><div class="b" style="font-size:13.2px;line-height:1.22;padding-top:7px">
 Prevalence, 29%: Tomblin et al. (1997). JSLHR, 40, 1245-1260. Later life: Conti-Ramsden et al. (2018). IJLCD, 53, 237-255. Time: Wilder &amp; Redmond (2024). LSHSS, 55, 1151-1166. Earlier computer checks: Gabani et al. (2011). Artif Intell Med, 53, 161-170; Ortiz et al. (2026). JSLHR, 69, 5619-5634. Local norms: Miller &amp; Chapman (1981). JSHR, 24, 154-161. TalkBank: ENNI (Schneider et al., 2005), Gillam. LDbase, ALPS project: Spencer et al. (2023); Enayati et al. (2024). Speech: Whisper (OpenAI). Word surprise: Qwen2.5-1.5B and 0.5B (Alibaba).<br><b>AI use:</b> code, web page, graphs and draft text made with Claude (Anthropic), Dec 2026.<br><b>Thanks</b> to Sydney Perricone, M.S., CCC-SLP, for advice by email.</div></div>
@@ -30,13 +30,13 @@ Prevalence, 29%: Tomblin et al. (1997). JSLHR, 40, 1245-1260. Later life: Conti-
 <p class="k big">Yes, in all three groups. Rare words or shuffled words did not do the same.</p>
 <p style="margin-bottom:4px"><b>Sorting score (AUC):</b> how often a child with a problem scores worse than a typical child</p>
 <img src="../../results/poster/fig60_controls.png"><p class="c">Graph 2. Made with Python, code by Claude (AI), Dec 2026.</p>
-<p style="margin:0"><b>Each group was set up with 60 of its own typical children.</b> On average, word surprise added 0.05 to length and variety (95% range 0.03 to 0.08). It beat sentence length alone by 0.04 to 0.10. <b>Children caught</b> rose from 55% to 70% (second US group), 59% to 72% (first US group) and 77% to 85% (Canada), with 21 to 22% of typical children flagged each time. <b>Shuffled</b> words lost the gain, so word order matters (smaller language model: 0.80, 0.83 and 0.90 in order). <b>Practice result:</b> we had used these children before and chose this version after seeing scores.</p></div></div>
+<p style="margin:0"><b>Each group was set up with 60 of its own typical children.</b> On average, word surprise added 0.05 to length and variety (95% range 0.03 to 0.08). <b>Children caught</b> rose from 55% to 70% (second US group), 59% to 72% (first US group) and 77% to 85% (Canada), with 21 to 22% of typical children flagged each time. Sentence length alone caught 46%, 68% and 72%. <b>Shuffled</b> words lost the gain, so word order matters (smaller language model: 0.80, 0.83 and 0.90 in order). <b>Practice result:</b> we had used these children before and chose this version after seeing scores.</p></div></div>
 
 <div class="p m" style="left:589px;top:1114px;width:1126px;height:634px"><h2>5&nbsp; DOES IT WORK FROM A RECORDING, WITH NOBODY TYPING?</h2><div class="b">
 <p class="k big">0.92 on 290 recordings, passing both marks we set first.</p>
 <div class="two"><div style="width:600px"><img src="../../results/poster/fig61_recordings.png"><p class="c">Graph 3. Made with Python, code by Claude (AI), Dec 2026.</p></div>
 <div class="st" style="flex:1;align-items:center"><div><b>90%</b>of children with DLD caught</div><div><b>22%</b>of typical children flagged</div></div></div>
-<p style="margin-top:12px"><b>Our marks:</b> a score of 0.80, and at least 0.02 better with word surprise than without it. But children with DLD are misheard more, so some of this gain may come from mishearing (panel 8).</p>
+<p style="margin-top:12px"><b>Our marks:</b> a score of 0.80, and at least 0.02 better with word surprise. But mishearing alone scores 0.90, as children with DLD are misheard more, so this gain may come from that (panel 8).</p>
 <p class="k mid" style="margin:14px 0 8px">New (practice): it stops listening once it is sure.</p>
 <div class="st"><div><b>4.2 min</b>of recording needed on average, not 8.6</div><div><b>99%</b>of children got the same answer</div><div><b>88%</b>of children with DLD still caught</div></div></div></div>
 
@@ -47,7 +47,7 @@ Prevalence, 29%: Tomblin et al. (1997). JSLHR, 40, 1245-1260. Later life: Conti-
 
 <div class="p" style="left:1735px;top:236px;width:548px;height:690px"><h2>7&nbsp; WHAT A FLAG MEANS</h2><div class="b">
 <p class="k mid">In 100 US children, it should catch 5 of the 7 with a problem (practice).</p><img src="../../results/poster/fig52_flag_100_v2.png" style="width:80%"><p class="c">Graph 5. "Others" include in-between children. Made with Python, code by Claude (AI), Dec 2026.</p>
-<p style="margin-top:8px;margin-bottom:0;font-size:22.4px">It also flags 26 others, so a flag means "look closer". <b>Miss fewer?</b> A speech-language pathologist told us a missed child worries them more. Flagging 3 in 10 typical children, not 2, catches 84%, not 72%, in one US group and 73%, not 70%, in the other. It also flags more typical Black children.</p></div></div>
+<p style="margin-top:8px;margin-bottom:0;font-size:22.4px">It also flags 26 others, so a flag means "look closer". <b>Miss fewer?</b> A speech-language pathologist told us a missed child worries them more than a false flag. Flagging 3 in 10 typical children, not 2, catches 84%, not 72%, in one US group and 73%, not 70%, in the other. But more typical Black children are flagged too.</p></div></div>
 
 <div class="p" style="left:1735px;top:944px;width:548px;height:610px"><h2>8&nbsp; WHAT IS NOT SOLVED YET</h2><div class="b lim">
 <p><b>Mishearing.</b> The computer misheard 33% of words from children with DLD and 14% from typical children. That alone scores 0.90. With children misheard about equally, our score was 0.80, not 0.92 (only half had a match).</p>
