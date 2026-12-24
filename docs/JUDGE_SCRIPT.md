@@ -148,7 +148,7 @@ No. Sure only means the rest of this story is unlikely to change the answer. The
 We checked. The gap between Black and white children moved by only 1 or 2 points: a little smaller in one US group, a little bigger in the other. So stopping early doesn't fix the problem, and it doesn't clearly make it worse.
 
 **31. If a lab sends you new children, will it pass?**
-We worked out the chances before asking for a mark. With a group the size of the Australian one, our tool would reach 0.75 about 9 times in 10, even if those children were as hard to sort as our newest US group. It would reach 0.80 only about half the time. New children could be harder than that, which is why we need the test. *(Update this once you two pick the mark.)*
+We can't promise that. We set the pass mark at 0.78 before we got any new children, and it won't move. With a group the size of the Australian one, we worked out our chance. If those kids are as hard to sort as our newest US group, it's about 7 in 10. If they're more like our first US group, it's about 19 in 20. New kids could be harder than both, which is why we need the test.
 
 **32. Can it really run on one laptop?**
 Yes. All 290 recordings were turned into words on our laptop, and both versions ran on it too. The web page is different: it uses a smaller speech recognizer, because the bigger one is a lot for a web page to load. We've only tried that smaller one on five toddlers, so we don't make claims about it.

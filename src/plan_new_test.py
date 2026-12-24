@@ -15,11 +15,11 @@ def part(job):
         t=r.permutation(ty); i,rest=t[:60],t[60:]; (s,k),(o,_k)=v.one(M["new"],a,i),v.one(M["old"],a,i)
         for nt,nd in SIZES:
             p,q=r.choice(pr,nd),r.choice(rest,nt-60); yy=np.r_[np.ones(nd,int),np.zeros(len(q),int)]; new,old=(m.auc(yy,np.r_[z[p],z[q]]) for z in (s,o))
-            out.append((place,"sorting",f"{nt} typical, {nd} with a problem",new,new>=.80,new>=.75,new-old>0,np.nan))
+            out.append((place,"sorting",f"{nt} typical, {nd} with a problem",new,new>=.80,new>=.78,new>=.75,new-old>0,np.nan))
         b,w=rest[g[rest]=="Black"],rest[g[rest]=="white"]
         if len(b)>=10:
-            for n in BLACK: d=(s[r.choice(b,n)]>k).mean()-(s[r.choice(w,n)]>k).mean(); out.append((place,"fairness",f"{n} Black and {n} white typical",np.nan,np.nan,np.nan,np.nan,d<=.10))
-    return pd.DataFrame(out,columns=["place","what","size","score","chance_080","chance_075","chance_beats_old","chance_gap_10_or_less"])
+            for n in BLACK: d=(s[r.choice(b,n)]>k).mean()-(s[r.choice(w,n)]>k).mean(); out.append((place,"fairness",f"{n} Black and {n} white typical",np.nan,np.nan,np.nan,np.nan,np.nan,d<=.10))
+    return pd.DataFrame(out,columns=["place","what","size","score","chance_080","chance_078","chance_075","chance_beats_old","chance_gap_10_or_less"])
 if __name__=="__main__":
     F=v.data(); J=[(F[(F.lab==l)&(F.y>=0)].reset_index(drop=True),m.NAME[l],s,500) for l in m.LABS for s in range(4)]
     with ProcessPoolExecutor(6) as ex: T=pd.concat(ex.map(part,J))

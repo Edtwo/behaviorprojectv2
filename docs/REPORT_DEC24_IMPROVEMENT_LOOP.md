@@ -15,11 +15,10 @@
 - **After round 13, a few words changed on the board** (panels 7 and 10), mostly to put back a limit one judge noticed was gone (only half of the children with DLD had a match). That wording has not been scored.
 
 ## Waiting for Mihir and Johnathan
-1. Which pass mark for version 2 on new children? It has to be picked before any data arrives. At 0.80, version 2 has about a 48% chance if the new children are like our newest US group. At 0.75, version 1's mark for new places, it has about a 90% chance. Claude now suggests 0.75 plus "must beat length and variety", with the fairness gap always reported.
-2. Push these commits to the public GitHub? Nothing from today has been pushed.
-3. Does Johnathan agree to lead with the tool?
-4. Was the email to the Australian lab sent? The board and script say it was, but it is not in the connected Gmail.
-5. The board and script text are AI drafts. ISEF does not allow that in the final version, so both need rewriting in your own words.
+1. ~~Pass mark for version 2 on new children~~ **Decided by Mihir on Dec 24: 0.78.** Locked in `docs/PLAN_VERSION2_NEW_CHILDREN.md` before any data arrived.
+2. ~~Does Johnathan agree to lead with the tool?~~ **Yes.**
+3. Push these commits to the public GitHub? It would also show publicly that the 0.78 was set before the data. Nothing from today has been pushed.
+4. The board and script text are AI drafts. ISEF does not allow that in the final version, so both need rewriting in your own words.
 
 ## Done today before the loop
 - Seven agents searched for new languages: nothing open is big enough. Six research teams emailed.
