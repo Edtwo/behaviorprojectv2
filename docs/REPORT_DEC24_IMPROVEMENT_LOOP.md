@@ -11,7 +11,7 @@
 ## Tests and changes
 | # | Idea | Where it came from | Result | Kept? |
 |---|---|---|---|---|
-| 1 | Four fixes so word surprise flags fewer typical Black children | Claude | running | |
+| 1 | Four fixes so word surprise flags fewer typical Black children (leave out grammar words, middle word, capped words, local word use) | Claude | None worked. Flagged now 42% and 27% (first US lab, new US); the fixes gave 43% to 44% and 26% to 28%. In the first US lab most of the gap is there before word surprise (37% against 17% of white children with length and variety only) | No |
 | 2 | Setup card: say how sure the flag line is for any number of local children | Creativity agent | Held in all three groups. With 60 children, about 20% of typical children get flagged, usually 10% to 32%. With 15, usually 3% to 42% | Yes, as a clear statement of the limits. The math is old, not ours |
 | 3 | Story content score that learns the story's usual words from local typical children | Creativity agent | Average score 0.009 lower [-0.021, +0.003] | No |
 | 4 | Control: is word surprise just "uses rare words"? | Execution agent | No. Rarity instead of surprise scores 0.847, 0.777, 0.760 against 0.902, 0.837, 0.797 (Canada, first US lab, new US). In the new US group the range just reaches zero | Yes, it answers a question judges will ask |
