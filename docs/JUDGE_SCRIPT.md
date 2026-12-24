@@ -24,7 +24,7 @@
 
 **A:** *(panel 5, then the "runned" chart in panel 2)* So we built a second version, with a new measure we call word surprise. A small language model reads the story and scores how unexpected each word is. "Ran" scores 4. "Runned" scores 10. In practice runs with more than 1,400 children, it raised the score in all three of our English groups. For those new American kids, the same setup caught 55 percent without it and 70 percent with it, and it flagged about the same number of typical kids.
 
-**B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we tried to break our own result. With the same stories typed by people, where nothing is misheard, it still got 0.89. But when we only compared kids who were misheard about equally often, it dropped to 0.80. So part of that 0.92 is mishearing.
+**B:** *(panel 7)* Then we gave version two the same 290 recordings. We wrote two rules first, and it passed both. It went from 0.84 without word surprise to 0.92 with it. There's a catch, and we went looking for it. The computer mishears kids with DLD about twice as often, and that alone helps the score. So we tried to break our own result. With the same stories typed by people, where nothing is misheard, it still got 0.89. But when we only compared kids who were misheard about equally often, it dropped to 0.80. So some of that 0.92 may be mishearing, and we can't say how much yet.
 
 **A:** *(panel 7, the chart)* And this is the newest part. Those recordings run about eight and a half minutes. But if a child is nowhere near the line, why keep going? So every 50 words, the tool asks itself: am I sure yet? If the child is far from the line, it stops. If they're close, it keeps listening. In practice runs it needed about 4 minutes instead of eight and a half, and it gave the same answer as the whole recording 99 percent of the time.
 
@@ -89,7 +89,7 @@ Not from a new place. They're from the same Canadian lab the tool learned from, 
 We're not sure. The computer ends sentences at pauses, and kids with DLD paused more. The sound also differed a little between groups, so we don't say it beats a person.
 
 **11. What's new here?**
-Comparing kids to local kids is old, and computers have been used to spot this before, by Gabani's team for example. What we add is testing it across places, with rules set first, and a tool that needs only 60 typical local children and stops listening once it's sure. Other studies look for one story length that works for every child. We let it depend on the child, and we didn't find an earlier story check that does that.
+Comparing kids to local kids is old. Using a computer's idea of which words are likely is old too: Gabani's team did it, but they trained on children who had a problem. Ours needs only 60 typical local children, and it stops listening once it's sure. We also tested it across places, with rules set first. Other studies look for one story length that works for every child. We let it depend on the child, and we didn't find an earlier story check that does that.
 
 **12. Why 60?**
 It was the smallest size we tried where 9 in 10 groups landed within 10 points of our 20 percent aim, in Canada and both US groups. We picked it from these children, so it needs a new test.
@@ -125,7 +125,7 @@ It's possible, because some of these transcripts are public. It wouldn't have kn
 We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters. We also looked at words that experts had marked as mistakes. They were more surprising than the same kid's other words 96 percent of the time in Canada and 71 percent in a US lab. But leaving those words out didn't change the score, so it's picking up more than mistakes.
 
 **23. So is the 0.92 about language, or about unclear speech?**
-Some of both, probably. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. From the same stories typed by people, where nothing is misheard, version two still gets 0.89, so it doesn't need the mishearing to work. But if we only compare kids who were misheard about equally often for their age, it gets 0.80, and the range is wide, 0.65 to 0.93, because only half of the kids with DLD had a match. There its lead over sentence length and word variety could be luck.
+We can't fully tell yet. It could be some of both. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. From the same stories typed by people, where nothing is misheard, version two still gets 0.89, so it doesn't need the mishearing to work. But if we only compare kids who were misheard about equally often for their age, it gets 0.80, and the range is wide, 0.65 to 0.93, because only half of the kids with DLD had a match. There its lead over sentence length and word variety could be luck.
 
 **24. Would a child get the same answer twice?**
 Usually. We split each child's stories in half. Both halves gave the same answer for 86 percent of kids in Canada, 77 percent in one US group and 73 percent in the other. That's a reason to use whole stories, not short bits. The close calls are the shaky ones. When the first half was clearly far from the line, the second half agreed 93, 87 and 82 percent of the time. We wanted 90 in both US groups and didn't get it, so we don't claim it.
@@ -146,7 +146,10 @@ It's why we call it practice. We also checked it another way: we let two groups 
 No. Sure only means the rest of this story is unlikely to change the answer. The answer can still be wrong, and a different story could come out differently. That's why a specialist checks every flag.
 
 **30. Does stopping early make it less fair?**
-We checked. The gap between Black and white children stayed about the same, 23 points instead of 25 in one US group and 7 instead of 6 in the other. So it doesn't fix the problem or make it clearly worse.
+We checked. The gap between Black and white children moved by only 1 or 2 points: a little smaller in one US group, a little bigger in the other. So stopping early doesn't fix the problem, and it doesn't clearly make it worse.
+
+**31. If a lab sends you new children, will it pass?**
+We worked out the chances before asking for a mark. With a group the size of the Australian one, our tool would reach 0.75 about 9 times in 10, even if those children were as hard to sort as our newest US group. It would reach 0.80 only about half the time. New children could be harder than that, which is why we need the test. *(Update this once you two pick the mark.)*
 
 ---
 

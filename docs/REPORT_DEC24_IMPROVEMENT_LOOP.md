@@ -10,11 +10,12 @@
 - **Biggest problem, still open:** version 2 wrongly flags 42% of typical Black children in the first US lab, against 17% of white children. Five fixes failed. Four forms of dialect grammar explain at most about 5 of those 25 points.
 - **Judges (AI, project only, out of 75):** morning board against the one before it, 58 and 59 against 56 and 56. Board with round 2 against the morning board, 57 and 57 against 56 and 55. The second gain (+1 and +2) is small enough to be noise. The same morning board got 58 and 59 in one round and 56 and 55 in the next, so read only the difference inside a round.
 - **Two more board rounds, same judges' wording.** Shorter and larger text: 56 and 55.5 against 55.5 and 55.5. Then the cut facts put back in the empty space: 55.5 and 58 against 54.5 and 57. Both were kept because neither judge scored either change lower. Each gain is 1 point or less, so it could be noise.
+- **Rounds 11 to 13, new against old in the same round:** stopping early 55.5 and 58 against 55 and 57. Mishearing chart and time fact 57 and 58 against 56 and 57. Clearer wording 56 and 56 against 55 and 55. All kept, and all small enough to be noise. Totals from different rounds can't be compared.
 - **Rule from now on (Mihir):** a change stays only if neither judge scores it below the old board in the same round. A result that limits a claim is never cut for points.
-- **After the last round, two sentences were reworded on the board** (panels 5 and 9). That last wording has not been scored.
+- **After round 13, a few words changed on the board** (panels 7 and 10), mostly to put back a limit one judge noticed was gone (only half of the children with DLD had a match). That wording has not been scored.
 
 ## Waiting for Mihir and Johnathan
-1. Lock version 2 with a pass mark (0.80 suggested) and a fairness limit before any new data arrives?
+1. Which pass mark for version 2 on new children? It has to be picked before any data arrives. At 0.80, version 2 has about a 48% chance if the new children are like our newest US group. At 0.75, version 1's mark for new places, it has about a 90% chance. Claude now suggests 0.75 plus "must beat length and variety", with the fairness gap always reported.
 2. Push these commits to the public GitHub? Nothing from today has been pushed.
 3. Does Johnathan agree to lead with the tool?
 4. Was the email to the Australian lab sent? The board and script say it was, but it is not in the connected Gmail.
@@ -49,7 +50,7 @@
 | 20 | Round 7: when it is sure, does a second story agree? | Claude | **Failed.** 87% and 82% in the US groups, needed 90% | No, but it is in the script |
 | 21 | Round 7: is the recordings score only mishearing? | Claude | My matching was broken (it ignored age), so its 0.88 is not used | No |
 | 22 | Round 8: the same check, repaired | Claude | 0.80 [0.65, 0.93] among children misheard equally often for their age. The rule was not met, because the gain could be zero | Yes, it limits our claim, so it is on the board |
-| 23 | Round 7: does stopping early make the fairness gap worse? | Claude | No clear change: 23 points against 25, and 7 against 6 | Yes, in the script |
+| 23 | Round 7: does stopping early make the fairness gap worse? | Claude | No clear change: about 2 points smaller in one US group, 1 point bigger in the other | Yes, in the script |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".
