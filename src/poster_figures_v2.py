@@ -6,28 +6,23 @@ import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,pandas as pd,poster_figures_board48 as b
 plt,B,K,RED,canvas,save,words=b.plt,b.BLUE,b.DARK,b.RED,b.canvas,b.save,b.words; G,D="#8A8A8A","#595959"; DASH=(0,(4,3))
 T=pd.read_csv("results/simple_version.csv"); g=lambda p,w: T[(T.place==p)&(T.what==w)].iloc[0]; PL=["new US children","first US lab","Canada"]
-d=pd.read_csv("results/detector_board.csv"); N=d[(d.place=="USA, new children")&(d.what=="AUC")].iloc[0]; a=pd.read_csv("results/enni_audio.csv"); a=a[(a.version=="D fully automatic")&(a.screen=="AS IS")].iloc[0]
-# 47 version 1: tests with a pass mark set first, run once
-fig,ax=canvas(2188,520); fig.subplots_adjust(left=.02,right=.995,top=.98,bottom=.2)
-for y,(n,s,v,lo,hi,r) in zip((2,1,0),(("Canada, recordings","290 children, same lab it learned from",a.auc,a.lo,a.hi,"PASSED"),("USA, new children","403 children, never used before",N.value,N.lo,N.hi,"MISSED"),("Netherlands, in Dutch","120 children",.724,.629,.812,"MISSED"))):
-    ax.plot([lo,hi],[y,y],color=B,lw=8,solid_capstyle="butt"); ax.plot(v,y,"o",ms=27,color=B); ax.text(.945,y,f"{v:.2f}",va="center",fontsize=46,fontweight="bold",color=B); ax.text(1.02,y,r,va="center",fontsize=36,fontweight="bold",color=K if r=="PASSED" else RED)
-    ax.text(.17,y+.17,n,va="center",fontsize=37,fontweight="bold"); ax.text(.17,y-.24,s,va="center",fontsize=29)
-ax.axvline(.75,ymin=.02,color=K,lw=3,ls=DASH); ax.plot([.5,.5],[-.5,2.5],color=K,lw=2.5); ax.set_xlim(.17,1.12); ax.set_ylim(-.5,2.55); ax.set_yticks([]); ax.set_xticks([.5,.75]); ax.set_xticklabels(["0.50\ncoin flip","0.75\npass mark"],fontsize=31); fig.text(.99,.06,"Sorting score (AUC), 95% ranges",ha="right",fontsize=28); save(fig,"fig47_version1_tests.png")
-# 48 version 2: with and without word surprise, 60 local children
-fig=plt.figure(figsize=(2188/b.PX,640/b.PX))
-for j,(w,t,lim) in enumerate((("score","Sorting score (AUC)",(.66,.97)),("caught","Problem caught",(0,1.12)))):
-    ax=fig.add_axes([.235+j*.41,.03,.35,.76]); ax.set_yticks([]); ax.set_xticks([]); ax.set_xlim(*lim); ax.set_ylim(-.5,2.55); f=(lambda v:f"{v:.2f}") if j==0 else (lambda v:f"{v:.0%}")
+d=pd.read_csv("results/detector_board.csv"); N=d[(d.place=="USA, new children")&(d.what=="AUC")].iloc[0]; a=pd.read_csv("results/enni_audio.csv"); a,us=(a[(a.version=="D fully automatic")&(a.screen==s)].iloc[0] for s in ("AS IS","OTHER LAB"))
+# 47 version 1: tests with a pass mark set first, run once, and the planned second check on the recordings (learned only from US children)
+fig,ax=canvas(2188,575); fig.subplots_adjust(left=.02,right=.995,top=.99,bottom=.175)
+for y,n,s,v,lo,hi,r in ((3,"Canada, recordings","290 children; tool learned in this lab",a.auc,a.lo,a.hi,"PASSED"),(2,"Same recordings","tool learned only from US children",us.auc,us.lo,us.hi,"2nd check"),(1,"USA, new children","403 children, never used before",N.value,N.lo,N.hi,"MISSED"),(0,"Netherlands, in Dutch","120 children",.724,.629,.812,"MISSED")):
+    ax.plot([lo,hi],[y,y],color=B,lw=8,solid_capstyle="butt"); ax.plot(v,y,"o",ms=25,color=B); ax.text(.945,y,f"{v:.2f}",va="center",fontsize=46,fontweight="bold",color=B); ax.text(1.02,y,r,va="center",fontsize=36 if r.isupper() else 31,fontweight="bold",color=RED if r=="MISSED" else K)
+    ax.text(.17,y+.2,n,va="center",fontsize=36,fontweight="bold"); ax.text(.17,y-.24,s,va="center",fontsize=28)
+ax.axvline(.75,ymin=.02,color=K,lw=3,ls=DASH); ax.plot([.5,.5],[-.5,3.5],color=K,lw=2.5); ax.set_xlim(.17,1.12); ax.set_ylim(-.5,3.5); ax.set_yticks([]); ax.set_xticks([.5,.75]); ax.set_xticklabels(["0.50\ncoin flip","0.75\npass mark"],fontsize=31); fig.text(.99,.05,"Sorting score (AUC), 95% ranges",ha="right",fontsize=28); save(fig,"fig47_version1_tests.png")
+# 48 version 2 against sentence length alone and length plus variety, 60 local children
+fig=plt.figure(figsize=(2188/b.PX,640/b.PX)); C=(("length","#C4C4C4"),("old","#858585"),("new",B))
+for j,(w,t,x0,x1) in enumerate((("score","Sorting score (0.50 = coin flip)",.5,1.03),("caught","Children with a problem caught",0,1.12))):
+    ax=fig.add_axes([.215+j*.405,.01,.375,.79]); ax.set_yticks([]); ax.set_xticks([]); ax.set_xlim(x0,x1); ax.set_ylim(-.5,2.5); ax.axvline(x0,color=K,lw=2.5)
     for i,p in enumerate(PL):
-        y=2-i; o,n=g(p,f"old {w}"),g(p,f"new {w}")
-        if j==0:
-            ax.plot([n.lo,n.hi],[y-.27,y-.27],color=B,lw=4); ax.annotate("",(n.value-.004,y),(o.value+.004,y),arrowprops=dict(arrowstyle="-|>,head_width=.45,head_length=.6",lw=7,color=B,shrinkA=13,shrinkB=15)); ax.plot(o.value,y,"o",ms=25,mfc="white",mec=G,mew=6); ax.plot(n.value,y,"o",ms=31,color=B)
-            ax.text(o.value-.018,y,f(o.value),ha="right",va="center",fontsize=38,color=D,fontweight="bold"); ax.text(n.value+.018,y,f(n.value),va="center",fontsize=48,color=B,fontweight="bold")
-        else:
-            for v,dy,c in ((o,.2,"#A6A6A6"),(n,-.2,B)): ax.barh(y+dy,v.value,height=.37,color=c); ax.plot([v.lo,v.hi],[y+dy]*2,color=K,lw=2.5); ax.text(v.hi+.02,y+dy,f(v.value),va="center",fontsize=38,fontweight="bold")
-        if j==0: ax.text(-.02,y+.14,{"new US children":"USA, new children","first US lab":"USA, first lab","Canada":"Canada"}[p],transform=ax.get_yaxis_transform(),ha="right",va="center",fontsize=37,fontweight="bold"); ax.text(-.02,y-.23,f"{int(g(p,'n problem').value)} with a problem, {int(g(p,'n typical').value)} typical",transform=ax.get_yaxis_transform(),ha="right",va="center",fontsize=27)
-    if j==1: ax.axvline(0,color=K,lw=2.5)
-    fig.text(.235+j*.41,.845,t,fontsize=34,fontweight="bold",va="center")
-words(fig,.945,((.235,"\u25CF  Length and variety only",G),(.56,"\u25CF  With word surprise",B)),36); save(fig,"fig48_version2.png")
+        for (n,c),dy in zip(C,(.28,0,-.28)):
+            v=g(p,f"{n} {w}"); y=2-i+dy; ax.barh(y,v.value-x0,left=x0,height=.265,color=c); ax.plot([v.lo,v.hi],[y,y],color=K,lw=2.2); ax.text(v.hi+.012*(x1-x0),y,f"{v.value:.2f}" if j==0 else f"{v.value:.0%}",va="center",fontsize=35,fontweight="bold",color=B if n=="new" else K)
+        if j==0: ax.text(-.02,2-i+.14,{"new US children":"USA, new children","first US lab":"USA, first lab","Canada":"Canada"}[p],transform=ax.get_yaxis_transform(),ha="right",va="center",fontsize=35,fontweight="bold"); ax.text(-.02,2-i-.2,f"{int(g(p,'n problem').value)} with a problem\n{int(g(p,'n typical').value)} typical",transform=ax.get_yaxis_transform(),ha="right",va="center",fontsize=26,linespacing=1.05)
+    fig.text(.215+j*.405,.84,t,fontsize=33,fontweight="bold",va="center")
+words(fig,.945,((.1,"\u25A0  Sentence length alone","#9A9A9A"),(.395,"\u25A0  Length and variety","#6E6E6E"),(.655,"\u25A0  Version 2: with word surprise",B)),34); save(fig,"fig48_version2.png")
 # 49 word surprise on a made-up sentence; bars are the real model's scores (Qwen2.5-1.5B) for "the boy was sad and then he runned to his mom"
 V=[("then",5.3),("he",1.0),("runned",10.1),("to",2.2),("his",1.2),("mom",2.8)]; RAN=4.2
 fig=plt.figure(figsize=(1040/b.PX,540/b.PX)); ax=fig.add_axes([0,.01,1,.98]); ax.axis("off"); ax.set_xlim(0,1040); ax.set_ylim(-3.6,13.2); x=8

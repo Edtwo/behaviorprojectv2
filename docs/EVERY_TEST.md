@@ -89,6 +89,15 @@ The older board was made before rows 22 and 23. The six tests it (page 2) shows 
   - Row 6 was tried twice under the same rule and row 18 had two versions; row 20 had six candidate measures. Each is counted once.
 - **Before November:** the summer work used "gates" (for example the Spanish level estimator failed its gate in July), but no pass mark for them is written down with a date, and NEW_DIRECTION.md says plainly that the board's first four hypotheses had no pass marks set first. They are outside this list.
 
+## Practice runs with word surprise (not counted in the 24)
+
+These used children who had already been used, so they can't pass or fail as tests. They are listed here because the board shows version 2.
+
+- **Larger version** (word surprise plus a grammar corrector, trained on two groups and scored on the third): the plan, written first, asked for a gain of at least 0.03 with a range above 0. It got 0.073 [0.048, 0.100]. This met the rule, but it is practice, so it is not counted as a pass (ISS-64, `docs/PLAN_RICHER_MODEL.md`).
+- **Version 2 on the board** (length, variety, word surprise, 60 typical local children): picked after seeing scores. Next to length and variety it gained 0.053 [0.030, 0.078] on average. Next to sentence length alone it gained 0.073 [0.050, 0.096] on average, and only 0.035 [0.007, 0.062] in the first US lab (`results/simple_version.csv`).
+- **It flags more typical Black children:** 36% to 42% in the first US lab, 23% to 28% in the new US group. White children: 17% to 17% and 20% to 19%.
+- **Dutch look:** 0.698 to 0.825, but typed corrections appear only in files of children with DLD, so part of this may be the typist. No claim is made.
+
 ## Checks run without a rule set beforehand (exploratory, descriptions only)
 
 - English groups the size and age of the Russian test, what one setup of 60 gives, and quiet children counted as flagged (ISS-57, Dec 23).
