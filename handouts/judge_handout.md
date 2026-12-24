@@ -49,7 +49,7 @@ We've run 24 tests with a pass rule. **Nineteen failed, and we kept every one in
 ## What's next
 
 1. Give the 60-child version its own locked test on new English-speaking children.
-2. Get advice from specialists. We just wrote to 16 language specialists and clinics.
+2. Get advice from specialists. We just wrote to 27 language researchers, specialists and clinics.
 3. Try it in a school, with approval first. No school, family or clinic has used it yet.
 4. Fix the gap for Black and bilingual children.
 
