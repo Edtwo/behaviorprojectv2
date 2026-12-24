@@ -51,6 +51,8 @@
 | 21 | Round 7: is the recordings score only mishearing? | Claude | My matching was broken (it ignored age), so its 0.88 is not used | No |
 | 22 | Round 8: the same check, repaired | Claude | 0.80 [0.65, 0.93] among children misheard equally often for their age. The rule was not met, because the gain could be zero | Yes, it limits our claim, so it is on the board |
 | 23 | Round 7: does stopping early make the fairness gap worse? | Claude | No clear change: about 2 points smaller in one US group, 1 point bigger in the other | Yes, in the script |
+| 24 | Version 2 as a demo on the laptop, tried on made-up stories full of mistakes like "runned" | Outside feedback, Claude | It works, but gives no flag on a long story with about 13 mistakes. It scores each wrong word high, and long, varied sentences outweigh them | Demo yes. The claim that version 2 fixes this: no |
+| 25 | On the recordings, does version 2 beat sentence length alone? (checked afterwards) | Claude | Yes, by 0.05 [0.02, 0.08]: 0.92 against 0.88. Smaller than the 0.08 over length and variety that we had shown | Yes, it limits our claim, so it is on the board |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".

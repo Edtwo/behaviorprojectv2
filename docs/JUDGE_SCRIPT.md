@@ -82,7 +82,7 @@ In our US practice numbers, about 7 have it. It would catch 5 and miss 2, and it
 The usual goal is to catch 80 percent. In practice runs we caught 85 in Canada, 72 in one US group and 70 in the other. So we're not there yet everywhere.
 
 **9. Were the recordings from new children?**
-No. They're 276 of the same 360 Canadian children, from the lab our first version learned from. No version ever judged a child it had learned from. But we picked version two after seeing scores on that group, so the 0.92 isn't a fully fresh test. That's also why the American copy matters: it had never seen any child from that lab, and it also got 0.88. We planned that check before the run, but it didn't have its own pass mark.
+No. They're 276 of the same 360 Canadian children, from the lab our first version learned from. No version ever judged a child it had learned from: we split the kids into five groups, and each group was judged by a copy that learned from the other four. But we picked version two after seeing scores on that group, so the 0.92 isn't a fully fresh test. That's also why the American copy matters: it had never seen any child from that lab, and it also got 0.88. We planned that check before the run, but it didn't have its own pass mark.
 
 **10. Why did recordings beat typed stories, 0.88 to 0.82?**
 We're not sure. The computer ends sentences at pauses, and kids with DLD paused more. The sound also differed a little between groups, so we don't say it beats a person.
@@ -115,7 +115,7 @@ Two things. The new version hasn't been tested on new children, and it isn't fai
 English, because version two only works in English. We asked a lab in Australia that has stories from 129 typical children and 91 with DLD, and a US team whose study had 538 children tell stories. We're waiting to hear back. *(Johnathan: only say Australia if you did send that email. Change this if anyone replies.)*
 
 **20. Does sentence length do most of the work?**
-A lot of it. On its own it scored 0.69, 0.80 and 0.82. Version two scored 0.80, 0.84 and 0.90. That's 0.07 better on average, but only 0.04 better in our first US lab. The board shows them side by side.
+A lot of it. On its own it scored 0.69, 0.80 and 0.82. Version two scored 0.80, 0.84 and 0.90. That's 0.07 better on average, but only 0.04 better in our first US lab. On the recordings, length alone got 0.88 and version two got 0.92. The board shows all of these.
 
 **21. Could the language model have read these stories before?**
 It's possible, because some of these transcripts are public. It wouldn't have known which kids had a disorder. The test on new, private stories would settle that.
@@ -160,7 +160,7 @@ It gave each wrong word a high score, but it averages that with sentence length 
 Don't use it for them. In a small test on Russian stories, with an earlier setup, it flagged about half of the 29 typical bilingual children. They need their own comparison group.
 
 **35. What's the 0.84 next to the 0.92? Didn't version one get 0.88?**
-The 0.84 is version two with word surprise taken out: just sentence length and word variety, set up on 60 typical kids. Version one got 0.88 on the same recordings, but it learned from 360 kids, and 75 of them had DLD. So version two is 0.04 above version one, and we haven't tested whether that gap could be luck.
+The 0.84 is version two with word surprise taken out: just sentence length and word variety, set up on 60 typical kids. Two simpler things did better than that on the same recordings. Version one got 0.88, but it learned from kids who had DLD as well as typical kids. Sentence length alone, set up on 60 typical kids, got 0.88 too. So version two's gain over the best simple check is about 0.05, not 0.08. We checked that one afterwards, and the range was 0.02 to 0.08. We haven't tested whether the 0.04 over version one could be luck.
 
 ---
 
