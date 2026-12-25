@@ -59,6 +59,7 @@
 | 30 | On recordings, does version 2 still work when typical children are misheard as much? (hiss added) | Fresh-ideas agent | **Leans on mishearing.** 0.78 [0.70, 0.85], and no lead over length and variety (-0.04 [-0.10, 0.02]). The hiss was too strong: typical children misheard 48%, DLD 39% | No, as Mihir decided before the run. Panel 5's wording was made more careful |
 | 31 | Board wording fixed after judge round 18 | Judges, round 19 | **Ahead with both judges:** 59 against 58, 56.5 against 55. A few words changed after that are not judged | Yes, Canva page 7 |
 | 32 | Our board (Canva page 7) against Johnathan's (page 5) | Mihir, judge round 20 | **Ours ahead with both judges:** 56 against 49, 58 against 52, mostly on creativity | Page 7 stays our board. His version is on its own branch, `johnathan-version` |
+| 33 | Typed score, bilingual warning and acknowledgment label added to the board | Mihir, judge round 21 | **Almost no difference:** 55 to 56, 56 to 56.5. Judges were not fully blind. A few words changed after that are not judged | Yes, Canva page 7 |
 
 ## What the research changed about our claims
 - **Do not say we were first to use a language model for this.** Gabani and others used word predictability on children's stories in 2009 ([paper](https://aclanthology.org/N09-1006/)). What we did not find anywhere: a ready-made model, set up with typical children only, tested across places. Say "we found no earlier one".

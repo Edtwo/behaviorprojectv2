@@ -20,13 +20,13 @@
 
 **A:** *(panel 4)* And it helped in all three groups we tried in our practice runs, two American and one Canadian. In one American group it went from catching 55 percent of the kids with a language problem to 70 percent, without flagging more typical kids. Then we checked why. Counting rare words instead barely helped. And when we shuffled each child's words, the gain was gone. Same words, wrong order. So the order matters.
 
-**B:** *(panel 5)* But typing stories is slow, so we gave it 290 real recordings, and nobody typed a word. We set two pass marks before we looked, and it passed both. It scored 0.92. So if you pick one child with DLD and one without, it puts them in the right order 92 percent of the time. When people typed those same stories, it still got 0.89. It also stops listening once it's sure. In practice runs it needed about 4 minutes instead of 9, and gave the same answer 99 percent of the time.
+**B:** *(panel 5)* But typing stories is slow, so we gave it 290 real recordings, and nobody typed a word. It scored 0.92. So if you pick one child with DLD and one without, it puts them in the right order 92 percent of the time. But mishearing alone scores 0.90, so we don't fully trust that number. When people typed those same stories, it still got 0.89. We set two pass marks before we looked, and it passed both. But we'd used these children before, and across the whole project we've passed 7 of our 26 rules. It also stops listening once it's sure. In practice runs it needed about 4 minutes instead of 9, and gave the same answer 99 percent of the time.
 
 **A:** *(panel 6)* And a school wouldn't need any diagnosed kids to set it up, just about 60 typical ones. That matters, because a flag line doesn't travel. With our earlier version, a line set in Canada caught only 30 percent of the American kids with a problem. A line set on 60 local kids caught 57. It's like a growth chart. You need one that fits the children in front of you.
 
-**B:** *(panel 7)* So what does a flag mean? It means "look closer." It's never a diagnosis. Out of 100 American kids, about 7 have a problem, and in our practice numbers it catches 5 of them. *(Point to the dark gray figures.)* These other kids get flagged too, so a specialist always checks. We asked a speech therapist here in Allen which mistake worries them more, and they said missing a child. So a school could pick a more careful line, one that catches more kids and sends more of them for a check.
+**B:** *(panel 7)* So what does a flag mean? It means "look closer." It's never a diagnosis. Out of 100 American kids, about 7 have a problem, and in our practice numbers it catches 5 of them. *(Point to the dark gray figures.)* It also flags 26 others, so a specialist always checks. We asked a speech therapist here in Allen which mistake worries them more, and they said missing a child. A school could pick a more careful line. In this group that only takes it from 70 percent caught to 73. In our other American group it goes from 72 to 84. But it also flags more typical Black children.
 
-**A:** *(panel 8)* Here's what we're working on next. We want to test it on brand new children, and our pass mark is already set. We also need to fix two things: it mishears some kids more than others, and it flags too many typical Black children.
+**A:** *(panel 8)* Here's what we're working on next. We want to test it on brand new children, and our pass mark is already set. We also need to fix two things. It mishears kids with DLD more often. And it flags too many typical Black children, and adding word surprise made that gap wider.
 
 **B:** *(panel 9)* It's free and it runs on one laptop, so a child's words never have to leave the school. The goal is simple: a child tells a short story, and a school knows sooner who needs help.
 
@@ -43,19 +43,23 @@
 3. *(Press "Very short sentences", then "Check this story".)* It says "worth a closer look," and it was sure after 54 words, so it stopped there. *(Point to "To bring to a speech therapist".)* These questions came from a real speech therapist. We asked what they'd want to know.
 4. *(Press "A close call", then check.)* This one's near the line, so it kept listening until word 155. Want to type your own?
 
-**If a judge types a story full of mistakes and gets "No flag":** "It noticed the words, they're the red ones. But it averages three things, and the long sentences outweighed them. That's a real limit, and it's one reason a specialist still has to check."
+**If a judge types a story full of mistakes and gets "No flag":** "It scores how unexpected a word is, not whether it's wrong. New story words can be red too. Then it averages three things, and the long sentences outweighed the mistakes. That's a real limit, and it's one reason a specialist still has to check."
+
+**If a judge asks why the page says it flags 30 in 100 typical kids and the board says 21 to 22:** "The laptop uses one group of 60 kids, and that group turned out strict. The board's number is the average over 2,000 random groups of 60. One group can land anywhere from about 10 to 35."
+
+**Try it yourselves before the fair:** turn the Wi-Fi off, start it the way it says above, and type a few of your own stories. Write down the date and what happened.
 
 **The web link** (https://web-pearl-sigma-14.vercel.app) shows the same examples with saved answers, because the language model is too big for a web page. Good for sharing before the fair. It isn't live, so don't say it is. Our earlier version is linked at the bottom, and you can type into that one.
 
 ## If you only get 20 seconds
 
-About 2 kids in every classroom have a language disorder, and many families haven't been told. We built a first check that needs only a story and a laptop. Our idea is to score how unexpected each word is. That helped in all three groups we tried, and it scored 0.92 on 290 real recordings. A new school would need about 60 typical kids to set it up, and no diagnosed ones. Next we're testing it on brand new children.
+About 2 kids in every classroom have a language disorder, and many families haven't been told. We built a first check that needs only a story and a laptop. Our idea is to score how unexpected each word is. That helped in all three groups we tried, and it scored 0.92 on 290 real recordings. Mishearing may explain part of that, but it still got 0.89 when people typed those stories. A new school would need about 60 typical kids to set it up, and no diagnosed ones. Next we're testing it on brand new children.
 
 ---
 
 ## If they ask
 
-The pitch leads with what works, and the details on the weak spots wait here. **If a judge asks about one, give the real number straight away.** They can see panel 8, so dodging it looks worse than the number does. Answer first, then stop talking. One or two sentences is enough.
+The pitch leads with what works and says the main catches once. The rest of the details wait here. **If a judge asks about one, give the real number straight away.** They can see panel 8, so dodging it looks worse than the number does. Answer first, then stop talking. One or two sentences is enough.
 
 **1. Did you use AI? Who wrote the code?**
 Yes. An AI called Claude wrote the analysis code, the web page and the graphs. It's cited on the board and we have a log. What we did ourselves was ___.
@@ -125,7 +129,7 @@ It's possible, because some of these transcripts are public. It wouldn't have kn
 We checked. When we counted rare words instead, the score was 0.04 to 0.06 lower. When we shuffled each child's words, the whole gain disappeared. So the order of the words matters. (The shuffled test used a smaller language model. With the words in order it scores 0.80, 0.83 and 0.90, about the same as the main one.) We also looked at words that experts had marked as mistakes. They were more surprising than the same kid's other words 96 percent of the time in Canada and 71 percent in a US lab. But leaving those words out didn't change the score, so it's picking up more than mistakes.
 
 **23. So is the 0.92 about language, or about unclear speech?**
-We can't fully tell yet. It could be some of both. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. From the same stories typed by people, where nothing is misheard, ours still gets 0.89, so it doesn't need the mishearing to work. But if we only compare kids who were misheard about equally often for their age, it gets 0.80, and the range is wide, 0.65 to 0.93, because only half of the kids with DLD had a match. There its lead over sentence length and word variety could be luck. We also tried it the other way: we added hiss to the typical kids' recordings, so the computer misheard them a lot too. It ended up mishearing them even more than the kids with DLD, 48 percent of words against 39. The score was 0.78, and word surprise didn't add anything there. So on recordings, its extra boost may come from mishearing. The typed stories are where we can show it helps.
+We can't fully tell yet. It could be some of both. The computer got 33 percent of words wrong for kids with DLD and 14 percent for typical kids. Just knowing how many words it got wrong scores 0.90. From the same stories typed by people, where nothing is misheard, ours still gets 0.89, so it doesn't need the mishearing to work. But if we only compare kids who were misheard about equally often for their age, it gets 0.80, and the range is wide, 0.65 to 0.93, because only half of the kids with DLD had a match. There its lead over sentence length and word variety could be luck. We also tried it the other way: we added hiss to the typical kids' recordings, so the computer misheard them a lot too. It ended up mishearing them even more than the kids with DLD, 48 percent of words against 39. The score was 0.78, and word surprise didn't add anything there. So on recordings, its extra boost may come from mishearing. The typed stories are where we can show it helps: 0.89 with it, 0.82 without it.
 
 **24. Would a child get the same answer twice?**
 Usually. We split each child's stories in half. Both halves gave the same answer for 86 percent of kids in Canada, 77 percent in one US group and 73 percent in the other. That's a reason to use whole stories, not short bits. The close calls are the shaky ones. When the first half was clearly far from the line, the second half agreed 93, 87 and 82 percent of the time. We wanted 90 in both US groups and didn't get it, so we don't claim it.
@@ -155,7 +159,7 @@ We can't promise that. We set the pass mark at 0.78 before we got any new childr
 Yes. All 290 recordings were turned into words on our laptop, and both versions ran on it too. The web link only shows saved answers for made-up examples. Our earlier version there can listen to a recording, but with a smaller speech recognizer we've only tried on five toddlers, so we don't make claims about it.
 
 **33. Why didn't it flag my story? It was full of mistakes.**
-It gave each wrong word a high score, but it averages that with sentence length and how many different words you used. Long, varied sentences pulled it back. A real child who talks like that could be missed.
+It scores how unexpected a word is, not whether it's wrong, so some mistakes don't stand out. Then it averages that with sentence length and how many different words you used, and long, varied sentences pulled it back. A real child who talks like that could be missed.
 
 **34. What about children who speak two languages?**
 Don't use it for them. In a small test on Russian stories, with an earlier setup, it flagged about half of the 29 typical bilingual children. They need their own comparison group.
@@ -178,7 +182,10 @@ You could. If the line lets 3 in 10 typical kids cross instead of 2 in 10, it ca
 
 Judges will read the board while you talk, so the script has to match it.
 
-- **0.92 in the pitch goes with 0.89,** the score when people typed the same stories. If a judge asks what's behind the 0.92, say the rest right away: the computer mishears kids with DLD more often, and with kids matched on mishearing it's 0.80 (question 23).
+- **0.92 never goes alone.** Say that mishearing alone scores 0.90, then that it's 0.89 when people typed the same stories. If a judge asks for more, kids matched on mishearing get 0.80 (question 23).
+- **"Passed both" goes with two more facts:** we'd used those children before, and 7 of 26 rules have passed overall.
+- **The more careful line:** say both groups, 70 to 73 and 72 to 84. Never only the bigger one.
+- **Red words** are unexpected words, not mistakes.
 - **Word surprise's boost is a typed-stories result.** On recordings, don't say it helps because of how kids talk. Some or all of that boost may be mishearing (question on mishearing above).
 - **55 to 70 is the fair comparison** for word surprise. Don't say 57 to 70. Those are two different setups.
 - Say **"our earlier version"** for the one without word surprise. That's what the board calls it.
