@@ -1,0 +1,61 @@
+measure,who,what,value,lo,hi
+children,all,typical,470.0,,
+children,all,with a disorder,134.0,,
+children,Black,typical,51.0,,
+children,Black,with a disorder,22.0,,
+children,white,typical,330.0,,
+children,white,with a disorder,65.0,,
+length + variety (now),all,score,0.7679,0.7161,0.8135
+length + variety (now),all,caught,0.5914,0.4179,0.7388
+length + variety (now),all,flagged,0.2164,0.1146,0.3415
+length + variety (now),Black,score,0.7653,0.6292,0.885
+length + variety (now),Black,caught,0.8065,0.55,0.9643
+length + variety (now),Black,flagged,0.3568,0.15,0.5758
+length + variety (now),white,score,0.7791,0.7119,0.8402
+length + variety (now),white,caught,0.5633,0.3594,0.7385
+length + variety (now),white,flagged,0.1771,0.0816,0.299
+length + variety (now),Black minus white,flagged,0.1797,0.0152,0.3482
+tense alone,all,score,0.6493,0.5463,0.7194
+tense alone,all,caught,0.3641,0.2761,0.4703
+tense alone,all,flagged,0.2034,0.1024,0.3317
+tense alone,Black,score,0.7427,0.5853,0.875
+tense alone,Black,caught,0.5937,0.3889,0.8
+tense alone,Black,flagged,0.2653,0.1081,0.4667
+tense alone,white,score,0.6075,0.46,0.7007
+tense alone,white,caught,0.263,0.1571,0.4033
+tense alone,white,flagged,0.1951,0.0899,0.3289
+tense alone,Black minus white,flagged,0.0702,-0.0802,0.2275
+clean sentences alone,all,score,0.6422,0.5893,0.692
+clean sentences alone,all,caught,0.3456,0.2463,0.4627
+clean sentences alone,all,flagged,0.212,0.1073,0.3391
+clean sentences alone,Black,score,0.7203,0.5783,0.8434
+clean sentences alone,Black,caught,0.5794,0.3478,0.8
+clean sentences alone,Black,flagged,0.2883,0.1346,0.4773
+clean sentences alone,white,score,0.6116,0.5389,0.6804
+clean sentences alone,white,caught,0.2513,0.1304,0.3899
+clean sentences alone,white,flagged,0.2028,0.0982,0.3425
+clean sentences alone,Black minus white,flagged,0.0855,-0.0681,0.2437
+length + variety + tense,all,score,0.7748,0.7231,0.8236
+length + variety + tense,all,caught,0.5838,0.4552,0.7313
+length + variety + tense,all,flagged,0.2161,0.1098,0.3317
+length + variety + tense,Black,score,0.792,0.6554,0.9102
+length + variety + tense,Black,caught,0.7868,0.5625,1.0
+length + variety + tense,Black,flagged,0.3754,0.1667,0.6
+length + variety + tense,white,score,0.7668,0.6922,0.8354
+length + variety + tense,white,caught,0.5202,0.3448,0.7069
+length + variety + tense,white,flagged,0.179,0.0793,0.2943
+length + variety + tense,Black minus white,flagged,0.1964,0.025,0.3758
+length + variety + clean sentences,all,score,0.7797,0.7307,0.8248
+length + variety + clean sentences,all,caught,0.6017,0.4701,0.7463
+length + variety + clean sentences,all,flagged,0.2171,0.1171,0.3366
+length + variety + clean sentences,Black,score,0.7987,0.6685,0.9154
+length + variety + clean sentences,Black,caught,0.8306,0.6316,1.0
+length + variety + clean sentences,Black,flagged,0.3896,0.1633,0.62
+length + variety + clean sentences,white,score,0.7808,0.7125,0.8395
+length + variety + clean sentences,white,caught,0.5453,0.3788,0.7213
+length + variety + clean sentences,white,flagged,0.1836,0.0903,0.3004
+length + variety + clean sentences,Black minus white,flagged,0.206,0.0271,0.3902
+length + variety + tense,all,score change,0.0069,-0.025,0.0322
+length + variety + tense,Black minus white,flagged change,0.0167,-0.1364,0.1611
+length + variety + clean sentences,all,score change,0.0118,-0.0171,0.0386
+length + variety + clean sentences,Black minus white,flagged change,0.0263,-0.1488,0.2013

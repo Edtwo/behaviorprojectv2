@@ -20,27 +20,46 @@ Say "we changed X because of it" only if X was really changed.
 | Researcher F | Happy to have a call after the holidays. | Not answered |
 | Researcher G | Cannot share their data: their ethics approval does not allow it. | Not answered |
 
-## What this means for the project
+## What we did with it (Dec 29)
 
-1. **Grammar came up twice (C and D).** Catch: in our practice runs, adding automatic grammar and word measures raised
-   false flags for typical Black children from 20% to 34% in the second US group. Ask how to measure grammar fairly across dialects.
-2. **The racial gap is not a cutoff problem (B).** Sentence recall is the suggested next measure. None of our data has it.
-3. **Very short stories (E):** decide whether "too little to score" should mean "follow up".
-4. **The 85 cutoff (A):** it is the Woodcock-Johnson oral language standard score used to group children, not a score from our screen.
-   Say this clearly everywhere.
-5. **Judge script is out of date:** it says we are waiting to hear back about new data from Australia. That answer was no.
+| From | What we did | Where |
+|---|---|---|
+| Sydney Perricone | Tested a more careful flag line; the demo lists what to bring to a therapist | `results/flag_line.csv`, `web/surprise.js` |
+| Elizabeth Hull | Dialect warning added beside the bilingual one. Recording devices, scoring rubric and referral system are needed before any school trial | `web/index.html` |
+| A | Answers on what "screen" means, collecting against scoring, and the 85 | `docs/JUDGE_SCRIPT.md` 41, 42 |
+| B | Looked at each racial group separately. Sentence recall is the next measure to test; none of our data has it | `src/ext_expert_checks.py`, script 40 |
+| C | Tested tense and agreement | same, script 39 |
+| D | Tested the share of sentences with no errors | same, script 39 |
+| E | The setup page now says too little talk is a reason to follow up. Counting it as a flag, checked earlier in Canada: caught 75% to 78%, typical flagged 21% to 25% | `web/setup.js`, script 43 |
+| F | Nothing yet: book the call | |
+| G | That data set is off the list for the new-children test | script 19 |
+
+### The new check (practice, first US group, 470 typical children and 134 with a disorder)
+
+| Measures | Score, all | Black children | White children | Typical Black flagged | Typical white flagged |
+|---|---|---|---|---|---|
+| Length + variety (now) | 0.77 | 0.77 | 0.78 | 36% | 18% |
+| Tense alone | 0.65 | 0.74 | 0.61 | 27% | 20% |
+| Error-free sentences alone | 0.64 | 0.72 | 0.61 | 29% | 20% |
+| Length + variety + tense | 0.77 | 0.79 | 0.77 | 38% | 18% |
+| Length + variety + error-free | 0.78 | 0.80 | 0.78 | 39% | 18% |
+
+- **Neither grammar measure clearly helped:** +0.007 [-0.025, 0.032] for tense, +0.012 [-0.017, 0.039] for error-free sentences.
+- **Neither made the racial gap clearly smaller or bigger.**
+- **Limits:** already-used children, only 51 typical Black children and 22 with a disorder. Tense comes from automatic tags, which often miss
+  errors, and 60 children had too few verbs to score. Error marks were typed by people who may have known the diagnosis. Word surprise is not in this check.
 
 ## Papers to read
 
-- Oetting et al. (2016), sentence recall, JSLHR
-- Robinson and Norton (2019), LSHSS
-- Choi-Tucci et al. (2026), "Can I use this test? Representative norms are not enough to mitigate test bias"
+- Oetting et al. (2016), JSLHR 59(1), 183-194, https://doi.org/10.1044/2015_JSLHR-L-15-0036. Sentence recall in 70 African American English and 36 Southern White English speakers, scored to allow for dialect: sensitivity and specificity .80 to .94 (abstract)
+- Robinson and Norton (2019), LSHSS 50(2), 267-282, https://doi.org/10.1044/2018_LSHSS-17-0149. African American students were mostly under-represented in the speech or language category (abstract)
+- Choi-Tucci et al. (2026), AJSLP, https://doi.org/10.1044/2026_AJSLP-26-00175
 - Almubark et al. (2023), Children 10, 1815, https://doi.org/10.3390/children10111815
-- https://www.thieme-connect.com/products/ejournals/pdf/10.1055/a-2624-3821.pdf
+- Moland and Oetting (2025), dialect discovery worksheets, Seminars in Speech and Language 46(3), 182-196, https://doi.org/10.1055/a-2624-3821
 
 ## To do
 
 - [ ] Send the reply to Researcher A
 - [ ] Book the call with Researcher F and the Zoom with Elizabeth Hull (entries lock January 15)
 - [ ] Answer C, D, E and G, and ask C, D and E if we may name them
-- [ ] Update the Australia line in the judge script
+- [x] Update the Australia line in the judge script

@@ -1,6 +1,23 @@
 # FirstWords
 _ISEF project, Behavioral & Social Sciences. Two student authors; most code was written with an AI (Claude), see "Who did what"._
 
+## Expert advice, and what we did with it
+Nine professionals answered our emails (Dec 24 to 29, 2026). They gave advice. **None of them tested, approved or recommended the tool.**
+Only the two who said yes to being named are named. Full table: [`docs/EXPERT_ADVICE.md`](docs/EXPERT_ADVICE.md).
+
+| Expert | Advice | What we did |
+|---|---|---|
+| **Sydney Perricone, M.S., CCC-SLP** | Missing a child is worse than a false flag; bring daily struggles to the visit | Tested a more careful flag line; the demo lists what to bring |
+| **Elizabeth Hull, M.A., CCC/SLP, BCS-CL** | Would miss children with strong dialect differences or not English dominant; schools need a referral system | Warning in the demo; referral is part of the plan for schools |
+| Researcher A | Say what "screen" means, how samples were collected and scored, where the cutoff comes from | Clear answers in the judge script |
+| Researcher B | Moving the cutoff won't fix the racial gap; look at each group separately; try sentence recall | Checked each group separately; sentence recall is the next measure to test |
+| Researcher C | Measure tense and agreement | Tested: no clear gain (AUC 0.77 to 0.77) |
+| Researcher D | Percent of sentences with no errors | Tested: no clear gain (AUC 0.77 to 0.78) |
+| Researcher E | Too little talk can be a reason to follow up | The setup page now says so |
+| Researcher F | Offered a call | To book |
+| Researcher G | Can't share data (ethics approval) | That data set is off our list |
+
+## The project
 **What it is:** a free tool that helps spot children who may have Developmental Language Disorder (DLD), so they can be
 sent to a specialist sooner. A child tells three picture stories. The tool compares sentence length and word variety with
 typical children of the same age and says "worth a closer look" or "no flag". **It screens; it does not diagnose.** No school has used it yet.

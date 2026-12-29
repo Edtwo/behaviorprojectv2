@@ -117,7 +117,7 @@ No. We'd need approval first.
 Two things. Word surprise hasn't been tested on new children, and it isn't fair to Black children yet. Those are our next two jobs.
 
 **19. What language will the next test be in, and with whose children?**
-English, because word surprise only works in English. We asked a lab in Australia that has stories from 129 typical children and 91 with DLD, and a US team whose study had 538 children tell stories. We're waiting to hear back. *(Johnathan: only say Australia if you did send that email. Change this if anyone replies.)*
+English, because word surprise only works in English. We asked a lab in Australia that has stories from 129 typical children and 91 with DLD, but their ethics approval doesn't let them share. We also asked a US team whose study had 538 children tell stories, and we're waiting to hear back. *(Updated Dec 29. Change this if they reply.)*
 
 **20. Does sentence length do most of the work?**
 A lot of it. On its own it scored 0.69, 0.80 and 0.82. With word surprise it's 0.80, 0.84 and 0.90. That's 0.07 better on average, but only 0.04 better in our first US group. On the recordings, length alone got 0.88 and ours got 0.92. The board shows all of these. *(If a judge says the chart's numbers don't average to 0.07 or 0.05: we averaged before rounding. The exact averages are 0.073 over length alone and 0.053 from adding word surprise.)*
@@ -171,10 +171,25 @@ The 0.84 is the same tool with word surprise taken out: just sentence length and
 Yes, flagging DLD from transcripts isn't new. A 2025 ISEF project from Plano did it, and so have research teams. An older team, Gabani's, even scored how likely each word was. Here's what we add. Ours needs only 60 typical kids to set up, not kids with a diagnosis. We tested it in three groups and showed it depends on word order. And it stops listening once it's sure. *(Their 92% is accuracy, and our 0.92 is a sorting score. They aren't the same thing, so never compare them. Read [their abstract](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26551) before the fair.)*
 
 **37. Did you talk to a professional?**
-Yes. Johnathan emailed Sydney Perricone, a certified speech-language pathologist who directs speech therapy at a clinic in Allen. They said DLD is under-diagnosed and easily missed, and that they'd be much more concerned about missing a child than flagging one who's fine. They also told us what they'd want to see with a result, so we added those questions to the demo. *(Don't say they tested, approved or recommended our tool. They gave advice by email. It's one person's advice, not data.)*
+Yes. Nine answered our emails: two speech-language pathologists we can name, and seven language researchers. Sydney Perricone, who works at a clinic in Allen, said they'd be much more concerned about missing a child than flagging one who's fine. Elizabeth Hull, at the Shelton School, said a story check would most likely miss kids with strong dialect differences or who don't mainly speak English. The researchers told us to look at grammar and at each racial group separately, so we ran both checks. *(Don't say they tested, approved or recommended our tool. Don't name the seven: they haven't said yes. It's advice, not data.)*
 
 **38. Why not flag more kids, so you miss fewer?**
 You could. If the line lets 3 in 10 typical kids cross instead of 2 in 10, it catches 84 percent instead of 72 in our first US group, 89 instead of 85 in Canada, but only 73 instead of 70 in our second US group. The cost is more false flags, and more typical Black children flagged: 54 percent instead of 42 in the first group. These are practice numbers. Our next test keeps 2 in 10, because we locked that first.
+
+**39. Grammar is the main sign of DLD. Why don't you measure it?**
+Two researchers told us the same thing, so we tried it on our first US group. Marking verbs correctly, like "he runs" and not "he run", scored 0.65 alone. Added to sentence length and word variety, the score stayed at 0.77. The share of sentences with no errors took it from 0.77 to 0.78. Both changes could be luck, and neither made the racial gap smaller. "He run" is also normal in some dialects, so counting it as a mistake could be unfair. *(Practice, one group. The grammar was read from tags or marks in the typed stories.)*
+
+**40. Couldn't you just move the cutoff to make it fair?**
+No. A researcher who studies this told us that wouldn't fix it, because the measures may not work equally well in both groups. So we checked each group separately, using sentence length and word variety. It sorts Black children about as well as white children, 0.77 and 0.78, but it still wrongly flags 36 percent of typical Black children against 18 percent of white children. The next thing to test is sentence recall, where a child repeats sentences. None of our data has it. *(Only 51 typical Black children and 22 with a disorder, so the ranges are wide.)*
+
+**41. Where does the 85 come from?**
+It isn't our tool's cutoff. In our second US group, nobody had a clinic diagnosis, so we needed a way to group the children. We used a score of 85 or lower on a standard oral language test, plus a school plan or a parent's concern. On that test 100 is average, and 85 is one standard deviation below it. Our tool's own line is set by the 60 typical local children.
+
+**42. How were the stories collected and scored?**
+Those are two separate steps. We didn't collect them: research teams did, with picture stories, and shared the typed versions. The scoring is a program that treats every child the same way. "Screen" here means a first check that says who should get a full evaluation, not a diagnosis.
+
+**43. What if a child barely talks?**
+The tool can't score that. A researcher told us it could be a sign of a disorder, or the child may just not have wanted to do it or not understood. So we'd treat it as a reason to follow up, not as a flag.
 
 ---
 

@@ -85,7 +85,7 @@ $("count").onchange = () => {
 };
 $("check").onclick = () => {
   const st = told("c"), kid = { age: age("cy", "cm"), stories: st }, a = kid.age, bad = short(st), tell = h => { $("out").innerHTML = h; };
-  if (!Object.keys(st).length || bad) return tell(`<span class="flag na">Not enough speech</span><div class="sub">${esc(bad) || `Each story needs at least ${MIN_WORDS} words.`} Ask the child to tell more.</div>`);
+  if (!Object.keys(st).length || bad) return tell(`<span class="flag na">Not enough speech</span><div class="sub">${esc(bad) || `Each story needs at least ${MIN_WORDS} words.`} Ask the child to tell more. If the child can't or won't tell a story, that alone does not mean a disorder, but it is a reason to follow up.</div>`);
   if (a < place.ages[0] - 3 || a > place.ages[1] + 3) return tell(`<span class="flag na">Age not covered</span><div class="sub">This place was set up with children aged ${(place.ages[0] / 12).toFixed(1)} to ${(place.ages[1] / 12).toFixed(1)}.</div>`);
   const r = score(kid, place), low = flagged(kid, place), few = Object.keys(st).length < place.stories.length;
   if (!r || low === null) return tell(`<span class="flag na">Not scored</span><div class="sub">This setup has no flag line for that set of stories. Ask the child to tell all of them.</div>`);
