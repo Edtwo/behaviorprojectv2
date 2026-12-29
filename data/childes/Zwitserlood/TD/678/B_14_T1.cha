@@ -1,0 +1,84 @@
+@UTF8
+@PID:	11312/a-00061380-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;05.|male|TD||Target_Child|||
+@Media:	B_14_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_B_14_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 3083_4585
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	uh (3.990) de hout gaan mee . 6428_10334
+%mor:	intj|uh det|de-Def noun|hout verb|gaan-Fin-Pres-P adp|mee .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|COMPOUND-PRT 6|4|PUNCT
+*CHI:	(0.729) um <de> [///] (0.810) een kar mee maken . 10454_13979
+%mor:	intj|um det|een-Ind noun|kar-Acc adp|mee verb|maken-Inf-S .
+%gra:	1|5|PARATAXIS 2|3|DET 3|5|OBJ 4|5|COMPOUND-PRT 5|0|ROOT 6|5|PUNCT
+*INV:	ja . 17524_18024
+%mor:	intj|ja .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(1.924) <en> [/] (0.486) en de kar <ging> [/] ging hun vader timmeren . 18626_25738
+%mor:	cconj|en det|de-Def noun|kar verb|gaan-Fin-Past-S pron|hun-Prs-S3 noun|vader-Acc verb|timmeren-Inf-S .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|7|OBJ 7|4|XCOMP 8|4|PUNCT
+*CHI:	(2.107) en hun ging in de kar (0.700) heel hard naar beneden . 28361_33270
+%mor:	cconj|en pron|hun-Prs-Acc-S3 verb|gaan-Fin-Past-S adp|in det|de-Def noun|kar adj|heel-S1 adj|hard-S1 adp|naar adp|beneden .
+%gra:	1|3|MARK 2|3|IOBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|8|ADVMOD 8|3|ADVMOD 9|10|CASE 10|3|OBL 11|3|PUNCT
+*CHI:	(1.874) en hun gaan vallen . 35636_37458
+%mor:	cconj|en pron|hun-Prs-Acc-S3 verb|gaan-Inf-S verb|vallen-Inf-S .
+%gra:	1|3|MARK 2|4|IOBJ 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	(1.205) hun botst (0.374) <tegen> [/] (0.699) tegen de boom . 40560_43884
+%mor:	pron|hun-Prs-Acc-S3 verb|botsen-Fin-Pres-S adp|tegen det|de-Def noun|boom .
+%gra:	1|2|IOBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL-ARG 6|2|PUNCT
+*CHI:	(0.881) hun gaan huilen . 44686_45887
+%mor:	pron|hun-Prs-Acc-S3 verb|gaan-Inf-P verb|huilen-Inf-S .
+%gra:	1|3|OBJ 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*CHI:	(0.729) de vader gaat weer maken . 47150_48832
+%mor:	det|de-Def noun|vader verb|gaan-Fin-Pres-S adv|weer verb|maken-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|ADVMOD 5|3|XCOMP 6|3|PUNCT
+@Comment:	Story Two
+*CHI:	de vader koopt patat . 50395_52658
+%mor:	det|de-Def noun|vader verb|kopen-Fin-Pres-S noun|patat-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	(1.144) <hun gaan> [//] (0.577) gaat ie buiten patat opeten . 55080_58164
+%mor:	verb|gaan-Fin-Pres-S pron|hij-Prs-Nom-S3 adp|buiten noun|patat verb|opeten-Inf-S .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|4|CASE 4|5|OBL 5|1|XCOMP 6|1|PUNCT
+*CHI:	en hij zegt +"/. 58865_59806
+%mor:	cconj|en pron|hij-Prs-Nom-S3 verb|zeggen-Fin-Pres-S +"/.
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	+" de patat zijn op +". 59807_61509
+%mor:	det|de-Def noun|patat aux|zijn-Fin-Pres-P adp|op +".
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	en dan gaat hem (pa)pier gewoon naar achteren gooien . 61329_65234
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-S pron|hem-Prs-Acc-S3 noun|papier-Neut-Acc adj|gewoon-S1 adp|naar adv|achteren verb|gooien-Inf-S .
+%gra:	1|3|MARK 2|9|ADVMOD 3|0|ROOT 4|9|OBJ 5|9|OBJ 6|9|ADVMOD 7|8|CASE 8|9|OBL 9|3|XCOMP 10|3|PUNCT
+*CHI:	(0.547) de meisje heeft de ballon . 65936_67938
+%mor:	det|de-Def noun|meisje-Neut verb|hebben-Fin-Pres-S det|de-Def noun|ballon-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(1.220) en dan gaat ze op een been zo staan . 69240_72024
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-S pron|ze-Prs-S3 adp|op det|een-Ind noun|been-Neut adv|zo verb|staan-Inf-S .
+%gra:	1|3|MARK 2|9|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|9|OBL 8|9|ADVMOD 9|3|XCOMP 10|3|PUNCT
+*CHI:	(0.638) <en> [/] (0.260) en ging uitglijden . 72806_74528
+%mor:	cconj|en verb|gaan-Fin-Past-S verb|uitglijden-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*CHI:	de ballon ging weg . 74809_76571
+%mor:	det|de-Def noun|ballon verb|gaan-Fin-Past-S adv|weg .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*CHI:	(1.129) hij ging gewoon weg . 77734_79676
+%mor:	pron|hij-Prs-Nom-S3 verb|gaan-Fin-Past-S adj|gewoon-S1 adv|weg .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|COMPOUND-PRT 5|2|PUNCT
+*CHI:	hij ging wegvliegen . 79777_80778
+%mor:	pron|hij-Prs-Nom-S3 verb|gaan-Fin-Past-S verb|wegvliegen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*CHI:	(0.760) hij ging een nieuwe ballon kopen . 81900_84669
+%mor:	pron|hij-Prs-Nom-S3 verb|gaan-Fin-Past-S det|een-Ind adj|nieuw-S1 noun|ballon-Acc verb|kopen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|6|OBJ 6|2|XCOMP 7|2|PUNCT
+*CHI:	en <toen> [/] toen weer blij . 84932_86898
+%mor:	cconj|en adv|toen adv|weer adj|blij-S1 .
+%gra:	1|4|MARK 2|4|ADVMOD 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+@End

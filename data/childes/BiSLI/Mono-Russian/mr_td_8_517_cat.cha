@@ -1,0 +1,93 @@
+@UTF8
+@PID:	11312/c-00040115-1
+@Begin
+@Languages:	rus
+@Participants:	EX1 Investigator, CHI Target_Child
+@ID:	rus|BiSLI|EX1|||||Investigator|||
+@ID:	rus|BiSLI|CHI|8;06.07|male|||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=rus | 2026-05-04T05:59:01-04:00]
+@Transcriber:	Oestinova
+@Types:	cross, narrative, TD
+*EX1:	расскажи мне историю .
+%ort:	Rasskazhi mne istoriju .
+%mor:	verb|рассказать-Fin-Perf-Imp-S2 pron|я-Prs-Dat-S1 noun|история-Fem-Acc .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|OBJ 4|1|PUNCT
+@G:	01
+*CHI:	птица родила птенцов .
+%ort:	Ptica rodila ptencov .
+%mor:	noun|птица-Fem-Nom verb|рождать-Fin-Perf-Ind-Past-S noun|птенец-Masc-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	она (.) ххх [/] ххх эта , следила за ними .
+%ort:	Ona (.) xxx [/] xxx e~ta , sledila za nimi .
+%mor:	pron|она-Prs-Nom-S3 noun|ххх-Fem-Nom det|этот-Fem-Def-Dem-Sing cm|cm verb|следить-Fin-Imp-Ind-Past-S adp|за pron|они-Prs-Ins-P3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|DET 4|5|PUNCT 5|2|CONJ 6|7|CASE 7|5|OBL 8|2|PUNCT
+*CHI:	и сидела на гнезде .
+%ort:	I sidela na gnezde .
+%mor:	cconj|и verb|сидеть-Fin-Imp-Ind-Past-S adp|на noun|гнездо-Masc-Loc .
+%gra:	1|2|CC 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*EX1:	следующая .
+%ort:	Sledujushchaja .
+%mor:	adj|следующий-Nom-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	02
+*CHI:	потом (.) подошла кошка .
+%ort:	Potom (.) podoshla koshka .
+%mor:	adv|потом verb|подойти-Fin-Perf-Ind-Past-S noun|кошка-Fem-Nom .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	а птица в это время хотела улететь .
+%ort:	A ptica v e~to vremja xotela uletet' .
+%mor:	cconj|а noun|птица-Fem-Nom adp|в det|этот-Neut-Def-Dem-Sing noun|время-Neut-Acc verb|хотеть-Fin-Imp-Ind-Past-S verb|улететь-Inf-Perf-S .
+%gra:	1|6|CC 2|6|NSUBJ 3|5|CASE 4|5|DET 5|6|OBL 6|0|ROOT 7|6|XCOMP 8|6|PUNCT
+*EX1:	следующая .
+%ort:	Sledujushchaja .
+%mor:	adj|следующий-Nom-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	03
+*CHI:	а кошка в это время хотела сьесть птенцов .
+%ort:	A koshka v e~to vremja xotela s'est' ptencov .
+%mor:	cconj|а noun|кошка-Fem-Nom adp|в det|этот-Neut-Def-Dem-Sing noun|время-Neut-Acc verb|хотеть-Fin-Imp-Ind-Past-S verb|сьесть-Inf-Imp-S noun|птенец-Masc-Plur-Acc .
+%gra:	1|6|CC 2|6|NSUBJ 3|5|CASE 4|5|DET 5|6|OBL 6|0|ROOT 7|6|XCOMP 8|7|OBJ 9|6|PUNCT
+*EX1:	следующая .
+%ort:	Sledujushchaja .
+%mor:	adj|следующий-Nom-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	04
+*CHI:	кошка начала шкарябиться@x по дереву .
+%ort:	Koshka nachala shkarjabit'sja@x po derevu .
+%mor:	noun|кошка-Fem-Nom verb|начать-Fin-Perf-Ind-Past-S unk|шкарябиться adp|по noun|дерево-Masc-Dat .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|DEP 4|5|CASE 5|2|OBL 6|2|PUNCT
+*CHI:	и почти залезла на него .
+%ort:	I pochti zalezla na nego .
+%mor:	cconj|и adv|почти verb|залезть-Fin-Perf-Ind-Past-S adp|на pron|он-Prs-Acc-S3 .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*EX1:	следующая .
+%ort:	Sledujushchaja .
+%mor:	adj|следующий-Nom-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	05
+*CHI:	кошка уж зацепилась .
+%ort:	Koshka uzh zacepilas' .
+%mor:	noun|кошка-Fem-Nom part|уж verb|зацепиться-Fin-Perf-Ind-Past-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	а собака ее &~za [//] засгрызла [*] за хвост .
+%ort:	A sobaka ee &~za [//] zasgryzla [*] za xvost .
+%mor:	cconj|а noun|собака-Fem-Nom pron|она-Prs-Acc-S3 verb|засгрызнуть-Fin-Perf-Ind-Past-S adp|за noun|хвост-Masc-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|OBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+*EX1:	и последняя .
+%ort:	I poslednjaja .
+%mor:	cconj|и adj|последний-Nom-S1 .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+@G:	06
+*CHI:	а птица принесла +...
+%ort:	A ptica prinesla +...
+%mor:	cconj|а noun|птица-Fem-Nom verb|принести-Fin-Perf-Ind-Past-S +...
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	птица принесла червячка .
+%ort:	Ptica prinesla chervjachka .
+%mor:	noun|птица-Fem-Nom verb|принести-Fin-Perf-Ind-Past-S noun|червячка-Masc-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	и птенцы покушали .
+%ort:	I ptency pokushali .
+%mor:	cconj|и noun|птенец-Masc-Plur-Nom verb|покушать-Fin-Perf-Ind-Past-P .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+@End

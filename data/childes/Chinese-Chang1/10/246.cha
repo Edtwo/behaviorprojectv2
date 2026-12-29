@@ -1,0 +1,210 @@
+@UTF8
+@PID:	11312/a-00072088-1
+@Begin
+@Languages:	zho
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|9;11.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-04T05:48:22-04:00]
+@Media:	246, audio
+@Activities:	frog story
+@Situation:	EXP elicits a frog story from CHI
+@Comment:	Filename is 246fgs.txt
+@Types:	cross, retell, TD
+*EXP:	這 本 書 的 名 字 叫做 青蛙 .
+%mor:	det|這-Def noun|本 noun|書 part|的 noun|名 part|字 verb|叫做-Inf-S noun|青蛙-Acc .
+%gra:	1|2|DET 2|3|CLF 3|6|NMOD 4|3|CASE 5|6|COMPOUND 6|7|NSUBJ 7|0|ROOT 8|7|OBJ 9|7|PUNCT
+*EXP:	你 在 哪裡 裡面 是 沒有 字 的 . 0_4349
+%mor:	pron|你-Int-S2 verb|在-Inf-S pron|哪裡-Int-S1 pron|裡面-Int-S1 verb|是-Inf-S verb|沒有-Inf-Neg-S part|字 part|的 .
+%gra:	1|5|NSUBJ 2|5|ADVCL 3|2|OBJ 4|3|APPOS 5|0|ROOT 6|7|COMPOUND 7|5|OBJ 8|5|DISCOURSE 9|5|PUNCT
+*EXP:	那 它 是 一 本 書 在 講 跟 小 男孩 小狗 跟 青蛙 有 關 的 故事 . 4349_11901
+%mor:	det|那-Def pron|它-Int-S3 aux|是-Inf-S num|一 noun|本 noun|書 adv|在 verb|講-Inf-S adp|跟 part|小 noun|男孩 noun|小狗 adp|跟 noun|青蛙 verb|有-Inf-S noun|關-Acc sconj|的 noun|故事 .
+%gra:	1|2|DET 2|18|NSUBJ 3|18|COP 4|6|NUMMOD 5|4|CLF 6|8|NSUBJ 7|8|ADVMOD 8|18|ACL-RELCL 9|12|CASE 10|11|CASE 11|12|NMOD 12|15|OBL 13|14|CASE 14|15|OBL 15|8|XCOMP 16|15|OBJ 17|8|MARK-REL 18|0|ROOT 19|18|PUNCT
+*EXP:	那 現在 姐姐 要 請 你 從頭到尾 先 看 過 一 遍 . 11901_15605
+%mor:	pron|那-Int-S1 propn|現在 noun|姐姐 aux|要-Inf-S verb|請-Inf-S pron|你-Int-S2 adv|從頭到尾 sconj|先 verb|看-Inf-S aux|過-Inf-Perf-S num|一 noun|遍-Acc .
+%gra:	1|5|NSUBJ 2|3|NMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|9|NSUBJ 7|9|ADVMOD 8|9|MARK 9|5|CCOMP 10|9|AUX 11|12|NUMMOD 12|9|OBJ 13|5|PUNCT
+*EXP:	然後 呢 再 一邊 看 圖 一邊 說 故事 給 姐姐 聽 .
+%mor:	adv|然後 aux|呢-Inf-Neg-S adv|再 adv|一邊 verb|看-Inf-S propn|圖-Acc propn|一邊 verb|說-Inf-S noun|故事 verb|給-Inf-S noun|姐姐-Acc verb|聽-Inf-S .
+%gra:	1|8|ADVMOD 2|8|AUX 3|5|ADVMOD 4|5|ADVMOD 5|8|ADVCL 6|5|OBJ 7|6|FLAT-NAME 8|0|ROOT 9|12|NSUBJ 10|12|ADVCL 11|10|OBJ 12|8|CCOMP 13|8|PUNCT
+*EXP:	可以 喔 ? 15605_21469
+%mor:	aux|可以-Inf-S adj|喔-S1 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|PUNCT
+*CHI:	嗯 應該 可以 . 21469_23325
+%mor:	punct|嗯 aux|應該-Inf-S aux|可以-Inf-S .
+%gra:	1|3|PUNCT 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*EXP:	應該 可以 吧 .
+%com:	CHI閱讀約一分鐘
+%mor:	aux|應該-Inf-S aux|可以-Inf-S part|吧 .
+%gra:	1|2|AUX 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*EXP:	好 開始 . 23325_25269
+%mor:	adv|好 verb|開始-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	看完 了 啊 好 . 25269_101613
+%mor:	verb|看完-Inf-S aux|了-Inf-Perf-S part|啊 adj|好-S1 .
+%gra:	1|0|ROOT 2|1|AUX 3|1|COMPOUND-EXT 4|1|XCOMP 5|1|PUNCT
+*EXP:	現在 請 你 一邊 看 圖 一邊 說 故事 好 不 好 ? 101613_106717
+%mor:	noun|現在 verb|請-Inf-S pron|你-Int-S2 adv|一邊 verb|看-Inf-S propn|圖-Acc propn|一邊 verb|說-Inf-S noun|故事 adv|好 adv|不 adj|好-S1 ?
+%gra:	1|2|NMOD-TMOD 2|0|ROOT 3|5|NSUBJ 4|5|ADVMOD 5|8|ADVCL 6|5|OBJ 7|6|FLAT-NAME 8|2|CCOMP 9|12|NSUBJ 10|12|ADVMOD 11|12|ADVMOD 12|8|CCOMP 13|2|PUNCT
+*CHI:	嗯 有 一 個 小 男孩 .
+%mor:	punct|嗯 verb|有-Inf-S num|一 noun|個 part|小 noun|男孩-Acc .
+%gra:	1|2|PUNCT 2|0|ROOT 3|6|NUMMOD 4|3|CLF 5|6|CASE 6|2|OBJ 7|2|PUNCT
+*CHI:	他 有 養 一 隻 青蛙 . 106717_114549
+%mor:	pron|他-Int-S3 verb|有-Inf-S verb|養-Inf-S num|一 noun|隻 noun|青蛙-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|6|NUMMOD 5|4|CLF 6|3|OBJ 7|2|PUNCT
+*CHI:	然後 呢 他 睡覺 了 .
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 verb|睡覺-Inf-S part|了 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|2|DISCOURSE 6|2|PUNCT
+*CHI:	然後 他 的 青蛙 就 偷偷 地 跑 掉 了 . 114549_122853
+%mor:	adv|然後 pron|他-Int-S3 part|的 noun|青蛙 sconj|就 adj|偷偷-S1 sconj|地 verb|跑-Inf-S verb|掉-Inf-S part|了 .
+%gra:	1|8|ADVMOD 2|4|DET 3|2|CASE 4|8|NSUBJ 5|8|MARK 6|8|ADVMOD 7|6|MARK-ADV 8|0|ROOT 9|8|MARK 10|8|DISCOURSE 11|8|PUNCT
+*EXP:	嗯哼 . 122853_123757
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 呢 <小> [/] 小 男孩 起來 之後 沒 看 到 青蛙 .
+%mor:	adv|然後 part|呢 part|小 noun|男孩 verb|起來-Inf-S adp|之後 adv|沒 verb|看-Inf-S verb|到-Inf-S noun|青蛙-Acc .
+%gra:	1|8|ADVMOD 2|1|MARK-ADV 3|4|CASE 4|8|NSUBJ 5|8|ADVCL 6|5|MARK 7|8|ADVMOD 8|0|ROOT 9|8|MARK 10|8|OBJ 11|8|PUNCT
+*CHI:	他 好 難過 . 123757_129877
+%mor:	pron|他-Int-S3 adv|好 adj|難過-S1 .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	他 就 東 找找 西 找找 可是 還 是 沒 找 到 . 129877_135549
+%mor:	pron|他-Int-S3 sconj|就 noun|東 verb|找找-Inf-S noun|西-Acc verb|找找-Inf-S sconj|可是 sconj|還 verb|是-Inf-S adv|沒 verb|找-Inf-S verb|到-Inf-S .
+%gra:	1|9|NSUBJ 2|6|MARK 3|4|OBL 4|6|ADVCL 5|4|OBJ 6|9|ADVCL 7|9|MARK 8|9|MARK 9|0|ROOT 10|11|ADVMOD 11|9|XCOMP 12|11|MARK 13|9|PUNCT
+*CHI:	他的 狗狗 也 一直 幫 他 的 主人 找 . 135549_141781
+%mor:	pron|他的-Int-S3 noun|狗狗 sconj|也 adv|一直 verb|幫-Inf-S pron|他-Int-S3 part|的 noun|主人 verb|找-Inf-S .
+%gra:	1|2|DET 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|8|DET 7|6|CASE 8|9|NSUBJ 9|5|CCOMP 10|5|PUNCT
+*CHI:	然後 呢 結果 那 隻 狗 就 掉 下來 了 .
+%mor:	adv|然後 part|呢 verb|結果-Inf-S det|那-Def noun|隻 noun|狗 sconj|就 verb|掉-Inf-S verb|下來-Inf-S part|了 .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|5|DET 5|6|CLF 6|8|NSUBJ 7|8|MARK 8|3|CCOMP 9|8|MARK 10|8|DISCOURSE 11|3|PUNCT
+*CHI:	就 把 那 個 裝 青蛙 的 瓶子 弄 破 了 . 141781_150357
+%mor:	sconj|就 adp|把 det|那-Def noun|個 verb|裝-Inf-S noun|青蛙-Acc part|的 noun|瓶子 verb|弄-Inf-S verb|破-Inf-S part|了 .
+%gra:	1|9|MARK 2|8|CASE 3|4|DET 4|8|CLF 5|8|AMOD 6|5|OBJ 7|6|CASE 8|9|OBL-PATIENT 9|0|ROOT 10|9|MARK 11|9|DISCOURSE 12|9|PUNCT
+*CHI:	<然後 呢> [/] 然後 呢 他 的 主人 就 很 生氣 . 150357_155261
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 part|的 noun|主人 sconj|就 adv|很 adj|生氣-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|DET 4|3|CASE 5|8|NSUBJ 6|8|MARK 7|8|ADVMOD 8|2|CCOMP 9|2|PUNCT
+*CHI:	啊 然後 他 那 個 狗狗 <就 感覺> [/] 就 感覺 <很> [/] 很 慚愧 .
+%mor:	part|啊 adv|然後 pron|他-Int-S3 det|那-Def noun|個 noun|狗狗 sconj|就 verb|感覺-Inf-S adv|很 adj|慚愧-S1 .
+%gra:	1|5|CASE 2|8|ADVMOD 3|6|NMOD 4|5|DET 5|6|CLF 6|8|NSUBJ 7|8|MARK 8|0|ROOT 9|10|ADVMOD 10|8|XCOMP 11|8|PUNCT
+*CHI:	就 感覺 <很 不 好> [//] <很> [/] <很> [/] 很 對 不起 主人 . 155261_166229
+%mor:	sconj|就 verb|感覺-Inf-S adv|很 verb|對-Inf-S verb|起-Inf-Neg-S noun|主人-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|4|MARK 6|4|OBJ 7|2|PUNCT
+*EXP:	嗯哼 . 166229_166813
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 那 個 <小> [/] 小 男孩 啊 跟 他 狗狗 就 到 森林裡 去 找 . 166813_172605
+%mor:	adv|然後 det|那-Def noun|個 part|小 noun|男孩 aux|啊-Inf-Neg-S adp|跟 pron|他-Int-S3 noun|狗狗 sconj|就 verb|到-Inf-S propn|森林裡-Acc sconj|去 verb|找-Inf-S .
+%gra:	1|14|ADVMOD 2|3|DET 3|5|CLF 4|5|CASE 5|14|NSUBJ 6|14|AUX 7|9|CASE 8|9|NMOD 9|14|OBL 10|14|MARK 11|14|ADVCL 12|11|OBJ 13|14|MARK 14|0|ROOT 15|14|PUNCT
+*EXP:	嗯哼 . 172605_173709
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 呢 <他> [/] <他 就> [//] 然後 <那> [//] 他 就 到 土撥鼠的 洞 那裡 找 .
+%mor:	adv|然後 sconj|呢 adv|然後 pron|他-Int-S3 sconj|就 verb|到-Inf-S propn|土撥鼠的 part|洞 pron|那裡-Int-S1 verb|找-Inf-S .
+%gra:	1|10|ADVMOD 2|10|MARK 3|10|ADVMOD 4|10|NSUBJ 5|10|MARK 6|10|ADVCL 7|8|COMPOUND 8|6|OBJ 9|6|OBJ 10|0|ROOT 11|10|PUNCT
+*CHI:	可是 土撥鼠 跑 出來 了 . 173709_183325
+%mor:	sconj|可是 noun|土撥鼠 verb|跑-Inf-S verb|出來-Inf-S part|了 .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	然後 呢 他 的 狗 啊 <牠 就 在> [//] 牠 就 看 到 蜂窩 .
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 part|的 noun|狗-Acc part|啊 pron|牠-Int-S3 sconj|就 verb|看-Inf-S verb|到-Inf-S noun|蜂窩-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|DET 4|3|CASE 5|2|OBJ 6|2|DISCOURSE 7|9|NSUBJ 8|9|MARK 9|2|PARATAXIS 10|9|MARK 11|9|OBJ 12|2|PUNCT
+*CHI:	牠 就 覺得 很 想要 捉弄 那 個 蜜蜂 . 183325_192277
+%mor:	pron|牠-Int-S3 sconj|就 verb|覺得-Inf-S adv|很 aux|想要-Inf-S verb|捉弄-Inf-S det|那-Def noun|個 noun|蜜蜂-Acc .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|6|ADVMOD 5|6|AUX 6|3|XCOMP 7|8|DET 8|9|CLF 9|6|OBJ 10|3|PUNCT
+*EXP:	嗯哼 . 192277_192813
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	結果 後來 那 個 蜂窩 掉 下來 了 .
+%mor:	noun|結果 noun|後來 det|那-Def noun|個 noun|蜂窩 verb|掉-Inf-S verb|下來-Inf-S part|了 .
+%gra:	1|6|NMOD-TMOD 2|6|NMOD-TMOD 3|4|DET 4|5|CLF 5|6|NSUBJ 6|0|ROOT 7|6|MARK 8|6|DISCOURSE 9|6|PUNCT
+*CHI:	結果 狗狗 看 了 <好> [//] 大吃一驚 . 192813_200277
+%mor:	noun|結果 noun|狗狗 verb|看-Inf-S aux|了-Inf-Perf-S adj|大吃一驚-S1 .
+%gra:	1|3|NMOD-TMOD 2|3|NSUBJ 3|0|ROOT 4|3|AUX 5|3|XCOMP 6|3|PUNCT
+*EXP:	嗯哼 . 200277_202061
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	嗯 (.) 因為 蜂窩 掉 下來 .
+%mor:	punct|嗯 adp|因為 noun|蜂窩 verb|掉-Inf-S verb|下來-Inf-S .
+%gra:	1|4|PUNCT 2|4|CASE 3|4|NSUBJ 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*CHI:	所以 小 男孩 才 能 <那> [/] <那 個> [/] <那 個 很> [//] 洞 裡 去 找 . 202061_213885
+%mor:	sconj|所以 part|小 noun|男孩 sconj|才 aux|能-Inf-S part|洞 noun|裡 sconj|去 verb|找-Inf-S .
+%gra:	1|9|MARK 2|3|CASE 3|9|NSUBJ 4|9|MARK 5|6|AUX 6|9|NSUBJ 7|6|ACL 8|9|MARK 9|0|ROOT 10|9|PUNCT
+*EXP:	嗯哼 . 213885_216413
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	結果 呢 那 是 貓頭鷹的 洞穴 . 216413_218121
+%mor:	noun|結果 part|呢 pron|那-Int-S1 aux|是-Inf-S propn|貓頭鷹的 noun|洞穴 .
+%gra:	1|6|NSUBJ 2|6|MARK 3|6|NSUBJ 4|6|COP 5|6|NMOD 6|0|ROOT 7|6|PUNCT
+*CHI:	然後 呢 <牠> [/] 那 個 小狗 啊 牠 把 蜂窩 弄 掉 了 . 218121_223809
+%mor:	adv|然後 aux|呢-Inf-Neg-S det|那-Def noun|個 noun|小狗 part|啊 pron|牠-Int-S3 adp|把 noun|蜂窩 verb|弄-Inf-S verb|掉-Inf-S part|了 .
+%gra:	1|10|ADVMOD 2|10|AUX 3|4|DET 4|5|CLF 5|10|NSUBJ 6|5|DISCOURSE 7|10|NSUBJ 8|9|CASE 9|10|OBL-PATIENT 10|0|ROOT 11|10|MARK 12|10|DISCOURSE 13|10|PUNCT
+*CHI:	啊 結果 蜜蜂 就 一直 追 小狗 . 223809_227265
+%mor:	part|啊 verb|結果-Inf-S noun|蜜蜂-Acc sconj|就 adv|一直 verb|追-Inf-S noun|小狗-Acc .
+%gra:	1|3|CASE 2|6|ADVCL 3|2|OBJ 4|6|MARK 5|6|ADVMOD 6|0|ROOT 7|6|OBJ 8|6|PUNCT
+*EXP:	嗯哼 . 227265_227633
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 呢 他 就 (..) 到 一 個 (.) 好像 那 裡 有 雪 .
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 sconj|就 verb|到-Inf-S num|一 noun|個 adv|好像 det|那-Def noun|裡 verb|有-Inf-S noun|雪-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|11|NSUBJ 4|5|MARK 5|11|ADVCL 6|10|NUMMOD 7|6|CLF 8|11|ADVMOD 9|10|DET 10|11|OBL 11|2|CCOMP 12|11|OBJ 13|2|PUNCT
+*CHI:	然後 <有 一 隻 老鷹> [//] 有 一 隻 貓頭鷹 (.) 就 <跑 嗯> [//] 弄 到 他 的 頭 .
+%mor:	adv|然後 verb|有-Inf-S num|一 noun|隻 noun|貓頭鷹 sconj|就 verb|弄-Inf-S verb|到-Inf-S pron|他-Int-S3 part|的 noun|頭-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|NUMMOD 4|3|CLF 5|7|NSUBJ 6|7|MARK 7|2|CCOMP 8|7|MARK 9|11|DET 10|9|CASE 11|7|OBJ 12|2|PUNCT
+*CHI:	然後 他 就 跌 在 那 個 樹上 . 227633_254593
+%mor:	adv|然後 pron|他-Int-S3 sconj|就 verb|跌-Inf-S verb|在-Inf-S det|那-Def noun|個 noun|樹上-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|7|DET 7|8|CLF 8|4|OBJ 9|4|PUNCT
+*CHI:	<然後> [/] <然後 那> [//] 然後 有 一 隻 鹿 <在 那裡> [//] 在 那 個 後面 .
+%mor:	adv|然後 verb|有-Inf-S num|一 noun|隻 noun|鹿 verb|在-Inf-S det|那-Def noun|個 noun|後面-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|NUMMOD 4|3|CLF 5|6|NSUBJ 6|2|CCOMP 7|8|DET 8|9|CLF 9|6|OBJ 10|2|PUNCT
+*CHI:	結果 那 個 小 男孩 就 在 鹿 的 頭上 . 254593_267841
+%mor:	verb|結果-Inf-S det|那-Def noun|個 part|小 noun|男孩 sconj|就 verb|在-Inf-S propn|鹿 part|的 noun|頭上-Acc .
+%gra:	1|0|ROOT 2|3|DET 3|5|CLF 4|5|CASE 5|7|NSUBJ 6|7|MARK 7|1|CCOMP 8|10|NMOD 9|8|CASE 10|7|OBJ 11|1|PUNCT
+*CHI:	然後 呢 那 個 鹿 就 一直 追 著 狗 啊 . 267841_271225
+%mor:	adv|然後 aux|呢-Inf-Neg-S det|那-Def noun|個 noun|鹿 sconj|就 adv|一直 verb|追-Inf-S aux|著-Inf-Perf-S noun|狗-Acc part|啊 .
+%gra:	1|8|ADVMOD 2|8|AUX 3|4|DET 4|5|CLF 5|8|NSUBJ 6|8|MARK 7|8|ADVMOD 8|0|ROOT 9|8|AUX 10|8|OBJ 11|8|DISCOURSE 12|8|PUNCT
+*EXP:	嗯哼 . 271225_271681
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 (.) 牠 就 把 小 男孩 跟 狗 弄 到 那 個 <湖> [//] 沼澤 裡面 . 271681_282665
+%mor:	adv|然後 pron|牠-Int-S3 sconj|就 adp|把 part|小 noun|男孩 adp|跟 noun|狗 verb|弄-Inf-S verb|到-Inf-S det|那-Def noun|個 noun|沼澤-Acc noun|裡面 .
+%gra:	1|9|ADVMOD 2|9|NSUBJ 3|9|MARK 4|6|CASE 5|6|CASE 6|9|OBL-PATIENT 7|8|CASE 8|9|OBL-PATIENT 9|0|ROOT 10|9|MARK 11|12|DET 12|13|CLF 13|9|OBJ 14|13|ACL 15|9|PUNCT
+*EXP:	嗯哼 . 282665_283689
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 呢 他 掉 到 沼澤 裡 面 呢 .
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 verb|掉-Inf-S verb|到-Inf-S noun|沼澤 noun|裡 part|面 part|呢 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|8|NMOD 7|6|ACL 8|4|OBJ 9|2|DISCOURSE 10|2|PUNCT
+*CHI:	然後 他 就 聽 到 了 那 個 有 呱@o 呱@o 聲 . 283689_290489
+%mor:	adv|然後 pron|他-Int-S3 sconj|就 verb|聽-Inf-S verb|到-Inf-S aux|了-Inf-Perf-S det|那-Def noun|個 verb|有-Inf-S on|呱 on|呱 part|聲 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|MARK 6|4|AUX 7|8|DET 8|12|CLF 9|12|AMOD 10|9|DEP 11|12|DEP 12|4|OBJ 13|4|PUNCT
+*EXP:	嗯哼 . 290489_290945
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<他 就> [/] <他 就 小> [//] 他 就 跟 那 個 狗狗 講 說 <小> [/] 小 聲 . 290945_297658
+%mor:	pron|他-Int-S3 sconj|就 adp|跟 det|那-Def noun|個 noun|狗狗 verb|講-Inf-S verb|說-Inf-S part|小 part|聲 .
+%gra:	1|7|NSUBJ 2|7|MARK 3|6|CASE 4|5|DET 5|6|CLF 6|7|OBL 7|0|ROOT 8|7|MARK 9|10|CASE 10|7|OBJ 11|7|PUNCT
+*CHI:	然後 呢 他 就 往 那 個 <樹洞> [//] 樹幹 後面 一 看 . 297658_301354
+%mor:	adv|然後 verb|呢-Inf-Neg-S pron|他-Int-S3 sconj|就 verb|往-Inf-S det|那-Def noun|個 noun|樹幹-Acc noun|後面 num|一 verb|看-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|11|NSUBJ 4|11|MARK 5|11|ADVCL 6|7|DET 7|8|CLF 8|5|OBJ 9|8|ACL 10|11|OBL 11|2|CCOMP 12|2|PUNCT
+*CHI:	他 看 到 <有> [/] <有> [/] <有> [//] <一 看> [//] 他 的 青蛙 <還有 兩> [//] 還有 另外 一 隻 青蛙 .
+%mor:	pron|他-Int-S3 verb|看-Inf-S verb|到-Inf-S pron|他-Int-S3 part|的 noun|青蛙 verb|還有-Inf-S det|另外-Def num|一 noun|隻 noun|青蛙-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|6|DET 5|4|CASE 6|7|NSUBJ 7|2|CCOMP 8|10|DET 9|10|NUMMOD 10|11|NMOD 11|7|OBJ 12|2|PUNCT
+*CHI:	他 們 有 生 寶寶 . 301354_309890
+%mor:	pron|他-Int-S3 pron|們-Int-P1 verb|有-Inf-S noun|生 propn|寶寶-Acc .
+%gra:	1|3|NSUBJ 2|1|APPOS 3|0|ROOT 4|5|NMOD 5|3|OBJ 6|3|PUNCT
+*EXP:	嗯哼 . 309890_310218
+%mor:	propn|嗯哼 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	結果 後來 呢 主人 就 把 那 個 他 的 青蛙 抓 回去 . 310218_317274
+%mor:	noun|結果 adv|後來 verb|呢-Inf-Neg-S noun|主人 sconj|就 adp|把 det|那-Def noun|個 pron|他-Int-S3 part|的 noun|青蛙 verb|抓-Inf-S verb|回去-Inf-S .
+%gra:	1|3|OBL 2|3|ADVMOD 3|0|ROOT 4|12|NSUBJ 5|12|MARK 6|11|CASE 7|8|DET 8|9|CLF 9|11|DET 10|9|CASE 11|12|OBL-PATIENT 12|3|CCOMP 13|12|MARK 14|3|PUNCT
+*CHI:	然後 呢 就 <給 那 個 啊> [//] 那 兩 對 夫妻 跟 他 的 小 青蛙 說 再見 . 317274_323842
+%mor:	adv|然後 aux|呢-Inf-Neg-S sconj|就 det|那-Def num|兩 noun|對 noun|夫妻 adp|跟 pron|他-Int-S3 part|的 part|小 noun|青蛙 verb|說-Inf-S verb|再見-Inf-S .
+%gra:	1|13|ADVMOD 2|13|AUX 3|13|MARK 4|6|DET 5|6|NUMMOD 6|7|NMOD 7|13|NSUBJ 8|12|CASE 9|12|DET 10|9|CASE 11|12|CASE 12|13|OBL 13|0|ROOT 14|13|XCOMP 15|13|PUNCT
+*CHI:	講完 了 . 323842_326328
+%mor:	verb|講完-Inf-S part|了 .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	講完 了 .
+%mor:	verb|講完-Inf-S part|了 .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	哇 好 好聽 喔 . 326328_328424
+%mor:	adv|哇 adv|好 adj|好聽-S1 punct|喔 .
+%gra:	1|3|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT 5|3|PUNCT
+@End

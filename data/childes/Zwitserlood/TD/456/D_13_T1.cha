@@ -1,0 +1,72 @@
+@UTF8
+@PID:	11312/a-00061629-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|4;05.05|male|TD||Target_Child|||
+@Media:	D_13_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_D_13_T1 tells two stories presented in pictures to theinvestigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 941_3528
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	de (0.531) uh (0.349) papa leest de krant . 3309_5997
+%mor:	det|de-Def x|uh noun|papa verb|lezen-Fin-Pres-S det|de-Def noun|krant-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|2|FIXED 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	en verder . 17490_18070
+%mor:	cconj|en adj|ver-Cmp-S1 .
+%gra:	1|2|MARK 2|0|ROOT 3|2|PUNCT
+*CHI:	(1.048) uh (2.233) de uh kar is stuk . 18211_23578
+%mor:	intj|uh det|de-Def x|uh noun|kar aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|6|PARATAXIS 2|1|FIXED 3|1|FIXED 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|6|PUNCT
+*CHI:	(2.355) uh (1.276) de kar is: weer (0.395) heel . 23559_31509
+%mor:	intj|uh det|de-Def noun|kar aux|zijn-Fin-Pres-S adv|weer adj|heel-S1 .
+%gra:	1|6|PARATAXIS 2|3|DET 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*CHI:	(6.868) uh (0.835) ze gaan naar beneden . 38491_40435
+%mor:	intj|uh pron|ze-Prs-S3 verb|gaan-Fin-Pres-P adp|naar adp|beneden .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	(2.333) um ze vallen eruit . 40938_44607
+%mor:	intj|um pron|ze-Prs-S3 verb|vallen-Fin-Pres-P adv|eruit .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	(3.024) botsen tegen een boom .
+%mor:	verb|botsen-Inf-S adp|tegen det|een-Ind noun|boom .
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL-ARG 5|1|PUNCT
+*CHI:	(6.382) <dan ligt> [///] (0.653) daar is <t> [/] (0.455) die stuk . 56630_59893
+%mor:	adv|daar verb|zijn-Fin-Pres-S det|die-Def noun|stuk-Neut .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|PUNCT
+*CHI:	(4.361) maar dan gauw springen . 64338_65499
+%mor:	cconj|maar adv|dan adj|gauw-S1 verb|springen-Inf-S .
+%gra:	1|4|MARK 2|4|ADVMOD 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	(2.294) um (0.592) gemaakt .
+%mor:	noun|um verb|maken-Part-S .
+%gra:	1|2|COMPOUND-PRT 2|0|ROOT 3|2|PUNCT
+@Comment:	Story Two
+*CHI:	de meneer koopt een ijsje . 73600_75541
+%mor:	det|de-Def noun|meneer verb|kopen-Fin-Pres-S det|een-Ind noun|ijs-Neut-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(4.224) meneer uh (1.918) eet het ijsje op . 79786_83829
+%mor:	noun|meneer intj|uh verb|eten-Fin-Pres-S det|het-Def noun|ijs-Neut-Acc adp|op .
+%gra:	1|3|NSUBJ 2|1|APPOS 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(1.990) uh (3.449) gooit het ijsje weg . 89500_90923
+%mor:	intj|uh verb|weggooien-Fin-Pres-S det|het-Def noun|ijs-Neut-Acc adv|weg .
+%gra:	1|2|PARATAXIS 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	(2.704) uh het meisje heb een ballon . 90564_95718
+%mor:	intj|uh det|het-Def noun|meisje-Neut verb|hebben-Fin-Pres-S det|een-Ind noun|ballon-Acc .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*CHI:	(4.482) de ballon gaat <wegwaaien> [/] (2.188) um (1.823) wegwaaien . 100240_107756
+%mor:	det|de-Def noun|ballon verb|gaan-Fin-Pres-S noun|um verb|wegwaaien-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|COMPOUND-PRT 5|3|XCOMP 6|3|PUNCT
+*CHI:	(0.926) ze valt op haar billen . 107777_109259
+%mor:	pron|ze-Prs-S3 verb|vallen-Fin-Pres-S adp|op pron|haar-Prs-S3 noun|bil-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|NMOD-POSS 5|2|OBL-ARG 6|2|PUNCT
+*CHI:	(2.081) um (1.352) een clown . 114531_115311
+%mor:	intj|um det|een-Ind noun|clown .
+%gra:	1|3|PARATAXIS 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	(3.221) en daar loopt ie met ballon weer (0.668) een nieuwe . 115353_122528
+%mor:	cconj|en adv|daar verb|lopen-Fin-Pres-S pron|hij-Prs-Nom-S3 adp|met noun|ballon adv|weer det|een-Ind adj|nieuw-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|CASE 6|3|OBL 7|3|ADVMOD 8|9|DET 9|3|OBJ 10|3|PUNCT
+@End

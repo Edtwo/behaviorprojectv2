@@ -1,0 +1,47 @@
+data,version,what,n,value,lo,hi
+ENNI,V1,one-time: AUC,334,0.8362,0.7846,0.8902
+ENNI,V1,one-time: impaired caught,334,0.7455,0.6174,0.8493
+ENNI,V1,one-time: typical flagged,334,0.2072,0.1234,0.3161
+ENNI,V1,first look: impaired caught,334,0.6029,0.479,0.7223
+ENNI,V1,first look: typical flagged,334,0.2121,0.1337,0.2962
+ENNI,V1,second look: impaired caught,334,0.4891,0.3552,0.631
+ENNI,V1,second look: typical flagged,334,0.0928,0.0423,0.153
+ENNI,V1,fall in typical flagged (one-time minus second look),334,0.1144,0.0623,0.1867
+ENNI,V1,fall in impaired caught (one-time minus second look),334,0.2564,0.1522,0.365
+ENNI,V1,"one-time, line moved to the same typical flagged: impaired caught",334,0.53,0.3633,0.7009
+ENNI,V1,second look minus moved line: impaired caught,334,-0.0408,-0.1734,0.0992
+ENNI,V1,"stories told, typical child",334,1.4241,1.2675,1.5924
+ENNI,V1,"stories told, impaired child",334,2.2057,1.958,2.4447
+ENNI,V1,"stories told, average at 7 impaired in 100",334,1.4788,1.3185,1.6472
+ENNI,V2,one-time: AUC,321,0.838,0.7901,0.8944
+ENNI,V2,one-time: impaired caught,321,0.7471,0.6128,0.8393
+ENNI,V2,one-time: typical flagged,321,0.2052,0.1074,0.2989
+ENNI,V2,first look: impaired caught,321,0.7471,0.6128,0.8393
+ENNI,V2,first look: typical flagged,321,0.2052,0.1074,0.2989
+ENNI,V2,second look: impaired caught,321,0.6197,0.4844,0.7379
+ENNI,V2,second look: typical flagged,321,0.1201,0.061,0.2015
+ENNI,V2,fall in typical flagged (one-time minus second look),321,0.0851,0.0389,0.1453
+ENNI,V2,fall in impaired caught (one-time minus second look),321,0.1274,0.0737,0.1917
+ENNI,V2,"one-time, line moved to the same typical flagged: impaired caught",321,0.6281,0.4179,0.7797
+ENNI,V2,second look minus moved line: impaired caught,321,-0.0084,-0.1031,0.1298
+ENNI,V2,"stories told, typical child",321,3.6155,3.3223,3.8968
+ENNI,V2,"stories told, impaired child",321,5.2412,4.8385,5.5178
+ENNI,V2,"stories told, average at 7 impaired in 100",321,3.7293,3.4546,3.9989
+Gillam,V1,one-time: AUC,416,0.8026,0.7517,0.8504
+Gillam,V1,one-time: impaired caught,416,0.6347,0.4999,0.7779
+Gillam,V1,one-time: typical flagged,416,0.2131,0.0954,0.3237
+Gillam,V1,first look: impaired caught,416,0.6317,0.4418,0.8075
+Gillam,V1,first look: typical flagged,416,0.1956,0.0942,0.3056
+Gillam,V1,second look: impaired caught,416,0.4495,0.2911,0.618
+Gillam,V1,second look: typical flagged,416,0.0873,0.0374,0.1549
+Gillam,V1,fall in typical flagged (one-time minus second look),416,0.1257,0.0439,0.2089
+Gillam,V1,fall in impaired caught (one-time minus second look),416,0.1852,0.0731,0.3125
+Gillam,V1,"one-time, line moved to the same typical flagged: impaired caught",416,0.4141,0.2245,0.6437
+Gillam,V1,second look minus moved line: impaired caught,416,0.0354,-0.1077,0.1635
+Gillam,V1,"stories told, typical child",416,1.3912,1.1885,1.6113
+Gillam,V1,"stories told, impaired child",416,2.2634,1.8836,2.6151
+Gillam,V1,"stories told, average at 7 impaired in 100",416,1.4523,1.2334,1.6687
+both,V1,"rule met in both countries (1 yes, 0 no)",2,0.0,,
+both,V1,"beats the moved line in both countries (1 yes, 0 no)",2,0.0,,
+both,V2,"rule met in both countries (1 yes, 0 no)",2,0.0,,
+both,V2,"beats the moved line in both countries (1 yes, 0 no)",2,0.0,,

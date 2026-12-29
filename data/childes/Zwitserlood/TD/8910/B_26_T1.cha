@@ -1,0 +1,69 @@
+@UTF8
+@PID:	11312/a-00061482-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|8;01.|male|TD||Target_Child|||
+@Media:	B_26_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_8910_B_26_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 1221_1921
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	um (0.859) <een> [/] een jongen en een meisje hadden (0.644) een oude <een b> [///] kinderwagen . 1942_8032
+%mor:	intj|um det|een-Ind noun|jongen cconj|en det|een-Ind noun|meisje-Neut verb|hebben-Fin-Past-P det|een-Ind adj|oud-S1 noun|kindwagen-Acc .
+%gra:	1|7|PARATAXIS 2|3|DET 3|7|NSUBJ 4|6|CC 5|6|DET 6|3|CONJ 7|0|ROOT 8|10|DET 9|10|AMOD 10|7|OBJ 11|7|PUNCT
+*CHI:	(0.451) en ze gingen een kar ervan maken . 9035_11298
+%mor:	cconj|en pron|ze-Prs-S3 verb|gaan-Fin-Past-P det|een-Ind noun|kar-Acc adv|ervan verb|maken-Inf-S .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|7|OBJ 6|7|ADVMOD 7|3|XCOMP 8|3|PUNCT
+*CHI:	(1.260) <en toen gingen> [//] <en toen nu weer zijn ze> [///] en dan gaan ze hem naar de berg toe rijden . 12800_17689
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-P pron|ze-Prs-S3 pron|hem-Prs-Acc-S3 adp|naar det|de-Def noun|berg adp|toe verb|rijden-Inf-S .
+%gra:	1|3|MARK 2|10|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|10|OBJ 6|8|CASE 7|8|DET 8|10|OBL 9|10|COMPOUND-PRT 10|3|XCOMP 11|3|PUNCT
+*CHI:	(0.565) en dan gaan ze naar beneden . 18291_19572
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-P pron|ze-Prs-S3 adp|naar adp|beneden .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	en dan knallen ze tegen een boom . 19653_21656
+%mor:	cconj|en adv|dan verb|neerknallen-Fin-Pres-P pron|ze-Prs-S3 adp|tegen det|een-Ind noun|boom .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|CASE 6|7|DET 7|3|OBL-ARG 8|3|PUNCT
+*CHI:	en dan is die kapot . 21497_22598
+%mor:	cconj|en adv|dan aux|zijn-Fin-Pres-S pron|die-Dem-S3 adj|kapot-S1 .
+%gra:	1|5|MARK 2|5|ADVMOD 3|5|COP 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.544) en dan <s s> [///] <s s> [///] nemen ze de <a> [///] (0.465) overige stukken (0.694) weer uh (0.286) terug . 23461_30270
+%mor:	cconj|en adv|dan verb|nemen-Fin-Pres-P pron|ze-Prs-S3 det|de-Def adj|overig-S1 noun|stuk-Plur-Acc adv|weer intj|uh adv|terug .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|7|DET 6|7|AMOD 7|3|OBJ 8|3|ADVMOD 9|3|PARATAXIS 10|3|COMPOUND-PRT 11|3|PUNCT
+*CHI:	en dan gaan ze weer een nieuwe maken . 30230_31992
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-P pron|ze-Prs-S3 adv|weer det|een-Ind adj|nieuw-S1 verb|maken-Inf-S .
+%gra:	1|3|MARK 2|8|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|8|ADVMOD 6|7|DET 7|8|OBJ 8|3|XCOMP 9|3|PUNCT
+@Comment:	Story Two
+*INV:	toe maar . 36159_36819
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	de meneer ging een patatje kopen . 37840_40242
+%mor:	det|de-Def noun|meneer verb|gaan-Fin-Past-S det|een-Ind noun|pata-Neut-Acc verb|kopen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|6|OBJ 6|3|XCOMP 7|3|PUNCT
+*CHI:	(0.537) en uh <gaat het> [//] en die meneer gaat hem opeten . 41204_43887
+%mor:	cconj|en intj|uh cconj|en det|die-Def noun|meneer verb|gaan-Fin-Pres-S pron|hem-Prs-Acc-S3 verb|opeten-Inf-S .
+%gra:	1|6|MARK 2|6|PARATAXIS 3|5|CC 4|5|DET 5|6|NSUBJ 6|0|ROOT 7|8|OBJ 8|6|XCOMP 9|6|PUNCT
+*CHI:	en dan gooit ie hem weg . 44269_46010
+%mor:	cconj|en adv|dan verb|weggooien-Fin-Pres-S pron|hij-Prs-Nom-S3 pron|hem-Prs-Acc-S3 adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	(0.443) en dan loopt er een meisje met een ballon . 46432_48894
+%mor:	cconj|en adv|dan verb|lopen-Fin-Pres-S adv|er det|een-Ind noun|meisje-Neut adp|met det|een-Ind noun|ballon .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|ADVMOD 5|6|DET 6|3|NSUBJ 7|9|CASE 8|9|DET 9|3|OBL 10|3|PUNCT
+*CHI:	en dat meisje met de ballon (0.501) die valt erover . 48935_52059
+%mor:	cconj|en det|dat-Def noun|meisje-Neut adp|met det|de-Def noun|ballon pron|die-Rel-S1 verb|vallen-Fin-Pres-S adv|erover .
+%gra:	1|3|MARK 2|3|DET 3|0|ROOT 4|6|CASE 5|6|DET 6|3|NMOD 7|8|NSUBJ 8|3|ACL-RELCL 9|8|ADVMOD 10|3|PUNCT
+*CHI:	en dan vliegt de ballon weg . 52040_53986
+%mor:	cconj|en adv|dan verb|vliegen-Fin-Pres-S det|de-Def noun|ballon adv|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	en dan krijgt ze een nieuwe . 53747_55110
+%mor:	cconj|en adv|dan verb|krijgen-Fin-Pres-S pron|ze-Prs-S3 det|een-Ind adj|nieuw-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+*CHI:	en dan loopt ze weer met die nieuwe weg . 54951_57319
+%mor:	cconj|en adv|dan verb|lopen-Fin-Pres-S pron|ze-Prs-S3 adv|weer adp|met det|die-Def adj|nieuw-S1 noun|weg .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|9|CASE 7|9|DET 8|9|AMOD 9|3|OBL-ARG 10|3|PUNCT
+@End

@@ -1,0 +1,86 @@
+part,place,what,value,lo,hi
+F,Canada,"sure, k 0.25",0.8888,,
+F,Canada,"same_sure, k 0.25",0.8683,,
+F,Canada,"same_not_sure, k 0.25",0.5465,,
+F,Canada,"sure, k 0.5",0.7838,,
+F,Canada,"same_sure, k 0.5",0.8998,,
+F,Canada,"same_not_sure, k 0.5",0.5875,,
+F,Canada,"sure, k 0.75",0.6904,,
+F,Canada,"same_sure, k 0.75",0.9268,,
+F,Canada,"same_not_sure, k 0.75",0.622,,
+F,Canada,"sure, k 1.0",0.6087,,
+F,Canada,"same_sure, k 1.0",0.9486,,
+F,Canada,"same_not_sure, k 1.0",0.6524,,
+F,Canada,"sure, k 1.25",0.5405,,
+F,Canada,"same_sure, k 1.25",0.9628,,
+F,Canada,"same_not_sure, k 1.25",0.6798,,
+F,Canada,"sure, k 1.5",0.4775,,
+F,Canada,"same_sure, k 1.5",0.9721,,
+F,Canada,"same_not_sure, k 1.5",0.705,,
+F,Canada,k,0.75,0.75,0.75
+F,Canada,sure,0.6904,0.5957,0.7803
+F,Canada,same_sure,0.9268,0.8618,0.9785
+F,Canada,same_not_sure,0.622,0.4772,0.7863
+F,Canada,same_all,0.8327,0.7559,0.9027
+F,Canada,problem_sure_flag,0.6362,0.4533,0.8
+F,Canada,problem_sure_no_flag,0.061,0.0,0.1467
+F,Canada,problem_not_sure,0.3028,0.153,0.4603
+F,Canada,typical_sure_flag,0.0917,0.0311,0.1733
+F,Canada,typical_sure_no_flag,0.5982,0.4756,0.7067
+F,Canada,typical_not_sure,0.3101,0.2178,0.4089
+F,Canada,gain,0.3048,0.1548,0.453
+F,first US lab,k,0.75,0.75,0.75
+F,first US lab,sure,0.6425,0.5415,0.7395
+F,first US lab,same_sure,0.8742,0.7918,0.937
+F,first US lab,same_not_sure,0.6139,0.5066,0.7075
+F,first US lab,same_all,0.7814,0.7047,0.8499
+F,first US lab,problem_sure_flag,0.4434,0.2969,0.6266
+F,first US lab,problem_sure_no_flag,0.115,0.0412,0.2118
+F,first US lab,problem_not_sure,0.4416,0.2941,0.5588
+F,first US lab,typical_sure_flag,0.0844,0.0324,0.1644
+F,first US lab,typical_sure_no_flag,0.5645,0.4085,0.6842
+F,first US lab,typical_not_sure,0.3511,0.2477,0.4642
+F,first US lab,typical Black not sure,0.5238,0.3145,0.7159
+F,first US lab,typical Black sure flag,0.1535,0.0408,0.3
+F,first US lab,typical white not sure,0.3254,0.2165,0.4493
+F,first US lab,typical white sure flag,0.0609,0.0178,0.1378
+F,first US lab,gain,0.2603,0.1746,0.378
+F,new US children,k,0.75,0.75,0.75
+F,new US children,sure,0.5171,0.375,0.6341
+F,new US children,same_sure,0.8236,0.7333,0.9125
+F,new US children,same_not_sure,0.6251,0.5003,0.759
+F,new US children,same_all,0.7264,0.6293,0.8291
+F,new US children,problem_sure_flag,0.2491,0.1,0.46
+F,new US children,problem_sure_no_flag,0.2103,0.08,0.3505
+F,new US children,problem_not_sure,0.5406,0.34,0.74
+F,new US children,typical_sure_flag,0.0584,0.0221,0.1195
+F,new US children,typical_sure_no_flag,0.4631,0.3003,0.5991
+F,new US children,typical_not_sure,0.4786,0.3497,0.628
+F,new US children,typical Black not sure,0.4884,0.3312,0.6689
+F,new US children,typical Black sure flag,0.096,0.0199,0.2162
+F,new US children,typical white not sure,0.4594,0.3005,0.6407
+F,new US children,typical white sure flag,0.0431,0.0,0.1058
+F,new US children,gain,0.1985,0.0843,0.3245
+G,recordings,dld_with_match,0.7621,0.6296,0.8889
+G,recordings,typical_per_child,35.816,25.3336,47.3359
+G,recordings,"version 2, all",0.9226,0.8669,0.9581
+G,recordings,"version 2, matched",0.8845,0.7857,0.9556
+G,recordings,"length and variety, all",0.8397,0.7668,0.9034
+G,recordings,"length and variety, matched",0.7887,0.658,0.9104
+G,recordings,"heard badly alone, all",0.9013,0.8449,0.95
+G,recordings,"heard badly alone, matched",0.887,0.799,0.9547
+G,recordings,gain_matched,0.0958,0.0114,0.1938
+H,first US lab,"early, flagged Black",0.3974,0.1885,0.6356
+H,first US lab,"whole, flagged Black",0.4184,0.2057,0.6558
+H,first US lab,"early, flagged white",0.1672,0.0736,0.2767
+H,first US lab,"whole, flagged white",0.1694,0.0747,0.2866
+H,first US lab,early gap,0.2302,0.0475,0.4381
+H,first US lab,whole gap,0.249,0.0673,0.4539
+H,first US lab,gap_change,-0.0188,-0.1019,0.022
+H,new US children,"early, flagged Black",0.2681,0.1092,0.4732
+H,new US children,"whole, flagged Black",0.2623,0.1183,0.4671
+H,new US children,"early, flagged white",0.1974,0.0794,0.3484
+H,new US children,"whole, flagged white",0.2022,0.0794,0.3412
+H,new US children,early gap,0.0707,-0.0546,0.2142
+H,new US children,whole gap,0.0602,-0.0723,0.2089
+H,new US children,gap_change,0.0106,-0.0253,0.055

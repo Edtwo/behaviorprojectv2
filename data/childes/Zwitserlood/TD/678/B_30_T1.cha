@@ -1,0 +1,72 @@
+@UTF8
+@PID:	11312/a-00061392-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|6;05.|female|TD||Target_Child|||
+@Media:	B_30_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_B_30_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	vertel maar . 4267_4967
+%mor:	verb|vertellen-Fin-Pres-S adv|maar .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	de man is de krant aan het lezen . 4627_6671
+%mor:	det|de-Def noun|man aux|zijn-Fin-Pres-S det|de-Def noun|krant-Acc adp|aan det|het-Def verb|lezen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|8|OBJ 6|8|MARK 7|6|FIXED 8|3|CCOMP 9|3|PUNCT
+*CHI:	(0.624) <de mand> [//] (0.442) de man is aan het timmeren . 7493_10177
+%mor:	det|de-Def noun|man aux|zijn-Fin-Pres-S adp|aan det|het-Def verb|timmeren-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|4|FIXED 6|3|CCOMP 7|3|PUNCT
+*CHI:	(2.419) het meisje duwt de jongen . 13200_15100
+%mor:	det|het-Def noun|meisje-Neut verb|duwen-Fin-Pres-S det|de-Def noun|jongen-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(0.715) meisje springt erbij . 16081_17562
+%mor:	noun|meisje-Neut verb|springen-Fin-Pres-S adv|erbij .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	(3.160) de kar gaat kapot . 20965_22325
+%mor:	det|de-Def noun|kar verb|gaan-Fin-Pres-S adj|kapot-S1 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*CHI:	(1.235) uh (1.404) de kar g:aat tegen de boom aan . 24027_28249
+%mor:	intj|uh det|de-Def noun|kar verb|gaan-Fin-Pres-S adp|tegen det|de-Def noun|boom adp|aan .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|COMPOUND-PRT 9|4|PUNCT
+*CHI:	(0.520) de meisje en de jongen moet huilen . 28550_30432
+%mor:	det|de-Def noun|meisje-Neut cconj|en det|de-Def noun|jongen aux|moeten-Fin-Pres-S verb|huilen-Inf-S .
+%gra:	1|2|DET 2|7|NSUBJ 3|5|CC 4|5|DET 5|2|CONJ 6|7|AUX 7|0|ROOT 8|7|PUNCT
+*CHI:	(0.676) en de papa gaat hem maken . 31274_32956
+%mor:	cconj|en det|de-Def noun|papa verb|gaan-Fin-Pres-S pron|hem-Prs-Acc-S3 verb|maken-Inf-S .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|OBJ 6|4|XCOMP 7|4|PUNCT
+@Comment:	Story Two
+*INV:	ja toe maar . 34659_35640
+%mor:	intj|ja adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|FIXED 4|1|PUNCT
+*CHI:	de man is aan het betalen . 35480_36821
+%mor:	det|de-Def noun|man aux|zijn-Fin-Pres-S adp|aan det|het-Def verb|betalen-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|4|FIXED 6|3|CCOMP 7|3|PUNCT
+*CHI:	(0.455) de man is aan het eten . 37363_39064
+%mor:	det|de-Def noun|man aux|zijn-Fin-Pres-S adp|aan det|het-Def verb|eten-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|4|FIXED 6|3|CCOMP 7|3|PUNCT
+*CHI:	de man gooit het weg . 39125_40627
+%mor:	det|de-Def noun|man verb|weggooien-Fin-Pres-S pron|het-Prs-S3 adv|weg .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	het meisje heb de ballon . 40647_42129
+%mor:	det|het-Def noun|meisje-Neut verb|hebben-Fin-Pres-S det|de-Def noun|ballon-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(0.715) en een meisje laat de ballon los . 42910_45192
+%mor:	cconj|en det|een-Ind noun|meisje-Neut verb|laten-Fin-Pres-S det|de-Def noun|ballon-Acc adj|los-S1 .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|COMPOUND-PRT 8|4|PUNCT
+*CHI:	(0.546) en het meisje valt . 45694_46875
+%mor:	cconj|en det|het-Def noun|meisje-Neut verb|vallen-Fin-Pres-S .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.676) en de meneer raapt haar (0.806) op . 47637_50381
+%mor:	cconj|en det|de-Def noun|meneer verb|rapen-Fin-Pres-S pron|haar-Prs-Acc-S3 adp|op .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|4|PUNCT
+*CHI:	(0.533) en dan gaat de man een nieuwe halen . 50642_52985
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-S det|de-Def noun|man det|een-Ind adj|nieuw-S1 verb|halen-Inf-S .
+%gra:	1|3|MARK 2|8|ADVMOD 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|7|DET 7|8|OBJ 8|3|XCOMP 9|3|PUNCT
+*CHI:	(0.546) en heb de meisje weer een ballon . 53547_55289
+%mor:	cconj|en verb|hebben-Fin-Pres-S det|de-Def noun|meisje-Neut adv|weer det|een-Ind noun|ballon-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|ADVMOD 6|7|DET 7|2|OBJ 8|2|PUNCT
+@End

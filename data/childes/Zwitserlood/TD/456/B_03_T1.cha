@@ -1,0 +1,66 @@
+@UTF8
+@PID:	11312/a-00061560-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|4;02.|male|TD||Target_Child|||
+@Media:	B_03_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_456_B_03_T1 tells two stories presented in pictures to theinvestigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar . 1030_1671
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	kar .
+%mor:	noun|kar .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(1.903) uh (1.954) papa zit te timmeren . 2634_8267
+%mor:	intj|uh noun|papa verb|zitten-Fin-Pres-S adp|te verb|timmeren-Inf-S .
+%gra:	1|3|PARATAXIS 2|1|FIXED 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|3|PUNCT
+*CHI:	(1.563) uh (2.090) meisje zit uh (0.875) de jongen te duwen . 12331_16507
+%mor:	intj|uh noun|meisje-Neut verb|zitten-Fin-Pres-S intj|uh det|de-Def noun|jongen-Acc adp|te verb|duwen-Inf-S .
+%gra:	1|3|PARATAXIS 2|3|NSUBJ 3|0|ROOT 4|3|PARATAXIS 5|6|DET 6|8|OBJ 7|8|MARK 8|3|XCOMP 9|3|PUNCT
+*CHI:	(10.196) het gaat lekker hard . 26790_28934
+%mor:	pron|het-Prs-S3 verb|gaan-Fin-Pres-S adj|lekker-S1 adj|hard-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|2|PUNCT
+*CHI:	(4.809) hij (0.475) valt . 29175_35408
+%mor:	pron|hij-Prs-Nom-S3 verb|vallen-Fin-Pres-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	(4.189) de kar is stuk . 40120_41562
+%mor:	det|de-Def noun|kar aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	(2.200) de jongen huilt . 44047_45067
+%mor:	det|de-Def noun|jongen verb|huilen-Fin-Pres-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	(2.319) en de papa zit te timmeren . 47472_49394
+%mor:	cconj|en det|de-Def noun|papa verb|zitten-Fin-Pres-S adp|te verb|timmeren-Inf-S .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*CHI:	(1.402) dat is lekker makkelijk . 49475_51838
+%mor:	pron|dat-Dem-S3 aux|zijn-Fin-Pres-S adj|lekker-S1 adj|makkelijk-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+@Comment:	Story Two
+*CHI:	de man geeft een kaartje . 53780_55221
+%mor:	det|de-Def noun|man verb|geven-Fin-Pres-S det|een-Ind noun|kaart-Neut-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(3.050) hij eet hem op . 58246_59447
+%mor:	pron|hij-Prs-Nom-S3 verb|eten-Fin-Pres-S pron|hem-Prs-Acc-S3 adp|op .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*CHI:	(3.356) hij laat hem vallen . 62612_63653
+%mor:	pron|hij-Prs-Nom-S3 verb|laten-Fin-Pres-S pron|hem-Prs-Acc-S3 verb|vallen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|2|PUNCT
+*CHI:	(2.625) hij speelt uh met de ballon . 66397_68239
+%mor:	pron|hij-Prs-Nom-S3 verb|spelen-Fin-Pres-S intj|uh adp|met det|de-Def noun|ballon .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|6|CASE 5|6|DET 6|2|OBL-ARG 7|2|PUNCT
+*CHI:	(3.900) hij gaat wegvliegen . 72140_73161
+%mor:	pron|hij-Prs-Nom-S3 verb|gaan-Fin-Pres-S verb|wegvliegen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|2|PUNCT
+*CHI:	(2.761) <hij> [//] <hij heeft al> [///] (0.832) hij komt naar de clown . 76507_80171
+%mor:	pron|hij-Prs-Nom-S3 verb|komen-Fin-Pres-S adp|naar det|de-Def noun|clown .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*CHI:	(3.143) hij heb een nieuwe ballon . 83297_84858
+%mor:	pron|hij-Prs-Nom-S3 verb|hebben-Fin-Pres-S det|een-Ind adj|nieuw-S1 noun|ballon-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+@End

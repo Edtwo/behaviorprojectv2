@@ -1,0 +1,73 @@
+@UTF8
+@PID:	11312/a-00061521-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|8;00.00|male|TD||Target_Child|||
+@Media:	C_24_T1, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_8910_C_24_T1 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	we hebben een poppenwagen . 4400_5229
+%mor:	pron|we-Prs-Nom-S1 verb|hebben-Fin-Pres-P det|een-Ind noun|poppenwagen-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	(4.969) <even kijken> [///] (7.877) hij is stuk . 19497_20424
+%mor:	pron|hij-Prs-Nom-S3 aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	(7.035) we maken er wel uh (0.355) <een> [/] uh <hoe heet die nou> [/] (1.028) <hoe heet dat nou , even nadenken> [///] (0.958) een bak van waar je mee kan rijden . 27280_35132
+%mor:	pron|we-Prs-Nom-S1 verb|maken-Fin-Pres-P adv|er adv|wel intj|uh intj|uh det|een-Ind noun|bak-Acc adp|van adv|waar pron|je-Prs-Nom-S2 adp|mee aux|kunnen-Fin-Pres-S verb|rijden-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBL-ARG 4|2|ADVMOD 5|2|ADVMOD 6|5|FIXED 7|8|DET 8|2|OBJ 9|14|CASE 10|14|OBL 11|14|NSUBJ 12|10|CASE 13|14|AUX 14|8|ACL-RELCL 15|2|PUNCT
+*CHI:	(1.665) &=ohoh we rijden naar beneden . 37757_38959
+%mor:	pron|we-Prs-Nom-S1 verb|rijden-Fin-Pres-P adp|naar adp|beneden .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	(0.274) &=aah (2.019) &=boef .
+*CHI:	(1.633) we botsten tegen de boom aan . 43920_45801
+%mor:	pron|we-Prs-Nom-S1 verb|botsen-Fin-Past-P adp|tegen det|de-Def noun|boom adp|aan .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	(1.130) het ding is stuk . 46662_47823
+%mor:	det|het-Def noun|ding-Neut-Ger aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	(7.165) hij is stuk . 48183_48964
+%mor:	pron|hij-Prs-Nom-S3 aux|zijn-Fin-Pres-S noun|stuk-Neut .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	(4.480) we vragen wel dat <we> [///] onze vader dat weer kan maken . 60320_63202
+%mor:	pron|we-Prs-Nom-S1 verb|vragen-Fin-Pres-P adv|wel sconj|dat pron|ons-Prs-S1 noun|vader pron|dat-Dem-S3 adv|weer aux|kunnen-Fin-Pres-S verb|maken-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|10|MARK 5|6|NMOD-POSS 6|10|NSUBJ 7|10|OBJ 8|10|ADVMOD 9|10|AUX 10|2|CCOMP 11|2|PUNCT
+@Comment:	Story Two
+*CHI:	ik koop een patatzak . 67426_68707
+%mor:	pron|ik-Prs-Nom-S1 verb|inkopen-Fin-Pres-S det|een-Ind noun|patatzak-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	(0.902) ik eet de patat op . 70108_71769
+%mor:	pron|ik-Prs-Nom-S1 verb|eten-Fin-Pres-S det|de-Def noun|patat-Acc adp|op .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	(5.918) ik gooi het weg . 77410_78530
+%mor:	pron|ik-Prs-Nom-S1 verb|gaan-Fin-Pres-S pron|het-Prs-S3 adv|weg .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*CHI:	(4.769) de meisje loopt daar (1.016) en ziet niet die patatzak . 83195_86758
+%mor:	det|de-Def noun|meisje-Neut verb|lopen-Fin-Pres-S adv|daar cconj|en verb|zien-Fin-Pres-S adv|niet det|die-Def noun|patatzak-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|6|CC 6|3|CONJ 7|6|ADVMOD 8|9|DET 9|6|OBJ 10|3|PUNCT
+*CHI:	(0.539) ze valt over de patatzak . 87599_88779
+%mor:	pron|ze-Prs-S3 verb|vallen-Fin-Pres-S adp|over det|de-Def noun|patatzak .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL-ARG 6|2|PUNCT
+*CHI:	(4.371) <g> [///] (1.253) <mo> [///] meisje gaat het ? 95760_97041
+%mor:	noun|meisje-Neut verb|gaan-Fin-Pres-S pron|het-Prs-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	(1.032) mijn ballonnen vlieg weg . 97863_99404
+%mor:	pron|mijn-Prs-S1 noun|ballon-Plur verb|vliegen-Fin-Pres-S adv|weg .
+%gra:	1|2|NMOD-POSS 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*CHI:	(4.524) je krijgt wel nog een ballon van mij . 103812_105794
+%mor:	pron|je-Prs-Nom-S2 verb|krijgen-Fin-Pres-S adv|wel adv|nog det|een-Ind noun|ballon-Acc adp|van pron|mij-Prs-Acc-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|ADVMOD 5|6|DET 6|2|OBJ 7|8|CASE 8|2|OBL 9|2|PUNCT
+*CHI:	(2.596) dankje .
+%mor:	intj|dankje .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	doei . 108899_109399
+%mor:	intj|doei .
+%gra:	1|0|ROOT 2|1|PUNCT
+@End

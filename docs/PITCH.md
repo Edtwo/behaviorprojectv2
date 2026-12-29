@@ -1,60 +1,100 @@
 # FirstWords: the pitch
 
-Draft talking points. Say them in your own words; don't memorize this word for word. Judges
-want a conversation, not a recital. Every number here is checked against the code (see
-results/poster/numbers.txt and web/model.json).
+> **Older pitch, kept for its answers only.** The current one, which matches the new board, is [JUDGE_SCRIPT.md](JUDGE_SCRIPT.md). Don't mix the two: this page is about an earlier version of the tool with different numbers.
 
-Shape: **problem → question → what we found → why it matters**, then the demo.
+> **Updated 2026-12-22 for the self-setup tool.** Practice material written by Claude (AI). Say it in your own words and
+> log it with your other AI use. Numbers for the new tool are in `results/story_screen_*.csv` (setup, followup, followup2, borrowed, checks, russian, size, line, cost, audio); the four dropped directions are in `results/direction_*.csv`. First-screen numbers are in `results/reset_60.csv` and `results/enni_audio.csv`; the older lines at the bottom are recorded in `PROJECT_HANDOFF.md`. Outside sources to name are in `docs/SOURCE_SHEET.md`.
+> The tool now asks for **three stories**, so the Canada numbers are 0.84, 75% and 21%. The older 0.86, 80% and 23% came from
+> scoring up to six stories per child. Do not mix the two sets.
+> **Two trained screens, so say which one:** the *comparison* screen uses the same two measures plus age (0.83 in Canada, 0.83 in
+> the USA at ages 5 to 9). The *original* screen, our first project, uses four measures (0.86 in Canada, 0.80 in the USA at ages 5 to 11).
 
-> **Update 2026-12-21:** the question changed (see `docs/NEW_DIRECTION.md`), so rewrite the openers below around
-> "what happens when a screen leaves its lab". Also, "ten sentences are enough" is only half true: enough to sort
-> children (0.82), but one 10-sentence score agrees only 0.56 with a second sample from the same child.
+Shape: **problem, what broke, our question, the tool (demo), what held, what failed, who it is unfair to, next.**
+
+## 20 seconds (hallway)
+- About 7 in 100 children have a language disorder, and many have not been noticed when they start school.
+- We built a free story screen a school could set up with about 60 typical children, no diagnosed children needed.
+- In English it came close to a screen trained on diagnosed children. In Russian it failed, so it gives no flag there.
+
+## About 2 minutes, with the laptop
+- **Student A:** Hi, thanks for coming over! About 7 in 100 kids have Developmental Language Disorder. That's around two in every classroom, and in one big US study only 29% of their parents had ever been told something was wrong. We built a free screen that could point those kids out early. Our first version learned from diagnosed kids. It caught 9 in 10 in Canada, where it was built, but only 58% in the US. A school doesn't have a group of diagnosed kids to fix that. So we asked: how few typical kids does it take to set one up, and does it hold in a new language?
+- **Student B:** It works like a growth chart. About 60 typical kids tell the same three picture stories, and the computer finds the usual sentence length and word variety for each age. A new child whose score falls in the lowest fifth of typical kids gets flagged to see a specialist. It's not a diagnosis. Here, I'll type in three made-up stories, and that's where the child lands. Nothing leaves this laptop.
+- **Student A:** In English, about 20 kids sort as well as 75. We use 60 because it keeps the flag line steadier, though it still moves from group to group. Pick one kid with the disorder and one without, and it orders them right 84% of the time in Canada and 79% in the US. Out of 100 American kids, about 7 have it. We'd flag 5, miss 2, and also flag 21 typical kids. So a flag just means look closer. Typing takes time, so we also let the computer listen to 290 real recordings from Canada. It did about as well as with typed stories, and caught 75% while flagging 23% of typical kids.
+- **Student B:** Those English kids helped us design it, so we locked the plan and the code, then ran it once on Russian. We needed 0.75 and got 0.60. It failed, so the page gives no flag outside English. It's not fair to everyone yet either: it flagged 34% of typical Black kids and 19% of white kids. Setting it up with Black kids only cut false flags, but it also found fewer kids with the disorder.
+- **Student A:** So in English, a small group of typical kids may be enough for a first screen, but that needs a fresh test, and you can't assume the next language works. We used public data, and an AI, Claude, wrote the analysis code. No school has used it yet. What would you like to dig into?
+
+## If they ask for more (cut from the 2 minutes)
+- **Any one school's 60 kids move the flag line:** we saw about 11% to 33% of typical kids flagged.
+- **Trained version in the US:** 83%, a little better than our 79%. In Canada they tied.
+- **Dutch:** our first screen got 0.72, under the same 0.75 mark, but that test was too small to be sure.
+- **Setting up with Black kids only:** false flags went from 39% to 24%, and kids found went from 67% to 51%. Those are small groups, and the sorting didn't improve.
+- **Recordings:** with a computer typing 290 real recordings and nobody helping, the 60-child version scored 0.84, about the same as typed stories (0.82), and flagged 23% of typical kids. It passed the mark we set first. Our trained version did better on the same recordings (0.88).
+- **Is comparing to local kids new?** No (Miller and Chapman, 1981). We tested whether a school could do it with this few kids, and where it breaks.
+
+## Lines for the new tool
+- **"Is it as good as the trained one?"** Against the comparison screen (two measures plus age): same in Canada (0.84 and 0.83). A little worse in the USA (0.79 vs 0.83, and that gap is clear). Never say "as good everywhere".
+- **"What does a flag mean?"** In 100 American children about 7 have the disorder. The tool flags 5 and misses 2, and also flags about 21 typical children. So just under 1 in 5 flags is a child with the disorder. When it does not flag a child, that is right about 97% of the time, but 93% of children are typical to begin with.
+- **"How many does it catch?"** 75% of impaired children in Canada and 65% in the USA, while flagging 21% and 23% of typical children.
+- **"Why three stories?"** One story caught 62% in Canada, two caught 68%, three caught 75%. In the USA more stories helped less (59%, 63%, 63%). Each count uses every child who told that many stories, so the groups differ a little. The main USA numbers (65%, 23%) use every American child, whether they told one, two or three. A child's two single stories agree only weakly (0.40 and 0.37).
+- **"Do you need both measures?"** Honestly, sentence length does most of the work. On three stories, sentence length alone scored 0.78 in Canada and 0.81 in the USA, against 0.84 and 0.79 for both together. The gain in Canada (+0.05) just misses being certain, and in the USA there is none.
+- **"How long does it take?"** Nobody has timed it yet. A child's three stories run about 300 words. At 20 to 40 words a minute (our assumption) that is about 7 to 16 minutes of typing per child, and 7 to 16 hours for the 60 setup children, once. Listening again adds more. That is why testing recordings matters.
+- **"Would dropping word variety be fairer?"** Maybe a little. With sentence length alone, the gap between typical Black and white children fell from 16 points to 11, but that change is not certain (from 26 points smaller to 13 bigger).
+- **"Is it accurate enough?"** Not by the usual goal, which is to catch 80% and clear 80% (Plante & Vance, 1994). We tried eight flag lines and none gets there. To catch 80%, it would flag about 30% of typical children in Canada and 37% in the USA. We kept our line at 20% and did not move it afterwards. We looked at this after the main tests.
+- **"What else did you try?"** (Facts only; say it in your own words.) Four more ideas, each with a keep-or-drop rule written first, and all four missed: a calculated flag line, a second look at flagged kids, six new language measures, and leading with our trained screen moved to a new country. The last was close: better in the USA, 3.7 points fewer caught in Canada, and 3 was the limit.
+- **"Why did recordings beat typing?"** That was our first screen (0.88 vs 0.82). We are not sure. The computer's sentence breaks keep pauses that typing throws away, and children with DLD paused more inside sentences (3.9 per 100 words vs 1.8). The recordings also sounded a bit different between groups, so do not say the computer beats a person.
+- **"How few children do you really need?"** To sort children, about 20: sorting was 0.83 with 24 and 0.84 with 90 in Canada, and 0.79 with 20 and with 75 in the USA. At 10 it got worse in the USA (0.75). More children steady the flag line: in Canada, 9 in 10 groups flagged 9% to 38% of typical children with 24, and 11% to 31% with 60. So 60 is our choice for steadiness, not a proven minimum. We looked at this after the main tests and set no rule beforehand.
+- **"Can you fix the race gap by setting it up locally?"** Partly, with a cost. Set up with 30 Black children instead of 30 white children, it flagged 24% of typical Black children instead of 39%, but found 51% of those with the disorder instead of 67%. Sorting did not improve (0.70, then 0.67) and is below our own 0.75 mark either way, so it mostly moved the line. Small groups (40 and 26), so not settled.
+- **"What if some of your 60 have the disorder and nobody knows?"** We tried it: 4 hidden children in the 60 (about what 7 in 100 would give). It then found about 4 fewer in 100 impaired children in Canada and 2 fewer in the USA, but both ranges include no change. The sorting did not change.
+- **"Compare them at the same false flags."** Both set to flag 20% of typical children: Canada 75% and 76% caught. USA 63% against 70%, a gap we cannot call certain (from 15 points worse to 3 better).
+- **"Where did 60 typical children come from in Russian, when you tested 40?"** From 96 other typical children, on a different typist line. One typist worked on both groups, for 28 of the 96, so do not say "typed by other people". In Dutch, from 94, and nobody in the 60 is ever scored.
+- **"Is that what your 60 children guarantee?"** No. The line moves with who is in the 60: with three stories, 9 in 10 groups flagged between 11% and 31% in Canada and between 14% and 33% in the USA. (A second run with other random groups gave 11% to 32% and 14% to 36%.) Going up to 90 children narrowed that a little.
+- **"Why not just use one setup for everyone?"** We checked. With the American setup, 57% of typical Canadian children were flagged instead of 22%. With the Canadian setup, only 39% of American children with DLD were found instead of 66%. The sorting barely changed (0.81 vs 0.82, and 0.80 vs 0.79), so local setup fixes the cutoff, not the ranking. The stories and labs also differ, so it is not only the country: American transcripts also have longer sentences on average, which could be how that lab split them. We checked this after the main tests, on children we had already used (ages 5 to 9).
+- **"Why did Russian fail?"** We do not know for sure. Sentence length, which does most of the work in English (0.78 and 0.81 alone), was close to a coin flip in Russian (0.55). The screen trained on English diagnosed children failed just as badly (0.61), so it is probably what is measured, not how it was set up. (The two screens use nearly the same measures, so a tie was expected.) Word variety alone (0.66) and total words alone (0.66) both did better than the full tool (0.60), but none reached 0.75. It was not the age range: ages 7 to 8 alone still work in English (0.85 in Canada, using up to six stories, and 0.81 in the USA). It was not just a small group either: we drew 800 English groups with the same size and ages (40 typical, 37 with DLD), and none scored as low as 0.60. That rules out bad luck of that kind. It does not prove the language is the cause, because the stories, the clinics and the way children were diagnosed differ too. We chose this check after seeing the Russian result.
+- **"So what would work in Russian?"** Published work points to two things. Having children repeat sentences told the groups apart in Russian ([Armon-Lotem & Meir 2016](https://doi.org/10.1111/1460-6984.12242), only 34 Russian-only children). And counting how many different word endings a child uses, because Russian puts grammar inside words, where counting words cannot see it. The second one is an idea we have not tested. Also, 45% of diagnosed Russian children scored among typical ones even on a full test battery ([Gomozova 2024](https://doi.org/10.1044/2024_JSLHR-23-00596)), so the groups overlap a lot.
+- **"What does a flag mean, in numbers?"** A flag makes the disorder about 3 times as likely as before (Canada 3.6 [2.5, 6.0], USA 2.8 [2.0, 4.9]). If 7 in 100 children have it, about 1 in 5 flags is right, and about 97 in 100 cleared children really are typical. Say the other half too: 93 in 100 are typical before any test, and the tool still misses about 2 of the 7. These come from children who helped design it. (`results/story_screen_ranges.csv`)
+- **"Do you need both measures?"** Not in every place. Adding word variety raised the AUC in Canada by 0.055 [0.007, 0.109] and changed nothing clear in the USA (-0.013 [-0.046, 0.021]).
+- **"Is the gap for Black children real?"** Typical Black children were flagged more often, 35% against 19% (34% in our other run). The gap is 16 points, but with 40 children its range is -2 to +35. So we cannot call it proven, and we cannot call it safe. We treat it as a warning.
+- **"Did you follow your locked plan?"** For the Russian test, yes: one run, no changes to the code or the mark. Three things to admit. A separate script later scored the same Russian children a second time (0.605, the same answer); the locked run, 0.602, is the one that counts. The plan also required a recordings test, which we ran later the same day: it passed. But the plan had a second rule: the new tool replaces the trained one in English only if it scores no more than 0.03 lower on recordings. It scored 0.036 lower, so by our own rule the trained screen stays the English one.
+- **"The plan was locked seconds before the run?"** Yes. The lock, the version choice and the Russian run were about two minutes apart in total, on the same night, done automatically. The order is in the public record, but nobody stopped to review between steps.
+- **"Will you fix Russian and run it again?"** No. We said one run. A new version would need new children.
+- **"What is new?"** Local norms are how standard tests work (suggested for sentence length by Miller and Chapman in 1981), Tucci and others (2022) already showed 20 to 30 children give a steady story comparison group, and detecting this disorder by computer is not new. What we add is checking how well a small typical group sorts children, comparing that with a trained screen, and testing it once in another language under a locked plan.
+- **"Is it fair?"** Not yet. It wrongly flagged 34% of typical Black children and 19% of white children in the USA, and 53% of typical bilingual children in the Russian data. That second one is only a description of 29 children, as our plan said, and the 21% for Russian-only children is close to 20% by design. The page says so.
+- **"Is it just picking up how much a child talks?"** Not in Canada: total words alone scored 0.59. In the USA it is part of it: total words alone scored 0.74, against 0.79 for the tool. When every story was cut to its first 30 words, the tool still scored 0.78 in both. Quiet typical children are flagged much more: about 4 in 10 of the shortest third, 1 in 10 of the longest third.
+- **"Boys and girls?"** It sorts both about equally well (Canada 0.84 and 0.82, USA 0.78 and 0.81), but flags typical boys more often: 25% and 16% in Canada, 26% and 20% in the USA.
+- **"Did anyone check your code?"** A separate AI checker rebuilt the English results from the raw transcripts before reading our code, and matched every AUC within 0.002. That checks the arithmetic, not whether the idea is right. Better answer: your own hand check (`docs/HAND_CHECK.md`).
+- **"How did you check the AI's code?"** Two other AI agents rebuilt it from a written description and got the same answer (0.84 and 0.79 to 0.80). They also found small slips, which we list. Then say what YOU counted by hand, only after you have done it (`docs/HAND_CHECK.md`, Part 5).
+- **"How many of your tests worked?"** Twenty-two had a pass rule and a verdict: 5 passed and 17 failed. One more met its rule, but we withdrew it after checking. The list is in the binder.
+- **"Did you test it on English children it had never scored?"** Only on teenagers. 118 UK teens, 19 with the disorder, one story, rule fixed first, run once: 0.69 [0.52, 0.85]. We needed 0.75, so it missed. Say two more things: an older version of our model had already scored these teens (0.70), so they were not unseen data, and we knew the chance of passing was low. The tool was built for ages 4 to 9 and three stories, so the miss does not settle those ages either way. A fresh test at ages 4 to 9 is still missing.
+- **"Is it the same for a 4-year-old and a 9-year-old?"** We checked in 463 typical children telling a story in Croatian, Mandarin and Hebrew. Flags by age third: 24%, 17%, 21%, a gap of 7 points, under our 10-point limit. But the range goes up to 15, and Hebrew alone was uneven (30%, 6%, 27%, only 77 children). None of these children has a diagnosis, so this says nothing about catching the disorder in those languages.
+- **"Why is the Dutch line so wide when you had 120 children?"** Setup uses up most of the typical ones. There are 94 typical Dutch children, 40 of the 60 we could judge go into each setup, and only 20 are left to judge against 60 with DLD. Our first, trained screen needed no Dutch setup, so it was judged on all 120: 0.724, with a tighter range of 0.63 to 0.81. That is a different test from the 0.72 on the graph.
+- **"Is it 39 or 37 Russian children with DLD?"** There were 39. Two said too little to score, so 37 were tested, plus 40 typical: 77.
+- **"What if a child says too little?"** Today the page cannot score them. If we counted "said too little" as a flag in Canada, simple arithmetic gives about 79% caught and 25% flagged instead of 75% and 21%. We worked that out afterwards, so it is an idea to test, not a result.
+- **"Why 34% on the graph but 39% in the text for Black children?"** Two different setups. The 34% uses our normal 60 children. The 39% comes from a smaller test that used 30 white children, so it could be compared fairly with 30 Black children (24%).
+- **"The first screen caught 9 in 10 in Canada. Why is the trained one 84% on the board?"** Different screens. The first project's screen was trained in Canada and caught only 58% when moved to the US. On the recordings, the trained screen came from American children, with its line reset by 60 local typical children: 84% caught, 23% flagged. On the main graph, the gray screens were trained in Canada (Canadian children were scored by versions that never saw them).
+- **"The laptop says recording is untested, but your board tests it?"** The board's test ran in our own code with a larger version of the speech model (Whisper small.en). The recorder inside the page uses a smaller one (base.en), and that one has not been tested with this screen.
+- **"The laptop says 11 to 35, the board says 11 to 33?"** The groups of 60 are picked at random, so each run differs a little. One run gave 11% to 33%, another gave 11% to 36%. The honest summary is the same: roughly 1 in 10 to 1 in 3.
+- **"Would one school reach 80% caught with 20% flagged?"** No. We drew 800 setups of 60 (400 in Canada, 400 in the USA) and none got both. One setup caught 67% to 81% in Canada and 59% to 73% in the USA (9 in 10 setups). Setups that catch more also flag more typical children. If the line flagged exactly 20%, it would catch 75% in Canada and 63% in the USA.
+- **"What if you flag the quiet children too?"** In Canada, caught goes from 75% to 78% and typical children flagged from 21% to 25%. It is a trade, not a free gain.
+- **"Why 34% on the graph and 39% in the text for Black children?"** Two setups. The graph uses a mixed group of 60. The 39% uses 30 white children only, to compare fairly with 30 Black children only (24%).
+- **"What does word variety add?"** In Canada it helps (0.84 with it, 0.78 with sentence length alone). In the USA it does not (0.79 with it, 0.81 without). We kept it because the version was chosen before the Russian test.
+- **"Who did you leave out?"** The Canada numbers use children with at least 30 words in all three stories. That leaves out about 1 in 7 children with DLD (11 of 75) and 1 in 20 typical children (15 of 285). Scoring them on the stories they did tell gives about the same result (0.84, 77% caught, 23% flagged).
+- **"Has it helped anyone?"** Not yet. Nobody has used it. That needs approval first.
+- **"Does it work on recordings?"** Yes, for ages 4 to 9 in a quiet room at one Canadian lab. The 60-child version scored 0.84 [0.78, 0.91] from recordings and 0.82 [0.75, 0.88] typed, caught 75% and flagged 23% of typical children. The pass mark was set first, but the children had been used before, so call it a planned recheck, not a fresh test. Our trained screen did better on the same recordings: 0.88, and with its cutoff also reset by 60 local children, 84% caught and 23% flagged. The good news is that nobody has to type the stories. It has not been tried with a school's own microphone or the speech model in our web page.
 
 ---
 
-## The 30-second version (hallway, or a judge with no time)
+## Older lines, about the first screen (trained on diagnosed children)
 
-- Seven in every hundred children have a language disorder. That's about two in every classroom, and most are never caught.
-- A real evaluation needs a specialist, and many families can't reach one. So we asked: how little speech, and how little expertise, does it actually take to detect it?
-- The answer: about ten sentences, scored on simple measures anyone can compute. On children it had never seen, it catches 9 in 10 kids with the disorder, and it works on children from other labs without retraining.
-
-## The full pitch (about 2 minutes, then demo)
-
-**1. The problem (20 s)**
-- Developmental Language Disorder affects about 7% of children (Tomblin et al., 1997), more than autism.
-- Most affected kids are missed. In that same study, only about 3 in 10 parents had been told their child had a problem. [verify the 29% figure in the paper before saying it]
-- Untreated, it follows kids into reading and school, and early help works (Law et al., 2004).
-- Height has a growth chart any pediatrician reads in seconds. Language has nothing like it, and a full evaluation needs a specialist.
-
-**2. Our question (15 s)**
-- How little speech, and how little expertise, does it take to detect it? We tested four hypotheses, each of which could have failed.
-
-**3. What we found (45 s)** (point at the board as you go)
-- *The signal is real language.* 0.86 on children the model never saw, where 0.5 is a coin flip. Age alone and transcript length alone score like coin flips (0.42, 0.49), so it isn't cheating.
-- *It works as a screen.* We set the cutoff without ever looking at the test children, and it still catches 91%. In a class of 100, it clears 60 kids, and 98% of those really are typical, so specialists only need to see the rest.
-- *Ten sentences are enough to sort children, and no grammar coding is needed.* 0.82 from ten sentences (but a borderline child should give a longer sample: one 10-sentence score agrees only 0.56 with a second one); words alone do as well as hand-coded grammar (0.857 vs 0.861); it holds at 0.85 even when 40% of the words are transcribed wrong.
-- *It transfers.* 782 children from labs in the USA and the UK, no retraining: 0.80 and 0.70. And it adapts to a new place with just 30 typical local kids: that recalibration catches about 80%.
-- *It reaches younger than we trained.* Trained only on 4- to 10-year-olds, it still ranks 2½-year-old late talkers below typical talkers at 0.92 (fig14). To actually flag toddlers it needs its own cutoff, set from typical toddlers; with one it catches about 87%.
-
-**4. Why it matters, and what's next (15 s)**
-- A short, explainable screen means a teacher or pediatrician could get an early warning without a specialist, then send the right kids for a full evaluation.
-- We also checked it for fairness: vocabulary measures over-flag typically developing Black children, while sentence length shows no significant gap, so our next version leans on sentence length.
-- Next: put our child-voice filter into the web demo (it's already an experimental option in the offline one; on real home recordings it cut the parent-speech error from about 12 months to about 4), a toddler cutoff, and local norms for more communities and languages (language measures already track age in German and Cantonese).
-
-**5. Hand off to the demo:** "Want to try it?"
-
----
-
-## Lines for when a judge pushes
+> Say "our first screen" whenever you use one of these.
 
 - **"Did you pick the cutoff on your test data?"** No. We choose it inside the training folds only, then apply it to children the model never saw: still 91% caught, 64% of typical children cleared.
 - **"Your outside lab only caught about 60%."** At the original cutoff, yes; the ranking transfers (0.80) but every population needs its own reference point, like growth charts built for different countries. With 30 typical local kids it catches about 80%.
 - **"How accurate is the language age?"** Across childhood the measures track age closely (r = 0.90), but for one 4-to-10-year-old it's only good to about a year, so the screen leads with the growth-chart percentile and treats language age as a rough guide.
-- **"Isn't AUC 0.86 just okay?"** It's measured on children the model never saw, with confidence intervals. It held up on other labs' kids without retraining. A lot of high numbers you'll see at a fair come from testing on training data.
+- **"Isn't AUC 0.86 just okay?"** It's measured on children the model never saw, with confidence intervals. On another lab's children the sorting held (0.80) but the cutoff did not, so it caught only 58%. A lot of high numbers you'll see at a fair come from testing on training data.
 - **"Why not deep learning?"** We tested a 3,000-feature text model. It wasn't more accurate (0.82 vs 0.86), and a clinician can't see why it flags a child. Ours can.
 - **"Does the recording version work on real kids?"** For school-age children in a quiet room, yes. (Facts only; say it in your own words.) 290 ENNI recordings, 54 impaired children, test planned before we heard them: 0.88 with nobody helping vs 0.82 from typed transcripts of the same children. Say "as well as", never "better than a person". Credit Ortiz et al. (2026), who did similar work on what looks like the same recordings. The demo uses a smaller recognizer, so this was not a test of the demo. For toddlers at home, only partly: we ran it on real home recordings of five 2½-year-olds that came with human transcripts. The speech recognizer gets most toddler words wrong, but our screen doesn't need the exact words, just how long the sentences are and how varied the vocabulary is. On the child's own speech, the estimated language age landed within about 4 months of the human-transcript answer. On the full raw recording with parents talking, it came out about 12 months too old, because it counted the parents' sentences as the child's. So we built a voice filter from the speech model's own internals that tells a child's voice from an adult's. Tested on families it never trained on, it brought that error from about 12 months down to about 4, close to the child-only result. It doesn't fix short clips yet. It's in our offline backup demo as an experimental switch, not in the web demo. It's still a prototype. (Only 5 typical children at one age, so we call this encouraging, not proven.)
 - **"Why not just use a better speech model?"** We tested that. The largest Whisper model got fewer words wrong (84% vs 95% error) and brought the language-age estimate on the child's own speech from about 4 months off to about 3. But on raw home recordings it was still about 10 months too old for every child, because the parents' sentences are still counted. So word accuracy isn't the bottleneck; separating the child's voice from the parent's is. The demo keeps the small model because it runs fast in a browser.
-- **"Does it work on toddlers, or just school-age kids?"** We trained on 4-10 year olds, then tested on 130 children from the Ellis Weismer study, with no retraining. At 2½ years it separates late talkers from typical talkers at 0.92. The score drops with age (0.78 at 3½, 0.55 at 5½) because many late talkers catch up, which is what the research literature says happens.
+- **"Does it work on toddlers, or just school-age kids?"** We trained on 4-10 year olds, then tested on 130 children from the Ellis Weismer study, with no retraining. At 2½ years it separates late talkers from typical talkers at 0.92. The score drops with age (0.78 at 3½, 0.55 at 5½) probably because many late talkers catch up. (We have no source for that yet: find one or say "probably".)
 - **"So why does your demo only flag ages 4-10?"** Because the cutoff is tuned on 4-10 year olds. Used on toddlers it flags every child, since all toddlers have short sentences. The *ranking* still works (0.92), so the fix is a toddler cutoff. We tested setting it from about 35 typical toddlers only, no diagnosed kids needed: it caught 87% of late talkers and cleared 77% of typical ones, on children not used to set it. That's our next step, not a finished feature.
 - **"So can it predict which toddlers will have a disorder later?"** No, and we don't claim that. "Late talker" is decided by vocabulary size at age 2, not a disorder diagnosis. By 5½ our screen can't tell which late talkers stayed behind. It catches who is behind *now*.
 - **"In a real classroom, aren't most of your flags false alarms?"** Yes, at our cutoff, and that's on purpose. Out of 100 kids, about 7 have DLD. Our screen catches about 6 of the 7, and flags roughly 33 of the other 93 for a closer look (so it clears about 60 kids, matching the class-of-100 figure). A "pass" is right about 99% of the time. We could flip it: a stricter cutoff flags only about 8 typical kids, but then it misses half the kids who need help. For a first-step screen, missing a child is the worse mistake. (Strict cutoff from training folds: `src/ext_operating_point.py`, sens 0.91 / spec 0.64. Full tradeoff table at other cutoffs: `src/ext_operating_points.py`.)
@@ -73,6 +113,10 @@ Shape: **problem → question → what we found → why it matters**, then the d
 
 ## The demo during judging
 
+> **Ask first.** The Dallas page says no prototypes at the booth, but allows a video on a battery device. Ask the fair in writing whether a live offline demo is allowed, and whether a judge may type or speak into it. Make a short screen recording as the safe version. ISEF does not allow internet at the booth unless it is approved ahead of time.
+>
+> The steps below show the **first** screen (`screen.html`). The self-setup screen is `setup.html`: press the button for example children, then type three made-up stories.
+
 **Use the web demo on the laptop, in this order (about 60 seconds):**
 1. **Drag in a typical child's transcript** (demo/transcripts/typical_1_age103mo.cha). The result is not elevated: 78th percentile for sentence length.
 2. **Drag in an impaired child's transcript** (impaired_1_age62mo.cha). The result is ELEVATED, sentence length below the 10th percentile, and the dot sits low on the growth chart. Say: "Neither child was ever used to train the model."
@@ -81,11 +125,11 @@ Shape: **problem → question → what we found → why it matters**, then the d
 
 **Before judges arrive:**
 - Open the web demo and run one recording once, so the speech model is already downloaded and cached.
-- Bring a phone hotspot; fair Wi-Fi is unreliable. ISEF says you must supply your own internet if you need it.
+- Do not count on internet. Everything has to work offline.
 - Charge the laptop. Many fairs don't give power for laptops.
 
 **Backups, in order:**
 1. The local version (no internet needed): `.venv/bin/python src/demo_server.py`, then open http://localhost:5050
-2. The pre-made reports in demo/reports/: open any .html file in a browser.
+2. A screen recording of the demo, saved on the laptop.
 
 **Display rule:** don't put the web address or a QR code on the board. ISEF bans URLs and QR codes on displays. Show the demo on the laptop instead.

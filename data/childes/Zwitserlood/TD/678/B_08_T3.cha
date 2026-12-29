@@ -1,0 +1,90 @@
+@UTF8
+@PID:	11312/a-00061376-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|8;07.|female|TD||Target_Child|||
+@Media:	B_08_T3, audio
+@Location:	The Netherlands
+@Situation:	Zwitserlood_TD_678_B_08_T3 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	um (1.290) een meisje laat een kinderwagen zien <aan hem> [//] (0.320) <aan> [/] uh aan haar vader . 3401_7728
+%mor:	intj|um det|een-Ind noun|meisje-Neut verb|laten-Fin-Pres-S det|een-Ind noun|kindwagen-Acc verb|zien-Inf-S intj|uh adp|aan pron|haar-Prs-S3 noun|vader .
+%gra:	1|4|PARATAXIS 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|7|OBJ 7|4|XCOMP 8|4|PARATAXIS 9|11|CASE 10|11|NMOD-POSS 11|4|OBL-ARG 12|4|PUNCT
+*CHI:	(1.161) <de> [//] (0.308) en die kinderwagen is kapotgegaan . 8871_10994
+%mor:	cconj|en det|die-Def noun|kindwagen aux|zijn-Fin-Pres-S verb|kapotgaan-Part-S .
+%gra:	1|5|MARK 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.507) hun vader maakt de kinderwagen . 11736_13218
+%mor:	pron|hun-Prs-S3 noun|vader verb|maken-Fin-Pres-S det|de-Def noun|kindwagen-Acc .
+%gra:	1|2|NMOD-POSS 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	(1.123) <nee> [///] (1.900) en de vader maakt er een kar van . 14580_19006
+%mor:	cconj|en det|de-Def noun|vader verb|maken-Fin-Pres-S adv|er det|een-Ind noun|kar-Acc adp|van .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBL-ARG 6|7|DET 7|4|OBJ 8|5|CASE 9|4|PUNCT
+*CHI:	(1.226) <die> [///] (0.359) het jongetje die gaat in de kar zitten . 20069_22812
+%mor:	det|het-Def noun|jongen-Neut pron|die-Rel-S1 verb|gaan-Fin-Pres-S adp|in det|de-Def noun|kar verb|zitten-Inf-S .
+%gra:	1|2|DET 2|0|ROOT 3|4|NSUBJ 4|2|ACL-RELCL 5|8|COMPOUND-PRT 6|5|FIXED 7|5|FIXED 8|4|XCOMP 9|2|PUNCT
+*CHI:	en het meisje duwt hem . 22713_24274
+%mor:	cconj|en det|het-Def noun|meisje-Neut verb|duwen-Fin-Pres-S pron|hem-Prs-Acc-S3 .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	(0.629) dan springt het meisje erbij . 24535_26077
+%mor:	adv|dan verb|springen-Fin-Pres-S det|het-Def noun|meisje-Neut adv|erbij .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|ADVMOD 6|2|PUNCT
+*CHI:	en ze glijden van de heuvel . 25977_27399
+%mor:	cconj|en pron|ze-Prs-S3 verb|glijden-Fin-Pres-P adp|van det|de-Def noun|heuvel .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	(0.686) <de> [/] de kar botst tegen een boom aan . 27920_30403
+%mor:	det|de-Def noun|kar verb|botsen-Fin-Pres-S adp|tegen det|een-Ind noun|boom adp|aan .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.346) <mei> [//] en <de> [///] (0.301) het meisje en dat jongetje vliegen uit de kar . 30424_34449
+%mor:	cconj|en det|het-Def noun|meisje-Neut cconj|en det|dat-Def noun|jongen-Neut verb|vliegen-Inf-S adp|uit det|de-Def noun|kar .
+%gra:	1|3|MARK 2|3|DET 3|0|ROOT 4|6|CC 5|6|DET 6|3|CONJ 7|3|CONJ 8|10|CASE 9|10|DET 10|7|OBL 11|3|PUNCT
+*CHI:	(0.641) kar is kapot . 34850_35770
+%mor:	noun|kar aux|zijn-Fin-Pres-S adj|kapot-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	(0.789) het meisje en het jongetje gaan huilend naar hun vader . 36452_39175
+%mor:	det|het-Def noun|meisje-Neut cconj|en det|het-Def noun|jongen-Neut verb|gaan-Fin-Pres-P verb|huilen-Part-S adp|naar pron|hun-Prs-S3 noun|vader .
+%gra:	1|2|DET 2|6|NSUBJ 3|5|CC 4|5|DET 5|2|CONJ 6|0|ROOT 7|6|ADVCL 8|10|CASE 9|10|NMOD-POSS 10|6|OBL 11|6|PUNCT
+*CHI:	(0.641) <de v> [///] hun vader maakt de kar weer . 39857_42299
+%mor:	pron|hun-Prs-S3 noun|vader verb|maken-Fin-Pres-S det|de-Def noun|kar-Acc adv|weer .
+%gra:	1|2|NMOD-POSS 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*CHI:	<en> [/] (0.718) en het jongetje en het meisje drogen hun tranen af . 42160_45744
+%mor:	cconj|en det|het-Def noun|jongen-Neut cconj|en det|het-Def noun|meisje-Neut verb|drogen-Fin-Pres-P pron|hun-Prs-S3 noun|traan-Plur-Acc adp|af .
+%gra:	1|7|MARK 2|3|DET 3|7|NSUBJ 4|6|CC 5|6|DET 6|3|CONJ 7|0|ROOT 8|9|NMOD-POSS 9|7|OBJ 10|7|COMPOUND-PRT 11|7|PUNCT
+@Comment:	Story Two
+*CHI:	een meneer die koopt bij de kassa <een> [/] een bosje patat . 50431_54916
+%mor:	det|een-Ind noun|meneer pron|die-Rel-S1 verb|kopen-Fin-Pres-S adp|bij det|de-Def noun|kassa det|een-Ind noun|bos-Neut-Acc noun|patat .
+%gra:	1|2|DET 2|0|ROOT 3|4|NSUBJ 4|2|ACL-RELCL 5|7|CASE 6|7|DET 7|4|OBL 8|9|DET 9|4|OBJ 10|9|NMOD 11|2|PUNCT
+*CHI:	(0.468) hij eet het patat op . 55358_56979
+%mor:	pron|hij-Prs-Nom-S3 verb|eten-Fin-Pres-S det|het-Def noun|patat-Neut-Acc adp|op .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	(0.340) hij gooit het papiertje op straat . 56900_58702
+%mor:	pron|hij-Prs-Nom-S3 verb|weggooien-Fin-Pres-S det|het-Def noun|papier-Neut-Acc adp|op noun|straat .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|6|CASE 6|2|OBL 7|2|PUNCT
+*CHI:	een meisje komt met een ballon aan . 58763_60845
+%mor:	det|een-Ind noun|meisje-Neut verb|komen-Fin-Pres-S adp|met det|een-Ind noun|ballon adp|aan .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|COMPOUND-PRT 8|3|PUNCT
+*CHI:	(0.706) ze glijdt over het papiertje . 61166_62648
+%mor:	pron|ze-Prs-S3 verb|glijden-Fin-Pres-S adp|over det|het-Def noun|papier-Neut .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL-ARG 6|2|PUNCT
+*CHI:	(0.680) de man helpt haar met opstaan . 63429_65251
+%mor:	det|de-Def noun|man verb|helpen-Fin-Pres-S pron|haar-Prs-Acc-S3 adp|met verb|opstaan-Inf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL-ARG 7|3|PUNCT
+*CHI:	(1.546) haar ballon is kwijt . 65933_68136
+%mor:	pron|haar-Prs-S3 noun|ballon aux|zijn-Fin-Pres-S adj|kwijt-S1 .
+%gra:	1|2|NMOD-POSS 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.558) ze lopen naar een clown toe . 68697_70619
+%mor:	pron|ze-Prs-S3 verb|lopen-Fin-Pres-P adp|naar det|een-Ind noun|clown adp|toe .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	en ze krijgt een nieuwe ballon . 70682_72188
+%mor:	cconj|en pron|ze-Prs-S3 verb|krijgen-Fin-Pres-S det|een-Ind adj|nieuw-S1 noun|ballon-Acc .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|3|PUNCT
+*CHI:	(0.622) ze loopt vrolijk weer weg . 72592_74158
+%mor:	pron|ze-Prs-S3 verb|lopen-Fin-Pres-S adj|vrolijk-S1 adv|weer adv|weg .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|ADVMOD 5|2|COMPOUND-PRT 6|2|PUNCT
+@End

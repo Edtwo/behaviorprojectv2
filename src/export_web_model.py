@@ -138,7 +138,7 @@ def main():
         "norms": norms, "resid_sd": resid,
         "flag_age_range_months": [48, 120],
         "trained_on": {"level_transcripts": int(len(td)), "level_children": int(td.child_id.nunique()),
-                       "delay_transcripts": int(len(enni)), "delay_children": int(enni.child_id.nunique())},
+                       "delay_transcripts": int(len(enni)), "delay_children": int(len(enni))},
         "validation": {"auc": round(auc, 3), "auc_ci": [round(lo, 3), round(hi, 3)],
                        "sensitivity": round(sens, 3), "specificity": round(spec, 3)},
     }

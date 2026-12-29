@@ -1,0 +1,280 @@
+@UTF8
+@PID:	11312/a-00072018-1
+@Begin
+@Languages:	zho
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|7;09.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-04T05:25:17-04:00]
+@Media:	176, audio
+@Activities:	frog story
+@Situation:	EXP elicits a frog story from CHI
+@Comment:	Filename is 176fgs.txt
+@Types:	cross, retell, TD
+*EXP:	欸咻 我 今天 帶來 一 本 書 要 來 給 你 看 . 0_2623
+%mor:	propn|欸咻 pron|我-Int-S1 noun|今天 verb|帶來-Inf-S num|一 noun|本 noun|書 aux|要-Inf-S verb|來-Inf-S verb|給-Inf-S pron|你-Int-S2 verb|看-Inf-S .
+%gra:	1|4|NSUBJ 2|1|FLAT-NAME 3|4|NMOD-TMOD 4|0|ROOT 5|7|NUMMOD 6|5|CLF 7|12|NSUBJ 8|12|AUX 9|12|ADVCL 10|9|MARK 11|9|OBJ 12|4|CCOMP 13|4|PUNCT
+*EXP:	來 這 本 書 呢 的 名字 叫做 青蛙 .
+%mor:	verb|來-Inf-S det|這-Def noun|本 noun|書-Acc part|呢 sconj|的 noun|名字 verb|叫做-Inf-S noun|青蛙-Acc .
+%gra:	1|7|ACL-RELCL 2|3|DET 3|4|CLF 4|1|OBJ 5|1|DISCOURSE 6|1|MARK-REL 7|8|NSUBJ 8|0|ROOT 9|8|OBJ 10|8|PUNCT
+*EXP:	你 在 哪裡 ? 2623_8783
+%mor:	pron|你-Int-S2 verb|在-Inf-S pron|哪裡-Int-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	然後 呢 這 本 書 是 講 一 個 小 男孩 一 隻 狗 跟 一 隻 青蛙 的 故事 . 8783_15319
+%com:	EXP在說“一隻青蛙” 時提高音調
+%mor:	adv|然後 sconj|呢 det|這-Def noun|本 noun|書 verb|是-Inf-S verb|講-Inf-S num|一 noun|個 part|小 noun|男孩 num|一 noun|隻 noun|狗 adp|跟 num|一 noun|隻 noun|青蛙 part|的 noun|故事-Acc .
+%gra:	1|6|ADVMOD 2|1|PUNCT 3|4|DET 4|5|CLF 5|6|NSUBJ 6|0|ROOT 7|6|XCOMP 8|11|NUMMOD 9|8|CLF 10|11|CASE 11|20|NMOD 12|14|NUMMOD 13|12|CLF 14|20|NMOD 15|20|CASE 16|18|NUMMOD 17|16|CLF 18|20|NMOD 19|18|CASE 20|7|OBJ 21|6|PUNCT
+*CHI:	嗯 . 15319_16111
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	那 現在 喔 等下 請 你 仔細 看 .
+%mor:	pron|那-Int-S1 noun|現在 adv|喔 verb|等下-Inf-S verb|請-Inf-S pron|你-Int-S2 adv|仔細 verb|看-Inf-S .
+%gra:	1|4|NSUBJ 2|4|NMOD-TMOD 3|4|ADVMOD 4|0|ROOT 5|4|XCOMP 6|8|NSUBJ 7|8|ADVMOD 8|5|CCOMP 9|4|PUNCT
+*EXP:	把 這 本 書 先 看完 先 用 看 的 喔 . 16111_20407
+%mor:	adp|把 det|這-Def noun|本 noun|書 sconj|先 verb|看完-Inf-S sconj|先 verb|用-Inf-S verb|看-Inf-S sconj|的 part|喔 .
+%gra:	1|4|CASE 2|3|DET 3|4|CLF 4|6|OBL-PATIENT 5|6|MARK 6|8|ADVCL 7|9|MARK 8|0|ROOT 9|8|XCOMP 10|9|MARK-REL 11|8|DISCOURSE 12|8|PUNCT
+*CHI:	嗯 . 20407_21040
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	然後 全部 看完 之後 再 說 +/. 21040_22231
+%mor:	adv|然後 det|全部-Def verb|看完-Inf-S adp|之後 adv|再 verb|說-Inf-S +/.
+%gra:	1|3|ADVMOD 2|3|OBL 3|6|ADVCL 4|3|MARK 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*CHI:	好 . 22231_23439
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	+, 這 裡面 發生 了 .
+%mor:	det|這-Def noun|裡面 verb|發生-Inf-S aux|了-Inf-Perf-S .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|AUX 5|3|PUNCT
+*EXP:	講 故事 給 我 聽 好 不 好 ? 23439_25903
+%mor:	verb|講-Inf-S noun|故事 verb|給-Inf-S pron|我-Int-S1 verb|聽-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|0|ROOT 2|3|NSUBJ 3|1|CCOMP 4|5|NSUBJ 5|3|CCOMP 6|8|ADVMOD 7|8|ADVMOD 8|5|XCOMP 9|1|PUNCT
+*CHI:	好 . 25903_26351
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	好 那 請 你 先 看 . 26351_28239
+%mor:	adv|好 pron|那-Int-S1 verb|請-Inf-S pron|你-Int-S2 sconj|先 verb|看-Inf-S .
+%gra:	1|3|ADVMOD 2|6|NSUBJ 3|6|ADVCL 4|3|OBJ 5|6|MARK 6|0|ROOT 7|6|PUNCT
+*EXP:	開始 好 自己 翻 . 28239_31927
+%act:	錄音帶被按起再錄
+%mor:	verb|開始-Inf-S adv|好 pron|自己-Int-S1 verb|翻-Inf-S .
+%gra:	1|0|ROOT 2|4|ADVMOD 3|4|NSUBJ 4|1|XCOMP 5|1|PUNCT
+*EXP:	Chi 青蛙 故事 . 31927_229000
+%mor:	x|Chi noun|青蛙 noun|故事 .
+%gra:	1|3|NMOD 2|3|NMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	<就是> [/] 就 是 一 個 小 男孩 跟 一 隻 狗 . 229000_235415
+%mor:	sconj|就 aux|是-Inf-S num|一 noun|個 part|小 noun|男孩 adp|跟 num|一 noun|隻 noun|狗 .
+%gra:	1|6|MARK 2|6|COP 3|6|NUMMOD 4|3|CLF 5|6|CASE 6|0|ROOT 7|10|CASE 8|10|NUMMOD 9|8|CLF 10|6|PARATAXIS 11|6|PUNCT
+*CHI:	然後 他 們 釣 到 一 隻 青蛙 . 235415_238207
+%mor:	adv|然後 pron|他-Int-S3 pron|們-Int-P1 verb|釣-Inf-S verb|到-Inf-S num|一 noun|隻 noun|青蛙-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|2|APPOS 4|0|ROOT 5|4|MARK 6|8|NUMMOD 7|6|CLF 8|4|OBJ 9|4|PUNCT
+*EXP:	嗯 . 238207_238631
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 晚上 的 時候 .
+%mor:	adv|然後 noun|晚上 part|的 noun|時候 .
+%gra:	1|2|ADVMOD 2|4|NMOD 3|2|CASE 4|0|ROOT 5|4|PUNCT
+*CHI:	然後 他 們 (.) 就 看 著 那 隻 青蛙 有 沒有 跑 掉 . 238631_249383
+%mor:	adv|然後 pron|他-Int-S3 pron|們-Int-P1 sconj|就 verb|看-Inf-S aux|著-Inf-Prog-S det|那-Def noun|隻 noun|青蛙 verb|有-Inf-S verb|沒有-Inf-Neg-S verb|跑-Inf-S verb|掉-Inf-S .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|NSUBJ 4|5|MARK 5|0|ROOT 6|5|AUX 7|8|DET 8|9|CLF 9|10|NSUBJ 10|5|CCOMP 11|10|XCOMP 12|11|XCOMP 13|12|MARK 14|5|PUNCT
+*EXP:	嗯 . 249383_250079
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<然後> [/] 然後 <上床 睡覺> [//] 他 們 睡著 的 .
+%mor:	adv|然後 pron|他-Int-S3 aux|們-Inf-S verb|睡著-Inf-S part|的 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*CHI:	時候 <牠 就> [/] <牠 就> [//] 青蛙 就 從 這 個 瓶子裡 爬 出來 . 250079_260055
+%mor:	noun|時候 noun|青蛙 sconj|就 adp|從 det|這-Def noun|個 noun|瓶子裡 verb|爬-Inf-S verb|出來-Inf-S .
+%gra:	1|8|NMOD-TMOD 2|8|NSUBJ 3|8|MARK 4|7|CASE 5|6|DET 6|7|CLF 7|8|OBL 8|0|ROOT 9|8|MARK 10|8|PUNCT
+*EXP:	嗯 . 260055_260599
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<然後> [/] 然後 起床 的 時候 狗狗 和 小 男孩 就 看 到 青蛙 走 掉 了 . 260599_270135
+%mor:	adv|然後 verb|起床-Inf-S sconj|的 noun|時候 noun|狗狗 cconj|和 part|小 noun|男孩 sconj|就 verb|看-Inf-S verb|到-Inf-S noun|青蛙 verb|走-Inf-S verb|掉-Inf-S part|了 .
+%gra:	1|2|ADVMOD 2|4|ACL-RELCL 3|2|MARK-REL 4|5|NMOD 5|10|NSUBJ 6|8|CC 7|8|CASE 8|5|CONJ 9|10|MARK 10|0|ROOT 11|10|MARK 12|13|NSUBJ 13|10|CCOMP 14|13|MARK 15|13|DISCOURSE 16|10|PUNCT
+*EXP:	嗯 . 270135_270591
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	他 們 <就> [/] 就 找 . 270591_273559
+%mor:	pron|他-Int-S3 pron|們-Int-P1 sconj|就 verb|找-Inf-S .
+%gra:	1|4|NSUBJ 2|1|APPOS 3|4|MARK 4|0|ROOT 5|4|PUNCT
+*EXP:	嗯 . 273559_273991
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	可是 沒有 找 到 . 273991_276431
+%mor:	sconj|可是 verb|沒有-Inf-Neg-S verb|找-Inf-S verb|到-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|XCOMP 4|3|MARK 5|2|PUNCT
+*CHI:	然後 狗狗 到 庭子裡 找 . 276431_280399
+%mor:	adv|然後 noun|狗狗 verb|到-Inf-S noun|庭子裡-Acc verb|找-Inf-S .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|ADVCL 4|3|OBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	小 男孩 <在> [/] 在 鞋子裡 找 .
+%mor:	part|小 noun|男孩 verb|在-Inf-S noun|鞋子裡-Acc verb|找-Inf-S .
+%gra:	1|2|CASE 2|5|NSUBJ 3|5|ADVCL 4|3|OBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	拉開 窗簾 找 . 280399_287767
+%mor:	verb|拉開-Inf-S noun|窗簾-Acc verb|找-Inf-S .
+%gra:	1|3|ADVCL 2|1|OBJ 3|0|ROOT 4|3|PUNCT
+*EXP:	嗯 . 287767_288183
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 小狗 不 小心 掉 下去 . 288183_290894
+%mor:	adv|然後 noun|小狗 adv|不 adv|小心 verb|掉-Inf-S verb|下去-Inf-S .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|ADVMOD 4|5|ADVMOD 5|0|ROOT 6|5|MARK 7|5|PUNCT
+*CHI:	然後 小 男孩 然後 跑 出來 <然後> [/] 然後 狗狗 就 舔 他 .
+%mor:	adv|然後 part|小 noun|男孩 adv|然後 verb|跑-Inf-S verb|出來-Inf-S adv|然後 noun|狗狗 sconj|就 verb|舔-Inf-S pron|他-Int-S3 .
+%gra:	1|10|ADVMOD 2|3|CASE 3|10|NSUBJ 4|5|ADVMOD 5|10|ADVCL 6|5|MARK 7|10|ADVMOD 8|10|NSUBJ 9|10|MARK 10|0|ROOT 11|10|OBJ 12|10|PUNCT
+*CHI:	然後 小 男孩 xxx . 290894_303191
+%mor:	adv|然後 part|小 noun|男孩 .
+%gra:	1|3|ADVMOD 2|3|CASE 3|0|ROOT 4|3|PUNCT
+*EXP:	講 大 聲 點 . 303191_303695
+%com:	EXP用氣音說
+%mor:	verb|講-Inf-S part|大 noun|聲 part|點 .
+%gra:	1|0|ROOT 2|3|CASE 3|4|COMPOUND 4|1|OBJ 5|1|PUNCT
+*CHI:	<然後 他> [//] 然後 那 個 小 男孩 <就> [/] 就 叫 那 個 青蛙 出來 . 303695_309615
+%mor:	adv|然後 det|那-Def noun|個 part|小 noun|男孩 sconj|就 verb|叫-Inf-S det|那-Def noun|個 noun|青蛙 verb|出來-Inf-S .
+%gra:	1|7|ADVMOD 2|3|DET 3|5|CLF 4|5|CASE 5|7|NSUBJ 6|7|MARK 7|0|ROOT 8|9|DET 9|10|CLF 10|11|NSUBJ 11|7|CCOMP 12|7|PUNCT
+*CHI:	<然後> [/] 然後 出現 了 很 多 蜜蜂 . 309615_312999
+%mor:	adv|然後 verb|出現-Inf-S aux|了-Inf-Perf-S adv|很 adj|多-S1 noun|蜜蜂-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|AUX 4|5|ADVMOD 5|6|AMOD 6|2|OBJ 7|2|PUNCT
+*CHI:	<然> [//] 狗狗 也 是 一樣 . 312999_316807
+%mor:	noun|狗狗 sconj|也 aux|是-Inf-S adj|一樣-S1 .
+%gra:	1|4|NSUBJ 2|4|MARK 3|4|COP 4|0|ROOT 5|4|PUNCT
+*EXP:	嗯 . 316807_317287
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<然後> [/] 然後 那 個 狗狗 <在> [//] 以為 是 青蛙 躲 在 那裡 . 317287_325327
+%mor:	adv|然後 det|那-Def noun|個 noun|狗狗 verb|以為-Inf-S aux|是-Inf-S noun|青蛙 verb|躲-Inf-S verb|在-Inf-S pron|那裡-Int-S1 .
+%gra:	1|5|ADVMOD 2|3|DET 3|4|CLF 4|5|NSUBJ 5|0|ROOT 6|7|COP 7|8|NSUBJ 8|5|XCOMP 9|8|MARK 10|8|OBJ 11|5|PUNCT
+*EXP:	嗯 哼 . 325327_325927
+%mor:	punct|嗯 punct|哼 .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*CHI:	<就> [/] <就 爬上> [//] 就 先 爬 上去 . 325927_328447
+%mor:	sconj|就 sconj|先 verb|爬-Inf-S verb|上去-Inf-S .
+%gra:	1|3|MARK 2|3|MARK 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*EXP:	嗯 . 328447_329743
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	結果 發現 出來 一 群 蜜蜂 . 329743_333535
+%mor:	noun|結果 verb|發現-Inf-S verb|出來-Inf-S num|一 noun|群 noun|蜜蜂-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|6|NUMMOD 5|4|CLF 6|2|OBJ 7|2|PUNCT
+*EXP:	嗯 . 333535_334095
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	原來 還 在 這 個 洞 底下 .
+%mor:	adv|原來 sconj|還 verb|在-Inf-S det|這-Def noun|個 noun|洞-Acc noun|底下 .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|5|DET 5|6|CLF 6|3|OBJ 7|6|ACL 8|3|PUNCT
+*CHI:	然後 爬 出 一 隻 地鼠 . 334095_338575
+%mor:	adv|然後 verb|爬-Inf-S verb|出-Inf-S num|一 noun|隻 noun|地鼠-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|MARK 4|6|NUMMOD 5|4|CLF 6|2|OBJ 7|2|PUNCT
+*EXP:	嗯 . 338575_339063
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 蜂窩 掉 下來 了 . 339063_343959
+%mor:	adv|然後 noun|蜂窩 verb|掉-Inf-S verb|下來-Inf-S part|了 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|DISCOURSE 6|3|PUNCT
+*EXP:	<嗯> [>] . 343959_344551
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 狗 <就> [/] 就 看到 蜂窩 <然後 狗> [/] <然後 蜜蜂 就> [//] 就 換成 蜜蜂 追著 狗 . 343959_353117
+%mor:	adv|然後 noun|狗 sconj|就 verb|看到-Inf-S noun|蜂窩-Acc sconj|就 verb|換成-Inf-S noun|蜜蜂-Acc verb|追著-Inf-S noun|狗-Acc .
+%gra:	1|9|ADVMOD 2|9|NSUBJ 3|4|MARK 4|9|ADVCL 5|4|OBJ 6|9|MARK 7|9|ADVCL 8|7|OBJ 9|0|ROOT 10|9|OBJ 11|9|PUNCT
+*EXP:	嗯 . 353117_353885
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	小 男孩 還 爬 到 樹上 <看看 洞穴> [//] 樹洞 看看 . 353885_359709
+%mor:	part|小 noun|男孩 sconj|還 verb|爬-Inf-S verb|到-Inf-S propn|樹上 noun|樹洞-Acc verb|看看-Inf-S .
+%gra:	1|2|CASE 2|8|NSUBJ 3|8|MARK 4|8|ADVCL 5|4|MARK 6|7|NMOD 7|4|OBJ 8|0|ROOT 9|8|PUNCT
+*CHI:	然後 出現 了 一 隻 貓頭鷹 . 359709_363773
+%mor:	adv|然後 verb|出現-Inf-S aux|了-Inf-Perf-S num|一 noun|隻 noun|貓頭鷹-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|AUX 4|6|NUMMOD 5|4|CLF 6|2|OBJ 7|2|PUNCT
+*CHI:	然後 趁著 牠 倒 在 地上 . 363773_368190
+%mor:	adv|然後 verb|趁著-Inf-S noun|牠 verb|倒-Inf-S verb|在-Inf-S noun|地上-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|4|OBJ 7|2|PUNCT
+*CHI:	然後 蜜蜂 嗡@o 嗡@o 嗡@o .
+%mor:	adv|然後 noun|蜜蜂 on|嗡 on|嗡 on|嗡 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|DEP 4|3|DEP 5|3|DEP 6|2|PUNCT
+*CHI:	一 大 群 飛 過來 . 368190_370949
+%mor:	num|一 adj|大-S1 noun|群 verb|飛-Inf-S verb|過來-Inf-S .
+%gra:	1|3|NUMMOD 2|3|AMOD 3|4|NSUBJ 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*CHI:	然後 <就> [/] 就 追 著 那 隻 小狗 . 370949_373989
+%mor:	adv|然後 sconj|就 verb|追-Inf-S aux|著-Inf-Perf-S det|那-Def noun|隻 noun|小狗-Acc .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|3|AUX 5|6|DET 6|7|CLF 7|3|OBJ 8|3|PUNCT
+*EXP:	嗯 . 373989_374621
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	貓頭鷹 就 走 了 . 374621_376469
+%mor:	propn|貓頭鷹 sconj|就 verb|走-Inf-S part|了 .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*CHI:	本來 他 躲 在 這裡 .
+%mor:	adv|本來 pron|他-Int-S3 verb|躲-Inf-S verb|在-Inf-S pron|這裡-Int-S1 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|OBJ 6|3|PUNCT
+*CHI:	貓頭鷹 <走 了> [//] 飛走 之後 那 個 xxx 又 在 這裡 叫 . 376469_384301
+%mor:	propn|貓頭鷹 verb|飛走-Inf-S adp|之後 det|那-Def noun|個 sconj|又 verb|在-Inf-S pron|這裡-Int-S1 verb|叫-Inf-S .
+%gra:	1|2|NSUBJ 2|7|ADVCL 3|2|MARK 4|5|DET 5|7|NSUBJ 6|7|MARK 7|0|ROOT 8|7|OBJ 9|7|PUNCT 10|7|PUNCT
+*CHI:	貓頭鷹 在 這裡 看 . 384301_386077
+%mor:	propn|貓頭鷹 verb|在-Inf-S pron|這裡-Int-S1 verb|看-Inf-S .
+%gra:	1|4|NSUBJ 2|4|ADVCL 3|2|OBJ 4|0|ROOT 5|4|PUNCT
+*EXP:	嗯 . 386077_387149
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	貓頭鷹 睡著 之後 .
+%mor:	propn|貓頭鷹 verb|睡著-Inf-S adp|之後 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*CHI:	然後 這裡 跑出 一 隻 鹿 . 387149_394941
+%mor:	adv|然後 pron|這裡-Int-S1 verb|跑出-Inf-S num|一 noun|隻 noun|鹿-Acc .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|6|NUMMOD 5|4|CLF 6|3|OBJ 7|3|PUNCT
+*CHI:	小狗 被 卡住 了 . 394941_397965
+%mor:	noun|小狗 aux|被-Inf-S verb|卡住-Inf-S part|了 .
+%gra:	1|3|NSUBJ-PASS 2|3|AUX-PASS 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*EXP:	嗯 . 397965_398373
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然後 <小狗 和 那 個> [//] 小狗 被 鹿 追 著 跑 . 398373_405717
+%mor:	adv|然後 noun|小狗 aux|被-Inf-S propn|鹿 verb|追-Inf-S verb|著-Inf-S verb|跑-Inf-S .
+%gra:	1|5|ADVMOD 2|5|NSUBJ-PASS 3|5|AUX-PASS 4|5|NSUBJ 5|0|ROOT 6|5|MARK 7|5|XCOMP 8|5|PUNCT
+*EXP:	嗯 . 405717_406197
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	小 男孩 被 掛 到 了 . 406197_409421
+%mor:	part|小 noun|男孩 aux|被-Inf-S verb|掛-Inf-S verb|到-Inf-S aux|了-Inf-Perf-S .
+%gra:	1|2|CASE 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|MARK 6|4|AUX 7|4|PUNCT
+*CHI:	<然後> [/] 然後 <牠 把 他 們> [//] 牠 把 小 男孩 和 小狗 <丟> [/] 丟 下去 . 409421_417085
+%com:	no conversation about 5 seconds
+%act:	CHI在翻書
+%mor:	adv|然後 pron|牠-Int-S3 adp|把 part|小 noun|男孩 cconj|和 noun|小狗 verb|丟-Inf-S verb|下去-Inf-S .
+%gra:	1|8|ADVMOD 2|8|NSUBJ 3|5|CASE 4|5|CASE 5|8|OBL-PATIENT 6|7|CC 7|5|CONJ 8|0|ROOT 9|8|MARK 10|8|PUNCT
+*CHI:	然後 丟進 池塘裡 . 417085_424117
+%mor:	adv|然後 verb|丟進-Inf-S noun|池塘裡-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	然後 他 們 爬 起來 之後 看 到 <一 個 樹> [//] 一 根 樹枝 . 424117_430861
+%mor:	adv|然後 pron|他-Int-S3 pron|們-Int-P1 verb|爬-Inf-S verb|起來-Inf-S adp|之後 verb|看-Inf-S verb|到-Inf-S num|一 noun|根 noun|樹枝-Acc .
+%gra:	1|7|ADVMOD 2|7|NSUBJ 3|2|APPOS 4|7|ADVCL 5|4|MARK 6|4|MARK 7|0|ROOT 8|7|MARK 9|11|NUMMOD 10|9|CLF 11|7|OBJ 12|7|PUNCT
+*CHI:	然後 <就> [/] 就 說 “要 安靜” . 430861_436501
+%mor:	adv|然後 sconj|就 verb|說-Inf-S aux|要-Inf-S adj|安靜-S1 .
+%gra:	1|3|ADVMOD 2|3|MARK 3|0|ROOT 4|5|AUX 5|3|XCOMP 6|3|PUNCT
+*EXP:	嗯 . 436501_437053
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	叫 小狗 . 437053_437965
+%mor:	verb|叫-Inf-S noun|小狗-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	然後 <他 們> [/] 他 們 就 爬 樹枝 .
+%mor:	adv|然後 pron|他-Int-S3 pron|們-Int-P1 sconj|就 verb|爬-Inf-S noun|樹枝-Acc .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|2|APPOS 4|5|MARK 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*CHI:	然後 看 到 青蛙 . 437965_443901
+%mor:	adv|然後 verb|看-Inf-S verb|到-Inf-S noun|青蛙-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|MARK 4|2|OBJ 5|2|PUNCT
+*CHI:	然後 這裡 好 多 小青蛙 . 443901_446869
+%mor:	adv|然後 pron|這裡-Int-S1 adv|好 adj|多-S1 noun|小青蛙-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	然後 進來 的 青蛙 <跟> [/] 跟 青蛙 說 “再見” . 446869_453837
+%mor:	adv|然後 verb|進來-Inf-S sconj|的 noun|青蛙 adp|跟 noun|青蛙 verb|說-Inf-S verb|再見-Inf-S .
+%gra:	1|2|ADVMOD 2|4|ACL-RELCL 3|2|MARK-REL 4|7|NSUBJ 5|6|CASE 6|7|OBL 7|0|ROOT 8|7|XCOMP 9|7|PUNCT
+*EXP:	喔 好 講完 了 嗎 ? 453837_455909
+%mor:	adv|喔 adv|好 verb|講完-Inf-S part|了 x|嗎 ?
+%gra:	1|3|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|DISCOURSE 5|3|OBJ 6|3|PUNCT
+*CHI:	講完 了 . 455909_456413
+%mor:	verb|講完-Inf-S part|了 .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	好 謝謝 . 456413_457445
+%mor:	adv|好 propn|謝謝 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+@End

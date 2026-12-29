@@ -1,0 +1,558 @@
+@UTF8
+@PID:	11312/a-00072130-1
+@Begin
+@Languages:	zho, nan
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|3;10.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-08T03:08:29-04:00]
+@Media:	276, audio, missing
+@Types:	cross, retell, TD
+*EXP:	这 本 书 啊 叫 做 青蛙 .
+%mor:	det|这-Def noun|本 noun|书 sconj|啊 verb|叫-Inf-S verb|做-Inf-S noun|青蛙-Acc .
+%gra:	1|2|DET 2|3|CLF 3|5|NSUBJ 4|5|MARK 5|0|ROOT 6|5|XCOMP 7|6|OBJ 8|5|PUNCT
+*EXP:	你 在 哪里 ?
+%mor:	pron|你-Int-S2 verb|在-Inf-S pron|哪里-Int-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	它 是 讲 一 个 小 男孩 一 只 狗 一 只 青蛙 的 故事 喔 !
+%mor:	pron|它-Int-S3 aux|是-Inf-S verb|讲-Inf-S num|一 noun|个 part|小 noun|男孩 num|一 noun|只 noun|狗 num|一 noun|只 noun|青蛙-Acc sconj|的 noun|故事 punct|喔 !
+%gra:	1|15|NSUBJ 2|15|COP 3|15|ACL-RELCL 4|7|NUMMOD 5|4|CLF 6|7|CASE 7|15|NMOD 8|15|NUMMOD 9|8|CLF 10|13|NMOD 11|13|NUMMOD 12|11|CLF 13|3|OBJ 14|3|MARK-REL 15|0|ROOT 16|15|PUNCT 17|15|PUNCT
+*EXP:	让 我们 一起 来 看 这 本 书 好 不 好 ?
+%mor:	verb|让-Inf-S pron|我-Int-P1 noun|一起 sconj|来 verb|看-Inf-S det|这-Def noun|本 noun|书-Acc adv|好 adv|不 adj|好-S1 ?
+%gra:	1|0|ROOT 2|5|NSUBJ 3|5|OBL 4|5|MARK 5|1|CCOMP 6|7|DET 7|8|CLF 8|5|OBJ 9|11|ADVMOD 10|11|ADVMOD 11|5|CCOMP 12|1|PUNCT
+*EXP:	然后 你 <先> [//] 一边 用 眼睛 看 .
+%mor:	adv|然后 pron|你-Int-S2 adv|一边 verb|用-Inf-S noun|眼睛-Acc verb|看-Inf-S .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|ADVMOD 4|6|ADVCL 5|4|OBJ 6|0|ROOT 7|6|PUNCT
+*EXP:	先 不 要 讲 喔 .
+%mor:	sconj|先 adv|不 aux|要-Inf-S verb|讲-Inf-S noun|喔-Acc .
+%gra:	1|4|MARK 2|4|ADVMOD 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	等 看 完 .
+%mor:	noun|等 verb|看-Inf-S verb|完-Inf-S .
+%gra:	1|2|OBL 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	我们 再 讲 好 不 好 ?
+%mor:	pron|我-Int-P1 adv|再 verb|讲-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|6|ADVMOD 5|6|ADVMOD 6|3|XCOMP 7|3|PUNCT
+*EXP:	来 !
+%mor:	verb|来-Inf-S !
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	你 先 放 着 .
+%mor:	pron|你-Int-S2 sconj|先 verb|放-Inf-S aux|着-Inf-Prog-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|AUX 5|3|PUNCT
+*EXP:	看 完 再 翻 过去 .
+%mor:	verb|看-Inf-S verb|完-Inf-S adv|再 verb|翻-Inf-S noun|过去-Acc .
+%gra:	1|0|ROOT 2|1|MARK 3|4|ADVMOD 4|1|XCOMP 5|4|OBJ 6|1|PUNCT
+*EXP:	这 个 我 帮 你 保护 .
+%mor:	det|这-Def noun|个 pron|我-Int-S1 verb|帮-Inf-S pron|你-Int-S2 verb|保护-Inf-S .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|6|NSUBJ 6|4|CCOMP 7|4|PUNCT
+*EXP:	你 要 不 要 抱 它 [= the doll] 看 ?
+%mor:	pron|你-Int-S2 aux|要-Inf-S adv|不 aux|要-Inf-S verb|抱-Inf-S pron|它-Int-S3 verb|看-Inf-S ?
+%gra:	1|5|NSUBJ 2|5|AUX 3|5|ADVMOD 4|5|AUX 5|0|ROOT 6|7|NSUBJ 7|5|CCOMP 8|5|PUNCT
+*EXP:	你们 一起 看 .
+%mor:	pron|你-Int-P1 adv|一起 verb|看-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*EXP:	看 完 就 翻 过去 喔 !
+%mor:	verb|看-Inf-S verb|完-Inf-S sconj|就 verb|翻-Inf-S noun|过去-Acc part|喔 !
+%gra:	1|4|ADVCL 2|1|MARK 3|4|MARK 4|0|ROOT 5|4|OBJ 6|4|DISCOURSE 7|4|PUNCT
+*EXP:	来 .
+%mor:	verb|来-Inf-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	这边 .
+%com:	Chi spends two minutes reading frog@s story@s
+%mor:	pron|这边-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	www .
+%com:	EXP和另外一位观察者谈论接下来的访谈内容
+*EXP:	哇 .
+%mor:	noun|哇 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	看 完 了 耶 !
+%mor:	verb|看-Inf-S verb|完-Inf-S aux|了-Inf-Perf-S propn|耶-Acc !
+%gra:	1|0|ROOT 2|1|MARK 3|1|AUX 4|1|OBJ 5|1|PUNCT
+*EXP:	那 你 现在 讲 一遍 故事 给 姐姐 听 .
+%mor:	pron|那-Int-S1 pron|你-Int-S2 noun|现在 verb|讲-Inf-S det|一遍-Def noun|故事 verb|给-Inf-S noun|姐姐-Acc verb|听-Inf-S .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|NMOD-TMOD 4|0|ROOT 5|6|DET 6|9|NSUBJ 7|9|ADVCL 8|7|OBJ 9|4|CCOMP 10|4|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	小 熊 维尼 跌 倒 了 .
+%com:	Chi drops the doll
+%mor:	part|小 noun|熊 propn|维尼 verb|跌-Inf-S verb|倒-Inf-S part|了 .
+%gra:	1|2|CASE 2|3|NMOD 3|4|NSUBJ 4|0|ROOT 5|4|MARK 6|4|DISCOURSE 7|4|PUNCT
+*EXP:	呼 呼 呼 呼 [=! sound effect] .
+%mor:	verb|呼-Inf-S verb|呼-Inf-S verb|呼-Inf-S verb|呼-Inf-S .
+%gra:	1|0|ROOT 2|1|XCOMP 3|1|XCOMP 4|3|XCOMP 5|1|PUNCT
+*EXP:	你 讲 一次 这 个 故事 给 我 听 哦 !
+%mor:	pron|你-Int-S2 verb|讲-Inf-S det|一次-Def det|这-Def noun|个 noun|故事 verb|给-Inf-S pron|我-Int-S1 verb|听-Inf-S pron|哦-Int-S1 !
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|DET 5|6|CLF 6|9|NSUBJ 7|9|ADVCL 8|7|OBJ 9|2|CCOMP 10|9|OBJ 11|2|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	不 好 ?
+%mor:	adv|不 adj|好-S1 ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	0 .
+*EXP:	从 这边 开始 .
+%mor:	adp|从 pron|这边-Int-S1 verb|开始-Inf-S .
+%gra:	1|2|CASE 2|3|OBL 3|0|ROOT 4|3|PUNCT
+*EXP:	你 就 讲 .
+%mor:	pron|你-Int-S2 sconj|就 verb|讲-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*EXP:	他们 发生 了 什么 事 就 好 了 .
+%mor:	pron|他-Int-P3 verb|发生-Inf-S aux|了-Inf-Perf-S pron|什么-Int-S1 noun|事-Acc sconj|就 adj|好-S1 part|了 .
+%gra:	1|7|NSUBJ 2|7|ADVCL 3|2|AUX 4|5|DET 5|2|OBJ 6|7|MARK 7|0|ROOT 8|7|DISCOURSE 9|7|PUNCT
+*EXP:	来 .
+%mor:	verb|来-Inf-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	开始 吧 !
+%mor:	verb|开始-Inf-S part|吧 !
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	0 .
+*EXP:	讲 完 .
+%mor:	verb|讲-Inf-S verb|完-Inf-S .
+%gra:	1|0|ROOT 2|1|MARK 3|1|PUNCT
+*EXP:	我们 就 又 过 一 关 啦 !
+%mor:	pron|我-Int-P1 sconj|就 sconj|又 verb|过-Inf-S num|一 noun|关-Acc part|啦 !
+%gra:	1|4|NSUBJ 2|4|MARK 3|4|MARK 4|0|ROOT 5|6|NUMMOD 6|4|OBJ 7|4|DISCOURSE 8|4|PUNCT
+*EXP:	来 .
+%mor:	verb|来-Inf-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	开始 吧 !
+%mor:	verb|开始-Inf-S part|吧 !
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	0 .
+*EXP:	你 看 他们 发生 了 什么 事情 ?
+%mor:	pron|你-Int-S2 verb|看-Inf-S pron|他-Int-P3 verb|发生-Inf-S aux|了-Inf-Perf-S pron|什么-Int-S1 noun|事情-Acc ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|AUX 6|7|DET 7|4|OBJ 8|2|PUNCT
+*EXP:	小 男孩 小 狗 和 青蛙 发生 了 什么 事 ?
+%mor:	part|小 noun|男孩 part|小 noun|狗 cconj|和 noun|青蛙 verb|发生-Inf-S aux|了-Inf-Perf-S pron|什么-Int-S1 noun|事-Acc ?
+%gra:	1|2|CASE 2|4|NMOD 3|4|CASE 4|7|NSUBJ 5|6|CC 6|4|CONJ 7|0|ROOT 8|7|AUX 9|10|DET 10|7|OBJ 11|7|PUNCT
+*CHI:	他们 两 个 要 把 它 关 在 笼子 里 .
+%mor:	pron|他-Int-P3 num|两 noun|个 aux|要-Inf-S adp|把 pron|它-Int-S3 verb|关-Inf-S verb|在-Inf-S noun|笼子 noun|里 .
+%gra:	1|7|NSUBJ 2|3|NUMMOD 3|7|NMOD-TMOD 4|7|AUX 5|6|CASE 6|7|OBL-PATIENT 7|0|ROOT 8|7|MARK 9|7|IOBJ 10|9|ACL 11|7|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	他们 两 个 要 把 它 关 在 笼子 里 .
+%mor:	pron|他-Int-P3 num|两 noun|个 aux|要-Inf-S adp|把 pron|它-Int-S3 verb|关-Inf-S verb|在-Inf-S noun|笼子 noun|里 .
+%gra:	1|7|NSUBJ 2|3|NUMMOD 3|7|NMOD-TMOD 4|7|AUX 5|6|CASE 6|7|OBL-PATIENT 7|0|ROOT 8|7|MARK 9|7|IOBJ 10|9|ACL 11|7|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	讲 完 了 吗 .
+%mor:	verb|讲-Inf-S verb|完-Inf-S part|了 part|吗 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	这 一 页 ?
+%mor:	det|这-Def num|一 noun|页 ?
+%gra:	1|3|DET 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	0 [=! nods] .
+*EXP:	好 来 .
+%mor:	adv|好 verb|来-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*EXP:	这边 .
+%mor:	pron|这边-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	这 个 妹妹 睡着 了 .
+%mor:	det|这-Def noun|个 noun|妹妹 verb|睡着-Inf-S part|了 .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|4|DISCOURSE 6|4|PUNCT
+*EXP:	这 个 妹妹 睡觉 了 哦 .
+%mor:	det|这-Def noun|个 noun|妹妹 verb|睡觉-Inf-S aux|了-Inf-Perf-S pron|哦-Int-S1 .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|4|AUX 6|4|OBJ 7|4|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	然后 呢 .
+%mor:	adv|然后 part|呢 .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	还 有 没 有 ?
+%mor:	sconj|还 verb|有-Inf-S adv|没 verb|有-Inf-S ?
+%gra:	1|2|MARK 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|2|PUNCT
+*CHI:	他 哥哥 还 没 睡觉 .
+%com:	Chi speaks low
+%mor:	pron|他-Int-S3 noun|哥哥 sconj|还 adv|没 verb|睡觉-Inf-S .
+%gra:	1|2|NMOD 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*EXP:	[- nan] 蛤 .
+*EXP:	什么 ?
+%mor:	pron|什么-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	他 哥哥 还 没 睡觉 .
+%mor:	pron|他-Int-S3 noun|哥哥 sconj|还 adv|没 verb|睡觉-Inf-S .
+%gra:	1|2|NMOD 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*EXP:	他 哥哥 还 没 睡觉 .
+%mor:	pron|他-Int-S3 noun|哥哥 sconj|还 adv|没 verb|睡觉-Inf-S .
+%gra:	1|2|NMOD 2|5|NSUBJ 3|5|MARK 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	要 翻 过来 了 吗 ?
+%mor:	aux|要-Inf-S verb|翻-Inf-S verb|过来-Inf-S part|了 part|吗 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|MARK 4|2|DISCOURSE 5|2|DISCOURSE 6|2|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	我 帮 你 翻 .
+%mor:	pron|我-Int-S1 verb|帮-Inf-S pron|你-Int-S2 verb|翻-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|2|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	这边 .
+%com:	no conversation about eight seconds
+%mor:	pron|这边-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	哥哥 搬 很 多 东西 .
+%mor:	noun|哥哥 verb|搬-Inf-S adv|很 adj|多-S1 noun|东西-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*EXP:	哥哥 什么 ?
+%mor:	noun|哥哥 pron|什么-Int-S1 ?
+%gra:	1|0|ROOT 2|1|APPOS 3|1|PUNCT
+*CHI:	哥哥 搬 很 多 东西 .
+%mor:	noun|哥哥 verb|搬-Inf-S adv|很 adj|多-S1 noun|东西-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*EXP:	哥哥 搬 很 多 东西 .
+%mor:	noun|哥哥 verb|搬-Inf-S adv|很 adj|多-S1 noun|东西-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	这边 .
+%mor:	pron|这边-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	他 哥哥 在 找 他 妹妹 .
+%mor:	pron|他-Int-S3 noun|哥哥 adv|在 verb|找-Inf-S pron|他-Int-S3 noun|妹妹-Acc .
+%gra:	1|2|NMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|NMOD 6|4|OBJ 7|4|PUNCT
+*CHI:	他 哥哥 在 找 他 妹妹 .
+%mor:	pron|他-Int-S3 noun|哥哥 adv|在 verb|找-Inf-S pron|他-Int-S3 noun|妹妹-Acc .
+%gra:	1|2|NMOD 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|6|NMOD 6|4|OBJ 7|4|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	这边 .
+%mor:	pron|这边-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	狗狗 舔 他 .
+%mor:	noun|狗狗 verb|舔-Inf-S pron|他-Int-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	哥哥 生气 狗狗 .
+%mor:	noun|哥哥 adj|生气-S1 noun|狗狗 .
+%gra:	1|3|NSUBJ 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*EXP:	狗狗 舔 他 .
+%mor:	noun|狗狗 verb|舔-Inf-S pron|他-Int-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	哥哥 生气 狗狗 .
+%mor:	noun|哥哥 adj|生气-S1 noun|狗狗 .
+%gra:	1|3|NSUBJ 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	<狗狗 把> [//] 把 狗狗 的 头 伸 进 笼子 里 .
+%mor:	adp|把 noun|狗狗 part|的 noun|头 verb|伸-Inf-S verb|进-Inf-S noun|笼子 noun|里 .
+%gra:	1|4|CASE 2|4|NMOD 3|2|CASE 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|IOBJ 8|7|ACL 9|5|PUNCT
+*CHI:	把 头 伸 进 笼子 里 .
+%mor:	adp|把 noun|头 verb|伸-Inf-S verb|进-Inf-S noun|笼子 noun|里 .
+%gra:	1|2|CASE 2|3|OBL-PATIENT 3|0|ROOT 4|3|MARK 5|3|IOBJ 6|5|ACL 7|3|PUNCT
+*CHI:	狗狗 要 弄 出来 .
+%mor:	noun|狗狗 aux|要-Inf-S verb|弄-Inf-S verb|出来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	它 也 弄 不 出来 .
+%mor:	pron|它-Int-S3 sconj|也 verb|弄-Inf-S adv|不 verb|出来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|3|PUNCT
+*EXP:	狗狗 要 弄 出来 .
+%mor:	noun|狗狗 aux|要-Inf-S verb|弄-Inf-S verb|出来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*EXP:	自己 也 弄 不 出来 .
+%mor:	pron|自己-Int-S1 sconj|也 verb|弄-Inf-S adv|不 verb|出来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|3|PUNCT
+*EXP:	好 !
+%mor:	adj|好-S1 !
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	要 翻 了 吗 ?
+%mor:	aux|要-Inf-S verb|翻-Inf-S part|了 part|吗 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|DISCOURSE 4|2|DISCOURSE 5|2|PUNCT
+*CHI:	0 [=! nods] .
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	要 讲 大声 一点 喔 !
+%mor:	aux|要-Inf-S verb|讲-Inf-S adj|大声-S1 adj|一点-S1 punct|喔 !
+%gra:	1|2|AUX 2|0|ROOT 3|4|ADVCL 4|2|XCOMP 5|2|PUNCT 6|2|PUNCT
+*CHI:	狗狗 他们 在 看 蝴蝶 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S noun|蝴蝶-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	狗狗 他们 在 看 蝴蝶 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S noun|蝴蝶-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	要 翻 了 吗 ?
+%mor:	aux|要-Inf-S verb|翻-Inf-S part|了 part|吗 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|DISCOURSE 4|2|DISCOURSE 5|2|PUNCT
+*CHI:	狗狗 它 要 贝壳 .
+%mor:	noun|狗狗 pron|它-Int-S3 aux|要-Inf-S noun|贝壳 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	它 也 拿 不 到 .
+%mor:	pron|它-Int-S3 sconj|也 verb|拿-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|3|PUNCT
+*EXP:	再 讲 一次 .
+%mor:	adv|再 verb|讲-Inf-S num|一次 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	狗狗 它 要 贝壳 .
+%mor:	noun|狗狗 pron|它-Int-S3 aux|要-Inf-S noun|贝壳 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	它 也 拿 不 到 .
+%mor:	pron|它-Int-S3 sconj|也 verb|拿-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|3|PUNCT
+*EXP:	狗狗 它 要 贝壳 .
+%mor:	noun|狗狗 pron|它-Int-S3 aux|要-Inf-S noun|贝壳 .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*EXP:	它 也 拿 不 到 .
+%mor:	pron|它-Int-S3 sconj|也 verb|拿-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|3|PUNCT
+*EXP:	然后 勒 ?
+%mor:	adv|然后 propn|勒 ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	狗狗 它 自己 一 个人 .
+%mor:	noun|狗狗 pron|它-Int-S3 pron|自己-Int-S1 num|一 noun|个人 .
+%gra:	1|0|ROOT 2|1|APPOS 3|1|APPOS 4|5|NUMMOD 5|3|APPOS 6|1|PUNCT
+*CHI:	都 拿 不 到 .
+%mor:	sconj|都 verb|拿-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|2|PUNCT
+*EXP:	狗狗 它 自己 一 个人 .
+%mor:	noun|狗狗 pron|它-Int-S3 pron|自己-Int-S1 num|一 noun|个人 .
+%gra:	1|0|ROOT 2|1|APPOS 3|1|APPOS 4|5|NUMMOD 5|3|APPOS 6|1|PUNCT
+*EXP:	都 拿 不 到 .
+%mor:	sconj|都 verb|拿-Inf-S adv|不 verb|到-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|2|PUNCT
+*EXP:	要 翻 了 吗 ?
+%mor:	aux|要-Inf-S verb|翻-Inf-S part|了 part|吗 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|DISCOURSE 4|2|DISCOURSE 5|2|PUNCT
+*CHI:	0 [=! nods] .
+*EXP:	好 !
+%mor:	adj|好-S1 !
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	他 爬 到 树 上 .
+%mor:	pron|他-Int-S3 verb|爬-Inf-S verb|到-Inf-S noun|树-Acc noun|上 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|OBJ 5|4|ACL 6|2|PUNCT
+*EXP:	他 爬 到 树 上 .
+%mor:	pron|他-Int-S3 verb|爬-Inf-S verb|到-Inf-S noun|树-Acc noun|上 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|OBJ 5|4|ACL 6|2|PUNCT
+*CHI:	狗狗 自己 一 个 人 .
+%mor:	noun|狗狗 pron|自己-Int-S1 num|一 noun|个 noun|人 .
+%gra:	1|0|ROOT 2|1|APPOS 3|5|NUMMOD 4|3|CLF 5|1|APPOS 6|1|PUNCT
+*EXP:	狗狗 自己 一 个 人 .
+%mor:	noun|狗狗 pron|自己-Int-S1 num|一 noun|个 noun|人 .
+%gra:	1|0|ROOT 2|1|APPOS 3|5|NUMMOD 4|3|CLF 5|1|APPOS 6|1|PUNCT
+*CHI:	哥哥 不 可以 他 的 狗狗 .
+%mor:	noun|哥哥 adv|不 aux|可以-Inf-S pron|他-Int-S3 part|的 noun|狗狗 .
+%gra:	1|6|NSUBJ 2|6|ADVMOD 3|6|AUX 4|6|DET 5|4|CASE 6|0|ROOT 7|6|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	哥哥 不 可以 他 的 狗狗 .
+%mor:	noun|哥哥 adv|不 aux|可以-Inf-S pron|他-Int-S3 part|的 noun|狗狗 .
+%gra:	1|6|NSUBJ 2|6|ADVMOD 3|6|AUX 4|6|DET 5|4|CASE 6|0|ROOT 7|6|PUNCT
+*CHI:	他 的 狗狗 尾巴 变成 黑色 .
+%mor:	pron|他-Int-S3 part|的 noun|狗狗 noun|尾巴 verb|变成-Inf-S noun|黑色-Acc .
+%gra:	1|4|DET 2|1|CASE 3|4|NMOD 4|5|NSUBJ 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	他 的 狗狗 尾巴 变成 黑色 的 .
+%mor:	pron|他-Int-S3 part|的 noun|狗狗 noun|尾巴 verb|变成-Inf-S noun|黑色-Acc part|的 .
+%gra:	1|4|DET 2|1|CASE 3|4|NMOD 4|5|NSUBJ 5|0|ROOT 6|5|OBJ 7|5|DISCOURSE 8|5|PUNCT
+*EXP:	来 !
+%mor:	verb|来-Inf-S !
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<猫头鹰> [//] (.) 猫头鹰 把 他 弄 下去 .
+%mor:	noun|猫头鹰 adp|把 pron|他-Int-S3 verb|弄-Inf-S verb|下去-Inf-S .
+%gra:	1|4|NSUBJ 2|3|CASE 3|4|OBL-PATIENT 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*EXP:	猫头鹰 把 它 弄 下去 .
+%mor:	noun|猫头鹰 adp|把 pron|它-Int-S3 verb|弄-Inf-S verb|下去-Inf-S .
+%gra:	1|4|NSUBJ 2|3|CASE 3|4|OBL-PATIENT 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*CHI:	狗狗 找 不 到 它 哥哥 .
+%mor:	noun|狗狗 verb|找-Inf-S adv|不 verb|到-Inf-S pron|它-Int-S3 noun|哥哥-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|6|NMOD 6|2|OBJ 7|2|PUNCT
+*EXP:	狗狗 找 不 到 它 哥哥 .
+%mor:	noun|狗狗 verb|找-Inf-S adv|不 verb|到-Inf-S pron|它-Int-S3 noun|哥哥-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|MARK 5|6|NMOD 6|2|OBJ 7|2|PUNCT
+*EXP:	然后 呢 ?
+%mor:	adv|然后 part|呢 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*EXP:	要 翻 了 喔 .
+%mor:	aux|要-Inf-S verb|翻-Inf-S aux|了-Inf-Perf-S x|喔 .
+%gra:	1|2|AUX 2|0|ROOT 3|2|AUX 4|2|OBJ 5|2|PUNCT
+*EXP:	好 ?
+%mor:	adj|好-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	哥哥 要 躲 起来 +...
+%mor:	noun|哥哥 aux|要-Inf-S verb|躲-Inf-S verb|起来-Inf-S +...
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*EXP:	哥哥 要 躲 起来 .
+%mor:	noun|哥哥 aux|要-Inf-S verb|躲-Inf-S verb|起来-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	+, 不 让 狗狗 看 到 .
+%mor:	adv|不 verb|让-Inf-S noun|狗狗 verb|看-Inf-S verb|到-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|2|PUNCT
+*EXP:	不 让 狗狗 看 到 .
+%mor:	adv|不 verb|让-Inf-S noun|狗狗 verb|看-Inf-S verb|到-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|2|PUNCT
+*CHI:	哥哥 在 叫 蝴蝶 .
+%mor:	noun|哥哥 adv|在 verb|叫-Inf-S noun|蝴蝶-Acc .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*EXP:	哥哥 在 叫 蝴蝶 .
+%mor:	noun|哥哥 adv|在 verb|叫-Inf-S noun|蝴蝶-Acc .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	<麋鹿 把> [/] <麋> [/] <麋> [/] 麋鹿 <把 哥哥> [/] 把 哥哥 弄 上去 .
+%mor:	propn|麋鹿 adp|把 noun|哥哥 verb|弄-Inf-S verb|上去-Inf-S .
+%gra:	1|4|NSUBJ 2|3|CASE 3|4|OBL-PATIENT 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*EXP:	麋鹿 把 哥哥 弄 上 去 .
+%mor:	propn|麋鹿 adp|把 noun|哥哥 verb|弄-Inf-S verb|上-Inf-S verb|去-Inf-S .
+%gra:	1|4|NSUBJ 2|3|CASE 3|4|OBL-PATIENT 4|0|ROOT 5|4|MARK 6|4|MARK 7|4|PUNCT
+*CHI:	哥哥 就 <找 不 到 他> [/] 找 不 到 他 狗狗 .
+%mor:	noun|哥哥 sconj|就 verb|找-Inf-S adv|不 verb|到-Inf-S pron|他-Int-S3 noun|狗狗-Acc .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|7|NMOD 7|3|OBJ 8|3|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	哥哥 就 找 不 到 他 狗狗 .
+%mor:	noun|哥哥 sconj|就 verb|找-Inf-S adv|不 verb|到-Inf-S pron|他-Int-S3 noun|狗狗-Acc .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|ADVMOD 5|3|MARK 6|7|NMOD 7|3|OBJ 8|3|PUNCT
+*EXP:	好 了 吗 ?
+%mor:	adj|好-S1 part|了 part|吗 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|DISCOURSE 4|1|PUNCT
+*CHI:	然后 麋鹿 <把 他> [/] 把 <他> [/] <他> [/] <他 要 麋鹿 把 他> [/] 他 要 .
+%mor:	adv|然后 noun|麋鹿 adp|把 pron|他-Int-S3 verb|要-Inf-S .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|4|CASE 4|5|OBL-PATIENT 5|0|ROOT 6|5|PUNCT
+*CHI:	麋鹿 把 他 救 下来 .
+%mor:	propn|麋鹿 adp|把 pron|他-Int-S3 verb|救-Inf-S verb|下来-Inf-S .
+%gra:	1|4|NSUBJ 2|3|CASE 3|4|OBL-PATIENT 4|0|ROOT 5|4|MARK 6|4|PUNCT
+*CHI:	可是 麋鹿 生气 .
+%mor:	sconj|可是 noun|麋鹿 adj|生气-S1 .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	把 他 弄 下去 .
+%mor:	adp|把 pron|他-Int-S3 verb|弄-Inf-S verb|下去-Inf-S .
+%gra:	1|2|CASE 2|3|OBL-PATIENT 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	麋鹿 生气 .
+%mor:	noun|麋鹿 adj|生气-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*EXP:	把 他 弄 下去 .
+%mor:	adp|把 pron|他-Int-S3 verb|弄-Inf-S verb|下去-Inf-S .
+%gra:	1|2|CASE 2|3|OBL-PATIENT 3|0|ROOT 4|3|MARK 5|3|PUNCT
+*CHI:	也 把 他 狗狗 弄 下去 .
+%mor:	sconj|也 adp|把 pron|他-Int-S3 noun|狗狗 verb|弄-Inf-S verb|下去-Inf-S .
+%gra:	1|5|MARK 2|4|CASE 3|4|NMOD 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|PUNCT
+*EXP:	也 把 他 狗狗 弄 下去 !
+%mor:	sconj|也 adp|把 pron|他-Int-S3 noun|狗狗 verb|弄-Inf-S verb|下去-Inf-S !
+%gra:	1|5|MARK 2|4|CASE 3|4|NMOD 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	来 .
+%mor:	verb|来-Inf-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	然后 他 掉 到 水 里面 .
+%mor:	adv|然后 pron|他-Int-S3 verb|掉-Inf-S verb|到-Inf-S noun|水-Acc noun|里面 .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|OBJ 6|5|ACL 7|3|PUNCT
+*CHI:	麋鹿 还 生气 他 .
+%mor:	propn|麋鹿 sconj|还 adj|生气-S1 pron|他-Int-S3 .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	他 掉 到 水 里面 .
+%mor:	pron|他-Int-S3 verb|掉-Inf-S verb|到-Inf-S noun|水 noun|里面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|5|NMOD 5|2|OBJ 6|2|PUNCT
+*EXP:	麋鹿 还 生气 他 .
+%mor:	propn|麋鹿 sconj|还 adj|生气-S1 pron|他-Int-S3 .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	<狗狗> [/] 狗狗 他们 想 要 上去 .
+%mor:	noun|狗狗 pron|他-Int-P3 aux|想-Inf-S aux|要-Inf-S verb|上去-Inf-S .
+%gra:	1|2|NMOD 2|5|NSUBJ 3|5|AUX 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*EXP:	狗狗 他们 想 要 上去 .
+%mor:	noun|狗狗 pron|他-Int-P3 aux|想-Inf-S aux|要-Inf-S verb|上去-Inf-S .
+%gra:	1|2|NMOD 2|5|NSUBJ 3|5|AUX 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*EXP:	好 啦 ?
+%mor:	adj|好-S1 part|啦 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	哥哥 说 .
+%mor:	noun|哥哥 verb|说-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	+" 嘴巴 闭 起来 .
+%mor:	propn|嘴巴 verb|闭-Inf-S verb|起来-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*CHI:	<不 让 狗狗> [/] <不 让 狗狗> [/] 不 让 狗狗 看 到 .
+%mor:	adv|不 verb|让-Inf-S noun|狗狗 verb|看-Inf-S verb|到-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|2|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	哥哥 说 .
+%mor:	noun|哥哥 verb|说-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*EXP:	+" 嘴巴 闭 起来 .
+%mor:	propn|嘴巴 verb|闭-Inf-S verb|起来-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	不 让 狗狗 看 到 .
+%mor:	adv|不 verb|让-Inf-S noun|狗狗 verb|看-Inf-S verb|到-Inf-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|4|MARK 6|2|PUNCT
+*CHI:	狗狗 他们 在 看 他 的 妹妹 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S pron|他-Int-S3 part|的 noun|妹妹-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|5|CASE 7|4|OBJ 8|4|PUNCT
+*EXP:	狗狗 他们 在 看 他 的 妹妹 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S pron|他-Int-S3 part|的 noun|妹妹-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|5|CASE 7|4|OBJ 8|4|PUNCT
+*CHI:	<青> [/] 青蛙 躲 在 前面 .
+%mor:	noun|青蛙 verb|躲-Inf-S verb|在-Inf-S noun|前面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|OBJ 5|2|PUNCT
+*EXP:	青蛙 躲 在 前面 .
+%mor:	noun|青蛙 verb|躲-Inf-S verb|在-Inf-S noun|前面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|OBJ 5|2|PUNCT
+*CHI:	<青蛙 在> [//] <青> [/] <青> [/] <青> [/] 青蛙 在 前面 .
+%mor:	noun|青蛙 verb|在-Inf-S noun|前面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	狗狗 他们 在 看 青蛙 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S noun|青蛙-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	青蛙 在 前面 .
+%mor:	noun|青蛙 verb|在-Inf-S noun|前面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	狗狗 他们 在 看 青蛙 .
+%mor:	noun|狗狗 pron|他-Int-P3 adv|在 verb|看-Inf-S noun|青蛙-Acc .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	好 !
+%mor:	adj|好-S1 !
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<哥哥 他> [//] <哥哥> [/] 哥哥 他们 要 把 青蛙 带 回 家 .
+%mor:	noun|哥哥 pron|他-Int-P3 aux|要-Inf-S adp|把 noun|青蛙 verb|带-Inf-S verb|回-Inf-S noun|家 .
+%gra:	1|6|NSUBJ 2|1|APPOS 3|6|AUX 4|5|CASE 5|6|OBL-PATIENT 6|0|ROOT 7|6|MARK 8|6|IOBJ 9|6|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	狗狗 他们 要 把 青蛙 带 回 家 .
+%mor:	noun|狗狗 pron|他-Int-P3 aux|要-Inf-S adp|把 noun|青蛙 verb|带-Inf-S verb|回-Inf-S noun|家 .
+%gra:	1|2|NMOD 2|6|NSUBJ 3|6|AUX 4|5|CASE 5|6|OBL-PATIENT 6|0|ROOT 7|6|MARK 8|6|IOBJ 9|6|PUNCT
+*CHI:	哥哥 要 把 青蛙 带 回 家 .
+%mor:	noun|哥哥 aux|要-Inf-S adp|把 noun|青蛙 verb|带-Inf-S verb|回-Inf-S noun|家 .
+%gra:	1|5|NSUBJ 2|5|AUX 3|4|CASE 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|IOBJ 8|5|PUNCT
+*CHI:	<给> [/] 给 他 妹妹 看 .
+%mor:	verb|给-Inf-S pron|他-Int-S3 noun|妹妹-Acc verb|看-Inf-S .
+%gra:	1|4|ADVCL 2|3|NMOD 3|1|OBJ 4|0|ROOT 5|4|PUNCT
+*EXP:	喔 .
+%mor:	x|喔 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	哥哥 要 把 青蛙 带 回 家 .
+%mor:	noun|哥哥 aux|要-Inf-S adp|把 noun|青蛙 verb|带-Inf-S verb|回-Inf-S noun|家 .
+%gra:	1|5|NSUBJ 2|5|AUX 3|4|CASE 4|5|OBL-PATIENT 5|0|ROOT 6|5|MARK 7|5|IOBJ 8|5|PUNCT
+*EXP:	给 妹妹 看 .
+%mor:	verb|给-Inf-S noun|妹妹-Acc verb|看-Inf-S .
+%gra:	1|3|ADVCL 2|1|OBJ 3|0|ROOT 4|3|PUNCT
+*EXP:	耶 .
+%mor:	propn|耶 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	讲 完 了 耶 .
+%mor:	verb|讲-Inf-S verb|完-Inf-S aux|了-Inf-Perf-S propn|耶-Acc .
+%gra:	1|0|ROOT 2|1|MARK 3|1|AUX 4|1|OBJ 5|1|PUNCT
+*EXP:	你 讲 得 很 棒 喔 !
+%mor:	pron|你-Int-S2 verb|讲-Inf-S part|得 adv|很 adj|棒-S1 adj|喔-S1 !
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|COMPOUND-EXT 4|5|ADVMOD 5|2|XCOMP 6|2|XCOMP 7|2|PUNCT
+@End

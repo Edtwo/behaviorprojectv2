@@ -1,0 +1,162 @@
+@UTF8
+@PID:	11312/a-00032499-1
+@Begin
+@Languages:	hrv
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	hrv|Croatian-TKH|CHI|6;04.10|male|||Target_Child|||
+@ID:	hrv|Croatian-TKH|INV|||||Investigator|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=hrv | 2026-05-04T05:47:54-04:00]
+@Media:	M-TRT-41, audio, missing
+@Location:	Osijek
+@Situation:	Story telling - Frog , where are you?
+@Transcriber:	Jelena Kuvač
+@Types:	cross, retell, TD
+*INV:	tko je to na slici ?
+%mor:	pron|tko-Int,Rel-Nom-S1 aux|biti-Fin-Ind-Pres-S3 det|taj-Neut-Def-Dem-Sing adp|na noun|slika-Fem-Loc ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*CHI:	dječak , žaba i pes@d .
+%mor:	noun|dječak-Masc-Nom cm|cm noun|žaba-Fem-Nom cconj|i dia|pes .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|CC 5|1|DEP 6|1|PUNCT
+*INV:	i što rade ?
+%mor:	cconj|i pron|što-Int,Rel-Acc-S1 verb|raditi-Fin-Ind-Pres-P3 ?
+%gra:	1|3|CC 2|3|OBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	gledaju žabu u akvariju .
+%mor:	verb|gledati-Fin-Ind-Pres-P3 noun|žaba-Fem-Acc adp|u noun|akvarija-Fem-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|CASE 4|1|OBL 5|1|PUNCT
+*CHI:	kad su dječak i pes@d spavali žaba je otišla iz akvarija .
+%mor:	adv|kad aux|biti-Fin-Ind-Pres-P3 noun|dječak-Masc-Nom cconj|i dia|pes verb|spavati-Part-Past-P noun|žaba-Fem-Nom aux|biti-Fin-Ind-Pres-S3 verb|otići-Part-Past-S adp|iz noun|akvarija-Fem-Plur-Gen .
+%gra:	1|6|ADVMOD 2|6|AUX 3|6|NSUBJ 4|5|CC 5|3|DEP 6|9|ADVCL 7|9|NSUBJ 8|9|AUX 9|0|ROOT 10|11|CASE 11|9|OBL 12|9|PUNCT
+*INV:	dalje .
+%mor:	adv|daleko .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	i onda kad su se dječak i pes@d probudili nije bilo žabe .
+%mor:	cconj|i adv|onda adv|kad aux|biti-Fin-Ind-Pres-P3 pron|sebe-Prs-Acc-reflx-S1 noun|dječak-Masc-Nom cconj|i dia|pes verb|probuditi-Part-Past-P aux|biti-Fin-Ind-Pres-Neg-S3 aux|biti-Part-Past-S noun|žaba-Fem-Plur-Acc .
+%gra:	1|2|DISCOURSE 2|11|ADVMOD 3|9|ADVMOD 4|9|AUX 5|9|EXPL 6|9|NSUBJ 7|8|CC 8|6|DEP 9|11|ADVCL 10|11|AUX 11|0|ROOT 12|11|OBJ 13|11|PUNCT
+*CHI:	i dječak je gledao i u ovaj [* m] čizmi .
+%err:	ovaj = ovoj
+%mor:	cconj|i noun|dječak-Masc-Nom aux|biti-Fin-Ind-Pres-S3 verb|gledati-Part-Past-S cconj|i adp|u det|ovaj-Masc-Def-Dem-Sing noun|čizma-Masc-Acc .
+%gra:	1|2|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|8|DISCOURSE 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*CHI:	a pes@d je u akvarij .
+%mor:	cconj|a dia|pes aux|biti-Fin-Ind-Pres-S3 adp|u noun|akvarij-Masc-Acc .
+%gra:	1|5|CC 2|5|DEP 3|5|COP 4|5|CASE 5|0|ROOT 6|5|PUNCT
+*INV:	aha .
+%mor:	intj|aha .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	i onda su kroz prozor dozivali žabu .
+%mor:	cconj|i adv|onda aux|biti-Fin-Ind-Pres-P3 adp|kroz noun|prozor-Masc-Acc verb|dozivati-Part-Past-P noun|žaba-Fem-Acc .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|AUX 4|5|CASE 5|6|OBL 6|0|ROOT 7|6|OBJ 8|6|PUNCT
+*INV:	bravo .
+%mor:	intj|bravo .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	i pas 0je skočio van s prozora .
+%mor:	cconj|i noun|pas-Masc-Nom verb|skočiti-Part-Past-S adv|van adp|sa noun|prozor-Masc-Gen .
+%gra:	1|2|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	a dječak ga je gledao .
+%mor:	cconj|a noun|dječak-Masc-Nom pron|on-Prs-Acc-S3 aux|biti-Fin-Ind-Pres-S3 verb|gledati-Part-Past-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|OBJ 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*INV:	aha .
+%mor:	intj|aha .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	onda je dječak uzeo pesa@d .
+%mor:	adv|onda aux|biti-Fin-Ind-Pres-S3 noun|dječak-Masc-Nom verb|uzeti-Part-Past-S dia|pesa .
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|DEP 6|4|PUNCT
+*CHI:	i bio je ljut .
+%mor:	cconj|i aux|biti-Part-Past-S aux|biti-Fin-Ind-Pres-S3 adj|ljut-Nom-S1 .
+%gra:	1|4|CC 2|4|COP 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	otišao je +...
+%mor:	verb|otići-Part-Past-S aux|biti-Fin-Ind-Pres-S3 +...
+%gra:	1|0|ROOT 2|1|AUX 3|1|PUNCT
+*CHI:	u šumu su otišli pes@d i dječak .
+%mor:	adp|u noun|šuma-Fem-Acc aux|biti-Fin-Ind-Pres-P3 verb|otići-Part-Past-P dia|pes cconj|i noun|dječak-Masc-Nom .
+%gra:	1|2|CASE 2|4|OBL 3|4|AUX 4|0|ROOT 5|4|DEP 6|7|CC 7|5|CONJ 8|4|PUNCT
+*CHI:	dječak je doziva .
+%mor:	noun|dječak-Masc-Nom aux|biti-Fin-Ind-Pres-S3 verb|dozivati-Fin-Ind-Pres-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	a pes@d je gledao pčele .
+%mor:	cconj|a dia|pes aux|biti-Fin-Ind-Pres-S3 verb|gledati-Part-Past-S noun|pčela-Fem-Plur-Acc .
+%gra:	1|4|CC 2|4|DEP 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	i onda je dječak gledao u rupu .
+%mor:	cconj|i adv|onda aux|biti-Fin-Ind-Pres-S3 noun|dječak-Masc-Nom verb|gledati-Part-Past-S adp|u noun|rupa-Fem-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|7|CASE 7|5|OBL 8|5|PUNCT
+*CHI:	i dozivao žabu da ju nađe .
+%mor:	cconj|i verb|dozivati-Part-Past-S noun|žaba-Fem-Acc sconj|da pron|on-Prs-Acc-S3 verb|naći-Fin-Ind-Pres-S3 .
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|6|MARK 5|6|OBJ 6|2|CCOMP 7|2|PUNCT
+*CHI:	a pes@d je opet oko pčelinjaka .
+%mor:	cconj|a dia|pes aux|biti-Fin-Ind-Pres-S3 adv|opet adp|oko noun|pčelinjak-Masc-Plur-Gen .
+%gra:	1|6|CC 2|6|DEP 3|6|COP 4|6|ADVMOD 5|6|CASE 6|0|ROOT 7|6|PUNCT
+*CHI:	i pes@d se penj(a)o na drvo dok je ovaj dječak gledao u rupu .
+%mor:	cconj|i dia|pes pron|sebe-Prs-Acc-reflx-S1 verb|penjati-Part-Past-S adp|na noun|drvo-Neut-Acc sconj|dok aux|biti-Fin-Ind-Pres-S3 det|ovaj-Masc-Def-Dem-Sing noun|dječak-Masc-Nom verb|gledati-Part-Past-S adp|u noun|rupa-Fem-Acc .
+%gra:	1|2|DISCOURSE 2|4|DEP 3|4|EXPL 4|0|ROOT 5|6|CASE 6|4|OBL 7|11|CC 8|11|AUX 9|10|DET 10|11|NSUBJ 11|4|ADVCL 12|13|CASE 13|11|OBL 14|4|PUNCT
+*CHI:	i srušilo [* m] se ovaj pčelinjak .
+%err:	srušilo = srušio
+%mor:	cconj|i verb|srušiti-Part-Past-S pron|sebe-Prs-Acc-reflx-S1 det|ovaj-Masc-Def-Dem-Sing noun|pčelinjak-Masc-Nom .
+%gra:	1|2|CC 2|0|ROOT 3|2|EXPL 4|5|DET 5|2|NSUBJ 6|2|PUNCT
+*CHI:	a peso@d je [* m] još gore penj(a)o .
+%err:	je = se
+%mor:	cconj|a dia|peso aux|biti-Fin-Ind-Pres-S3 adv|još adv|zlo verb|penjati-Part-Past-S .
+%gra:	1|6|CC 2|6|DEP 3|6|AUX 4|5|ADVMOD 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*CHI:	a dječak se popeo na jedno drvo .
+%mor:	cconj|a noun|dječak-Masc-Nom pron|sebe-Prs-Acc-reflx-S1 verb|popeti-Part-Past-S adp|na num|jedan noun|drvo-Neut-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|EXPL 4|0|ROOT 5|7|CASE 6|7|NUMMOD 7|4|OBL 8|4|PUNCT
+*CHI:	i gledao u rupu .
+%mor:	cconj|i verb|gledati-Part-Past-S adp|u noun|rupa-Fem-Acc .
+%gra:	1|2|CC 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	iz te rupe je izašla sova .
+%mor:	adp|iz det|taj-Fem-Def-Dem-Sing noun|rupa-Fem-Gen aux|biti-Fin-Ind-Pres-S3 verb|izaći-Part-Past-S noun|sovo-Fem-Nom .
+%gra:	1|3|CASE 2|3|DET 3|5|OBL 4|5|AUX 5|0|ROOT 6|5|NSUBJ 7|5|PUNCT
+*CHI:	i dječaka srušila s drveta .
+%mor:	cconj|i noun|dječak-Masc-Acc verb|srušiti-Part-Past-S adp|sa noun|drvo-Neut-Gen .
+%gra:	1|2|DISCOURSE 2|3|OBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	aha .
+%mor:	intj|aha .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	pes@d je otršao [* p] .
+%err:	otršao = otrčao
+%mor:	dia|pes aux|biti-Fin-Ind-Pres-S3 verb|otršati-Part-Past-S .
+%gra:	1|3|DEP 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	onda je sova oko dječaka .
+%mor:	adv|onda aux|biti-Fin-Ind-Pres-S3 noun|sovo-Fem-Nom adp|oko noun|dječak-Masc-Plur-Gen .
+%gra:	1|3|ADVMOD 2|3|COP 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*CHI:	i onda se dječak popeo na kamen .
+%mor:	cconj|i adv|onda pron|sebe-Prs-Acc-reflx-S1 noun|dječak-Masc-Nom verb|popeti-Part-Past-S adp|na noun|kamen-Masc-Acc .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|EXPL 4|5|NSUBJ 5|0|ROOT 6|7|CASE 7|5|OBL 8|5|PUNCT
+*CHI:	onda je dječak pao <i na> [/] i na jelena .
+%mor:	adv|onda aux|biti-Fin-Ind-Pres-S3 noun|dječak-Masc-Nom verb|pasti-Part-Past-S cconj|i adp|na adj|jelen-Acc-P1 .
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|7|DISCOURSE 6|7|CASE 7|4|OBL 8|4|PUNCT
+*CHI:	onda je <jelena ovog odnjeo [* m]> [* m] dječaka negdje .
+%err:	odnjeo = odnio , jelena ovog odnio = jelen ovaj odnio
+%mor:	adv|onda aux|biti-Fin-Ind-Pres-S3 adj|jelen-Nom-S1 det|ovaj-Masc-Def-Dem-Sing noun|odnjeo-Masc-Nom noun|dječak-Masc-Gen adv|negdje .
+%gra:	1|7|ADVMOD 2|7|COP 3|5|AMOD 4|5|DET 5|7|NSUBJ 6|5|NMOD 7|0|ROOT 8|7|PUNCT
+*CHI:	onda ga [* m] je bacio njega i peseka@d u močvaru .
+%err:	ga = 0
+%mor:	adv|onda pron|on-Prs-Acc-S3 aux|biti-Fin-Ind-Pres-S3 verb|baciti-Part-Past-S pron|on-Prs-Acc-S3 cconj|i dia|peseka adp|u noun|močvar-Fem-Acc .
+%gra:	1|4|ADVMOD 2|4|OBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|DISCOURSE 7|5|DEP 8|9|CASE 9|4|OBL 10|4|PUNCT
+*INV:	super .
+%mor:	adv|super .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	i onda kad [* m] su pali su izašli van .
+%err:	kad = nakon što
+%mor:	cconj|i adv|onda adv|kad aux|biti-Fin-Ind-Pres-P3 noun|pasti-Masc-Plur-Nom aux|biti-Fin-Ind-Pres-P3 verb|izaći-Part-Past-P punct|van .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|7|ADVMOD 4|7|AUX 5|7|NSUBJ 6|7|AUX 7|2|ADVCL 8|2|PUNCT 9|2|PUNCT
+*CHI:	i [/] i bili su iza stabla srušenog .
+%mor:	cconj|i aux|biti-Part-Past-P aux|biti-Fin-Ind-Pres-P3 adp|iza noun|stabao-Neut-Gen adj|srušen-Gen-S1 .
+%gra:	1|5|DISCOURSE 2|0|ROOT 3|2|AUX 4|5|CASE 5|2|OBL 6|5|ACL 7|2|PUNCT
+*INV:	aha .
+%mor:	intj|aha .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<i onda> [/] i onda su vidjeli dvije žabe .
+%mor:	cconj|i adv|onda aux|biti-Fin-Ind-Pres-P3 verb|vidjeti-Part-Past-P num|dva noun|žaba-Fem-Plur-Acc .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|AUX 4|0|ROOT 5|6|NUMMOD 6|4|OBJ 7|4|PUNCT
+*CHI:	i onda su te +...
+%mor:	cconj|i adv|onda aux|biti-Fin-Ind-Pres-P3 det|taj-Fem-Def-Dem-Plur +...
+%gra:	1|4|CC 2|4|ADVMOD 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	sišli 0su kod žaba .
+%mor:	verb|sići-Part-Past-P adp|kod noun|žaba-Fem-Plur-Gen .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*CHI:	i odnijeli žabicu onu koja je otišla kući .
+%mor:	cconj|i verb|odnijeti-Part-Past-P noun|žabica-Fem-Acc det|onaj-Fem-Def-Dem-Sing det|koji-Fem-Def-Int,Rel-Sing aux|biti-Fin-Ind-Pres-S3 verb|otići-Part-Past-S noun|kuća-Fem-Dat .
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|2|OBJ 5|7|NSUBJ 6|7|AUX 7|4|ACL 8|7|OBJ 9|2|PUNCT
+*CHI:	a ove žabe su je gledale druge ostale .
+%mor:	cconj|a det|ovaj-Fem-Def-Dem-Plur noun|žaba-Fem-Plur-Nom aux|biti-Fin-Ind-Pres-P3 aux|biti-Fin-Ind-Pres-S3 verb|gledati-Part-Past-P adj|drugi-Acc-P1 adj|ostali-Acc-P1 .
+%gra:	1|6|CC 2|3|DET 3|6|NSUBJ 4|6|AUX 5|6|AUX 6|0|ROOT 7|8|AMOD 8|6|OBJ 9|6|PUNCT
+@End

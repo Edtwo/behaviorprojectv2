@@ -1,0 +1,81 @@
+@UTF8
+@PID:	11312/a-00061615-1
+@Begin
+@Languages:	nld
+@Participants:	INV Investigator, CHI Target_Child
+@ID:	nld|Zwitserlood|INV|||Zwitserlood||Investigator|||
+@ID:	nld|Zwitserlood|CHI|5;09.|female|TD||Target_Child|||
+@Media:	C_33_T2, audio
+@Location:	The Netherlands
+@Situation:	JuliaZ-02 tells two stories presented in pictures to the investigator (Taaltest Alle Kinderen , Verteltaken 1 and 2: Story Telling Tasks)
+@Comment:	silent pauses are coded in ms. in four categories: (.250-.500) , (.500-1000) , (1000-2000) , (longer than 2000)
+@Comment:	Story One
+@Types:	cross, pictures, TD
+*INV:	toe maar .
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(1.999) papa zit de krant te lezen . 2360_4481
+%mor:	noun|papa verb|zitten-Fin-Pres-S det|de-Def noun|krant-Acc adp|te verb|lezen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|6|OBJ 5|6|MARK 6|2|XCOMP 7|2|PUNCT
+*CHI:	(1.911) papa is (0.285) dan (0.430) <de> [///] (0.413) een wagen aan het bouwen . 6484_10207
+%mor:	noun|papa aux|zijn-Fin-Pres-S adv|dan det|een-Ind noun|wagen-Acc adp|aan det|het-Def verb|bouwen-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|5|DET 5|8|OBJ 6|8|MARK 7|6|FIXED 8|2|CCOMP 9|2|PUNCT
+*INV:	ja . 10608_11108
+%mor:	intj|ja .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	(1.063) daar rij dat .
+%mor:	adv|daar verb|rijden-Fin-Pres-S sconj|dat .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|PUNCT
+*CHI:	(0.426) hield zij de wagen . 13960_15442
+%mor:	verb|houden-Fin-Past-S pron|zij-Prs-Nom-S3 det|de-Def noun|wagen-Acc .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|4|DET 4|1|OBJ 5|1|PUNCT
+*CHI:	en dan springt ze erin . 15482_17024
+%mor:	cconj|en adv|dan verb|springen-Fin-Pres-S pron|ze-Prs-S3 adv|erin .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|3|PUNCT
+*CHI:	dan rijden ze over de heuvel . 16864_18706
+%mor:	adv|dan verb|rijden-Fin-Pres-P pron|ze-Prs-S3 adp|over det|de-Def noun|heuvel .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|6|CASE 5|6|DET 6|2|OBL 7|2|PUNCT
+*CHI:	(1.049) hier botst ie tegen een boom . 18587_21851
+%mor:	adv|hier verb|botsen-Fin-Pres-S pron|hij-Prs-Nom-S3 adp|tegen det|een-Ind noun|boom .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|6|CASE 5|6|DET 6|2|OBL-ARG 7|2|PUNCT
+*CHI:	en dan vallen ze eruit . 21751_23393
+%mor:	cconj|en adv|dan verb|vallen-Fin-Pres-P pron|ze-Prs-S3 adv|eruit .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|3|PUNCT
+*CHI:	(2.217) dan is tie kapot . 25877_27179
+%mor:	adv|dan aux|zijn-Fin-Pres-S noun|tie adj|kapot-S1 .
+%gra:	1|4|ADVMOD 2|4|COP 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	(0.822) dan moeten ze alletwee huilen . 28070_30031
+%mor:	adv|dan aux|moeten-Fin-Pres-P pron|ze-Prs-S3 adv|alletwee verb|huilen-Inf-S .
+%gra:	1|5|ADVMOD 2|5|AUX 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	(0.937) en dan maakt ie weer een nieuwe . 31113_33114
+%mor:	cconj|en adv|dan verb|maken-Fin-Pres-S pron|hij-Prs-Nom-S3 adv|weer det|een-Ind adj|nieuw-S1 .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|7|DET 7|3|OBJ 8|3|PUNCT
+@Comment:	Story Two
+*CHI:	toe maar . 33195_36537
+%mor:	adp|toe cconj|maar .
+%gra:	1|0|ROOT 2|1|FIXED 3|1|PUNCT
+*CHI:	(0.998) <hij> [///] die meneer koopt patat . 37419_38519
+%mor:	det|die-Def noun|meneer verb|kopen-Fin-Pres-S noun|patat-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	(2.024) dan eet ie ze op . 41850_43713
+%mor:	adv|dan verb|eten-Fin-Pres-S pron|hij-Prs-Nom-S3 pron|ze-Prs-S3 adp|op .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	(0.642) dan gooit ie hem weg . 44135_45817
+%mor:	adv|dan verb|weggooien-Fin-Pres-S pron|hij-Prs-Nom-S3 pron|hem-Prs-Acc-S3 adv|weg .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	(0.908) dan heeft er een meisje een ballon gekocht . 46439_49143
+%mor:	adv|dan aux|hebben-Fin-Pres-S adv|er det|een-Ind noun|meisje-Neut det|een-Ind noun|ballon-Acc verb|kopen-Part-S .
+%gra:	1|8|ADVMOD 2|8|AUX 3|8|ADVMOD 4|5|DET 5|8|NSUBJ 6|7|DET 7|8|OBJ 8|0|ROOT 9|8|PUNCT
+*CHI:	(0.966) dan struikelt ze over dat patat heen . 50145_52809
+%mor:	adv|dan verb|struikelen-Fin-Pres-S pron|ze-Prs-S3 adp|over det|dat-Def noun|patat adp|heen .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|6|CASE 5|6|DET 6|2|OBL-ARG 7|2|COMPOUND-PRT 8|2|PUNCT
+*CHI:	(2.266) dan helpt die meneer dr op . 55151_57396
+%mor:	adv|dan verb|helpen-Fin-Pres-S det|die-Def noun|meneer propn|dr adp|op .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|4|APPOS 6|2|COMPOUND-PRT 7|2|PUNCT
+*CHI:	(0.729) dan krijgt ze weer een nieuwe ballon . 57658_59762
+%mor:	adv|dan verb|krijgen-Fin-Pres-S pron|ze-Prs-S3 adv|weer det|een-Ind adj|nieuw-S1 noun|ballon-Acc .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|NSUBJ 4|2|ADVMOD 5|7|DET 6|7|AMOD 7|2|OBJ 8|2|PUNCT
+*CHI:	en dan gaat ze verder met de ballon . 59583_61908
+%mor:	cconj|en adv|dan verb|gaan-Fin-Pres-S pron|ze-Prs-S3 adj|ver-Cmp-S1 adp|met det|de-Def noun|ballon .
+%gra:	1|3|MARK 2|3|ADVMOD 3|0|ROOT 4|3|NSUBJ 5|3|ADVMOD 6|8|CASE 7|8|DET 8|3|OBL-ARG 9|3|PUNCT
+@End

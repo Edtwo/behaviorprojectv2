@@ -1,0 +1,314 @@
+@UTF8
+@PID:	11312/a-00072107-1
+@Begin
+@Languages:	zho, nan
+@Participants:	EXP Investigator, CHI Target_Child
+@ID:	zho|Chinese-Chang1|EXP|||||Investigator|||
+@ID:	zho|Chinese-Chang1|CHI|3;10.||||Target_Child|||
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=zho | 2026-05-06T20:48:08-04:00]
+@Media:	055, audio, missing
+@Types:	cross, retell, TD
+*EXP:	你 看 .
+%mor:	pron|你-Int-S2 verb|看-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*EXP:	姊姊 有 带 一 本 讲 青蛙 的 书 .
+%mor:	noun|姊姊 verb|有-Inf-S verb|带-Inf-S num|一 noun|本 verb|讲-Inf-S noun|青蛙-Acc sconj|的 noun|书-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|9|NUMMOD 5|4|CLF 6|9|ACL-RELCL 7|6|OBJ 8|6|MARK-REL 9|3|OBJ 10|2|PUNCT
+*EXP:	要 来 给 你 看 喔 .
+%mor:	aux|要-Inf-S sconj|来 verb|给-Inf-S pron|你-Int-S2 verb|看-Inf-S part|喔 .
+%gra:	1|5|AUX 2|5|MARK 3|5|ADVCL 4|3|OBJ 5|0|ROOT 6|5|DISCOURSE 7|5|PUNCT
+*EXP:	这 本 书 叫作 青蛙 .
+%mor:	det|这-Def noun|本 noun|书 verb|叫作-Inf-S noun|青蛙-Acc .
+%gra:	1|2|DET 2|3|CLF 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*EXP:	你 在 哪里 喔 .
+%mor:	pron|你-Int-S2 verb|在-Inf-S pron|哪里-Int-S1 punct|喔 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT 5|2|PUNCT
+*EXP:	它 是 讲 一 个 小 男孩 一 只 狗狗 和 一 只 青蛙 的 故事 喔 .
+%mor:	pron|它-Int-S3 verb|是-Inf-S verb|讲-Inf-S num|一 noun|个 part|小 noun|男孩 num|一 noun|只 noun|狗狗-Acc cconj|和 num|一 noun|只 noun|青蛙 part|的 noun|故事 punct|喔 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|7|NUMMOD 5|4|CLF 6|7|CASE 7|10|NMOD 8|10|NUMMOD 9|8|CLF 10|3|OBJ 11|16|CC 12|14|NUMMOD 13|12|CLF 14|10|CONJ 15|14|CASE 16|10|CONJ 17|16|PUNCT 18|2|PUNCT
+*EXP:	你 猜 看看 .
+%mor:	pron|你-Int-S2 verb|猜-Inf-S verb|看看-Inf-S .
+%gra:	1|3|NSUBJ 2|3|ADVCL 3|0|ROOT 4|3|PUNCT
+*EXP:	他们 发生 什么 事 ?
+%mor:	pron|他-Int-P3 verb|发生-Inf-S pron|什么-Int-S1 noun|事-Acc ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	0 .
+*EXP:	你 猜 .
+%mor:	pron|你-Int-S2 verb|猜-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*EXP:	他们 发生 什么 事情 ?
+%mor:	pron|他-Int-P3 verb|发生-Inf-S pron|什么-Int-S1 noun|事情-Acc ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	淹 水 .
+%mor:	verb|淹-Inf-S part|水 .
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|PUNCT
+*EXP:	淹 水 喔 .
+%mor:	verb|淹-Inf-S noun|水-Acc adj|喔-S1 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|CCOMP 4|1|PUNCT
+*EXP:	欸 我 不 晓得 欸 .
+%mor:	punct|欸 pron|我-Int-S1 adv|不 verb|晓得-Inf-S punct|欸 .
+%gra:	1|4|PUNCT 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT 6|4|PUNCT
+*EXP:	你 等 一下 啊 .
+%mor:	pron|你-Int-S2 verb|等-Inf-S pron|一下-Int-S1 part|啊 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|DISCOURSE 5|2|PUNCT
+*EXP:	先 看 一下 这 本 书 啊 .
+%mor:	sconj|先 verb|看-Inf-S aux|一下-Inf-Perf-S det|这-Def noun|本 noun|书-Acc part|啊 .
+%gra:	1|2|MARK 2|0|ROOT 3|2|AUX 4|5|DET 5|6|CLF 6|2|OBJ 7|2|DISCOURSE 8|2|PUNCT
+*EXP:	不 要 说 出来 喔 .
+%mor:	adv|不 aux|要-Inf-S verb|说-Inf-S verb|出来-Inf-S part|喔 .
+%gra:	1|3|ADVMOD 2|3|AUX 3|0|ROOT 4|3|MARK 5|3|DISCOURSE 6|3|PUNCT
+*EXP:	那 等 一下 看 完 .
+%mor:	pron|那-Int-S1 verb|等-Inf-S adv|一下 verb|看-Inf-S verb|完-Inf-S .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|ADVMOD 4|2|XCOMP 5|4|MARK 6|2|PUNCT
+*EXP:	再 讲 给 姊姊 听 好 不 好 ?
+%mor:	adv|再 verb|讲-Inf-S verb|给-Inf-S noun|姊姊 verb|听-Inf-S adv|好 adv|不 adj|好-S1 ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|MARK 4|5|NSUBJ 5|2|XCOMP 6|8|ADVMOD 7|8|ADVMOD 8|5|XCOMP 9|2|PUNCT
+*CHI:	0 [=! nods] .
+*EXP:	那 你 先 看 .
+%mor:	pron|那-Int-S1 pron|你-Int-S2 sconj|先 verb|看-Inf-S .
+%gra:	1|4|NSUBJ 2|4|NSUBJ 3|4|MARK 4|0|ROOT 5|4|PUNCT
+*EXP:	第 一 页 在 这边 啊 .
+%mor:	num|第 num|一 noun|页 verb|在-Inf-S pron|这边-Int-S1 part|啊 .
+%gra:	1|3|NUMMOD 2|3|NUMMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|DISCOURSE 7|4|PUNCT
+*EXP:	啊 你 要 先 看 啊 .
+%mor:	verb|啊-Inf-Neg-S pron|你-Int-S2 aux|要-Inf-S sconj|先 verb|看-Inf-S part|啊 .
+%gra:	1|0|ROOT 2|5|NSUBJ 3|5|AUX 4|5|MARK 5|1|CCOMP 6|1|DISCOURSE 7|1|PUNCT
+*EXP:	ho 先 看 .
+%mor:	x|ho sconj|先 verb|看-Inf-S .
+%gra:	1|3|NSUBJ 2|3|MARK 3|0|ROOT 4|3|PUNCT
+*EXP:	看 好 了 .
+%mor:	verb|看-Inf-S adj|好-S1 part|了 .
+%gra:	1|0|ROOT 2|1|XCOMP 3|1|DISCOURSE 4|1|PUNCT
+*EXP:	就 翻 过去 .
+%com:	Chi边看边说
+%mor:	sconj|就 verb|翻-Inf-S noun|过去-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*CHI:	月亮 .
+%mor:	noun|月亮 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	[- nan] 蛤 ?
+*CHI:	月亮 .
+%mor:	noun|月亮 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	等 一下 再 一边 看 .
+%mor:	verb|等-Inf-S adv|一下 adv|再 adv|一边 verb|看-Inf-S .
+%gra:	1|0|ROOT 2|5|ADVMOD 3|5|ADVMOD 4|5|ADVMOD 5|1|XCOMP 6|1|PUNCT
+*EXP:	再 一边 讲 ho .
+%mor:	adv|再 adv|一边 verb|讲-Inf-S x|ho .
+%gra:	1|3|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	xxx xxx .
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx xxx .
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	狗狗 .
+%mor:	noun|狗狗 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	树叶 .
+%mor:	noun|树叶 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	猫头鹰 .
+%mor:	noun|猫头鹰 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	鹿 .
+%mor:	propn|鹿 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx xxx .
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	大 树 .
+%mor:	part|大 noun|树 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	青蛙 .
+%mor:	noun|青蛙 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	看 完 了 吗 ?
+%mor:	verb|看-Inf-S verb|完-Inf-S part|了 part|吗 ?
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	好 我们 现在 游戏 要 开始 啰 .
+%mor:	adv|好 pron|我-Int-P1 noun|现在 noun|游戏 aux|要-Inf-S verb|开始-Inf-S punct|啰 .
+%gra:	1|6|ADVMOD 2|6|NSUBJ 3|6|NMOD-TMOD 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|6|PUNCT 8|6|PUNCT
+*EXP:	你 现在 一边 看 这 个 故事 书 .
+%mor:	pron|你-Int-S2 noun|现在 adv|一边 verb|看-Inf-S det|这-Def noun|个 noun|故事 part|书 .
+%gra:	1|4|NSUBJ 2|4|NMOD-TMOD 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|8|NMOD 7|8|COMPOUND 8|4|OBJ 9|4|PUNCT
+*EXP:	一边 讲 给 姊姊 听 .
+%mor:	adv|一边 verb|讲-Inf-S verb|给-Inf-S noun|姊姊-Acc verb|听-Inf-S .
+%gra:	1|5|ADVMOD 2|5|ADVCL 3|2|MARK 4|2|OBJ 5|0|ROOT 6|5|PUNCT
+*EXP:	讲 完 .
+%mor:	verb|讲-Inf-S verb|完-Inf-S .
+%gra:	1|0|ROOT 2|1|MARK 3|1|PUNCT
+*EXP:	就 可以 贴 贴纸 喔 .
+%mor:	sconj|就 aux|可以-Inf-S verb|贴-Inf-S noun|贴纸-Acc punct|喔 .
+%gra:	1|3|MARK 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT 6|3|PUNCT
+*EXP:	ho 好 开始 吧 .
+%mor:	x|ho adv|好 verb|开始-Inf-S part|吧 .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*CHI:	0 .
+*EXP:	来 (.) 讲 完 .
+%mor:	sconj|来 verb|讲-Inf-S verb|完-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|MARK 4|2|PUNCT
+*EXP:	这 一 张 就 送 给 你 喔 .
+%mor:	det|这-Def num|一 noun|张 sconj|就 verb|送-Inf-S verb|给-Inf-S pron|你-Int-S2 punct|喔 .
+%gra:	1|3|DET 2|3|NUMMOD 3|5|NSUBJ 4|5|MARK 5|0|ROOT 6|5|MARK 7|5|OBJ 8|5|PUNCT 9|5|PUNCT
+*EXP:	一 整 张 给 你 .
+%mor:	num|一 det|整-Def noun|张 verb|给-Inf-S pron|你-Int-S2 .
+%gra:	1|3|NUMMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*CHI:	青蛙 在 里面 .
+%mor:	noun|青蛙 verb|在-Inf-S noun|里面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	青蛙 在 里面 .
+%mor:	noun|青蛙 verb|在-Inf-S noun|里面-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	嗯 很 好 啊 .
+%mor:	punct|嗯 adv|很 adj|好-S1 part|啊 .
+%gra:	1|3|PUNCT 2|3|ADVMOD 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*EXP:	然后 呢 ?
+%mor:	adv|然后 part|呢 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	狗狗 .
+%mor:	noun|狗狗 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	狗狗 .
+%mor:	noun|狗狗 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 .
+%mor:	punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	很 好 啊 .
+%mor:	adv|很 adj|好-S1 part|啊 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*EXP:	这 张 讲 完 了 吗 .
+%mor:	det|这-Def noun|张 verb|讲-Inf-S verb|完-Inf-S part|了 part|吗 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|MARK 5|3|DISCOURSE 6|3|DISCOURSE 7|3|PUNCT
+*EXP:	讲 完 .
+%mor:	verb|讲-Inf-S verb|完-Inf-S .
+%gra:	1|0|ROOT 2|1|MARK 3|1|PUNCT
+*EXP:	就 翻 过去 .
+%mor:	sconj|就 verb|翻-Inf-S noun|过去-Acc .
+%gra:	1|2|MARK 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*EXP:	好 .
+%mor:	adj|好-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	月亮 .
+%mor:	noun|月亮 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	月亮 嗯 .
+%mor:	noun|月亮 punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*CHI:	青蛙 跑 出来 了 .
+%mor:	noun|青蛙 verb|跑-Inf-S verb|出来-Inf-S part|了 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|MARK 4|2|DISCOURSE 5|2|PUNCT
+*EXP:	青蛙 跑 出来 了 嗯 .
+%mor:	noun|青蛙 verb|跑-Inf-S verb|出来-Inf-S part|了 punct|嗯 .
+%gra:	1|3|NSUBJ 2|3|ADVCL 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT 6|3|PUNCT
+*EXP:	你 讲 得 很 棒 欸 Chi .
+%mor:	pron|你-Int-S2 verb|讲-Inf-S part|得 adv|很 adj|棒-S1 punct|欸 x|Chi .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|COMPOUND-EXT 4|5|ADVMOD 5|2|XCOMP 6|7|PUNCT 7|2|PARATAXIS 8|2|PUNCT
+*EXP:	来 加油 .
+%mor:	sconj|来 verb|加油-Inf-S .
+%gra:	1|2|MARK 2|0|ROOT 3|2|PUNCT
+*CHI:	0 [=! coughs] .
+*CHI:	帽子 .
+%mor:	noun|帽子 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	嗯 帽子 .
+%mor:	punct|嗯 noun|帽子 .
+%gra:	1|2|PUNCT 2|0|ROOT 3|2|PUNCT
+*EXP:	然后 呢 ?
+%mor:	adv|然后 part|呢 ?
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*CHI:	掉 下去 了 .
+%mor:	verb|掉-Inf-S verb|下去-Inf-S part|了 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|PUNCT
+*EXP:	掉 下去 了 嗯 .
+%mor:	verb|掉-Inf-S verb|下去-Inf-S part|了 punct|嗯 .
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|PUNCT 5|1|PUNCT
+*CHI:	青蛙 .
+%mor:	noun|青蛙 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	青蛙 嗯 .
+%mor:	noun|青蛙 punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*CHI:	狗狗 .
+%mor:	noun|狗狗 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	狗狗 .
+%mor:	noun|狗狗 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	树叶 .
+%mor:	noun|树叶 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	树叶 嗯 .
+%mor:	noun|树叶 punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*CHI:	猫头鹰 .
+%mor:	noun|猫头鹰 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	猫头鹰 .
+%mor:	noun|猫头鹰 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	北极熊 .
+%mor:	noun|北极熊 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	北极熊 .
+%mor:	noun|北极熊 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	白 鹿 .
+%mor:	propn|白 propn|鹿 .
+%gra:	1|0|ROOT 2|1|FLAT-NAME 3|1|PUNCT
+*EXP:	白 鹿 .
+%mor:	propn|白 propn|鹿 .
+%gra:	1|0|ROOT 2|1|FLAT-NAME 3|1|PUNCT
+*CHI:	小 狗 .
+%mor:	part|小 noun|狗 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*EXP:	小 狗 .
+%mor:	part|小 noun|狗 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*CHI:	树 .
+%mor:	noun|树 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	树 .
+%mor:	noun|树 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	小 男孩 .
+%mor:	part|小 noun|男孩 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*EXP:	小 男孩 .
+%mor:	part|小 noun|男孩 .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*CHI:	猴子 .
+%mor:	noun|猴子 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	猴子 嗯 .
+%mor:	noun|猴子 punct|嗯 .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*EXP:	讲 完 了 吗 ?
+%mor:	verb|讲-Inf-S verb|完-Inf-S part|了 part|吗 ?
+%gra:	1|0|ROOT 2|1|MARK 3|1|DISCOURSE 4|1|DISCOURSE 5|1|PUNCT
+*EXP:	嗯 好 .
+%mor:	punct|嗯 adj|好-S1 .
+%gra:	1|2|PUNCT 2|0|ROOT 3|2|PUNCT
+@End

@@ -54,7 +54,7 @@ for k in range(5):
             ax.add_patch(Circle((x0 + 2.2 + i * 2.6, 15 + j * 5), 1.0, fc="white", ec="none"))
     ax.text(x0 + 4.8, 28, "test" if test else "train", ha="center", fontsize=24, fontweight="bold",
             color=(VERM if test else PURPLE))
-ax.text(28.5, 2, "345 children, 5 rounds", ha="center", fontsize=24, color=DARK)
+ax.text(28.5, 2, "360 children, 5 rounds", ha="center", fontsize=24, color=DARK)
 ax.add_patch(FancyArrowPatch((58, 17.5), (66, 17.5), arrowstyle="-|>", mutation_scale=34, lw=4, color=DARK))
 ax.add_patch(FancyBboxPatch((68, 11), 39, 13, boxstyle="round,pad=0.3,rounding_size=1.2", fc=PALE, ec=DARK, lw=2.5))
 ax.text(87.5, 18.5, "782 new children", ha="center", fontsize=26, fontweight="bold", color=DARK)
