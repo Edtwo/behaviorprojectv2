@@ -61,5 +61,5 @@ Say "we changed X because of it" only if X was really changed.
 
 - [ ] Send the reply to Researcher A
 - [ ] Book the call with Researcher F and the Zoom with Elizabeth Hull (entries lock January 15)
-- [ ] Answer C, D, E and G, and ask C, D and E if we may name them
+- [ ] Answer C, D, E and G. They stay unnamed (decided Dec 29) unless one of them says yes
 - [x] Update the Australia line in the judge script
